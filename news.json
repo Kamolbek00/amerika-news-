@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-28 22:18 UTC",
+ "updated": "2026-11-28 23:08 UTC",
  "items": [
+  {
+   "title": "Kunning eng yaxshi o'yini",
+   "summary": "Premer-liganing to'rtta o'yinidan olingan eng yaxshi lavhalar, jumladan, \"Manchester Yunayted\" - \"Brentford\".",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m00351f4?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1795942800,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Ispaniyadagi bo'lajak saylovlar nima uchun dunyo uchun muhim?",
+   "summary": "Yakshanba kuni ispanlar so'nggi paytlarda eng bahsli va qutblangan saylovlardan birida ovoz berishadi.",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1795905077,
+   "date": "2026-11-28"
+  },
+  {
+   "title": "Tarixiy Macy's Paradining qoldirilishidan so'ng, marsh orkestrlari Nyu-Yorkda qolish uchun mablag' yig'ishmoqda",
+   "summary": "Bo'ronli ob-havo ma'lumotlari shahar rasmiylarini Shukrona kuni paradini kechiktirishga majbur qilganidan so'ng, katta va kichik xayriya tashkilotlari talaba musiqachilarga qolib, chiqish qilishlariga yordam berish uchun aralashdilar.",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1795905032,
+   "date": "2026-11-28"
+  },
+  {
+   "title": "Tayvandagi mahalliy saylovlar butun mintaqadagi geosiyosatga katta ta'sir ko'rsatishi mumkin",
+   "summary": "Tayvanning o'rta muddatli saylovlarida non-sut masalalari ustunlik qilgan bo'lsa-da, natijalar bahsli orolning 2028-yildagi muhim prezidentlik poygasi oldidan siyosiy manzarasini sinovdan o'tkazadi.",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1795904682,
+   "date": "2026-11-28"
+  },
   {
    "title": "EPA ma'lumotlariga ko'ra, Ayova shtatidagi portlashdan keyin ichimlik suvida qo'rg'oshin miqdori yuqori bo'lmagan",
    "summary": "Sog'liqni saqlash va atrof-muhitga xavf tug'dirishi mumkinligidan qo'rqib, jamoatchilik noroziligi va sudga da'volar tufayli portlash bir necha bor to'xtatilgan edi.",
@@ -49,16 +89,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1795888865,
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Pochettino: \"Brentford\"dan mag'lubiyatdan keyin ijobiy fikrlash qiyin\"",
-   "summary": "\"Manchester Yunayted\" bosh murabbiyi Maurisio Pochettino o'z uyida \"Brentford\"ni mag'lub etganidan so'ng, \"ijobiy fikrlash qiyin\", ammo vaziyat yaxshilanishi \"faqat vaqt masalasi\" ekanligini aytdi.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1795887732,
    "date": "2026-11-28"
   },
   {
@@ -176,7 +206,7 @@
    "summary": "Mahalliy rasmiylarning aytishicha, portlash qo'shni portlovchi moddalar qazib olish omborida sodir bo'lgan ko'rinadi.",
    "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1795865557,
    "date": "2026-11-28"
@@ -262,16 +292,6 @@
    "date": "2026-11-27"
   },
   {
-   "title": "Fransuz kino yulduzi Jerar Depardye zo'rlash va jinsiy tajovuzda ayblanib sudga tortildi",
-   "summary": "Bu ish Fransiyaning jinsiy zo'ravonlik bilan bog'liq eng ko'zga ko'ringan holatlaridan biriga aylandi, chunki #MeToo harakati mamlakatda, ayniqsa san'at sohasida qarshilikka duch keldi.",
-   "link": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1795780190,
-   "date": "2026-11-27"
-  },
-  {
    "title": "Hashamatli biznes Macy'sni qutqara oladimi?",
    "summary": "Macy'sning 100 yillik Shukrona kuni paradining bu haftagi nishonlanishi univermagni burilish nuqtasida turibdi. Yillar davomida savdo hajmini yo'qotganidan so'ng, chakana sotuvchi o'zini yuqori darajadagi manzil sifatida qayta tasavvur qilmoqda.",
    "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
@@ -292,16 +312,6 @@
    "date": "2026-11-27"
   },
   {
-   "title": "BMT Bosh kotibining so'nggi kuni yaqinlashib kelayotgan bir paytda, uning o'rnini bosuvchi shaxsni qidirish davom etmoqda",
-   "summary": "BMT Bosh kotibining vakolat muddati bu yil tugaydi, ammo BMTdagi yirik davlatlar uning o'rnini bosuvchi shaxs borasida kelisha olmadilar. BMT kuzatuvchilari tezlikni oshirish uchun vaqt kam bo'lishidan xavotirda.",
-   "link": "https://www.npr.org/2026/11/27/nx-s1-6050907/as-un-secretary-generals-last-day-approaches-search-for-his-replacement-continues",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1795772773,
-   "date": "2026-11-27"
-  },
-  {
    "title": "Qora Juma bitimlari ortidagi strategiya",
    "summary": "Qora Juma chegirmalari qanday amalga oshirilishi haqida ichki ma'lumotga ega bo'lamiz.",
    "link": "https://www.npr.org/2026/11/27/nx-s1-6054055/the-strategy-behind-those-black-friday-deals",
@@ -309,16 +319,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1795772764,
-   "date": "2026-11-27"
-  },
-  {
-   "title": "Time jurnalining sobiq muxbiri va davlat kotibi o'rinbosari Stroub Talbott vafot etdi",
-   "summary": "Time jurnalining sobiq muxbiri, keyinchalik Prezident Bill Klinton davrida Davlat kotibi o'rinbosari bo'lib ishlagan va keyin Brukings institutini boshqargan Stroub Talbott payshanba kuni 80 yoshida vafot etdi.",
-   "link": "https://www.npr.org/2026/11/27/g-s1-155990/strobe-talbott-obit",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1795759965,
    "date": "2026-11-27"
   },
   {
