@@ -1,16 +1,6 @@
 {
- "updated": "2026-11-28 23:08 UTC",
+ "updated": "2026-11-28 23:54 UTC",
  "items": [
-  {
-   "title": "Kunning eng yaxshi o'yini",
-   "summary": "Premer-liganing to'rtta o'yinidan olingan eng yaxshi lavhalar, jumladan, \"Manchester Yunayted\" - \"Brentford\".",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m00351f4?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1795942800,
-   "date": "2026-11-29"
-  },
   {
    "title": "Ispaniyadagi bo'lajak saylovlar nima uchun dunyo uchun muhim?",
    "summary": "Yakshanba kuni ispanlar so'nggi paytlarda eng bahsli va qutblangan saylovlardan birida ovoz berishadi.",
@@ -89,6 +79,16 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1795888865,
+   "date": "2026-11-28"
+  },
+  {
+   "title": "Pochettino: \"Brentford\"dan mag'lubiyatdan keyin ijobiy fikrlash qiyin\"",
+   "summary": "\"Manchester Yunayted\" bosh murabbiyi Maurisio Pochettino o'z uyida \"Brentford\"ni mag'lub etganidan so'ng, \"ijobiy fikrlash qiyin\", ammo vaziyat yaxshilanishi \"faqat vaqt masalasi\" ekanligini aytdi.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1795887732,
    "date": "2026-11-28"
   },
   {
