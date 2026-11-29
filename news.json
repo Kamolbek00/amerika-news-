@@ -1,24 +1,74 @@
 {
- "updated": "2026-11-29 15:30 UTC",
+ "updated": "2026-11-29 16:25 UTC",
  "items": [
   {
-   "title": "\"Aloqa bo'lganiga 100% aminman\" - Bellingham sho'ng'ishni rad etadi",
-   "summary": "Jude Bellingham shanba kuni La Ligada \"Real Madrid\"ning \"Alaves\"ga qarshi o'yinida (2:1) qizil kartochka olganidan so'ng, maydondan chetlatilganini rad etdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss",
+   "title": "12-haftaning qolgan o'yinlari: Uchrashuvlarga oldindan ko'rish, bashoratlar, tanlovlar va nugetslar",
+   "summary": "Tarqatish roʻyxat plaginiName",
+   "link": "https://www.espn.com/nfl/story/_/id/50587851/week-12-picks-predictions-schedule-fantasy-odds-2026",
    "ok": true,
    "cat": "Sport",
-   "source": "BBC",
-   "ts": 1795965112,
+   "source": "ESPN",
+   "ts": 1795969351,
    "date": "2026-11-29"
   },
   {
-   "title": "Muxlislarning noroziligi sababli \"Manchester Yunayted\" mashg'ulot maydonida politsiya harakatlandi",
-   "summary": "Politsiyaning ta'kidlashicha, \"Manchester Yunayted\"ning Carrington mashg'ulot maydonida bo'lib o'tgan norozilik namoyishi tinch o'tdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
+   "title": "Rodjersning da'vogarlari yo'q, chunki manbalar QBning Steelers bilan tartibsiz bo'linishini aniqlaydilar.",
+   "summary": "Manbalar chorak himoyachining Steelers bilan tartibsiz bo'linishini tahlil qilganidek, Aaron Rodgersning yangi jamoalar bilan aniq va ravshan qo'nish joylari yo'q.",
+   "link": "https://www.espn.com/nfl/story/_/id/50624736/sources-aaron-rodgers-no-suitors-steelers-split",
+   "ok": true,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1795969087,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "NFL yaqinda bahsli chaqiriqlardan so'ng tutish qoidalarini yana ko'rib chiqishi kutilmoqda",
+   "summary": "NFL ushbu mavsum oralig'ida Rashi Rays va Parker Vashington ishtirokidagi so'nggi o'yinlardan so'ng nima ushlash haqida ko'proq muhokamalar o'tkazishi kutilmoqda.",
+   "link": "https://www.espn.com/nfl/story/_/id/50631132/nfl-expected-review-catch-rules-controversial-plays",
+   "ok": true,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1795969087,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Bizning NFL 12-hafta kristalli to'pimiz: Besh tahlilchi bashorat qilmoqda, xafagarchiliklardan tortib TD gollarigacha",
+   "summary": "Justin Jefferson uchun tachdaunmi? Colts uchun Giantsdan xafa bo'ldingizmi? Baki Irving uchun muhim kunmi? Yakshanba va dushanba kunlari bo'lib o'tadigan o'yinlar uchun 15 ta narsani taxmin qilaylik.",
+   "link": "https://www.espn.com/nfl/story/_/id/50595037/week-12-predictions-upsets-fantasy-sleepers-stats-2026",
+   "ok": true,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1795968320,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Crocombe seriyadagi g'alabani ta'minlash uchun tezlikni qanday sekinlashtirdi",
+   "summary": "Genri Krokomb bir yil davomida tezkor hujumda yashamoqda va Angliyaga Avstraliya ustidan ketma-ket g'alaba qozonishga yordam berib, yana bir kunga o'z yo'lida davom eta olishini ko'rsatdi.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cq70212p6rxeo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1795964364,
+   "ts": 1795967113,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Dewsbury-Hall - Evertonning gavhari - lekin u qachondir Angliya terma jamoasida o'ynaydimi?",
+   "summary": "Kiernan Dewsbury-Hall yana \"Everton\"ning yorqin o'yinchisi bo'ldi, ammo Angliya terma jamoasida maydonga tushadimi?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1795967030,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Millatlar chempionatida injiq Shotlandiya Argentinaga mag'lub bo'ldi",
+   "summary": "Gregor Townsend jamoasi Twickenhamda mag'lubiyatga uchradi, Shotlandiya esa Argentinadan mag'lubiyatga uchradi.",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw4gn5n5jk11o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1795966043,
    "date": "2026-11-29"
   },
   {
@@ -69,16 +119,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1795957578,
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Angliya T20 seriyasidagi g'alabani ta'minlash uchun jasorat ko'rsatmoqda",
-   "summary": "Angliya terma jamoasi T20ning to'rtinchi xalqaro o'yinida Avstraliyani yetti ochko farqi bilan mag'lub etib, seriyani 3:1 hisobida yakunlashiga bir o'yin qolganida Genri Krokomb jasoratini saqlab qoldi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1795956506,
    "date": "2026-11-29"
   },
   {
