@@ -1,6 +1,16 @@
 {
- "updated": "2026-11-29 09:52 UTC",
+ "updated": "2026-11-29 10:51 UTC",
  "items": [
+  {
+   "title": "Demokratlarning saylovlardagi g'alabasidan keyin shtatlar ovoz berish imkoniyatini kengaytirishning 5 yo'li",
+   "summary": "Arizona, Pensilvaniya va Viskonsin kabi shtatlarda demokratlarning g'alabalari butun mamlakat bo'ylab ovoz berish huquqlarini va byulletenlarga kirishni kengaytirishga qaratilgan sa'y-harakatlarni boshlashi mumkin.",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1795946400,
+   "date": "2026-11-29"
+  },
   {
    "title": "Ispaniyaliklar o'ng qanot vakillarining g'alaba qozonishiga olib kelishi mumkin bo'lgan bahsli saylovlarda ovoz berishmoqda",
    "summary": "Qiyin ahvolda qolgan chap qanot Bosh vazir Pedro Sanches siyosiy omon qolish uchun kurashmoqda.",
@@ -19,6 +29,16 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1795943755,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Agentlik rahbari ogohlantirishicha, Yevropadagi qattiq qish energiya narxlarining \"yanada yuqori\" bo'lishiga olib kelishi mumkin",
+   "summary": "Xalqaro energetika agentligi vakili doktor Fatih Birolning aytishicha, energetika tizimining urushdan oldingi holatiga qaytishini tasavvur qilish \"imkonsiz\".",
+   "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1795942460,
    "date": "2026-11-29"
   },
   {
@@ -109,16 +129,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1795905077,
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Tarixiy Macy's Paradining qoldirilishidan so'ng, marsh orkestrlari Nyu-Yorkda qolish uchun mablag' yig'ishmoqda",
-   "summary": "Bo'ronli ob-havo ma'lumotlari shahar rasmiylarini Shukrona kuni paradini kechiktirishga majbur qilganidan so'ng, katta va kichik xayriya tashkilotlari talaba musiqachilarga qolib, chiqish qilishlariga yordam berish uchun aralashdilar.",
-   "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1795905032,
    "date": "2026-11-28"
   },
   {
@@ -349,16 +359,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1795735032,
-   "date": "2026-11-26"
-  },
-  {
-   "title": "Osiyo Nvidia’ga sun’iy intellektga katta pul tikdi. Endi nima bo‘ladi?",
-   "summary": "Jensen Huangning Nvidia bosh direktori lavozimiga kutilmaganda qaytishi ortidan Osiyo aksiyalari keskin pasayishda davom etmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1795734492,
    "date": "2026-11-26"
   },
   {
