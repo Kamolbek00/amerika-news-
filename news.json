@@ -1,6 +1,26 @@
 {
- "updated": "2026-11-29 14:47 UTC",
+ "updated": "2026-11-29 15:30 UTC",
  "items": [
+  {
+   "title": "\"Aloqa bo'lganiga 100% aminman\" - Bellingham sho'ng'ishni rad etadi",
+   "summary": "Jude Bellingham shanba kuni La Ligada \"Real Madrid\"ning \"Alaves\"ga qarshi o'yinida (2:1) qizil kartochka olganidan so'ng, maydondan chetlatilganini rad etdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1795965112,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Muxlislarning noroziligi sababli \"Manchester Yunayted\" mashg'ulot maydonida politsiya harakatlandi",
+   "summary": "Politsiyaning ta'kidlashicha, \"Manchester Yunayted\"ning Carrington mashg'ulot maydonida bo'lib o'tgan norozilik namoyishi tinch o'tdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1795964364,
+   "date": "2026-11-29"
+  },
   {
    "title": "Isroil rahbariyatidagi raqiblar saylovlardagi qiyinchiliklarni bartaraf etish uchun muzokaralarni boshladilar",
    "summary": "Bosh vazir vazifasini bajaruvchi Benyamin Netanyaxu va Gadi Eisenkot birinchisi birdamlik hukumatini taklif qilganidan keyin uchrashmoqdalar.",
@@ -9,6 +29,16 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1795963623,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Shveytsariya qurol eksportining qat'iy qoidalarini yumshatish uchun ovoz berdi, exit-pollar natijalariga ko'ra",
+   "summary": "Bu harakat 36 ta Gʻarb mamlakatiga, hatto ular urush holatida boʻlsa ham, qurol sotishga imkon beradi, ammo muxoliflar bu mamlakatning betarafligiga tahdid solishi haqida ogohlantirmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1795961386,
    "date": "2026-11-29"
   },
   {
@@ -109,36 +139,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1795942460,
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Ispaniyaliklar umumiy saylovlarda ovoz berishmoqda, Bosh vazir Sanches esa qattiq kurashmoqda",
-   "summary": "Parlament a'zolari mamlakat uy-joy qonunlariga kiritilishi rejalashtirilgan o'zgartirishlarni rad etganlaridan so'ng, bosh vazir muddatidan oldin saylov o'tkazishni e'lon qildi.",
-   "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1795939468,
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Pulis: \"Man Siti\"ning \"Arsenal\"ga qarshi o'yinidagi qarshi hujumlari nima uchun juda muhim bo'ladi\"",
-   "summary": "BBC Sport sharhlovchisi Toni Pulis \"Arsenal\" va \"Manchester Siti\"ning to'psiz nima qilishi yakshanba kuni bo'lib o'tadigan Premer-liga gigantlari o'rtasidagi to'qnashuvni hal qilishi mumkinligini tushuntirdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1795935086,
-   "date": "2026-11-29"
-  },
-  {
-   "title": "\"Arsenal\" - \"Man Siti\": Ehtimol, ahamiyatsiz chempionlik jangi",
-   "summary": "\"Arsenal\" va \"Manchester Siti\" chempionlik uchun kurashda o'zaro to'qnash kelishadi, bu esa ma'nosiz bo'lib qolishi mumkin.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1795933557,
    "date": "2026-11-29"
   },
   {
