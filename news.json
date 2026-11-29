@@ -1,6 +1,56 @@
 {
- "updated": "2026-11-29 12:44 UTC",
+ "updated": "2026-11-29 13:54 UTC",
  "items": [
+  {
+   "title": "So'nggi fond bozori tebranishlarining ortida nima bor va bundan keyin nima bo'ladi?",
+   "summary": "NPR muxbiri Emili Feng Marketwatch vakili Jozef Adinolfi bilan fond bozoridagi so'nggi ko'tarilishlar va pasayishlar hamda investorlarni nima kutayotgani haqida suhbatlashdi.",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6054115/whats-behind-the-recent-stock-market-swings-and-whats-coming-next",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1795959077,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Thriftmas: Bayram xaridorlari bu yil pulni tejash uchun ikkinchi qo'l do'konlarni tanlamoqdalar",
+   "summary": "Ko'plab xaridorlar ushbu bayram mavsumida tejamkorlik do'konlarida xarid qilish orqali yuqori narxlarni pasaytirishmoqda. NPR muxbiri Emili Feng Post muxbiri Maggie Penman bilan birgalikda Vashingtondagi Fia Thomasning tejamkorlik do'koniga tashrif buyurmoqda.",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1795959075,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Nima uchun AQSh hukumati tobora ko'proq xususiy kompaniyalarda ulushlarni sotib olmoqda",
+   "summary": "NPR muxbiri Emili Feng Cato institutidan Skott Linsikom bilan AQSh hukumatining xususiy kompaniyalarda ulushlarni sotib olish bo'yicha tobora ko'payib borayotgan bitimlari haqida suhbatlashmoqda.",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6054064/why-the-us-government-is-increasingly-acquiring-stakes-in-private-companies",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1795959069,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Siyosat suhbati: Kongressda ikki partiyalilikning yangi davri boshlanyaptimi?",
+   "summary": "Nvidia bosh direktori Jensen Huang bu hafta qonun chiqaruvchilarning qiyin savollariga duch kelmoqda. Va ba'zi respublikachilar Prezident Trampning tariflarini yumshatmoqchi bo'lgan demokratlarni qo'llab-quvvatlaydimi?",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1795957578,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Isroil rahbariyatidagi raqiblar saylovlardagi qiyinchiliklarni bartaraf etish uchun muzokaralarni boshladilar",
+   "summary": "Bosh vazir vazifasini bajaruvchi Benyamin Netanyaxu va Gadi Eisenkot birinchisi birdamlik hukumatini taklif qilganidan keyin uchrashmoqdalar.",
+   "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1795956716,
+   "date": "2026-11-29"
+  },
   {
    "title": "Angliya T20 seriyasidagi g'alabani ta'minlash uchun jasorat ko'rsatmoqda",
    "summary": "Angliya terma jamoasi T20ning to'rtinchi xalqaro o'yinida Avstraliyani yetti ochko farqi bilan mag'lub etib, seriyani 3:1 hisobida yakunlashiga bir o'yin qolganida Genri Krokomb jasoratini saqlab qoldi.",
@@ -8,7 +58,7 @@
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1795955257,
+   "ts": 1795956506,
    "date": "2026-11-29"
   },
   {
@@ -59,16 +109,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1795945096,
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Isroil rahbariyatidagi raqiblar saylovlardagi qiyinchiliklarni bartaraf etish uchun muzokaralarni boshladilar",
-   "summary": "Bosh vazir vazifasini bajaruvchi Benyamin Netanyaxu va Gadi Eisenkot birinchisi birdamlik hukumatini taklif qilganidan keyin uchrashmoqdalar.",
-   "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1795943755,
    "date": "2026-11-29"
   },
   {
@@ -292,16 +332,6 @@
    "date": "2026-11-27"
   },
   {
-   "title": "Abbott ketganidan keyin Texasdagi ma'lumotlar markazlarining kelajagi qanday bo'ladi?",
-   "summary": "Texas ma'lumotlar markazlari uchun eng mehmondo'st shtatlardan biri bo'lib kelgan, ammo yangi gubernator kelishi bilan bu o'zgarishi mumkin.",
-   "link": "https://www.npr.org/2026/11/27/nx-s1-6048749/with-abbott-out-what-does-the-future-look-like-for-data-centers-in-texas",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1795818033,
-   "date": "2026-11-27"
-  },
-  {
    "title": "Kanada Oliy sudi Kvebekda davlat xizmatchilari uchun diniy ramzlarga taqiqni asosan qo'llab-quvvatladi",
    "summary": "Qonun turli guruhlar, jumladan, ayol musulmon, sikx va katolik o'qituvchilari tomonidan ularning asosiy huquqlarini buzayotganini ta'kidlagan holda, sudga tortildi.",
    "link": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
@@ -312,16 +342,6 @@
    "date": "2026-11-27"
   },
   {
-   "title": "Hashamatli biznes Macy'sni qutqara oladimi?",
-   "summary": "Macy'sning 100 yillik Shukrona kuni paradining bu haftagi nishonlanishi univermagni burilish nuqtasida turibdi. Yillar davomida savdo hajmini yo'qotganidan so'ng, chakana sotuvchi o'zini yuqori darajadagi manzil sifatida qayta tasavvur qilmoqda.",
-   "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1795773660,
-   "date": "2026-11-27"
-  },
-  {
    "title": "Ekransiz o'smirlar Dungeons & Dragons o'yinida o'z kuchlarini sinab ko'rishadi",
    "summary": "Ekranlardan charchagan ba'zi ota-onalar 1970-yillarda ixtiro qilingan rol o'ynash o'yinida analog vohani topdilar.",
    "link": "https://www.npr.org/2026/11/27/nx-s1-6042445/screen-free-tweens-try-their-hand-at-dungeons-dragons",
@@ -329,16 +349,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1795773600,
-   "date": "2026-11-27"
-  },
-  {
-   "title": "Qora Juma bitimlari ortidagi strategiya",
-   "summary": "Qora Juma chegirmalari qanday amalga oshirilishi haqida ichki ma'lumotga ega bo'lamiz.",
-   "link": "https://www.npr.org/2026/11/27/nx-s1-6054055/the-strategy-behind-those-black-friday-deals",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1795772764,
    "date": "2026-11-27"
   },
   {
@@ -389,16 +399,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1795675989,
-   "date": "2026-11-26"
-  },
-  {
-   "title": "AQSh sudyasi FCC Trampni xursand qilish uchun ABCning so'z erkinligi huquqini buzgan deb topdi",
-   "summary": "Federal sudya Tramp ma'muriyatining ABCga tegishli barcha mahalliy eshittirish litsenziyalarini qayta ko'rib chiqishga kirishishini taqiqladi. Stansiyalar AQShning eng yirik oltita bozorida efirga uzatiladi.",
-   "link": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1795670598,
    "date": "2026-11-26"
   },
   {
