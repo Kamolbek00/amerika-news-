@@ -1,61 +1,21 @@
 {
- "updated": "2026-11-29 02:18 UTC",
+ "updated": "2026-11-29 03:15 UTC",
  "items": [
   {
-   "title": "Sources: Mets extend standout OF Benge on 8-year, $130M deal",
-   "summary": "The Mets and OF Carson Benge are in agreement on an eight-year, $130 million extension, the largest deal the club has ever given to a pre-arbitration player.",
-   "link": "https://www.espn.com/mlb/story/_/id/50626450/sources-mets-extend-carson-benge-8-year-130m-deal",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1795918434,
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Sources: Reliever Morejon, Blue Jays reach 5-year, $115M contract",
-   "summary": "Left-handed reliever Adrian Morejon and the Toronto Blue Jays are in agreement on a record five-year, $115 million contract, sources told ESPN.",
-   "link": "https://www.espn.com/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1795918434,
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Patriots star WR Brown placed on IR in latest setback",
-   "summary": "The New England Patriots placed WR A.J. Brown on injured reserve Saturday, meaning he will miss at least the next four games.",
-   "link": "https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1795918434,
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Riley touts USC after routing UCLA: 'I don't believe there's 12 better teams'",
-   "summary": "USC coach Lincoln Riley believes the Trojans belong among the top 12 teams in the country after routing rival UCLA.",
-   "link": "https://www.espn.com/college-football/story/_/id/50627172/usc-beats-rival-ucla-ending-magical-run-bruins-rout",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1795918433,
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-   "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+   "title": "Federal regulyatorlar United Fidelity bankini 2024-yildan beri eng katta yopilish bilan yopdi",
+   "summary": "FDIC ma'lumotlariga ko'ra, United Fidelity Bank bu yil bankrot bo'lgan yettinchi AQSh banki bo'ldi.",
    "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1795917799,
    "date": "2026-11-28"
   },
   {
-   "title": "'We lost a lot': Thousands of dollars of wine shatters on shop floor in LA earthquake",
-   "summary": "A magnitude 5.0 earthquake hit southern California on Saturday, followed by more than 40 aftershocks.",
+   "title": "\"Biz juda ko'p narsani yo'qotdik\": Los-Anjelesdagi zilzila natijasida minglab dollarlik vino do'kon qavatida parchalanib ketdi",
+   "summary": "Shanba kuni Kaliforniyaning janubida 5,0 magnitudali zilzila sodir bo'ldi, undan keyin 40 dan ortiq aftershoklar kuzatildi.",
    "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1795917628,
