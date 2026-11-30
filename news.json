@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 19:50 UTC",
+ "updated": "2026-11-30 20:47 UTC",
  "items": [
   {
    "title": "Tinglang: Dushanba tungi klubi",
@@ -9,6 +9,26 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796072400,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Anthropic ilg'or shifrlashni buzishning nazariy usulini topdi",
+   "summary": "Mutaxassislarning ta'kidlashicha, hujum jamoatchilik uchun hech qanday bevosita xavf tug'dirmaydi va hech qachon haqiqatan ham foydalanishga yaroqli bo'lmasligi mumkin.",
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796069435,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Kanada rossiyalik sportchilarga qo'yilgan cheklovlar tufayli global sport tadbirlarida mag'lub bo'lganidan \"hafsalasini pir qildi\".",
+   "summary": "Kanada Ukrainadagi urush tufayli Rossiya va Belarus sportchilariga o'z davlat bayroqlari va madhiyalari ostida musobaqalarda qatnashishni hali ham taqiqlab qo'ygan.",
+   "link": "https://www.bbc.co.uk/news/articles/cvn0dg9yzedro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796068345,
    "date": "2026-11-30"
   },
   {
@@ -92,16 +112,6 @@
    "date": "2026-11-30"
   },
   {
-   "title": "Alyaskadagi kuchli zilzila qisqa muddatli sunami haqida ogohlantirishni keltirib chiqardi",
-   "summary": "Bering dengizidagi zilzila bir necha ming kishi yashaydigan Aleut orollari zanjiri uchun ogohlantirishni keltirib chiqardi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796058954,
-   "date": "2026-11-30"
-  },
-  {
    "title": "Senatdagi ko'pchilik yetakchisi aslida nima qiladi?",
    "summary": "Senatdagi demokratlar yanvar oyida palatani nazoratga olganlarida ularni kim boshqarishi haqida bahslashishda davom etar ekan, bu ish aslida nimani o'z ichiga olishi haqida ma'lumot beramiz.",
    "link": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
@@ -109,6 +119,16 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796058038,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Video: Melaniya Tramp Oq uyning Rojdestvo bezaklarini namoyish etdi",
+   "summary": "Bu yilgi ko'rgazmada vatanparvarlik mavzulari, Gold Star oilalariga hurmat bajo keltirish va Amerikaning 250 yilligiga havolalar namoyish etilgan.",
+   "link": "https://www.bbc.co.uk/news/videos/c3qj5w2d41qno?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796056768,
    "date": "2026-11-30"
   },
   {
@@ -156,7 +176,7 @@
    "summary": "Senat keng ko'lamli ruxsat berish islohoti qonun loyihasi BAAJA ni deyarli muhokamasiz qabul qildi. Atrof-muhit, tarixiy yodgorliklarni muhofaza qilish, jamoat salomatligi va qabilaviy guruhlar Vakillar palatasidan uni yaxshilashni yoki butunlay yo'q qilishni talab qilmoqda.",
    "link": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796041799,
    "date": "2026-11-30"
@@ -169,16 +189,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796041211,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Nyu-Meksiko politsiya mashinasini egallab olgan homilador mahbusni qaytarib qo'lga oldi",
-   "summary": "Rebekka Teylor o'tgan hafta tug'ruqdan oldingi uchrashuvdan qamoqxonaga olib ketilayotgan paytda qochib ketgan.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796040933,
    "date": "2026-11-30"
   },
   {
@@ -206,7 +216,7 @@
    "summary": "Sun'iy intellekt chiplarini ishlab chiqaruvchi kompaniyaning qayta tiklangan rahbari AQSh qonun chiqaruvchilari tomonidan yopiq eshiklar ortida muhokama qilinadi.",
    "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "AQSh",
    "source": "BBC",
    "ts": 1796033830,
    "date": "2026-11-30"
@@ -242,6 +252,26 @@
    "date": "2026-11-30"
   },
   {
+   "title": "Alabama qamoqxonasidagi sharoitlar bo'yicha sud jarayoni dushanba kuni boshlanadi",
+   "summary": "Alabama shtatidagi qamoqxonalardagi sharoitlar bo'yicha sud jarayoni dushanba kuni Xantsvillda boshlanadi. Federal hukumat shtat tizimi mahbuslarning huquqlarini buzayotganini aytmoqda.",
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6051550/trial-over-alabama-prison-conditions-begins-monday",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796031459,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Juda ko'p soliq to'layapsizmi? Mana qanday tekshirish mumkin",
+   "summary": "Fevral oyidan boshlab millionlab odamlar soliq kodlarini pochta orqali emas, balki raqamli ravishda olishadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796031200,
+   "date": "2026-11-30"
+  },
+  {
    "title": "Xitoy prezidenti Si Szinpin Shimoliy Koreya rahbari Kim Chen Inni davlat tashrifi bilan kutib oladi",
    "summary": "Shimoliy Koreya yetakchisi Kim Chen In Xitoyga Prezident Si Szinpinning taklifiga binoan tashrif buyuradi, bu ikki mamlakat o'rtasidagi hamkorlikni yanada kengaytirishga qaratilgan tashrif bo'lishi kutilmoqda.",
    "link": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
@@ -249,16 +279,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796028034,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Yilning eng gavjum sayohat kunlaridan birida AQSh bo'ylab reyslar kechiktirildi",
-   "summary": "Yakshanba kuni AQSh aeroportlaridan 3 milliondan ortiq odam o'tishi kutilgan edi, chunki yomon ob-havo va ko'p sonli yo'lovchilar reyslarning kechikishiga olib keldi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796002120,
    "date": "2026-11-30"
   },
   {
@@ -299,26 +319,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1795959075,
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Siyosat suhbati: Kongressda ikki partiyalilikning yangi davri boshlanyaptimi?",
-   "summary": "Nvidia bosh direktori Jensen Huang bu hafta qonun chiqaruvchilarning qiyin savollariga duch kelmoqda. Va ba'zi respublikachilar Prezident Trampning tariflarini yumshatmoqchi bo'lgan demokratlarni qo'llab-quvvatlaydimi?",
-   "link": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1795957578,
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Demokratlarning saylovlardagi g'alabasidan keyin shtatlar ovoz berish imkoniyatini kengaytirishning 5 yo'li",
-   "summary": "Arizona, Pensilvaniya va Viskonsin kabi shtatlarda demokratlarning g'alabalari butun mamlakat bo'ylab ovoz berish huquqlarini va byulletenlarga kirishni kengaytirishga qaratilgan sa'y-harakatlarni boshlashi mumkin.",
-   "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1795946400,
    "date": "2026-11-29"
   },
   {
