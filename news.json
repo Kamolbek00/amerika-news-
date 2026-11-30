@@ -1,6 +1,36 @@
 {
- "updated": "2026-11-30 21:42 UTC",
+ "updated": "2026-11-30 22:54 UTC",
  "items": [
+  {
+   "title": "Sudya Fort-Xuddagi hujumchining qatl etilishini to'xtatib qo'ydi",
+   "summary": "Sudya Nidal Hasanning 3-dekabrga belgilangan otib tashlash qatl etilishini kechiktirdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796077606,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Patriot qonunining kam ma'lum bo'lgan qoidasi hukumatga amerikaliklarning moliyaviy ahvolini tekshirishga imkon beradi",
+   "summary": "11-sentabr hujumlaridan yigirma besh yil o'tgach, mamlakatning terrorizmga qarshi kurash bo'yicha qo'llanmasi tobora ko'proq ichki sharoitda qo'llanilayotganiga oid dalillar ko'payib bormoqda.",
+   "link": "https://www.npr.org/2026/11/30/nx-s1-5983564/a-little-known-patriot-act-provision-lets-the-government-probe-americans-finances",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796076818,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Estoniyaning Rossiya bilan chegarasi yopilishi oilalar uchun muammo tug'dirmoqda",
+   "summary": "Estoniya milliy xavfsizlik muammolari tufayli Rossiya bilan avtomobil va piyodalar chegarasini kamida olti oyga yopdi.",
+   "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796076204,
+   "date": "2026-11-30"
+  },
   {
    "title": "Los-Anjeles \"hayot uchun xavfli\" bo'ronlar va suv toshqinlariga tayyorlanmoqda",
    "summary": "Kaliforniyada kuchli zilzila va rekord darajadagi suv toshqini to'lqinlari oqibatida bir necha kun o'tgach, Los-Anjeles kuchli qishki bo'ronga tayyorgarlik ko'rmoqda.",
@@ -8,7 +38,7 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1796073873,
+   "ts": 1796075161,
    "date": "2026-11-30"
   },
   {
@@ -42,16 +72,6 @@
    "date": "2026-11-30"
   },
   {
-   "title": "Livan kimyoviy qurol hujumlariga aloqadorlikda gumon qilinib, qidiruvda bo'lgan suriyalik sobiq generalni hibsga oldi",
-   "summary": "Bassam al-Hassan Suriyaning kimyoviy qurol dasturini boshqargan va ag'darilgan prezident Bashar al-Assadning katta maslahatchisi bo'lgan.",
-   "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796067429,
-   "date": "2026-11-30"
-  },
-  {
    "title": "Ispaniya saylovlari Yevropa uchun nimani anglatadi",
    "summary": "Ispaniyadagi saylovlar, agar boshqa joylardagi saylovchilar uning yo'lidan borib, o'ng qanot partiyalarini qo'llab-quvvatlasalar, qit'ani o'zgartirishi mumkin bo'lgan bir qator saylovlardan biridir.",
    "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
@@ -69,16 +89,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796065167,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Unrwa rahbari BBCga bergan intervyusida yangi Isroil hukumati qayta boshlash uchun imkoniyat ekanligini aytdi",
-   "summary": "Kristian Sondersning aytishicha, agar Xalqaro barqarorlashtirish kuchlari deb ataladigan kuchlarni G'azoga kiritishga ruxsat berish bo'yicha sinov loyihasi to'g'ri amalga oshirilsa, ish berishi mumkin.",
-   "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796064100,
    "date": "2026-11-30"
   },
   {
@@ -119,6 +129,16 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796062120,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Sobiq prezident Duterte insoniyatga qarshi jinoyatlari bo'yicha sud jarayoni boshlanganida aybini tan olmadi",
+   "summary": "Filippinning sobiq prezidenti giyohvand moddalarga qarshi kurash kampaniyasi davomida sodir etilgan deb taxmin qilinayotgan uchta qotillik va suiqasdda ayblanmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796058762,
    "date": "2026-11-30"
   },
   {
@@ -212,16 +232,6 @@
    "date": "2026-11-30"
   },
   {
-   "title": "Vakil Glenn Iveyning aytishicha, hukumatning yana bir yopilishi \"katta chalg'ituvchi omil\" bo'ladi",
-   "summary": "Merilend shtatidan demokrat vakil Glenn Ivining aytishicha, hukumatning yana bir marta yopilishi demokratlar yanvar oyida Kongressni nazorat qilishga tayyorgarlik ko'rayotgan bir paytda uning partiyasini yashash xarajatlari masalasini hal qilishdan chalg'itadi.",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796039562,
-   "date": "2026-11-30"
-  },
-  {
    "title": "Los-Anjelesdagi zilziladan keyin hozirgacha 100 dan ortiq aftershoklar qayd etildi",
    "summary": "Mutaxassislarning ta'kidlashicha, shanba kuni sodir bo'lgan zilzilalardan keyingi zilzilalar bir yoki ikki hafta davom etishi va vaqt o'tishi bilan kuchayishi mumkin.",
    "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
@@ -236,7 +246,7 @@
    "summary": "Sun'iy intellekt chiplarini ishlab chiqaruvchi kompaniyaning qayta tiklangan rahbari AQSh qonun chiqaruvchilari tomonidan yopiq eshiklar ortida muhokama qilinadi.",
    "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796033830,
    "date": "2026-11-30"
@@ -269,16 +279,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796032800,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Juda ko'p soliq to'layapsizmi? Mana qanday tekshirish mumkin",
-   "summary": "Fevral oyidan boshlab millionlab odamlar soliq kodlarini pochta orqali emas, balki raqamli ravishda olishadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796031200,
    "date": "2026-11-30"
   },
   {
