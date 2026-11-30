@@ -1,6 +1,16 @@
 {
- "updated": "2026-11-30 00:13 UTC",
+ "updated": "2026-11-30 01:49 UTC",
  "items": [
+  {
+   "title": "Yilning eng gavjum sayohat kunlaridan birida AQSh bo'ylab reyslar kechiktirildi",
+   "summary": "Yakshanba kuni AQSh aeroportlaridan 3 milliondan ortiq odam o'tishi kutilgan edi, chunki yomon ob-havo va ko'p sonli yo'lovchilar reyslarning kechikishiga olib keldi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796002120,
+   "date": "2026-11-30"
+  },
   {
    "title": "Kambag'al oilalardan chiqqan bitiruvchilar o'z martaba davomida minglab kamroq maosh olishadi, deydi tahliliy markaz",
    "summary": "Resolution Foundation ma'lumotlariga ko'ra, imtiyozi kam bo'lgan bitiruvchilar universitetni tugatgandan o'n yil o'tgach, 13% miqdorida jarimaga tortiladi.",
@@ -22,13 +32,13 @@
    "date": "2026-11-30"
   },
   {
-   "title": "Yilning eng gavjum sayohat kunlaridan birida AQSh bo'ylab reyslar kechiktirildi",
-   "summary": "Yakshanba kuni AQSh aeroportlaridan 3 milliondan ortiq odam o'tishi kutilgan edi, chunki yomon ob-havo va ko'p sonli yo'lovchilar reyslarning kechikishiga olib keldi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+   "title": "Shimoliy Koreyada barbekyu bumi urush va kiberjinoyatchilikdan kelib chiqadigan pul oqimiga ishora qilmoqda",
+   "summary": "Qimmat yangi barbekyu restoranlarining paydo bo'lishi iste'mol sinfining o'sib borayotganining belgisi sifatida qaralmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1795995239,
+   "ts": 1795994375,
    "date": "2026-11-29"
   },
   {
@@ -119,6 +129,16 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1795976309,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Gretsiya rasmiylarining ta'kidlashicha, juma kunidan beri Krit oroliga qayiqda 2000 ga yaqin muhojir yetib keldi",
+   "summary": "Gretsiya migratsiya vazirining so'zlariga ko'ra, dam olish kunlari migrantlarning katta oqimi yilning eng qiyin davri bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1795973788,
    "date": "2026-11-29"
   },
   {
@@ -222,16 +242,6 @@
    "date": "2026-11-29"
   },
   {
-   "title": "Tayvan muxolifati Pekin tanqidchisini Taypey merligini saqlab qolish uchun qaytarib oldi",
-   "summary": "Ammo Pekin separatistlar deb hisoblaydigan hukmron DPP partiyasi muxolifatning tayanch nuqtalari hisoblangan boshqa hududlarda g'alaba qozondi.",
-   "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1795918651,
-   "date": "2026-11-29"
-  },
-  {
    "title": "Federal regulyatorlar United Fidelity bankini 2024-yildan beri eng katta yopilish bilan yopdi",
    "summary": "FDIC ma'lumotlariga ko'ra, United Fidelity Bank bu yil bankrot bo'lgan yettinchi AQSh banki bo'ldi.",
    "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
@@ -250,16 +260,6 @@
    "source": "BBC",
    "ts": 1795917628,
    "date": "2026-11-29"
-  },
-  {
-   "title": "\"Ular shunchaki o'ldirishda davom etishdi\": Sobiq prezidentning o'ldirilishi bo'yicha sud jarayoni zo'ravon giyohvand moddalar urushi xotiralarini qayta ochishga yordam beradi",
-   "summary": "Bu qotilliklar boshlanganidan beri javobgarlikdan mahrum qilingan Rodrigo Dutertening giyohvandlikka qarshi kampaniyasining minglab qurbonlariga xizmat qiladi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1795907695,
-   "date": "2026-11-28"
   },
   {
    "title": "EPA ma'lumotlariga ko'ra, Ayova shtatidagi portlashdan keyin ichimlik suvida qo'rg'oshin miqdori yuqori bo'lmagan",
