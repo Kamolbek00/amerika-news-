@@ -1,22 +1,42 @@
 {
- "updated": "2026-11-29 23:19 UTC",
+ "updated": "2026-11-30 00:13 UTC",
  "items": [
   {
-   "title": "Tomosha qiling: Kunning eng yaxshi o'yini",
-   "summary": "Angliya Premer-ligasining muhim yakshanbasida \"Arsenal\" \"Manchester Siti\"ga qarshi o'ynaydi.",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m0035186?at_medium=RSS&at_campaign=rss",
+   "title": "Kambag'al oilalardan chiqqan bitiruvchilar o'z martaba davomida minglab kamroq maosh olishadi, deydi tahliliy markaz",
+   "summary": "Resolution Foundation ma'lumotlariga ko'ra, imtiyozi kam bo'lgan bitiruvchilar universitetni tugatgandan o'n yil o'tgach, 13% miqdorida jarimaga tortiladi.",
+   "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Sport",
+   "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1795996919,
+   "ts": 1795996933,
    "date": "2026-11-30"
   },
   {
-   "title": "Ispaniya o'ngga burilib, Trampga qarshi turgan Sanchesni siqib chiqardi",
-   "summary": "Ko'pchilik so'nggi paytlardagi eng bahsli saylov deb bilganidan so'ng, Ispaniya hukumatini kim nazorat qilishini hal qilishda o'ng qanot partiyasi muhim rol o'ynashga tayyor.",
-   "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-swings-to-the-right-pushing-out-sanchez-who-stood-up-to-trump",
+   "title": "Soliq kodi nima? Va nima uchun o'zingiznikini tekshirishingiz kerak",
+   "summary": "Fevral oyidan boshlab millionlab odamlar soliq kodlarini pochta orqali emas, balki raqamli ravishda olishadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1795996891,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Yilning eng gavjum sayohat kunlaridan birida AQSh bo'ylab reyslar kechiktirildi",
+   "summary": "Yakshanba kuni AQSh aeroportlaridan 3 milliondan ortiq odam o'tishi kutilgan edi, chunki yomon ob-havo va ko'p sonli yo'lovchilar reyslarning kechikishiga olib keldi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1795995239,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Ispaniyadagi saylovchilar qizg'in bahs-munozaralarga boy saylovlarda ovoz berishdi",
+   "summary": "Ko'pchilik so'nggi paytlardagi eng bahsli saylov deb bilganidan so'ng, Ispaniya hukumatini kim nazorat qilishini hal qilishda o'ng qanot partiyasi muhim rol o'ynashga tayyor.",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
+   "ok": true,
+   "cat": "AQSh",
    "source": "NPR",
    "ts": 1795991029,
    "date": "2026-11-29"
@@ -49,6 +69,16 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1795990843,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Rassellning omadsizligi davom etmoqda, Ferrari mavsum oxirida \"og'riqli\" natijalarga erishdi",
+   "summary": "Taqdir, taqdir – uni qanday atashni xohlasangiz ham – Gran-prida hamma narsa nihoyat shunday bo'lib ketishi mumkindek tuyulgan paytda Jorj Rassell uchun yana bir bor aralashdi.",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1795988397,
    "date": "2026-11-29"
   },
   {
@@ -142,16 +172,6 @@
    "date": "2026-11-29"
   },
   {
-   "title": "Gubernator Gavin Newsom uysizlik muammosini hal qilish bo'yicha ishlarni o'z zimmasiga oldi. U iste'foga chiqqani bilan Kaliforniyadagi inqiroz davom etmoqda.",
-   "summary": "Kaliforniya shtatining demokrat gubernatori — va ehtimol Oq uyga nomzod — uysizlik muammosini hal qilishga harakat qildi. Uning ulkan rejasi minglab odamlarni uyga ko'chirdi, ammo inqiroz yanada yomonlashdi.",
-   "link": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1795953600,
-   "date": "2026-11-29"
-  },
-  {
    "title": "Isroil bosh vaziri Netanyaxu va Eisenkot birdamlik hukumatini tuzish masalasini muhokama qilish uchun uchrashdilar",
    "summary": "Netanyaxu shanba kuni kechqurun mumkin bo'lgan birlik kelishuvi doirasida rotatsiya tartibida Eisenkotni avval bosh vazir bo'lishiga tayyorligini aytdi.",
    "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
@@ -159,6 +179,16 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1795952768,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Pokiston husiylar hujumidan keyin mudofaani kuchaytirish uchun Saudiya Arabistoniga qo'shin yuboradi",
+   "summary": "Pokiston harbiylari yakshanba kuni Yamanning Eron tomonidan qo'llab-quvvatlanadigan husiy isyonchilarining tinimsiz hujumlari fonida Saudiya Arabistonining mudofaasini mustahkamlashga yordam berish uchun qo'shin yuborishini e'lon qildi.",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1795951784,
    "date": "2026-11-29"
   },
   {
@@ -322,16 +352,6 @@
    "date": "2026-11-28"
   },
   {
-   "title": "Kanada Oliy sudi Kvebekda davlat xizmatchilari uchun diniy ramzlarga taqiqni asosan qo'llab-quvvatladi",
-   "summary": "Qonun turli guruhlar, jumladan, ayol musulmon, sikx va katolik o'qituvchilari tomonidan ularning asosiy huquqlarini buzayotganini ta'kidlagan holda, sudga tortildi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1795798426,
-   "date": "2026-11-27"
-  },
-  {
    "title": "Hashamatli biznes Macy'sni qutqara oladimi?",
    "summary": "Macy'sning 100 yillik Shukrona kuni paradining bu haftagi nishonlanishi univermagni burilish nuqtasida turibdi. Yillar davomida savdo hajmini yo'qotganidan so'ng, chakana sotuvchi o'zini yuqori darajadagi manzil sifatida qayta tasavvur qilmoqda.",
    "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
@@ -362,16 +382,6 @@
    "date": "2026-11-27"
   },
   {
-   "title": "250 funt sterlinglik ishdan 9000 funt sterlinglik hisob-kitobgacha: Mijozlarni keng miqyosda aldaydigan firibgar savdogarlar tarmoqlari ichida",
-   "summary": "BBCning ma'lum qilishicha, santexniklar va elektrchilar tarmoqlari odamlarni keng miqyosda aldamoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1795741129,
-   "date": "2026-11-27"
-  },
-  {
    "title": "Nima uchun \"sehrgar\" lift mexaniklari yetishmaydi?",
    "summary": "Ish haqi yaxshi va ish ko'p, shuning uchun lift mexaniklarining yetishmasligining ortida nima bor?",
    "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
@@ -380,16 +390,6 @@
    "source": "BBC",
    "ts": 1795737739,
    "date": "2026-11-27"
-  },
-  {
-   "title": "Tahlil: Nima uchun Trampning yangi tariflari unchalik xavfli emas",
-   "summary": "Boshqa davlatlar uning birinchi tarif salvosiga javoban savdo yo'nalishini o'zgartirdilar, endi ular Trampning vakolat muddatidan tashqariga qarashmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1795722958,
-   "date": "2026-11-26"
   },
   {
    "title": "AQSh sudyasi FCC Trampni xursand qilish uchun ABCning so'z erkinligi huquqini buzgan deb topdi",
