@@ -1,14 +1,24 @@
 {
- "updated": "2026-11-30 17:33 UTC",
+ "updated": "2026-11-30 18:39 UTC",
  "items": [
   {
-   "title": "\"Man Siti\" \"Arsenal\" bilan durang o'yinidagi beshta voqea bo'yicha hakam bilan bog'landi",
-   "summary": "\"Manchester Siti\" yakshanba kuni \"Arsenal\"ga qarshi durang o'yinda beshta holat bo'yicha shikoyat qilish uchun Premer-liga hakamlar hay'atiga xat yozdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+   "title": "\"Manchester Yunayted\" quyi ligaga tushib ketish uchun kurashayotgan bir paytda taktikalar, yanvar oyidagi xarajatlar va moliyaviy xavotirlar",
+   "summary": "\"Manchester Yunayted\" Premer-ligada ikkinchi o'rinda va avgust oyidan beri g'alaba qozona olmayapti - agar ular mag'lub bo'lishsa nima bo'lishi haqida o'ylash vaqti keldi?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1796059466,
+   "ts": 1796063333,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Sharqiy Midlands temir yo'li may oyida davlat mulkiga aylanadi",
+   "summary": "Ushbu transfer hukumatning yo'lovchi temir yo'l xizmatlarini davlat mulkiga o'tkazish dasturi doirasida amalga oshirilmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796063302,
    "date": "2026-11-30"
   },
   {
@@ -18,7 +28,17 @@
    "ok": true,
    "cat": "Texnologiya",
    "source": "BBC",
-   "ts": 1796059240,
+   "ts": 1796062983,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "\"Man Siti\" \"Arsenal\" bilan durang o'yinidagi beshta voqea bo'yicha hakam bilan bog'landi",
+   "summary": "\"Manchester Siti\" yakshanba kuni \"Arsenal\"ga qarshi durang o'yinda beshta holat bo'yicha shikoyat qilish uchun Premer-liga hakamlar hay'atiga xat yozdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796062120,
    "date": "2026-11-30"
   },
   {
@@ -142,6 +162,16 @@
    "date": "2026-11-30"
   },
   {
+   "title": "Vakil Glenn Iveyning aytishicha, hukumatning yana bir yopilishi \"katta chalg'ituvchi omil\" bo'ladi",
+   "summary": "Merilend shtatidan demokrat vakil Glenn Ivining aytishicha, hukumatning yana bir marta yopilishi demokratlar yanvar oyida Kongressni nazorat qilishga tayyorgarlik ko'rayotgan bir paytda uning partiyasini yashash xarajatlari masalasini hal qilishdan chalg'itadi.",
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796039562,
+   "date": "2026-11-30"
+  },
+  {
    "title": "Los-Anjelesdagi zilziladan keyin hozirgacha 100 dan ortiq aftershoklar qayd etildi",
    "summary": "Mutaxassislarning ta'kidlashicha, shanba kuni sodir bo'lgan zilzilalardan keyingi zilzilalar bir yoki ikki hafta davom etishi va vaqt o'tishi bilan kuchayishi mumkin.",
    "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
@@ -212,16 +242,6 @@
    "date": "2026-11-30"
   },
   {
-   "title": "Juda ko'p soliq to'layapsizmi? Mana qanday tekshirish mumkin",
-   "summary": "Fevral oyidan boshlab millionlab odamlar soliq kodlarini pochta orqali emas, balki raqamli ravishda olishadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796031200,
-   "date": "2026-11-30"
-  },
-  {
    "title": "Xitoy prezidenti Si Szinpin Shimoliy Koreya rahbari Kim Chen Inni davlat tashrifi bilan kutib oladi",
    "summary": "Shimoliy Koreya yetakchisi Kim Chen In Xitoyga Prezident Si Szinpinning taklifiga binoan tashrif buyuradi, bu ikki mamlakat o'rtasidagi hamkorlikni yanada kengaytirishga qaratilgan tashrif bo'lishi kutilmoqda.",
    "link": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
@@ -229,16 +249,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796028034,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Sandpapergate: To'pni kuzatish statistikasi bizga nima bo'lganini va qachon bo'lganini aytib bera oladimi?",
-   "summary": "Ayblovlar va inkorlar bir-biriga bog'liq bo'lib, BBC Sport Avstraliyadagi to'pni o'g'irlash mojarosi paytida nima bo'lganini aniqlash uchun to'pni kuzatish ma'lumotlarini ko'rib chiqadi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796020109,
    "date": "2026-11-30"
   },
   {
@@ -309,16 +319,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1795946400,
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Ispaniyaliklar o'ng qanot vakillarining g'alaba qozonishiga olib kelishi mumkin bo'lgan bahsli saylovlarda ovoz berishmoqda",
-   "summary": "Qiyin ahvolda qolgan chap qanot Bosh vazir Pedro Sanches siyosiy omon qolish uchun kurashmoqda.",
-   "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1795945096,
    "date": "2026-11-29"
   },
   {
