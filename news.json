@@ -1,6 +1,86 @@
 {
- "updated": "2026-11-30 10:02 UTC",
+ "updated": "2026-11-30 11:19 UTC",
  "items": [
+  {
+   "title": "Kansler yanvar oyi o'sishidan oldin uy xo'jaliklariga energiya narxlarini belgilashni maslahat berdi",
+   "summary": "Jon Xilining noyob aralashuvi yanvar oyida narx chegarasining sezilarli darajada oshishi oldidan sodir bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796037492,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Los-Anjelesdagi zilziladan keyin hozirgacha 100 dan ortiq aftershoklar qayd etildi",
+   "summary": "Mutaxassislarning ta'kidlashicha, shanba kuni sodir bo'lgan zilzilalardan keyingi zilzilalar bir yoki ikki hafta davom etishi va vaqt o'tishi bilan kuchayishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796035062,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Nvidia vakili Jensen Xuang Kongress oldida chiqish qilar ekan, uchta savolga duch kelmoqda",
+   "summary": "Sun'iy intellekt chiplarini ishlab chiqaruvchi kompaniyaning qayta tiklangan rahbari AQSh qonun chiqaruvchilari tomonidan yopiq eshiklar ortida muhokama qilinadi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796033830,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Energiya uchun to'lovlarimni to'lashim kerakmi? Narxlar ko'tarilganda e'tiborga olish kerak bo'lgan to'rtta narsa",
+   "summary": "Uy xo'jaliklarining energiya to'lovlari oshib bormoqda, ammo xarajatlaringizni qoplashning yo'llari bor.",
+   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796033600,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Demokratlar Texasda katta g'alaba qozonishdi. Ular shtatning abortga qo'yilgan qat'iy taqiqlarini yumshata oladimi?",
+   "summary": "Texasdagi demokratlar gubernator, bosh prokuror va AQSh senatori lavozimlari uchun poygalarda g'alaba qozonishdi. Shtat senati nazoratisiz abortni butunlay qonuniylashtirish ehtimoli kam, ammo ular ba'zi narsalarni o'zgartirishi mumkin.",
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796032800,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Bugungi sun'iy intellekt ma'lumotlar markazlari ertaga tashlab ketilgan ko'zga ko'rinadigan narsaga aylanishi mumkinmi?",
+   "summary": "Mutaxassislar va mahalliy jamoalar texnologiya rivojlanib ketsa yoki ishlab chiquvchilar bankrot bo'lsa, ma'lumotlar markazlari kampuslarini demontaj qilish va buzib tashlash uchun kim pul to'lashi haqida xavotir bildirmoqdalar.",
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796032800,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Oddiy uyqu qoidalari sog'lig'ingizni yaxshilashi mumkin",
+   "summary": "Doimiy uyqu jadvaliga rioya qilish sog'liqni saqlashning kuchli omili ekanligi haqidagi kuchli dalillar tobora ko'payib bormoqda.",
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796032800,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Dutertening \"giyohvand moddalar urushi\" bo'yicha sud jarayoni xalqaro adolatga bo'lgan ishonchni tiklay oladimi?",
+   "summary": "Filippinning sobiq prezidenti Rodrigo Dutertening Xalqaro jinoyat sudida sud jarayoni dushanba kuni boshlanadi. U giyohvand moddalarga qarshi ko'p yillik urushi bilan bog'liq holda insoniyatga qarshi jinoyatlarda ayblanmoqda.",
+   "link": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796032800,
+   "date": "2026-11-30"
+  },
   {
    "title": "Kim Chen In Xitoyga tashrif buyurishi haqida davlat ommaviy axborot vositalari xabar berdi",
    "summary": "Bu safar Kimning Si bilan iyun oyida Pxenyanga tashrifidan keyin bu yilgi ikkinchi uchrashuvi bo'ladi.",
@@ -12,63 +92,13 @@
    "date": "2026-11-30"
   },
   {
-   "title": "Nvidia vakili Jensen Xuang Kongress oldida chiqish qilar ekan, uchta savolga duch kelmoqda",
-   "summary": "Sun'iy intellekt chiplarini ishlab chiqaruvchi kompaniyaning qayta tiklangan rahbari AQSh qonun chiqaruvchilari tomonidan yopiq eshiklar ortida muhokama qilinadi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796032324,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Ertalabki yangiliklar qisqacha mazmuni",
-   "summary": "Kongress byudjet muzokaralari va Nvidia o'z kun tartibini tinglash bilan qaytdi, Ispaniyaning konservativ partiyasi saylovlarda g'alaba qozondi, bayram xarajatlari rekord darajaga yetishi kutilmoqda.",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief",
+   "title": "Alyaskadagi kuchli zilzila qisqa muddatli sunami haqida ogohlantirishni keltirib chiqardi",
+   "summary": "Bering dengizidagi zilzila bir necha ming kishi yashaydigan Aleut orollari zanjiri uchun ogohlantirishni keltirib chiqardi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796031567,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Filippin sobiq prezidenti Rodrigo Dutertening Xalqaro jinoyat sudida sud jarayoni boshlanishi kutilmoqda",
-   "summary": "Filippinning sobiq prezidenti Rodrigo Dutertening Xalqaro jinoyat sudida sud jarayoni dushanba kuni boshlanadi. U giyohvand moddalarga qarshi ko'p yillik urushi bilan bog'liq holda insoniyatga qarshi jinoyatlarda ayblanmoqda.",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6051040/former-philippine-president-rodrigo-dutertes-icc-trial-set-to-begin",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796031499,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "DOT rejasiga ko'ra, maktab avtobuslari va xavfsizlik moslamalari ko'plab temir yo'l kesishmalarida to'xtashga majbur bo'lmaydi",
-   "summary": "AQSh Transport departamenti maktab avtobuslari, boshqa yo'lovchi avtobuslari va xavfli materiallarni tashiydigan yuk mashinalarining 70 000 dan ortiq temir yo'l kesishmalarida to'xtash talabini bekor qilishni ko'rib chiqmoqda",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6051020/schoool-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796031442,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Soliq kodi nima? Va nima uchun o'zingiznikini tekshirishingiz kerak",
-   "summary": "Fevral oyidan boshlab millionlab odamlar soliq kodlarini pochta orqali emas, balki raqamli ravishda olishadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796031200,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Kansler yanvar oyi o'sishidan oldin uy xo'jaliklariga energiya narxlarini belgilashni maslahat berdi",
-   "summary": "Jon Xilining noyob aralashuvi yanvar oyida narx chegarasining sezilarli darajada oshishi oldidan sodir bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796029989,
+   "ts": 1796032329,
    "date": "2026-11-30"
   },
   {
@@ -76,7 +106,7 @@
    "summary": "Shimoliy Koreya yetakchisi Kim Chen In Xitoyga Prezident Si Szinpinning taklifiga binoan tashrif buyuradi, bu ikki mamlakat o'rtasidagi hamkorlikni yanada kengaytirishga qaratilgan tashrif bo'lishi kutilmoqda.",
    "link": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796028034,
    "date": "2026-11-30"
@@ -119,26 +149,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796020109,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Rasmiylarning ta'kidlashicha, Kaliforniyadagi zilzilalardan keyin aftershoklar davom etishi kutilmoqda",
-   "summary": "Rasmiylar Janubiy Kaliforniya aholisi mintaqadagi o'n yildan ortiq vaqt ichidagi eng katta zilziladan keyin davom etayotgan, ammo kamaygan aftershoklarni kutishlari kerakligi haqida ogohlantirdilar.",
-   "link": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796019080,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Tomosha qiling: Ispaniya saylovlarida Xalq partiyasi g'alaba qozonganini da'vo qilar ekan, savollar qolmoqda",
-   "summary": "Ispaniya Xalq partiyasi va o'ng qanot Vox partiyasi koalitsiya tuzishga rozi bo'lsalar, ko'pchilik o'rinlarni egallash yo'lida.",
-   "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796018599,
    "date": "2026-11-30"
   },
   {
@@ -222,6 +232,16 @@
    "date": "2026-11-29"
   },
   {
+   "title": "Gretsiya rasmiylarining ta'kidlashicha, juma kunidan beri Krit oroliga qayiqda 2000 ga yaqin muhojir yetib keldi",
+   "summary": "Gretsiya migratsiya vazirining so'zlariga ko'ra, dam olish kunlari migrantlarning katta oqimi yilning eng qiyin davri bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1795973788,
+   "date": "2026-11-29"
+  },
+  {
    "title": "Thriftmas: Bayram xaridorlari bu yil pulni tejash uchun ikkinchi qo'l do'konlarni tanlamoqdalar",
    "summary": "Ko'plab xaridorlar ushbu bayram mavsumida tejamkorlik do'konlarida xarid qilish orqali yuqori narxlarni pasaytirishmoqda. NPR muxbiri Emili Feng Post muxbiri Maggie Penman bilan birgalikda Vashingtondagi Fia Thomasning tejamkorlik do'koniga tashrif buyurmoqda.",
    "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
@@ -269,26 +289,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1795917799,
-   "date": "2026-11-28"
-  },
-  {
-   "title": "\"Biz juda ko'p narsani yo'qotdik\": Los-Anjelesdagi zilzila natijasida minglab dollarlik vino do'kon qavatida parchalanib ketdi",
-   "summary": "Shanba kuni Kaliforniyaning janubida 5,0 magnitudali zilzila sodir bo'ldi, undan keyin 40 dan ortiq aftershoklar kuzatildi.",
-   "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1795917628,
-   "date": "2026-11-29"
-  },
-  {
-   "title": "EPA ma'lumotlariga ko'ra, Ayova shtatidagi portlashdan keyin ichimlik suvida qo'rg'oshin miqdori yuqori bo'lmagan",
-   "summary": "Sog'liqni saqlash va atrof-muhitga xavf tug'dirishi mumkinligidan qo'rqib, jamoatchilik noroziligi va sudga da'volar tufayli portlash bir necha bor to'xtatilgan edi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1795901062,
    "date": "2026-11-28"
   },
   {
@@ -362,6 +362,16 @@
    "date": "2026-11-28"
   },
   {
+   "title": "Sun'iy intellekt tomonidan yaratilgan siyosiy reklamalar saylovchilarni o'ziga jalb qilmadi, ammo ular, ehtimol, hech qayerga ketmaydi.",
+   "summary": "Respublikachi strateglarning ta'kidlashicha, saylovoldi kampaniyalari hali ham siyosiy reklamalarda sun'iy intellektdan qanday foydalanishni o'rganmoqda va oraliq saylovlarda ko'karishlar ovoz berishda yutqazganidan keyin ular hali ko'p narsalarni sinab ko'rishlari kerak.",
+   "link": "https://www.npr.org/2026/11/25/nx-s1-6045833/ai-political-ads-deepfake-voters-data-campaigns",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1795816699,
+   "date": "2026-11-27"
+  },
+  {
    "title": "Hashamatli biznes Macy'sni qutqara oladimi?",
    "summary": "Macy'sning 100 yillik Shukrona kuni paradining bu haftagi nishonlanishi univermagni burilish nuqtasida turibdi. Yillar davomida savdo hajmini yo'qotganidan so'ng, chakana sotuvchi o'zini yuqori darajadagi manzil sifatida qayta tasavvur qilmoqda.",
    "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
@@ -369,16 +379,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1795773660,
-   "date": "2026-11-27"
-  },
-  {
-   "title": "Ekransiz o'smirlar Dungeons & Dragons o'yinida o'z kuchlarini sinab ko'rishadi",
-   "summary": "Ekranlardan charchagan ba'zi ota-onalar 1970-yillarda ixtiro qilingan rol o'ynash o'yinida analog vohani topdilar.",
-   "link": "https://www.npr.org/2026/11/27/nx-s1-6042445/screen-free-tweens-try-their-hand-at-dungeons-dragons",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1795773600,
    "date": "2026-11-27"
   },
   {
