@@ -1,6 +1,36 @@
 {
- "updated": "2026-11-30 06:52 UTC",
+ "updated": "2026-11-30 08:44 UTC",
  "items": [
+  {
+   "title": "Uchlik \"Yilning eng yaxshi yosh sportchi shaxsi\" nominatsiyasiga nomzod bo'ldi",
+   "summary": "Erin Butman, Mia Bruks va Filip Novatski BBCning \"Yilning eng yaxshi yosh sportchi shaxsi\" nominatsiyasida birinchi o'rinni egalladi.",
+   "link": "https://www.bbc.co.uk/sport/articles/cqx2x73znn7do?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796026528,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Muvaffaqiyatsizlikmi yoki uchib ketishmi? Millatlar chempionati debyut yilida qanday natijalarga erishdi?",
+   "summary": "Millatlar chempionatining birinchi yili yangi tuzilma va ajoyib final bilan ajralib turdi.",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796025133,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Kansler yanvar oyi o'sishidan oldin uy xo'jaliklariga energiya narxlarini belgilashni maslahat berdi",
+   "summary": "Jon Xilining noyob aralashuvi yanvar oyida narx chegarasining sezilarli darajada oshishi oldidan sodir bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796023351,
+   "date": "2026-11-30"
+  },
   {
    "title": "Kim Chen In Xitoyga tashrif buyurishi haqida davlat ommaviy axborot vositalari xabar berdi",
    "summary": "Bu safar Kimning Si bilan iyun oyida Pxenyanga tashrifidan keyin bu yilgi ikkinchi uchrashuvi bo'ladi.",
@@ -9,6 +39,16 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796020663,
+   "date": "2026-11-30"
+  },
+  {
+   "title": "Chilida arxeologik yodgorlikni tahqirlaganlikda ayblanib, 14 nafar fransuz sportchisi hibsga olindi",
+   "summary": "Atakama cho'lining qo'riqlanadigan hududida joylashgan Atakama gigantining yoshi 600 dan 1000 yilgacha deb taxmin qilinadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796020174,
    "date": "2026-11-30"
   },
   {
@@ -52,16 +92,6 @@
    "date": "2026-11-30"
   },
   {
-   "title": "Ispaniya konservatorlari g'alabani nishonlamoqda, ammo ular Vox bilan boshqaruv kelishuviga erisha oladilarmi?",
-   "summary": "PP allaqachon to'rtta mintaqada o'ng qanot partiyasi bilan hamkorlik qilmoqda, ammo milliy miqyosda boshqaruv juda boshqacha bo'lar edi.",
-   "link": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796015974,
-   "date": "2026-11-30"
-  },
-  {
    "title": "Yilning eng gavjum sayohat kunlaridan birida AQSh bo'ylab reyslar kechiktirildi",
    "summary": "Yakshanba kuni AQSh aeroportlaridan 3 milliondan ortiq odam o'tishi kutilgan edi, chunki yomon ob-havo va ko'p sonli yo'lovchilar reyslarning kechikishiga olib keldi.",
    "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
@@ -92,13 +122,13 @@
    "date": "2026-11-30"
   },
   {
-   "title": "Shimoliy Koreyada barbekyu bumi urush va kiberjinoyatchilikdan kelib chiqadigan pul oqimiga ishora qilmoqda",
-   "summary": "Qimmat yangi barbekyu restoranlarining paydo bo'lishi iste'mol sinfining o'sib borayotganining belgisi sifatida qaralmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+   "title": "Musetti Italiyani ketma-ket to'rtinchi marta Devis Kubogiga olib chiqdi",
+   "summary": "Italiya terma jamoasi Karlos Alkaraz boshchiligidagi Ispaniya terma jamoasini hal qiluvchi juftlik bahsida mag'lub etib, ketma-ket to'rtinchi chempionlikni qo'lga kiritdi va yaqinda bo'lib o'tgan Devis kubogi g'olibligini yanada mustahkamladi.",
+   "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1795994375,
+   "ts": 1795996403,
    "date": "2026-11-29"
   },
   {
@@ -149,26 +179,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1795985058,
-   "date": "2026-11-29"
-  },
-  {
-   "title": "\"Arsenal\" va \"Man Siti\" bahsli durang o'ynadi",
-   "summary": "\"Arsenal\" VAR tizimining ishtiroki bilan bir qator muhim qarorlar qabul qilingan \"Man Siti\"ga qarshi o'yinda so'nggi daqiqalarda Jurrien Timber gol urib, hisobni tenglashtirdi.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1795982410,
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Fransiya barcha davrlarning klassik o'yinida Springboksni mag'lub etib, Millatlar chempionligini qo'lga kiritdi",
-   "summary": "Tvikenxemda bo'lib o'tgan o'yinda Fransiya Janubiy Afrikani mag'lub etib, ilk bor Millatlar chempioni bo'ldi.",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1795980051,
    "date": "2026-11-29"
   },
   {
@@ -249,16 +259,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1795945096,
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Agentlik rahbari ogohlantirishicha, Yevropadagi qattiq qish energiya narxlarining \"yanada yuqori\" bo'lishiga olib kelishi mumkin",
-   "summary": "Xalqaro energetika agentligi vakili doktor Fatih Birolning aytishicha, energetika tizimining urushdan oldingi holatiga qaytishini tasavvur qilish \"imkonsiz\".",
-   "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1795942460,
    "date": "2026-11-29"
   },
   {
