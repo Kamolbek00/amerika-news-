@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-01 11:02 UTC",
+ "updated": "2026-12-01 13:16 UTC",
  "items": [
+  {
+   "title": "Isroillik ekstremistlar G'arbiy Sohilda cherkovlarga o't qo'yib, g'azabga sabab bo'lishdi",
+   "summary": "Ikkita cherkovga jiddiy zarar yetgan, ulardan biri jiddiy zarar ko'rgan, hujumchilar \"muqaddas urush\" deb yozilgan graffiti qoldirgan.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796130607,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Shimoliy Koreya rahbari Kim Chen In Pekinga davlat tashrifi bilan borgan Si Szinpin bilan uchrashdi",
+   "summary": "Bu Kimning iyun oyida Pxenyanga qilgan tashrifidan keyin bu yil Si Tszinpin bilan ikkinchi uchrashuvi bo'ladi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796129825,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Kanada sun'iy intellekt kibertahdidlaridan so'ng ba'zi ommaviy veb-saytlar ishlamay qolishi mumkinligi haqida ogohlantirmoqda",
+   "summary": "Ottavaning aytishicha, o'tgan hafta veb-asosidagi tizimlaridan birida ruxsatsiz faoliyat aniqlangan va bu yangi ehtiyot choralarini ko'rishga undagan.",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796129066,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Duterte himoyasi o'lim guruhi ayblovlarini \"folklor\" deb rad etdi",
+   "summary": "Filippin sobiq prezidentining himoyachilari u ilgari shahar meri bo'lgan shaharda o'lim guruhining mavjudligiga shubha bildirmoqdalar.",
+   "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796127840,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Nvidia kompaniyasining bosh direktori Huang Kongressdan Xitoy josusi bo'yicha milliy xavfsizlik bo'yicha savollarga duch kelmoqda",
+   "summary": "Nvidia bosh direktorining so'roq qilinishi Donald Tramp uchun siyosiy jihatdan murakkab mavzuga aylanishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796127195,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Senat demokratlari ko'pchilik yetakchisini saylaydi. Va SCOTUS qurol qonuni bo'yicha ishni ko'rib chiqadi",
+   "summary": "Bugungi yashirin ovoz berishdan oldin senator Chak Shumer senator Kris Van Xollenga qaraganda ko'proq jamoatchilik tomonidan qo'llab-quvvatlanmoqda. Va SCOTUS yarim avtomatik qurollar bo'yicha qarorlarga oid shtatlarning huquqlari bo'yicha ishlarni ko'rib chiqmoqda.",
+   "link": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796127179,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "NPR jurnalistikasi 2026-yilda qanday qilib real dunyoga ta'sir ko'rsatdi",
+   "summary": "NPR xabarlari Kongress tekshiruvlarini keltirib chiqardi, yirtqich kompaniyalarni fosh qildi va tarixni o'chirib tashlagan holda saqlab qoldi. Mana bu yil bizning jurnalistikamiz qanday ta'sir ko'rsatdi.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6054057/npr-journalism-impact-stories",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796126831,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Politsiyaning ta'kidlashicha, Post Office Horizon mojarosi bo'yicha tergov 15 gumondorga qaratilgan",
+   "summary": "Ushbu janjal Horizon kompyuter tizimi tomonidan taqdim etilgan noto'g'ri ma'lumotlar tufayli 900 dan ortiq pochta boshlig'i noto'g'ri javobgarlikka tortildi.",
+   "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796125799,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Sun'iy intellekt Santa Klausning ishi uchun kelmoqda. Inson ho-ho-ho aslida qancha turadi?",
+   "summary": "\"Elf Annie\" Santa Klaus bilan jonli telefon qo'ng'iroqlarini sotish biznesini qurdi. Endi u Shimoliy qutbdan tashqaridagi ishchilarga tanish bo'lgan savolga duch kelmoqda. Sun'iy intellekt sizning ishingizni arzonroqqa bajara olsa nima bo'ladi?",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796124600,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Los-Anjeles \"hayot uchun xavfli\" bo'ronlar va suv toshqinlariga tayyorlanmoqda",
+   "summary": "Kaliforniyada kuchli zilzila va rekord darajadagi suv toshqini to'lqinlari oqibatida bir necha kun o'tgach, Los-Anjeles kuchli qishki bo'ronga tayyorgarlik ko'rmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796123950,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Fransiyalik ona ID targ‘ibotchisi sifatida 16 yilga ozodlikdan mahrum qilindi",
+   "summary": "Emilie König Parijda bo'lib o'tgan sudda Suriyadagi qurolli guruhga qo'shilganini va boshqalarni radikallashtirishdagi rolini tan oldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796123795,
+   "date": "2026-12-01"
+  },
   {
    "title": "\"Butun dunyo\" VAR javoblarini ko'rishi kerak - Maresca",
    "summary": "\"Manchester Siti\" bosh murabbiyi Enzo Mareska yakshanba kuni \"Arsenal\"ga qarshi bahsli durangdan so'ng \"butun dunyo\" tushuntirishga muhtojligini aytdi, ammo italiyalik mutaxassis klub hali ham g'alaba qozongan jamoaga \"ishonishini\" aytdi.",
@@ -12,16 +122,6 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Shimoliy Koreya rahbari Kim Chen In Pekinga davlat tashrifi bilan borgan Si Szinpin bilan uchrashdi",
-   "summary": "Bu Kimning iyun oyida Pxenyanga qilgan tashrifidan keyin bu yil Si Tszinpin bilan ikkinchi uchrashuvi bo'ladi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796121998,
-   "date": "2026-12-01"
-  },
-  {
    "title": "Thames Water kreditorlari so'nggi qutqaruv rejasini taqdim etishdi",
    "summary": "Kreditorlar Thames Water kompaniyasining 17 milliard funt sterlinglik qarzining 40 foizini bekor qilishni, yangi mablag'lar kiritishni va kelajakdagi jarimalarni to'lash uchun 1,5 milliard funt sterling ajratishni taklif qilmoqdalar.",
    "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
@@ -29,16 +129,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796121968,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Politsiyaning ta'kidlashicha, Post Office Horizon mojarosi bo'yicha tergov 15 gumondorga qaratilgan",
-   "summary": "Ushbu janjal Horizon kompyuter tizimi tomonidan taqdim etilgan noto'g'ri ma'lumotlar tufayli 900 dan ortiq pochta boshlig'i noto'g'ri javobgarlikka tortildi.",
-   "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796121752,
    "date": "2026-12-01"
   },
   {
@@ -66,7 +156,7 @@
    "summary": "Merilend shtatidan senator Kris Van Xollen hozirgi ozchilik yetakchisi, Nyu-Yorklik senator Chak Shumer bilan yuqori palatadagi eng yuqori lavozim uchun raqobatlashmoqda.",
    "link": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796119200,
    "date": "2026-12-01"
@@ -76,7 +166,7 @@
    "summary": "Nvidia kompaniyasining yangi tiklangan bosh direktori bu hafta Vakillar palatasi va Senat qo'mitalarida ko'rsatma berib, kompaniyaning eng yaxshi sun'iy intellekt chiplari Xitoyga qanday kelib qolgani bo'yicha uzoq muddatli tergovlarni boshlashi kutilmoqda.",
    "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796119200,
    "date": "2026-12-01"
@@ -86,7 +176,7 @@
    "summary": "11-sentabr hujumlaridan yigirma besh yil o'tgach, mamlakatning terrorizmga qarshi kurash qo'llanmasi tobora ko'proq ichki sharoitda qo'llanilayotganiga oid dalillar ko'payib bormoqda.",
    "link": "https://www.npr.org/2026/12/01/nx-s1-6032881/trump-administration-counterterrorism-tool",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796119200,
    "date": "2026-12-01"
@@ -142,33 +232,13 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Nvidia kompaniyasining bosh direktori Huang Kongressdan Xitoy josusi bo'yicha milliy xavfsizlik bo'yicha savollarga duch kelmoqda",
-   "summary": "Nvidia bosh direktorining so'roq qilinishi Donald Tramp uchun siyosiy jihatdan murakkab mavzuga aylanishi mumkin.",
-   "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796111970,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Pokiston Netflixdan hind kontentini bloklashni so'radi",
-   "summary": "Bu qadam Hindistonda Netflixning birinchi Pokistonlik original seriali Jo Bachay Hain Sang Samait Lo bo'yicha tortishuvlardan bir necha kun o'tgach amalga oshirildi.",
-   "link": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796110432,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Taktika yoki oʻyin mahorati - snukerning oʻyin surʼati haqidagi munozara",
-   "summary": "Buyuk Britaniya chempionatida sekin o'yin masalasi yana ko'tarildi - bu muammomi va bu borada nima qilish mumkin?",
-   "link": "https://www.bbc.co.uk/sport/snooker/articles/c60evxdnry3xo?at_medium=RSS&at_campaign=rss",
+   "title": "Bantonning maxsus debyuti",
+   "summary": "Angliya terma jamoasining zaxira sardori Tom Banton chorshanba kuni Avstraliyaga qarshi o'yinda Tomas Ryu xalqaro miqyosdagi debyutini \"o'zgacha bir narsaning boshlanishi\" deb bashorat qildi.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c98r70zr38xno?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1796109965,
+   "ts": 1796111669,
    "date": "2026-12-01"
   },
   {
@@ -189,16 +259,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796106111,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Los-Anjeles \"hayot uchun xavfli\" bo'ronlar va suv toshqinlariga tayyorlanmoqda",
-   "summary": "Kaliforniyada kuchli zilzila va rekord darajadagi suv toshqini to'lqinlari oqibatida bir necha kun o'tgach, Los-Anjeles kuchli qishki bo'ronga tayyorgarlik ko'rmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796090708,
    "date": "2026-12-01"
   },
   {
@@ -232,16 +292,6 @@
    "date": "2026-11-30"
   },
   {
-   "title": "Estoniyaning Rossiya bilan chegarasi yopilishi oilalar uchun muammo tug'dirmoqda",
-   "summary": "Estoniya milliy xavfsizlik muammolari tufayli Rossiya bilan avtomobil va piyodalar chegarasini kamida olti oyga yopdi.",
-   "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796076204,
-   "date": "2026-11-30"
-  },
-  {
    "title": "Livanda insoniyatga qarshi jinoyatlar uchun qidiruvda bo'lgan sobiq suriyalik general hibsga olindi",
    "summary": "Insoniyatga qarshi jinoyatlar uchun qidiruvda bo'lgan va bedarak yo'qolgan amerikalik jurnalist Ostin Taysni o'g'irlashda ishtirok etgan sobiq suriyalik general Bassam al-Hassan Livanda hibsga olindi.",
    "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
@@ -252,31 +302,11 @@
    "date": "2026-11-30"
   },
   {
-   "title": "Bu bir xil egizaklar tarix yaratmoqda, Kongressda biri ikkinchisining o'rnini egallaydi",
-   "summary": "Yanvar oyida Texas shtatidan Respublikachilar partiyasidan saylangan vakil Trever Nehls hozirda uning egizak akasi, respublikachi vakil Troy Nehls egallab turgan lavozimga qasamyod qiladi.",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796071523,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Rihanna birinchi marta uyida sodir bo'lgan \"dahshatli\" otishma haqida gapirdi",
-   "summary": "36 yoshli ayol mart oyida sodir bo'lgan otishma uchun qotillikka urinishda ayblanmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796070307,
-   "date": "2026-11-30"
-  },
-  {
    "title": "Anthropic ilg'or shifrlashni buzishning nazariy usulini topdi",
    "summary": "Mutaxassislarning ta'kidlashicha, hujum jamoatchilik uchun hech qanday bevosita xavf tug'dirmaydi va hech qachon haqiqatan ham foydalanishga yaroqli bo'lmasligi mumkin.",
    "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796069435,
    "date": "2026-11-30"
@@ -289,16 +319,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796062983,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Senatdagi ko'pchilik yetakchisi aslida nima qiladi?",
-   "summary": "Senatdagi demokratlar yanvar oyida palatani nazoratga olganlarida ularni kim boshqarishi haqida bahslashishda davom etar ekan, bu ish aslida nimani o'z ichiga olishi haqida ma'lumot beramiz.",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796058038,
    "date": "2026-11-30"
   },
   {
@@ -369,26 +389,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1795881669,
-   "date": "2026-11-28"
-  },
-  {
-   "title": "Nvidia bosh direktori sifatida Jensen Huang qiyin savollar uchun Vashingtonga yo'l oldi",
-   "summary": "NVIDIA kompaniyasining yangi tiklangan bosh direktori Jensen Huang kelasi hafta Vashingtonda bo'lib, qonun chiqaruvchilarning qiyin savollariga duch keladi.",
-   "link": "https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1795869577,
-   "date": "2026-11-28"
-  },
-  {
-   "title": "OpenAI Apple kompaniyasini tijorat sirlarini o'g'irlashda ayblab qarshi sudga berdi",
-   "summary": "ChatGPT yaratuvchisi texnologiya giganti Apple kompaniyasining sobiq xodimi orqali tijorat sirlarini o'g'irlaganini da'vo qilmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1795865734,
    "date": "2026-11-28"
   },
   {
