@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-01 19:26 UTC",
+ "updated": "2026-12-01 21:32 UTC",
  "items": [
+  {
+   "title": "Jensen Huang qonun chiqaruvchilarga Xitoy josusi deb gumon qilingan shaxsga maxfiy ma'lumotlarni berganiga ishonmasligini aytdi",
+   "summary": "Nvidia bosh direktori bugun Kapitoliy tepaligida ikkita Kongress qo'mitasi a'zolarining savollariga javob beradi.",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796159426,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Kuzatuv: Bo'ron Kaliforniyaning janubiga kuchli yomg'ir va suv toshqinlarini olib keldi",
+   "summary": "AQSh Milliy ob-havo xizmati ba'zi hududlarda atigi 24 soat ichida bir oylik yomg'ir yog'ishi mumkinligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796155258,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Kanada sun'iy intellekt kibertahdidlaridan so'ng ba'zi ommaviy veb-saytlar ishlamay qolishi mumkinligi haqida ogohlantirmoqda",
+   "summary": "Ottavaning aytishicha, o'tgan hafta veb-asosidagi tizimlaridan birida ruxsatsiz faoliyat aniqlangan va bu yangi ehtiyot choralarini ko'rishga undagan.",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796153747,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Uilkoks ketdimi, boshqa kimdir? Bu Pochettino va \"Manchester Yunayted\" uchun nimani anglatadi?",
+   "summary": "\"Manchester Yunayted\" futbol direktori Jeyson Uilkoks bosh murabbiy Maykl Kerrikning ortidan klubdan ketdi. \"Old Trafford\"da nimalar bo'lyapti?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796153645,
+   "date": "2026-12-01"
+  },
   {
    "title": "Maykl Keyn 93 yoshida vafot etdi. Britaniyalik yulduz o'nlab yillar davomida tomoshabinlarni o'ziga jalb qilib kelgan",
    "summary": "Maykl Keyn vafot etdi. U 1966-yilda \"Alfie\" filmi bilan shuhrat qozondi va o'nlab filmlarda rol o'ynadi.",
@@ -9,16 +49,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796153023,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Jensen Huang qonun chiqaruvchilarga Xitoy josusi deb gumon qilingan shaxsga maxfiy ma'lumotlarni berganiga ishonmasligini aytdi",
-   "summary": "Nvidia bosh direktori bugun Kapitoliy tepaligida ikkita Kongress qo'mitasi a'zolarining savollariga javob beradi.",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796151852,
    "date": "2026-12-01"
   },
   {
@@ -69,16 +99,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1796146164,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "\"Manchester Yunayted\" futbol direktori Uilkoks klubni tark etdi",
-   "summary": "\"Manchester Yunayted\" futbol direktori Jeyson Uilkoks Premer-ligadagi qiyinchiliklarga qaramay, ikki yarim yillik faoliyatidan so'ng klubni tark etdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796142767,
    "date": "2026-12-01"
   },
   {
@@ -159,16 +179,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796129825,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Kanada sun'iy intellekt kibertahdidlaridan so'ng ba'zi ommaviy veb-saytlar ishlamay qolishi mumkinligi haqida ogohlantirmoqda",
-   "summary": "Ottavaning aytishicha, o'tgan hafta veb-asosidagi tizimlaridan birida ruxsatsiz faoliyat aniqlangan va bu yangi ehtiyot choralarini ko'rishga undagan.",
-   "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796129066,
    "date": "2026-12-01"
   },
   {
@@ -389,16 +399,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1795917799,
-   "date": "2026-11-28"
-  },
-  {
-   "title": "\"Kiber-hodisa\"dan keyin pensiya va nafaqa xizmatlari hali ham ishlamayapti",
-   "summary": "Buyuk Britaniyaning sobiq bosh texnologiya xodimi Mehnat va pensiyalar departamenti xakerlar hujumiga uchragan bo'lishi mumkinligini aytdi, ammo hukumat buni tasdiqlamadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1795881669,
    "date": "2026-11-28"
   },
   {
