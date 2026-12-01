@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-01 15:35 UTC",
+ "updated": "2026-12-01 17:30 UTC",
  "items": [
+  {
+   "title": "Demokratlar Chak Shumerni AQSh Senatining ko'pchilik yetakchisi etib sayladilar",
+   "summary": "Shumer Merilend shtati senatori Kris Van-Xollenning amerikaliklar partiyada yangi yetakchilik to'lqinini xohlashlarini ta'kidlagan e'tirozini rad etdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796146164,
+   "date": "2026-12-01"
+  },
   {
    "title": "Chegirmali Poundstretcher sotuvchisi sotuvga qo'yildi, deb xabar berdi boshliq xodimlarga",
    "summary": "Chegirma zanjiri raqobatchisi Poundland qulaganidan bir necha kun o'tgach bozorga chiqarildi.",
@@ -8,7 +18,7 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796138963,
+   "ts": 1796144706,
    "date": "2026-12-01"
   },
   {
@@ -18,7 +28,7 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1796138563,
+   "ts": 1796144447,
    "date": "2026-12-01"
   },
   {
@@ -28,17 +38,47 @@
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1796135236,
+   "ts": 1796142767,
    "date": "2026-12-01"
   },
   {
-   "title": "Duterte himoyasi o'lim guruhi ayblovlarini \"folklor\" deb rad etdi",
-   "summary": "Filippin sobiq prezidentining himoyachilari u ilgari shahar meri bo'lgan shaharda o'lim guruhining mavjudligiga shubha bildirmoqdalar.",
-   "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
+   "title": "Arteta: \"Arsenal\" VAR tufayli \"katta qarzdor\" bo'lib qoldi",
+   "summary": "Mikel Arteta Viktor Gyokeresning qo'l to'pi bilan bog'liq voqeaga qarshi norozilik bildirilganidan so'ng, \"Arsenal\" hali ham o'z foydasiga qarorlar qabul qilishi kerakligi haqida gapirdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cj1dvzpd63zlo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796142396,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "MMA jangchisi slam nokautidan so'ng vafot etdi",
+   "summary": "MMA jangchisi Sho Sekihara Yaponiyada jang paytida boshi bilan polga urilib, vafot etdi.",
+   "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c962p34yymg6o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796141559,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Nvidia vakili Huang qonun chiqaruvchilarning savollariga javob berishdan oldin olomondan qochib ketdi",
+   "summary": "Nvidia kompaniyasining bosh direktori qonun chiqaruvchilar bilan uchrashib, kompaniyasining kompyuter chiplarining Xitoyga olib kelinishi haqidagi savollarga javob berish uchun kelganida, BBC muxbiri Tom Bateman u yerda edi.",
+   "link": "https://www.bbc.co.uk/news/videos/cq98x9l42z0ro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796139658,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Ispaniyada ovoz berishda g'olib chiqqan nomzod boshqaruvga va'da berdi, lekin hech qanday holatda ham hokimiyatga yopishib olmadi",
+   "summary": "Yakshanba kuni bo'lib o'tgan saylovlarda konservatorlar g'alaba qozonishdi, ammo immigratsiyaga qarshi Vox partiyasining ko'magisiz ko'pchilikni tashkil qila olmaydi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796134281,
+   "ts": 1796139417,
    "date": "2026-12-01"
   },
   {
@@ -122,16 +162,6 @@
    "date": "2026-12-01"
   },
   {
-   "title": "\"Butun dunyo\" VAR javoblarini ko'rishi kerak - Maresca",
-   "summary": "\"Manchester Siti\" bosh murabbiyi Enzo Mareska yakshanba kuni \"Arsenal\"ga qarshi bahsli durangdan so'ng \"butun dunyo\" tushuntirishga muhtojligini aytdi, ammo italiyalik mutaxassis klub hali ham g'alaba qozongan jamoaga \"ishonishini\" aytdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwr5gzn49pjzo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796122128,
-   "date": "2026-12-01"
-  },
-  {
    "title": "Thames Water kreditorlari so'nggi qutqaruv rejasini taqdim etishdi",
    "summary": "Kreditorlar Thames Water kompaniyasining 17 milliard funt sterlinglik qarzining 40 foizini bekor qilishni, yangi mablag'lar kiritishni va kelajakdagi jarimalarni to'lash uchun 1,5 milliard funt sterling ajratishni taklif qilmoqdalar.",
    "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
@@ -162,16 +192,6 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Nvidia bosh direktori Jensen Huangning Kapitoliy tepaligidagi haftasi yopiq eshiklar ortidagi sud majlisi bilan boshlanadi",
-   "summary": "Nvidia kompaniyasining yangi tiklangan bosh direktori bu hafta Vakillar palatasi va Senat qo'mitalarida ko'rsatma berib, kompaniyaning eng yaxshi sun'iy intellekt chiplari Xitoyga qanday kelib qolgani bo'yicha uzoq muddatli tergovlarni boshlashi kutilmoqda.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796119200,
-   "date": "2026-12-01"
-  },
-  {
    "title": "Tramp ma'muriyati 11-sentabr voqealaridan keyingi terrorizmga qarshi vositadan uyda qanday foydalanmoqda",
    "summary": "11-sentabr hujumlaridan yigirma besh yil o'tgach, mamlakatning terrorizmga qarshi kurash qo'llanmasi tobora ko'proq ichki sharoitda qo'llanilayotganiga oid dalillar ko'payib bormoqda.",
    "link": "https://www.npr.org/2026/12/01/nx-s1-6032881/trump-administration-counterterrorism-tool",
@@ -192,6 +212,16 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Nvidia bosh direktori Jensen Huangning Kapitoliy tepaligidagi haftasi yopiq eshiklar ortidagi sud majlisi bilan boshlanadi",
+   "summary": "Nvidia kompaniyasining yangi tiklangan bosh direktori bu hafta Vakillar palatasi va Senat qo'mitalarida ko'rsatma berib, kompaniyaning eng yaxshi sun'iy intellekt chiplari Xitoyga qanday kelib qolgani bo'yicha uzoq muddatli tergovlarni boshlashi kutilmoqda.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796119200,
+   "date": "2026-12-01"
+  },
+  {
    "title": "Kamroq mijozlar, kamroq ish o'rinlari: Trampning ommaviy deportatsiyalarining iqtisodiy bahosi",
    "summary": "Iqtisodchilar Trampning tarixiy immigratsiya siyosati qanday oqibatlarga olib kelishini aniqroq tasavvurga ega bo'lmoqdalar.",
    "link": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
@@ -199,16 +229,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796119200,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Sudya Fort-Xuddagi hujumchining qatl etilishini to'xtatib qo'ydi",
-   "summary": "Sudya Nidal Hasanning 3-dekabrga belgilangan otib tashlash qatl etilishini kechiktirdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796119135,
    "date": "2026-12-01"
   },
   {
@@ -222,13 +242,13 @@
    "date": "2026-12-01"
   },
   {
-   "title": "FAA rahbari butun mamlakat bo'ylab yer usti to'xtash joyidan beri birinchi marta Kongress oldida guvohlik beradi",
-   "summary": "FAA ma'muri va transport kotibi bu hafta qonun chiqaruvchilar oldida o'tgan oygi yer usti to'xtashidan keyin mamlakatning havo harakatini boshqarish tizimining holati haqida guvohlik berishadi.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6058051/faa-head-to-testify-before-congress-for-first-time-since-nationwide-ground-stop",
+   "title": "Shumer yetakchilik ovozini yutib oldi. U \"devordagi yozuvni ko'ryaptimi\"? deb so'raydi Sanders yordamchisi",
+   "summary": "Chak Shumer Senatdagi demokratlar yetakchisi sifatida yana bir muddatga saylanar ekan, progressiv strateg Fayz Shakir saylovchilarning o'zgarishlarga bo'lgan talablarini aks ettiruvchi kun tartibini qabul qiladimi yoki yo'qmi, degan savolga javob bermoqda.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6058092/senate-democrats-leadership-schumer-van-hollen-faiz-shakir",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
-   "ts": 1796118176,
+   "ts": 1796118255,
    "date": "2026-12-01"
   },
   {
@@ -246,19 +266,9 @@
    "summary": "Unda aytilishicha, natijalar bugungi xavfsizlik tizimlari uchun oqibatlarga olib kelmaydi, ammo onlayn xavfsizlikning kelajagi haqida savollar tug'diradi.",
    "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796114434,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Taktika yoki oʻyin mahorati - snukerning oʻyin surʼati haqidagi munozara",
-   "summary": "Buyuk Britaniya chempionatida sekin o'yin masalasi yana ko'tarildi - bu muammomi va bu borada nima qilish mumkin?",
-   "link": "https://www.bbc.co.uk/sport/snooker/articles/c60evxdnry3xo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796109965,
    "date": "2026-12-01"
   },
   {
@@ -379,16 +389,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1795881669,
-   "date": "2026-11-28"
-  },
-  {
-   "title": "OpenAI Apple kompaniyasini tijorat sirlarini o'g'irlashda ayblab qarshi sudga berdi",
-   "summary": "ChatGPT yaratuvchisi texnologiya giganti Apple kompaniyasining sobiq xodimi orqali tijorat sirlarini o'g'irlaganini da'vo qilmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1795865734,
    "date": "2026-11-28"
   },
   {
