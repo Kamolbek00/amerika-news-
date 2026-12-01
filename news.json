@@ -1,36 +1,6 @@
 {
- "updated": "2026-11-30 23:57 UTC",
+ "updated": "2026-12-01 01:40 UTC",
  "items": [
-  {
-   "title": "Seahawks decide to stick with QB Darnold next week vs. Cowboys",
-   "summary": "The Seattle Seahawks will start quarterback Sam Darnold in next week's \"Monday Night Football\" game against the Dallas Cowboys.",
-   "link": "https://www.espn.com/nfl/story/_/id/50648210/seahawks-decide-stick-qb-darnold-mnf-vs-cowboys",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796082476,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "McCarthy not worried about losing Steelers' locker room after Rodgers' rant",
-   "summary": "Mike McCarthy said he didn't have any concerns about losing the Steelers' locker room in the wake of Aaron Rodgers' explosive allegations.",
-   "link": "https://www.espn.com/nfl/story/_/id/50648472/mike-mccarthy-not-worried-losing-steelers-locker-room",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796082476,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "John Wayne's name could be removed from California airport",
-   "summary": "California officials will soon vote on stripping the movie star's name from a Santa Ana airport over past remarks about race.",
-   "link": "https://www.bbc.co.uk/news/articles/ckregx21n237o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796081744,
-   "date": "2026-11-30"
-  },
   {
    "title": "Sudya Fort-Xuddagi hujumchining qatl etilishini to'xtatib qo'ydi",
    "summary": "Sudya Nidal Hasanning 3-dekabrga belgilangan otib tashlash qatl etilishini kechiktirdi.",
@@ -38,37 +8,37 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1796080441,
+   "ts": 1796084508,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "O'yin chiplari ishlab chiqaruvchisi Nvidia qanday qilib trillionlab qiymatga ega sun'iy intellekt gigantiga aylandi - chartlarda",
+   "summary": "Bir necha yil ichida chip ishlab chiqaruvchi kompaniya dunyodagi eng muhim texnologiya kompaniyalaridan biriga aylandi. BBC uning ajoyib yuksalishini batafsil bayon qiladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796083479,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Jon Ueynning nomi Kaliforniya aeroportidan olib tashlanishi mumkin",
+   "summary": "Kaliforniya rasmiylari yaqinda kino yulduzining irq haqidagi o'tmishdagi gaplari tufayli Santa Ana aeroportidan nomini olib tashlash bo'yicha ovoz berishadi.",
+   "link": "https://www.bbc.co.uk/news/articles/ckregx21n237o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796081744,
    "date": "2026-11-30"
   },
   {
-   "title": "The future of abortion policy in Texas",
-   "summary": "Democrats in Texas won races for governor, attorney general and a U.S. Senator. But without control of the state Senate, lifting the abortion ban is unlikely. But there could be some other changes.",
+   "title": "Texasda abort siyosatining kelajagi",
+   "summary": "Texasdagi demokratlar gubernator, bosh prokuror va AQSh senatori lavozimlari uchun poygalarda g'alaba qozonishdi. Ammo shtat Senati nazoratisiz abortga qo'yilgan taqiqni bekor qilish ehtimoli kam. Ammo boshqa ba'zi o'zgarishlar ham bo'lishi mumkin.",
    "link": "https://www.npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas",
-   "ok": false,
+   "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796079914,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-   "summary": "Ahead of the \"Monday Night Football\" game in Tampa, players and coaches tell ESPN how Carolina's coach has kept the team afloat.",
-   "link": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796079879,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Best bets for Panthers-Buccaneers on 'Monday Night Football'",
-   "summary": "Odds, analysis and recommended plays to help you bet the Panthers-Buccaneers matchup Monday night.",
-   "link": "https://www.espn.com/espn/betting/story/_/id/50453286/nfl-week-12-odds-panthers-buccaneers-betting-preview-props",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796079879,
    "date": "2026-11-30"
   },
   {
@@ -82,10 +52,10 @@
    "date": "2026-11-30"
   },
   {
-   "title": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
-   "summary": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.",
+   "title": "DOT rejasiga ko'ra, maktab avtobuslari va xavfsizlik kameralari ko'plab temir yo'l kesishmalarida to'xtashga majbur bo'lmaydi",
+   "summary": "AQSh Transport departamenti maktab avtobuslari va xavfli materiallarni tashiydigan yuk mashinalarining butun mamlakat bo'ylab 70 000 dan ortiq temir yo'l kesishmalarida to'xtash talabini bekor qilishni ko'rib chiqmoqda.",
    "link": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796076735,
@@ -159,16 +129,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796063333,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Sharqiy Midlands temir yo'li may oyida davlat mulkiga aylanadi",
-   "summary": "Ushbu transfer hukumatning yo'lovchi temir yo'l xizmatlarini davlat mulkiga o'tkazish dasturi doirasida amalga oshirilmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796063302,
    "date": "2026-11-30"
   },
   {
