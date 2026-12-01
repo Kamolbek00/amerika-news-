@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-01 01:40 UTC",
+ "updated": "2026-12-01 03:41 UTC",
  "items": [
+  {
+   "title": "AQShlik erkak NHL yulduzi va akasining o'limiga sabab bo'lgan avtohalokatda aybdor deb topildi",
+   "summary": "NHLning ikki o'yinchisi 2024-yilda singlisining to'yidan oldin Nyu-Jersida velosipedda ketayotganda yo'l-transport hodisasida halok bo'lishdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0l3750p0n6o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796094393,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Los-Anjeles \"hayot uchun xavfli\" bo'ronlar va suv toshqinlariga tayyorlanmoqda",
+   "summary": "Kaliforniyada kuchli zilzila va rekord darajadagi suv toshqini to'lqinlari oqibatida bir necha kun o'tgach, Los-Anjeles kuchli qishki bo'ronga tayyorgarlik ko'rmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796090708,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "AQSh Xitoyda biznes yuritish xavfi haqida kamdan-kam ogohlantirish berdi",
+   "summary": "Bu qadam Donald Trampning xitoylik hamkasbi Si Tszinpin bilan mustahkam aloqalarini maqtaganiga qaramay amalga oshirildi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796090103,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Shimoliy Koreya rahbari Kim Chen In Xitoyga ilk davlat tashrifini amalga oshirmoqda",
+   "summary": "Bu Kimning bir oy ichida Xitoyga ikkinchi tashrifi. Kuzatuvchilarning aytishicha, Kimning poyezdi seshanba kuni Pekinga yetib kelishi kutilgan edi.",
+   "link": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796089644,
+   "date": "2026-11-30"
+  },
   {
    "title": "Sudya Fort-Xuddagi hujumchining qatl etilishini to'xtatib qo'ydi",
    "summary": "Sudya Nidal Hasanning 3-dekabrga belgilangan otib tashlash qatl etilishini kechiktirdi.",
@@ -22,16 +62,6 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Jon Ueynning nomi Kaliforniya aeroportidan olib tashlanishi mumkin",
-   "summary": "Kaliforniya rasmiylari yaqinda kino yulduzining irq haqidagi o'tmishdagi gaplari tufayli Santa Ana aeroportidan nomini olib tashlash bo'yicha ovoz berishadi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckregx21n237o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796081744,
-   "date": "2026-11-30"
-  },
-  {
    "title": "Texasda abort siyosatining kelajagi",
    "summary": "Texasdagi demokratlar gubernator, bosh prokuror va AQSh senatori lavozimlari uchun poygalarda g'alaba qozonishdi. Ammo shtat Senati nazoratisiz abortga qo'yilgan taqiqni bekor qilish ehtimoli kam. Ammo boshqa ba'zi o'zgarishlar ham bo'lishi mumkin.",
    "link": "https://www.npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas",
@@ -39,16 +69,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796079914,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Los-Anjeles \"hayot uchun xavfli\" bo'ronlar va suv toshqinlariga tayyorlanmoqda",
-   "summary": "Kaliforniyada kuchli zilzila va rekord darajadagi suv toshqini to'lqinlari oqibatida bir necha kun o'tgach, Los-Anjeles kuchli qishki bo'ronga tayyorgarlik ko'rmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796079435,
    "date": "2026-11-30"
   },
   {
@@ -96,7 +116,7 @@
    "summary": "Mutaxassislarning ta'kidlashicha, hujum jamoatchilik uchun hech qanday bevosita xavf tug'dirmaydi va hech qachon haqiqatan ham foydalanishga yaroqli bo'lmasligi mumkin.",
    "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796069435,
    "date": "2026-11-30"
@@ -212,16 +232,6 @@
    "date": "2026-11-30"
   },
   {
-   "title": "Kansler yanvar oyi o'sishidan oldin uy xo'jaliklariga energiya narxlarini belgilashni maslahat berdi",
-   "summary": "Jon Xilining noyob aralashuvi yanvar oyida narx chegarasining sezilarli darajada oshishi oldidan sodir bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796051514,
-   "date": "2026-11-30"
-  },
-  {
    "title": "Oliy sud ishi Amerika qurol qonunlarini o'zgartirishi mumkin",
    "summary": "Oliy sud bu hafta yarim avtomatik qurollar bo'yicha kuchli davlatlar o'z qarorlarini chiqarishi kerak bo'lgan dalillarni tinglamoqda.",
    "link": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
@@ -229,16 +239,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796045932,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Ikkala tomon ham AQShni qayta shakllantiradi, deb aytayotgan ruxsat beruvchi islohot qonun loyihasi BAAJAni ochish",
-   "summary": "Senat keng ko'lamli ruxsat berish islohoti qonun loyihasi BAAJA ni deyarli muhokamasiz qabul qildi. Atrof-muhit, tarixiy yodgorliklarni muhofaza qilish, jamoat salomatligi va qabilaviy guruhlar Vakillar palatasidan uni yaxshilashni yoki butunlay yo'q qilishni talab qilmoqda.",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796041799,
    "date": "2026-11-30"
   },
   {
