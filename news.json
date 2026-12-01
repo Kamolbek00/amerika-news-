@@ -1,24 +1,14 @@
 {
- "updated": "2026-12-01 17:30 UTC",
+ "updated": "2026-12-01 19:26 UTC",
  "items": [
   {
-   "title": "Demokratlar Chak Shumerni AQSh Senatining ko'pchilik yetakchisi etib sayladilar",
-   "summary": "Shumer Merilend shtati senatori Kris Van-Xollenning amerikaliklar partiyada yangi yetakchilik to'lqinini xohlashlarini ta'kidlagan e'tirozini rad etdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o?at_medium=RSS&at_campaign=rss",
+   "title": "Maykl Keyn 93 yoshida vafot etdi. Britaniyalik yulduz o'nlab yillar davomida tomoshabinlarni o'ziga jalb qilib kelgan",
+   "summary": "Maykl Keyn vafot etdi. U 1966-yilda \"Alfie\" filmi bilan shuhrat qozondi va o'nlab filmlarda rol o'ynadi.",
+   "link": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead",
    "ok": true,
    "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796146164,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Chegirmali Poundstretcher sotuvchisi sotuvga qo'yildi, deb xabar berdi boshliq xodimlarga",
-   "summary": "Chegirma zanjiri raqobatchisi Poundland qulaganidan bir necha kun o'tgach bozorga chiqarildi.",
-   "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796144706,
+   "source": "NPR",
+   "ts": 1796153023,
    "date": "2026-12-01"
   },
   {
@@ -28,7 +18,57 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1796144447,
+   "ts": 1796151852,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Chegirmali Poundstretcher sotuvchisi sotuvga qo'yildi, deb xabar berdi boshliq xodimlarga",
+   "summary": "Chegirma zanjiri raqobatchisi Poundland qulaganidan bir necha kun o'tgach bozorga chiqarildi.",
+   "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796149166,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Nima uchun Skott Bessent \"o'zgaruvchan\" G'aznachilik kotibi sifatida ko'riladi",
+   "summary": "New Yorker gazetasining xodimi Jeyson Zengerle milliarder Jorj Soros uchun ishlab boylik orttirgan va MAGAga aylangan Bessentning shaxsiy hayoti haqida gapiradi. Endi u AQSh iqtisodiyotini boshqarish vazifasini bajaradi.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796148624,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Chak Shumer Senat ko'pchilik yetakchisi etib saylandi",
+   "summary": "Seshanba kuni Nyu-Yorklik Chak Shumer Merilend shtatidan Kris Van Xollenning raqibini ortda qoldirib, o'zining hamkasblari demokratlar tomonidan Senatdagi ko'pchilik yetakchisi etib saylandi.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6060276/chuck-schumer-elected-senate-majority-leader",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796148607,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Garri Ridning apparat rahbari o'rinbosari Demokratik Senat yetakchiligi bo'yicha ovoz berishni muhokama qilmoqda",
+   "summary": "NPR muxbiri Leyla Fadel Senatning ko'pchilik yetakchisi Garri Ridning apparati boshlig'i o'rinbosari bo'lib ishlagan Adam Jentleson bilan bugungi Demokratik Senat yetakchiligi bo'yicha ovoz berish haqida suhbatlashmoqda.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6060138/deputy-chief-of-staff-to-harry-reid-discusses-the-vote-on-democratic-senate-leadership",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796148540,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Demokratlar Chak Shumerni AQSh Senatining ko'pchilik yetakchisi etib sayladilar",
+   "summary": "Shumer Merilend shtati senatori Kris Van-Xollenning amerikaliklar partiyada yangi yetakchilik to'lqinini xohlashlarini ta'kidlagan e'tirozini rad etdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796146164,
    "date": "2026-12-01"
   },
   {
@@ -156,7 +196,7 @@
    "summary": "\"Elf Annie\" Santa Klaus bilan jonli telefon qo'ng'iroqlarini sotish biznesini qurdi. Endi u Shimoliy qutbdan tashqaridagi ishchilarga tanish bo'lgan savolga duch kelmoqda. Sun'iy intellekt sizning ishingizni arzonroqqa bajara olsa nima bo'ladi?",
    "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796124600,
    "date": "2026-12-01"
@@ -176,7 +216,7 @@
    "summary": "BMTning inson huquqlari bo'yicha idorasi Isroil mart oyidan beri Livanda urush olib borishda urush jinoyatlari va insoniyatga qarshi jinoyatlar sodir etganiga \"ishonish uchun asosli dalillar\" topganini aytdi.",
    "link": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796121516,
    "date": "2026-12-01"
@@ -202,11 +242,11 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Senatdagi demokratlar ko'pchilik yetakchisi uchun Shumer va Van Xollen o'rtasida tanlov qilishmoqda",
-   "summary": "Merilend shtatidan senator Kris Van Xollen hozirgi ozchilik yetakchisi, Nyu-Yorklik senator Chak Shumer bilan yuqori palatadagi eng yuqori lavozim uchun raqobatlashmoqda.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
+   "title": "Kamroq mijozlar, kamroq ish o'rinlari: Trampning ommaviy deportatsiyalarining iqtisodiy bahosi",
+   "summary": "Iqtisodchilar Trampning tarixiy immigratsiya siyosati qanday oqibatlarga olib kelishini aniqroq tasavvurga ega bo'lmoqdalar.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796119200,
    "date": "2026-12-01"
@@ -215,16 +255,6 @@
    "title": "Nvidia bosh direktori Jensen Huangning Kapitoliy tepaligidagi haftasi yopiq eshiklar ortidagi sud majlisi bilan boshlanadi",
    "summary": "Nvidia kompaniyasining yangi tiklangan bosh direktori bu hafta Vakillar palatasi va Senat qo'mitalarida ko'rsatma berib, kompaniyaning eng yaxshi sun'iy intellekt chiplari Xitoyga qanday kelib qolgani bo'yicha uzoq muddatli tergovlarni boshlashi kutilmoqda.",
    "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796119200,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Kamroq mijozlar, kamroq ish o'rinlari: Trampning ommaviy deportatsiyalarining iqtisodiy bahosi",
-   "summary": "Iqtisodchilar Trampning tarixiy immigratsiya siyosati qanday oqibatlarga olib kelishini aniqroq tasavvurga ega bo'lmoqdalar.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
    "ok": true,
    "cat": "Iqtisod",
    "source": "NPR",
@@ -239,16 +269,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796118302,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Shumer yetakchilik ovozini yutib oldi. U \"devordagi yozuvni ko'ryaptimi\"? deb so'raydi Sanders yordamchisi",
-   "summary": "Chak Shumer Senatdagi demokratlar yetakchisi sifatida yana bir muddatga saylanar ekan, progressiv strateg Fayz Shakir saylovchilarning o'zgarishlarga bo'lgan talablarini aks ettiruvchi kun tartibini qabul qiladimi yoki yo'qmi, degan savolga javob bermoqda.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6058092/senate-democrats-leadership-schumer-van-hollen-faiz-shakir",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796118255,
    "date": "2026-12-01"
   },
   {
@@ -322,16 +342,6 @@
    "date": "2026-11-30"
   },
   {
-   "title": "Prabovo Indoneziyaning sobiq politsiya boshlig'ini davlatga xiyonat qilish fitnasida o'ldirmoqchi bo'lganlikda ayblamoqda",
-   "summary": "Prabovo televideniyedagi nutqida politsiya generali Listyo Sigit Prabovo va boshqalar korruptsion manfaatlarni himoya qilishga va uning ma'muriyatining lavozimga kirishiga to'sqinlik qilishga harakat qilganliklarini da'vo qilmoqda.",
-   "link": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796053970,
-   "date": "2026-11-30"
-  },
-  {
    "title": "Nvidia vakili Jensen Xuang Kongress oldida chiqish qilar ekan, uchta savolga duch kelmoqda",
    "summary": "Sun'iy intellekt chiplarini ishlab chiqaruvchi kompaniyaning qayta tiklangan rahbari AQSh qonun chiqaruvchilari tomonidan yopiq eshiklar ortida muhokama qilinadi.",
    "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
@@ -390,16 +400,6 @@
    "source": "BBC",
    "ts": 1795881669,
    "date": "2026-11-28"
-  },
-  {
-   "title": "Hashamatli biznes Macy'sni qutqara oladimi?",
-   "summary": "Macy'sning 100 yillik Shukrona kuni paradining bu haftagi nishonlanishi univermagni burilish nuqtasida turibdi. Yillar davomida savdo hajmini yo'qotganidan so'ng, chakana sotuvchi o'zini yuqori darajadagi manzil sifatida qayta tasavvur qilmoqda.",
-   "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1795773660,
-   "date": "2026-11-27"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
