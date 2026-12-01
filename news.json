@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-01 05:56 UTC",
+ "updated": "2026-12-01 08:27 UTC",
  "items": [
+  {
+   "title": "Thames Water kreditorlari so'nggi qutqaruv rejasini taqdim etishdi",
+   "summary": "Kreditorlar Thames Water kompaniyasining 17 milliard funt sterlinglik qarzining 40 foizini bekor qilishni, yangi mablag'lar kiritishni va kelajakdagi jarimalarni to'lash uchun 1,5 milliard funt sterling ajratishni taklif qilmoqdalar.",
+   "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796113127,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Nvidia kompaniyasining bosh direktori Huang Kongressdan Xitoy josusi bo'yicha milliy xavfsizlik bo'yicha savollarga duch kelmoqda",
+   "summary": "Nvidia bosh direktorining so'roq qilinishi Donald Tramp uchun siyosiy jihatdan murakkab mavzuga aylanishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796111970,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Pokiston Netflixdan hind kontentini bloklashni so'radi",
+   "summary": "Bu qadam Hindistonda Netflixning birinchi Pokistonlik original seriali Jo Bachay Hain Sang Samait Lo bo'yicha tortishuvlardan bir necha kun o'tgach amalga oshirildi.",
+   "link": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796110432,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Taktika yoki oʻyin mahorati - snukerning oʻyin surʼati haqidagi munozara",
+   "summary": "Buyuk Britaniya chempionatida sekin o'yin masalasi yana ko'tarildi - bu muammomi va bu borada nima qilish mumkin?",
+   "link": "https://www.bbc.co.uk/sport/snooker/articles/c60evxdnry3xo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796109965,
+   "date": "2026-12-01"
+  },
   {
    "title": "Politsiyaning ta'kidlashicha, Post Office Horizon mojarosi bo'yicha tergov 15 gumondorga qaratilgan",
    "summary": "Ushbu janjal Horizon kompyuter tizimi tomonidan taqdim etilgan noto'g'ri ma'lumotlar tufayli 900 dan ortiq pochta boshlig'i noto'g'ri javobgarlikka tortildi.",
@@ -8,17 +48,67 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796099830,
+   "ts": 1796109597,
    "date": "2026-12-01"
   },
   {
-   "title": "AQShlik erkak NHL yulduzi va akasining o'limiga sabab bo'lgan avtohalokatda aybdor deb topildi",
-   "summary": "NHLning ikki o'yinchisi 2024-yilda singlisining to'yidan oldin Nyu-Jersida velosipedda ketayotganda yo'l-transport hodisasida halok bo'lishdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0l3750p0n6o?at_medium=RSS&at_campaign=rss",
+   "title": "VAR bo'yicha yana bir qancha tortishuvlardan so'ng - sinov tizimi yechimmi?",
+   "summary": "VAR bo'yicha yana bir qancha bahs-munozaralardan so'ng, EFL kubogi yechim taklif qilishi mumkin - murabbiylar bilan bog'liq muammolar. Bu javob bo'lishi mumkinmi?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796107675,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "\"Ravens\" jamoasining Superkubok chempioni Haloti Ngata 42 yoshida vafot etdi",
+   "summary": "Dushanba kuni kechqurun Ravens jamoasi Ngataning o'limini e'lon qildi. Ikkita All-Pro jamoasiga kirgan va 2012-yilda Ravensga Superkubok chempionligini qo'lga kiritishda yordam bergan himoyachi 42 yoshli edi. O'lim sababi oshkor qilinmadi.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
    "ok": true,
    "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796106416,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Kanada hukumati sun'iy intellekt yordamida amalga oshirilgan kiberhujumni aniqladi",
+   "summary": "Kanada hukumati oʻz tarmoqlarida sunʼiy intellekt vositalari bilan bogʻliq ruxsatsiz faoliyatni aniqlaganini maʼlum qildi va baʼzi ommaviy veb-saytlar va xizmatlar oflayn rejimga oʻtishi mumkinligi haqida ogohlantirdi.",
+   "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796106111,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Joshua qanday qilib muammoli o'quvchidan magistr talabaga aylandi",
+   "summary": "Entoni Joshuaning sobiq direktori yig'ilishlarda \"yopishqoqlik\" degan so'zni ishlatardi. Bokschi o'sha paytda quloq solmaganga o'xshardi, ammo quloq solayotgani aniq bo'ldi.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/crn80g5y5z4vo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
    "source": "BBC",
-   "ts": 1796094393,
+   "ts": 1796105600,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Iste'fodagi Isroil generallari falastinliklarni G'arbiy Sohildagi ko'chmanchilar hujumlaridan himoya qilmoqda",
+   "summary": "Ular bu yil ko'chmanchilar zo'ravonligi kuchayganidan so'ng, zaytun yig'ayotgan falastinliklarga qilingan hujumlarning oldini olishga harakat qilmoqdalar.",
+   "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796105540,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Kasaba uyushmasi davlat sektoridagi ish haqining inflyatsiyadan past bo'lishi \"uyatsizlik\" bo'lishini aytdi",
+   "summary": "Gʻaznachilik hukumat idoralarini kelgusi yilda qoʻllaridan kelganidan koʻproq taklif qilmaslik haqida ogohlantirdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796099627,
    "date": "2026-12-01"
   },
   {
@@ -66,7 +156,7 @@
    "summary": "Bir necha yil ichida chip ishlab chiqaruvchi kompaniya dunyodagi eng muhim texnologiya kompaniyalaridan biriga aylandi. BBC uning ajoyib yuksalishini batafsil bayon qiladi.",
    "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "AQSh",
    "source": "BBC",
    "ts": 1796083479,
    "date": "2026-12-01"
@@ -106,7 +196,7 @@
    "summary": "Insoniyatga qarshi jinoyatlar uchun qidiruvda bo'lgan va bedarak yo'qolgan amerikalik jurnalist Ostin Taysni o'g'irlashda ishtirok etgan sobiq suriyalik general Bassam al-Hassan Livanda hibsga olindi.",
    "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796071576,
    "date": "2026-11-30"
@@ -116,7 +206,7 @@
    "summary": "Yanvar oyida Texas shtatidan Respublikachilar partiyasidan saylangan vakil Trever Nehls hozirda uning egizak akasi, respublikachi vakil Troy Nehls egallab turgan lavozimga qasamyod qiladi.",
    "link": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796071523,
    "date": "2026-11-30"
@@ -142,16 +232,6 @@
    "date": "2026-11-30"
   },
   {
-   "title": "VAR uslubidagi murabbiy EFL Trophy sinovida ishtirok etishi mumkin",
-   "summary": "Ushbu mavsumdagi Maykning Jersi Kubogida menejerlarga hakamlarning qarorlariga e'tiroz bildirish imkonini beruvchi VARning bir varianti sinovdan o'tkaziladi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796065167,
-   "date": "2026-11-30"
-  },
-  {
    "title": "\"Manchester Yunayted\" quyi ligaga tushib ketish uchun kurashayotgan bir paytda taktikalar, yanvar oyidagi xarajatlar va moliyaviy xavotirlar",
    "summary": "\"Manchester Yunayted\" Premer-ligada ikkinchi o'rinda va avgust oyidan beri g'alaba qozona olmayapti - agar ular mag'lub bo'lishsa nima bo'lishi haqida o'ylash vaqti keldi?",
    "link": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
@@ -172,26 +252,6 @@
    "date": "2026-11-30"
   },
   {
-   "title": "\"Man Siti\" \"Arsenal\" bilan durang o'yinidagi beshta voqea bo'yicha hakam bilan bog'landi",
-   "summary": "\"Manchester Siti\" yakshanba kuni \"Arsenal\"ga qarshi durang o'yinda beshta holat bo'yicha shikoyat qilish uchun Premer-liga hakamlar hay'atiga xat yozdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796062120,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Sobiq prezident Duterte insoniyatga qarshi jinoyatlari bo'yicha sud jarayoni boshlanganida aybini tan olmadi",
-   "summary": "Filippinning sobiq prezidenti giyohvand moddalarga qarshi kurash kampaniyasi davomida sodir etilgan deb taxmin qilinayotgan uchta qotillik va suiqasdda ayblanmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796058762,
-   "date": "2026-11-30"
-  },
-  {
    "title": "Senatdagi ko'pchilik yetakchisi aslida nima qiladi?",
    "summary": "Senatdagi demokratlar yanvar oyida palatani nazoratga olganlarida ularni kim boshqarishi haqida bahslashishda davom etar ekan, bu ish aslida nimani o'z ichiga olishi haqida ma'lumot beramiz.",
    "link": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
@@ -202,26 +262,6 @@
    "date": "2026-11-30"
   },
   {
-   "title": "Video: Melaniya Tramp Oq uyning Rojdestvo bezaklarini namoyish etdi",
-   "summary": "Bu yilgi ko'rgazmada vatanparvarlik mavzulari, Gold Star oilalariga hurmat bajo keltirish va Amerikaning 250 yilligiga havolalar namoyish etilgan.",
-   "link": "https://www.bbc.co.uk/news/videos/c3qj5w2d41qno?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796056768,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Nima uchun \"Chelsi\" yana bir qiyin o'yinga qaramay, Alonsoni qo'llab-quvvatlamoqda?",
-   "summary": "Xabi Alonsoning \"Chelsi\"dagi faoliyati avvalgi murabbiy Liam Rosenior bilan taqqoslandi, ammo o'yin va taktika borasida ba'zi xavotirlarga qaramay, klub ierarxiyasi murabbiydan qat'iy qo'llab-quvvatlamoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cv0l37ke4k7do?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796056414,
-   "date": "2026-11-30"
-  },
-  {
    "title": "Prabovo Indoneziyaning sobiq politsiya boshlig'ini davlatga xiyonat qilish fitnasida o'ldirmoqchi bo'lganlikda ayblamoqda",
    "summary": "Prabovo televideniyedagi nutqida politsiya generali Listyo Sigit Prabovo va boshqalar korruptsion manfaatlarni himoya qilishga va uning ma'muriyatining lavozimga kirishiga to'sqinlik qilishga harakat qilganliklarini da'vo qilmoqda.",
    "link": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
@@ -229,26 +269,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796053970,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Ispaniyaning o'ng qanoti hokimiyat tepasiga kelmoqda, Sanches Sotsialistik partiya yetakchisi lavozimidan iste'foga chiqmoqda",
-   "summary": "Alberto Nunes Feyjooning Xalq partiyasi immigratsiyaga qarshi Vox bilan hamkorlik qilsa, Ispaniyada ko'pchilikni tashkil qilishi mumkin.",
-   "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796053603,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Oliy sud ishi Amerika qurol qonunlarini o'zgartirishi mumkin",
-   "summary": "Oliy sud bu hafta yarim avtomatik qurollar bo'yicha kuchli davlatlar o'z qarorlarini chiqarishi kerak bo'lgan dalillarni tinglamoqda.",
-   "link": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796045932,
    "date": "2026-11-30"
   },
   {
@@ -272,16 +292,6 @@
    "date": "2026-11-30"
   },
   {
-   "title": "Energiya uchun to'lovlarimni to'lashim kerakmi? Narxlar ko'tarilganda e'tiborga olish kerak bo'lgan to'rtta narsa",
-   "summary": "Uy xo'jaliklarining energiya to'lovlari oshib bormoqda, ammo xarajatlaringizni qoplashning yo'llari bor.",
-   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796033600,
-   "date": "2026-11-30"
-  },
-  {
    "title": "Bugungi sun'iy intellekt ma'lumotlar markazlari ertaga tashlab ketilgan ko'zga ko'rinadigan narsaga aylanishi mumkinmi?",
    "summary": "Mutaxassislar va mahalliy jamoalar texnologiya rivojlanib ketsa yoki ishlab chiquvchilar bankrot bo'lsa, ma'lumotlar markazlari kampuslarini demontaj qilish va buzib tashlash uchun kim pul to'lashi haqida xavotir bildirmoqdalar.",
    "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
@@ -299,16 +309,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796032800,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Xitoy prezidenti Si Szinpin Shimoliy Koreya rahbari Kim Chen Inni davlat tashrifi bilan kutib oladi",
-   "summary": "Shimoliy Koreya yetakchisi Kim Chen In Xitoyga Prezident Si Szinpinning taklifiga binoan tashrif buyuradi, bu ikki mamlakat o'rtasidagi hamkorlikni yanada kengaytirishga qaratilgan tashrif bo'lishi kutilmoqda.",
-   "link": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796028034,
    "date": "2026-11-30"
   },
   {
