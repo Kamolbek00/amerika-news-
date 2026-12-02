@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-02 13:09 UTC",
+ "updated": "2026-12-02 15:29 UTC",
  "items": [
+  {
+   "title": "Paragvayning sobiq birinchi xonimi bankrotlik ortidan hibsga olindi",
+   "summary": "Qamoqdagi sobiq prezident Santyago Penyaning rafiqasi Letisiya Okampos pul yuvishda gumon qilinmoqda, ammo u buni rad etmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796225049,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Omaxadan ukulelelarga: Milliarder Baffetni super boylardan nima ajratib turardi",
+   "summary": "Baffetning hayot va biznesga sodda yondashuvi uni moliya dunyosida ham, super boylar orasida ham tengdoshlaridan ajratib turardi.",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796224551,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "RFU ketma-ket uchinchi yil moliyaviy zarar ko'rmoqda",
+   "summary": "Bosh ijrochi direktor Bill Suinining aytishicha, Regbi Futbol Ittifoqi ketma-ket uchinchi yil millionlab funt sterling miqdoridagi zararlarga qaramay, moliyaviy jihatdan yaxshi holatda.",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqwy0x2pe17no?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796224522,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Britaniyaliklarga kiberxavfsizlik o'chirilgan taqdirda ikkinchi bank hisobini ochish aytildi",
+   "summary": "Sun'iy intellekt vaziri BBCga odamlar ehtiyot chorasi sifatida ikkita bank hisobiga ega bo'lishni ko'rib chiqishlari kerakligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796222883,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Respublikachilar Jensen Huangning tinglovdan qochganini va Xitoy josuslik mojarosida \"qasddan ko'r bo'lganini\" aytishmoqda",
+   "summary": "Nvidia bosh direktori qonun chiqaruvchilar tomonidan kompaniyadan qisqa muddatli ketishiga sabab bo'lgan voqealar bo'yicha taxminan 12 soat davomida so'roq qilindi.",
+   "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796222217,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Rew & Tribe qiyin debyutlar uchun \"yaxshiroq bo'ladi\" - Makkallum",
+   "summary": "Murabbiy Brendon Makkallum Tomas Rew va Asa Tribe Avstraliyaga qarshi qiyin debyut o'yinlaridan so'ng \"tajriba uchun yaxshiroq\" bo'lishlarini ta'kidlamoqda.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c6n908qy88v2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796220370,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Yevropa Ittifoqi kuchlari kengashlari Arab dengizida Rossiyaning \"soya floti\" kemasidan shubhalanmoqda",
+   "summary": "BBC Verify tomonidan olib borilgan yuk tashish ma'lumotlari tahlili shuni ko'rsatadiki, tankerning Eron bilan uzoq vaqtdan beri aloqalari bor.",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796219457,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Angliya Premer-ligasi hay'ati FA taqiqini bekor qilganiga qaramay, Yoroning qizil kartochkasini qo'llab-quvvatladi",
+   "summary": "Premer-liganing muhim o'yin voqealari bo'yicha hay'ati hakam Sem Barrottning \"Manchester Yunayted\" vakili Leni Yoroni \"Liverpul\"ga qarshi o'yinda chetlatishda to'g'ri bo'lganini aniqladi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796218016,
+   "date": "2026-12-02"
+  },
   {
    "title": "Uorren Baffetning milliardlab dollarlari qayerga ketadi?",
    "summary": "Dunyodagi eng muvaffaqiyatli investor sifatida keng e'tirof etilgan Baffet o'z boyligining 99% dan ortig'ini xayriya ishlariga xayriya qilishga va'da berdi.",
@@ -8,7 +88,17 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1796216369,
+   "ts": 1796217085,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Universal Credit DWPga kiberhujumdan olti kun o'tgach, qayta ishga tushirildi",
+   "summary": "Kiberhujumdan so'ng millionlab odamlar onlayn xizmatlardan foydalanish imkoniyatini yo'qotdilar.",
+   "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796217016,
    "date": "2026-12-02"
   },
   {
@@ -22,26 +112,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Avstraliya T20da Angliyani ikkita ajoyib mag'lubiyat bilan mag'lub etdi",
-   "summary": "Avstraliya terma jamoasi beshinchi T20 musobaqasida Angliyaga qarshi ikkita ajoyib to'p uzatishlar ustunligi ostida o'tgan o'yinda tasalli beruvchi g'alabani qo'lga kiritdi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cm89488gk7z3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796215723,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Universal Credit DWPga kiberhujumdan olti kun o'tgach, qayta ishga tushirildi",
-   "summary": "Kiberhujumdan so'ng millionlab odamlar onlayn xizmatlardan foydalanish imkoniyatini yo'qotdilar.",
-   "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796215070,
-   "date": "2026-12-02"
-  },
-  {
    "title": "Nvidia bosh direktorining yopiq eshiklar oldidagi so'roqlaridan xulosalar. Va Uorren Baffetni eslab",
    "summary": "Nvidia rahbari Jensen Huangni so'roq qilgan qonunchilar, guvohlik ularga javob berishdan ko'ra ko'proq savollar qoldirganini aytishdi. Va Uorren Baffet Berkshire Hathawayni o'nlab yillar boshqarganidan so'ng 96 yoshida vafot etdi.",
    "link": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
@@ -49,56 +119,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796213190,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Markaziy Afrika Respublikasida AQShdan deportatsiya qilingan muhojirlar yashaydigan muassasada yong'in sodir bo'ldi, bir nechta odam jarohat oldi",
-   "summary": "Yuzlab migrantlar AQShdan hech qanday aloqasi bo'lmagan uchinchi tomon Afrika mamlakatlariga deportatsiya qilindi.",
-   "link": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796210800,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Pentagon Xitoy yangi kosmik qurolni sinovdan o'tkazganini ma'lum qildi",
-   "summary": "Kosmosda qurollarni sinovdan o'tkazgan AQSh, Xitoy milliy xavfsizlik manfaatlariga tahdid soluvchi qurollar ishlab chiqayotganini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796209828,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Angliya Premer-ligasi hay'ati FA taqiqini bekor qilganiga qaramay, Yoroning qizil kartochkasini qo'llab-quvvatladi",
-   "summary": "Premer-liganing muhim o'yin voqealari bo'yicha hay'ati hakam Sem Barrottning \"Manchester Yunayted\" vakili Leni Yoroni \"Liverpul\"ga qarshi o'yinda chetlatishda to'g'ri bo'lganini aniqladi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796209398,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Britaniyaliklarga kiberxavfsizlik o'chirilgan taqdirda ikkinchi bank hisobini ochish aytildi",
-   "summary": "Sun'iy intellekt vaziri BBCga odamlar ehtiyot chorasi sifatida ikkita bank hisobiga ega bo'lishni ko'rib chiqishlari kerakligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796208994,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Respublikachilar Jensen Huangning tinglovdan qochganini va Xitoy josuslik mojarosida \"qasddan ko'r bo'lganini\" aytishmoqda",
-   "summary": "Nvidia bosh direktori qonun chiqaruvchilar tomonidan kompaniyadan qisqa muddatli ketishiga sabab bo'lgan voqealar bo'yicha taxminan 12 soat davomida so'roq qilindi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796208708,
    "date": "2026-12-02"
   },
   {
@@ -122,21 +142,11 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Ish qidirishmi? Ish beruvchilar sun'iy intellektdan ko'ra tanqidiy fikrlash ko'nikmalarini afzal ko'rishadi",
-   "summary": "Texnologiyalar juda tez o'zgarib borayotgan bir paytda, ish beruvchilar yangi ishchilarga hamqadam bo'lishga yordam beradi deb o'ylaydigan narsa eski uslubdagi yumshoq ko'nikmalar ekanligi ma'lum bo'ldi.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796205600,
-   "date": "2026-12-02"
-  },
-  {
    "title": "SNAPdan 6 million kishini qisqartirish bo'yicha taklif qilingan qoida bu yillar davom etgan munozaradan kelib chiqadi",
    "summary": "Prezident Tramp birinchi muddatidan beri federal imtiyozlar chegarasidan biroz yuqori daromadga ega millionlab odamlarga oziq-ovqat imtiyozlaridan foydalanish imkonini beruvchi siyosatni cheklashga harakat qilib kelmoqda.",
    "link": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "AQSh",
    "source": "NPR",
    "ts": 1796205600,
    "date": "2026-12-02"
@@ -147,6 +157,16 @@
    "link": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
    "ok": true,
    "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796205600,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Ish qidirishmi? Ish beruvchilar sun'iy intellektdan ko'ra tanqidiy fikrlash ko'nikmalarini afzal ko'rishadi",
+   "summary": "Texnologiyalar juda tez o'zgarib borayotgan bir paytda, ish beruvchilar yangi ishchilarga hamqadam bo'lishga yordam beradi deb o'ylaydigan narsa eski uslubdagi yumshoq ko'nikmalar ekanligi ma'lum bo'ldi.",
+   "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+   "ok": true,
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796205600,
    "date": "2026-12-02"
@@ -172,16 +192,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Londonda 53 kun qolish - \"Arsenal\"ning raqiblar bilan taqqoslanadigan jadvali",
-   "summary": "Bayramona o'yinlar jadvali futboldagi eng tartibsiz davrlardan biri, ammo \"Arsenal\" 16-yanvargacha Londondan tashqariga chiqmaydi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cq0mdx42exzgo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796192158,
-   "date": "2026-12-02"
-  },
-  {
    "title": "\"Man Siti\" \"Trafford\"ni \"Lids\"ga sotishda xato qildimi?",
    "summary": "Jeyms Trafford chorshanba kuni formadagi \"Lids Yunayted\" Premer-ligada \"Manchester Siti\"ga qarshi o'yinda Janluiji Donnarumma bilan darvozabonlik raqobatini yangilaydi.",
    "link": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
@@ -189,16 +199,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796191811,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Omaxadan ukulelelarga: Milliarder Baffetni super boylardan nima ajratib turardi",
-   "summary": "Baffetning hayot va biznesga sodda yondashuvi uni moliya dunyosida ham, super boylar orasida ham tengdoshlaridan ajratib turardi.",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796190950,
    "date": "2026-12-02"
   },
   {
@@ -302,6 +302,16 @@
    "date": "2026-12-01"
   },
   {
+   "title": "Vakillar palatasi ekologlarni ikkiga bo'lib yuborgan keng ko'lamli ruxsatnomalar to'g'risidagi qonun loyihasini Trampning stoliga yubordi",
+   "summary": "Qonun loyihasida toza energiya va qazilma yoqilg'i loyihalarini qurishni tezlashtirishga yordam berish uchun byurokratiyani kamaytirish ko'zda tutilgan. Buning uchun u bir nechta asosiy ekologik va tarixiy merosni saqlash qonunlarini zaiflashtiradi.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796166401,
+   "date": "2026-12-01"
+  },
+  {
    "title": "Nima uchun Skott Bessent \"o'zgaruvchan\" G'aznachilik kotibi sifatida ko'riladi",
    "summary": "New Yorker gazetasining xodimi Jeyson Zengerle milliarder Jorj Soros uchun ishlab boylik orttirgan va MAGAga aylangan Bessentning shaxsiy hayoti haqida gapiradi. Endi u AQSh iqtisodiyotini boshqarish vazifasini bajaradi.",
    "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
@@ -339,16 +349,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796121516,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Kamroq mijozlar, kamroq ish o'rinlari: Trampning ommaviy deportatsiyalarining iqtisodiy bahosi",
-   "summary": "Iqtisodchilar Trampning tarixiy immigratsiya siyosati qanday oqibatlarga olib kelishini aniqroq tasavvurga ega bo'lmoqdalar.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1796119200,
    "date": "2026-12-01"
   },
   {
