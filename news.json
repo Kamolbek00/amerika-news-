@@ -1,24 +1,64 @@
 {
- "updated": "2026-12-02 21:40 UTC",
+ "updated": "2026-12-02 23:41 UTC",
  "items": [
   {
-   "title": "Ford uglerod oksidi sizib chiqishi mumkinligi sababli 700 mingdan ortiq avtomobilni qaytarib oladi",
-   "summary": "Ford egalari \"transport vositalarini boshqarishda davom etishlari\" mumkinligini aytdi, ammo odamlarni chiqindi gazlarining hidi kabi muammolarga hushyor bo'lishga chaqirdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+   "title": "Jensen Huang jamoatchilik muhokamasida so'zga chiqqanida biz nimani o'rgandik va hali nimani bilmaymiz",
+   "summary": "Nvidia rahbari payshanba kuni AQSh Senatida bo'lib o'tadigan eshituvda yana so'roq qilinishi rejalashtirilgan.",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796247309,
+   "ts": 1796254079,
    "date": "2026-12-02"
   },
   {
-   "title": "AQSh Senati Epsteinning boshqa hujjatlarini oshkor qilishni talab qiluvchi qonun loyihasini qabul qildi",
-   "summary": "Bu seshanba kuni Vakillar palatasi qonun loyihasini qabul qilganidan keyin sodir bo'ldi, ammo uni hali ham prezident Donald Tramp tasdiqlashi kerak.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss",
+   "title": "Fernandesning \"qurbonligi\" Mareska va \"Man Siti\" uchun fazilatlarni ochib beradi",
+   "summary": "Enzo Mareskaning yakshanba kuni bo'lib o'tadigan Premer-liga chempioni \"Arsenal\"ga qarshi bahsli durang o'yinida yarim himoyachi Rayan Cherkini asosiy tarkibdan chiqarib yuborish qarori uning murabbiyligi uchun juda muhim voqea bo'ldi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796252743,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "AQSh Oliy sudi ko'plab ommaviy otishmalarda ishlatiladigan hujum miltiqlarini taqiqlash bo'yicha ikkiga bo'lindi",
+   "summary": "To'qqiz nafar sudya yaqinda ommaviy otishmalarda qo'llanilgan AR-15 kabi miltiqlarga taqiqlar konstitutsiyaga zidmi yoki yo'qmi degan bahslarni tinglamoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1796247089,
+   "ts": 1796252510,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "O'Sallivan Robertsonni mag'lub etib, Buyuk Britaniya chorak finaliga chiqdi",
+   "summary": "Ronni O'Sallivan Buyuk Britaniya chempionatining chorak finaliga Nil Robertson ustidan 6:3 hisobida g'alaba qozonib, 21-marta yo'l oldi.",
+   "link": "https://www.bbc.co.uk/sport/snooker/articles/cm8e092d23gpo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796252505,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Rosebank neft koni bo'yicha qaror kelasi yilga qoldirilishi mumkin",
+   "summary": "Neft konini tasdiqlash-tasdiqlamaslik haqidagi munozaralar Leyboristlar partiyasidan deputatlar orasida juda katta kelishmovchiliklarga sabab bo'lmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796251023,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "\"Hech bir ota-ona bunchalik qattiq kurashishi shart emas\", deydi Nolan Uellsning onasi",
+   "summary": "Nolan Uellsning ota-onasi Elmor Uonsli va Kristin Uells-Uonslining aytishicha, 18 yoshli o'g'lining o'limi bo'yicha dastlabki tergov ularni javoblardan ko'ra ko'proq savollar bilan qoldirgan.",
+   "link": "https://www.npr.org/2026/12/02/nx-s1-6060762/nolan-wells-parents-elmore-wonsley-christine-wonsley-death-congress-investigation",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796250734,
    "date": "2026-12-02"
   },
   {
@@ -28,17 +68,27 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796246628,
+   "ts": 1796250212,
    "date": "2026-12-02"
   },
   {
-   "title": "Gollivud yulduzi Jekman \"Norvich Siti\"ga investitsiya kiritish arafasida",
-   "summary": "\"The Greatest Shoumen\" yulduzi bolaligidan beri Chempionship jamoasining ashaddiy muxlisi bo'lib kelgan.",
-   "link": "https://www.bbc.co.uk/news/articles/cr3wg72nzjq7o?at_medium=RSS&at_campaign=rss",
+   "title": "Senator Elizabet Uorren tinglashdan oldin Nvidia va Jensen Huang haqida gapirdi",
+   "summary": "NPR muxbiri Sacha Pfayffer, Massachusets shtatidan senator Elizabeth Warren bilan Senat Bank qo'mitasining bosh direktor Jensen Huang bilan bo'lib o'tgan eshituvi haqida suhbatlashmoqda.",
+   "link": "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing",
    "ok": true,
-   "cat": "Sport",
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796249942,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Hukumat 1,7 milliard funt sterlinglik \"tarixiy\" temir yo'l floti shartnomasini tasdiqladi",
+   "summary": "Alstom Derbidagi bazasida quriladigan yangi flotni yetkazib berish uchun tanlangan.",
+   "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796245945,
+   "ts": 1796248836,
    "date": "2026-12-02"
   },
   {
@@ -112,16 +162,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Rosebank neft koni bo'yicha qaror kelasi yilga qoldirilishi mumkin",
-   "summary": "Neft konini tasdiqlash-tasdiqlamaslik haqidagi munozaralar Leyboristlar partiyasidan deputatlar orasida juda katta kelishmovchiliklarga sabab bo'lmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796231496,
-   "date": "2026-12-02"
-  },
-  {
    "title": "Respublikachilar Jensen Huangning tinglovdan qochganini va Xitoy josuslik mojarosida \"qasddan ko'r bo'lganini\" aytishmoqda",
    "summary": "Nvidia bosh direktori qonun chiqaruvchilar tomonidan kompaniyadan qisqa muddatli ketishiga sabab bo'lgan voqealar bo'yicha taxminan 12 soat davomida so'roq qilindi.",
    "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
@@ -162,16 +202,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Rew & Tribe qiyin debyutlar uchun \"yaxshiroq bo'ladi\" - Makkallum",
-   "summary": "Murabbiy Brendon Makkallum Tomas Rew va Asa Tribe Avstraliyaga qarshi qiyin debyut o'yinlaridan so'ng \"tajriba uchun yaxshiroq\" bo'lishlarini ta'kidlamoqda.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/c6n908qy88v2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796220370,
-   "date": "2026-12-02"
-  },
-  {
    "title": "Uorren Baffetning milliardlab dollarlari qayerga ketadi?",
    "summary": "Dunyodagi eng muvaffaqiyatli investor sifatida keng e'tirof etilgan Baffet o'z boyligining 99% dan ortig'ini xayriya ishlariga xayriya qilishga va'da berdi.",
    "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
@@ -196,7 +226,7 @@
    "summary": "Kengayish siyosiy ta'sirni aholi zich joylashgan shimoliy shtatlarga yo'naltirishi mumkin, bu esa tengsiz vakillik haqida xavotirlarni kuchaytiradi.",
    "link": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796216353,
    "date": "2026-12-02"
@@ -262,16 +292,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Qonun chiqaruvchilar Nvidia vakili Jensen Xuangning yopiq eshiklardagi ko'rsatmalarini tasvirlab berishdi",
-   "summary": "Respublikachilar va demokratlarning ta'kidlashicha, Jensen Xuangning yopiq eshiklar ortidagi ko'rsatmasi bosh direktorning xatti-harakatlari va Tramp ma'muriyatining Xitoy bilan sun'iy intellekt chiplari savdosini boshqarishi borasida xavotirlarni kuchaytiradi.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6060363/lawmakers-describe-closed-door-testimony-by-nvidias-jensen-huang",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796204582,
-   "date": "2026-12-02"
-  },
-  {
    "title": "Ekspertning fikricha, nima uchun Nvidia’ning AI chiplari Xitoy harbiylari uchun muhim?",
    "summary": "Pentagonda sun'iy intellekt qurollarini ishlab chiqishda yordam bergan Gregori Allen nima uchun Xitoyga yetib boradigan ilg'or Amerika chiplari AQSh harbiy ustunligiga tahdid solishi mumkinligini tushuntiradi.",
    "link": "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security",
@@ -299,16 +319,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796195718,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Xakerlar sizning mashinangizni nazorat ostiga olishlari mumkinmi?",
-   "summary": "Avtomobil xavfsizligi bo'yicha mutaxassislar avtomobillarga xakerlar hujumi ehtimoli ortib borayotgani haqida ogohlantirmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796172582,
    "date": "2026-12-02"
   },
   {
@@ -359,16 +369,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796124600,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "BMT Isroil Livanda insoniyatga qarshi jinoyatlar sodir etgan bo'lishi mumkinligiga ishonadi",
-   "summary": "BMTning inson huquqlari bo'yicha idorasi Isroil mart oyidan beri Livanda urush olib borishda urush jinoyatlari va insoniyatga qarshi jinoyatlar sodir etganiga \"ishonish uchun asosli dalillar\" topganini aytdi.",
-   "link": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796121516,
    "date": "2026-12-01"
   },
   {
