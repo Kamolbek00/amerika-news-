@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-02 10:58 UTC",
+ "updated": "2026-12-02 13:09 UTC",
  "items": [
+  {
+   "title": "Uorren Baffetning milliardlab dollarlari qayerga ketadi?",
+   "summary": "Dunyodagi eng muvaffaqiyatli investor sifatida keng e'tirof etilgan Baffet o'z boyligining 99% dan ortig'ini xayriya ishlariga xayriya qilishga va'da berdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796216369,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Kattaroq parlament, qayta chizilgan okruglar: Modining rejasi Hindiston uchun nimani anglatishi mumkin",
+   "summary": "Kengayish siyosiy ta'sirni aholi zich joylashgan shimoliy shtatlarga yo'naltirishi mumkin, bu esa tengsiz vakillik haqida xavotirlarni kuchaytiradi.",
+   "link": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796216353,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Avstraliya T20da Angliyani ikkita ajoyib mag'lubiyat bilan mag'lub etdi",
+   "summary": "Avstraliya terma jamoasi beshinchi T20 musobaqasida Angliyaga qarshi ikkita ajoyib to'p uzatishlar ustunligi ostida o'tgan o'yinda tasalli beruvchi g'alabani qo'lga kiritdi.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cm89488gk7z3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796215723,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Universal Credit DWPga kiberhujumdan olti kun o'tgach, qayta ishga tushirildi",
+   "summary": "Kiberhujumdan so'ng millionlab odamlar onlayn xizmatlardan foydalanish imkoniyatini yo'qotdilar.",
+   "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796215070,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Nvidia bosh direktorining yopiq eshiklar oldidagi so'roqlaridan xulosalar. Va Uorren Baffetni eslab",
+   "summary": "Nvidia rahbari Jensen Huangni so'roq qilgan qonunchilar, guvohlik ularga javob berishdan ko'ra ko'proq savollar qoldirganini aytishdi. Va Uorren Baffet Berkshire Hathawayni o'nlab yillar boshqarganidan so'ng 96 yoshida vafot etdi.",
+   "link": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796213190,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Markaziy Afrika Respublikasida AQShdan deportatsiya qilingan muhojirlar yashaydigan muassasada yong'in sodir bo'ldi, bir nechta odam jarohat oldi",
+   "summary": "Yuzlab migrantlar AQShdan hech qanday aloqasi bo'lmagan uchinchi tomon Afrika mamlakatlariga deportatsiya qilindi.",
+   "link": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796210800,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Pentagon Xitoy yangi kosmik qurolni sinovdan o'tkazganini ma'lum qildi",
+   "summary": "Kosmosda qurollarni sinovdan o'tkazgan AQSh, Xitoy milliy xavfsizlik manfaatlariga tahdid soluvchi qurollar ishlab chiqayotganini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796209828,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Angliya Premer-ligasi hay'ati FA taqiqini bekor qilganiga qaramay, Yoroning qizil kartochkasini qo'llab-quvvatladi",
+   "summary": "Premer-liganing muhim o'yin voqealari bo'yicha hay'ati hakam Sem Barrottning \"Manchester Yunayted\" vakili Leni Yoroni \"Liverpul\"ga qarshi o'yinda chetlatishda to'g'ri bo'lganini aniqladi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796209398,
+   "date": "2026-12-02"
+  },
   {
    "title": "Britaniyaliklarga kiberxavfsizlik o'chirilgan taqdirda ikkinchi bank hisobini ochish aytildi",
    "summary": "Sun'iy intellekt vaziri BBCga odamlar ehtiyot chorasi sifatida ikkita bank hisobiga ega bo'lishni ko'rib chiqishlari kerakligini aytdi.",
@@ -16,19 +96,9 @@
    "summary": "Nvidia bosh direktori qonun chiqaruvchilar tomonidan kompaniyadan qisqa muddatli ketishiga sabab bo'lgan voqealar bo'yicha taxminan 12 soat davomida so'roq qilindi.",
    "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796208708,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Ekseter Nowell bilan qaytish bo'yicha muzokaralar olib bormoqda",
-   "summary": "\"Exeter\" bosh murabbiyi Rob Baxter klub Jek Nouell bilan \"Sandy Park\"ga qaytish bo'yicha muzokaralar olib borganini tasdiqladi.",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ck8dvy0yq4zmo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796207972,
    "date": "2026-12-02"
   },
   {
@@ -42,16 +112,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Angliya Premer-ligasi hay'ati FA taqiqini bekor qilganiga qaramay, Yoroning qizil kartochkasini qo'llab-quvvatladi",
-   "summary": "Premer-liganing muhim o'yin voqealari bo'yicha hay'ati hakam Sem Barrottning \"Manchester Yunayted\" vakili Leni Yoroni \"Liverpul\"ga qarshi o'yinda chetlatishda to'g'ri bo'lganini aniqladi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796206849,
-   "date": "2026-12-02"
-  },
-  {
    "title": "AQSh ittifoqchilarni xavfsizlik xarajatlarini oshirishga undaydigan yangi Arktika strategiyasini ko'rib chiqmoqda",
    "summary": "BBC tomonidan qo'lga kiritilgan reja loyihasiga ko'ra, bu Kanada, Buyuk Britaniya va boshqalarni mintaqadagi xarajatlarni ko'paytirishga majbur qiladi.",
    "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
@@ -59,26 +119,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1796206724,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Markaziy Afrika Respublikasida AQShdan deportatsiya qilingan muhojirlar yashaydigan muassasada yong'in sodir bo'ldi, bir nechta odam jarohat oldi",
-   "summary": "Yuzlab migrantlar AQShdan hech qanday aloqasi bo'lmagan uchinchi tomon Afrika mamlakatlariga deportatsiya qilindi.",
-   "link": "https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796206354,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "AQSh tarixida birinchi marta aholining kamayishi ehtimoli yuqori",
-   "summary": "AQSh aholining doimiy ravishda kamayib borayotgan Yaponiya, Italiya va Xitoy kabi davlatlarga qo'shilishi kutilmoqda. Yangi tahlilda Trampning qattiq immigratsiya siyosati aholining kamayishiga sabab bo'lgan deb ko'rsatildi.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796205600,
    "date": "2026-12-02"
   },
   {
@@ -92,19 +132,19 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Oliy sud AR-15 uslubidagi qurol taqiqlarini sinovdan o'tkazishda so'nggi qurol mojarosini hal qildi",
-   "summary": "Oliy sud chorshanba kuni shtatlarning huquqlarini ham baholaydigan yirik qurol ishi bo'yicha dalillarni ko'rib chiqadi.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+   "title": "SNAPdan 6 million kishini qisqartirish bo'yicha taklif qilingan qoida bu yillar davom etgan munozaradan kelib chiqadi",
+   "summary": "Prezident Tramp birinchi muddatidan beri federal imtiyozlar chegarasidan biroz yuqori daromadga ega millionlab odamlarga oziq-ovqat imtiyozlaridan foydalanish imkonini beruvchi siyosatni cheklashga harakat qilib kelmoqda.",
+   "link": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796205600,
    "date": "2026-12-02"
   },
   {
-   "title": "SNAPdan 6 million kishini qisqartirish bo'yicha taklif qilingan qoida bu yillar davom etgan munozaradan kelib chiqadi",
-   "summary": "Prezident Tramp birinchi muddatidan beri federal imtiyozlar chegarasidan biroz yuqori daromadga ega millionlab odamlarga oziq-ovqat imtiyozlaridan foydalanish imkonini beruvchi siyosatni cheklashga harakat qilib kelmoqda.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
+   "title": "Oliy sud AR-15 uslubidagi qurol taqiqlarini sinovdan o'tkazishda so'nggi qurol mojarosini hal qildi",
+   "summary": "Oliy sud chorshanba kuni shtatlarning huquqlarini ham baholaydigan yirik qurol ishi bo'yicha dalillarni ko'rib chiqadi.",
+   "link": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
@@ -162,16 +202,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Uorren Baffet: Oddiy milliarder emas",
-   "summary": "AQShlik magnat va xayriyachi o'nlab yillar davomida investitsiya va biznes sohasidagi faoliyatidan so'ng 96 yoshida vafot etdi, bu esa uni sayyoradagi eng boy odamlardan biriga aylantirdi.",
-   "link": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796190018,
-   "date": "2026-12-02"
-  },
-  {
    "title": "Shimoliy Koreya va Xitoy Kimning birinchi davlat tashrifida yaqinroq aloqalarga va'da berishdi",
    "summary": "Tramp hozirgacha AQSh prezidentining takliflarini rad etib kelgan Kim Chen In bilan uchrashuvni juda xohlashi ma'lum.",
    "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
@@ -202,21 +232,11 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Pentagon Xitoy yangi kosmik qurolni sinovdan o'tkazganini ma'lum qildi",
-   "summary": "Kosmosda qurollarni sinovdan o'tkazgan AQSh, Xitoy milliy xavfsizlik manfaatlariga tahdid soluvchi qurollar ishlab chiqayotganini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796185033,
-   "date": "2026-12-02"
-  },
-  {
    "title": "Xakerlar sizning mashinangizni nazorat ostiga olishlari mumkinmi?",
    "summary": "Avtomobil xavfsizligi bo'yicha mutaxassislar avtomobillarga xakerlar hujumi ehtimoli ortib borayotgani haqida ogohlantirmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Texnologiya",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796172582,
    "date": "2026-12-02"
@@ -279,26 +299,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796166852,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Vakillar palatasi ekologlarni ikkiga bo'lib yuborgan keng ko'lamli ruxsatnomalar to'g'risidagi qonun loyihasini Trampning stoliga yubordi",
-   "summary": "Qonun loyihasida toza energiya va qazilma yoqilg'i loyihalarini qurishni tezlashtirishga yordam berish uchun byurokratiyani kamaytirish ko'zda tutilgan. Buning uchun u bir nechta asosiy ekologik va tarixiy merosni saqlash qonunlarini zaiflashtiradi.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796166401,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Kanada sun'iy intellekt kibertahdidlaridan so'ng ba'zi ommaviy veb-saytlar ishlamay qolishi mumkinligi haqida ogohlantirmoqda",
-   "summary": "Ottavaning aytishicha, o'tgan hafta veb-asosidagi tizimlaridan birida ruxsatsiz faoliyat aniqlangan va bu yangi ehtiyot choralarini ko'rishga undagan.",
-   "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796153747,
    "date": "2026-12-01"
   },
   {
