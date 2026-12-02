@@ -1,12 +1,112 @@
 {
- "updated": "2026-12-01 23:24 UTC",
+ "updated": "2026-12-02 01:11 UTC",
  "items": [
+  {
+   "title": "Alabama 12 jamoa ishtirok etgan CFP maydonidan tushib ketdi, Indiana yana 11-o'ringa qaytdi",
+   "summary": "Alabama Auburnga qarshi ajoyib mag'lubiyatdan so'ng CFPning eng yaxshi 12 taligidan tushib ketdi, o'tgan hafta tashqarida o'ynayotganga o'xshagan Indiana esa yana 11-o'ringa qaytdi.",
+   "link": "https://www.espn.com/college-football/story/_/id/50657985/alabama-12-team-cfp-field-indiana-no-11-latest-rankings",
+   "ok": true,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796173030,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Qo'mitaning oxirgi reytingidan keyin CFP pufagida kim bor?",
+   "summary": "Pley-offga qaysi jamoalar chiqishi, kim yaqin va kim chiqib ketishi haqida konferensiyama-konferensiya sharhi.",
+   "link": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
+   "ok": true,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796173029,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Xakerlar sizning mashinangizni nazorat ostiga olishlari mumkinmi?",
+   "summary": "Avtomobil xavfsizligi bo'yicha mutaxassislar avtomobillarga xakerlar hujumi ehtimoli ortib borayotgani haqida ogohlantirmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796172582,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "MLB ish haqi chegarasi bo'yicha kelishmovchilikka duch kelganidan keyin o'yinchilarni blokirovka qiladi",
+   "summary": "MLB CBA yarim tunda tugashi bilan o'yinchilarni blokirovka qilish niyatini e'lon qildi, bu esa beysbolni bir necha oy davomida qorong'u tutishi kutilgan ish ta'tilini keltirib chiqardi.",
+   "link": "https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap",
+   "ok": true,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796172028,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Passan: MLBning lokavti kelganida, achchiq haqiqatga yuzlanish vaqti keldi",
+   "summary": "Beysbolning xunuk mehnat kurashida nekbinlik uchun sabab topishga qiynalyapsizmi? Biz ham shundaymiz.",
+   "link": "https://www.espn.com/mlb/story/_/id/50654055/negotiations-ugly-battle-mlb-lockout-2026",
+   "ok": true,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796172028,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Uorren Baffet: boyligini xayriya qilishga va'da bergan \"dunyodagi eng buyuk investor\"",
+   "summary": "\"Omaha donishmand\" laqabli amerikalik xayriyachi boshqa milliarderlarni boyliklarining katta qismini xayriya qilishga chaqirdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796170176,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "FAA rahbarining tafsilotlari noyabr oyidagi milliy yer usti to'xtashining sabablari",
+   "summary": "FAA rahbari Vakillar palatasi qonun chiqaruvchilariga mamlakatning havo harakatini boshqarish tizimini yangilash zarurati haqida ma'lumot berdi. Transport vaziri bugun Senat qo'mitasi oldida ham shunday qiladi.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796169937,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "G'azoda yo'lda avtomobilni ushlab turish favqulodda muammoga aylandi",
+   "summary": "Uch yildan ortiq davom etgan urushdan so'ng, G'azoda avtomobilni yo'lda ushlab turish juda qiyin va qimmatga tushdi, haydovchilar shinalarini shishirmaslik uchun yoqilg'i va pichan o'rniga pishirish moyidan foydalanishga o'tmoqdalar.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1796169708,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Ligadan tashqaridan Premer-ligaga - Tomas-Asante ertaklardagi yuksalishdan zavqlanmoqda",
+   "summary": "\"Koventri Siti\" hujumchisi Brendon Tomas-Asante Premer-ligadagi ilk gollarini \"Ipsvich\"ga qarshi o'yinda urdi va chempionatdan tashqaridagi ajoyib o'sishni yakunladi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796168680,
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Oliy sud sudyalari Alyaskada pivo olib ketayotgan samolyot uchun jarima solish borasida ikkiga bo'lingan ko'rinadi",
+   "summary": "Oliy sud seshanba kuni Alyaskadagi quruq qishloqqa spirtli ichimliklar olib kelganlik uchun samolyotni musodara qilish ortiqcha jarima ekanligi haqidagi bahslarni tingladi.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796168032,
+   "date": "2026-12-01"
+  },
   {
    "title": "Afsonaviy investor Uorren Baffet vafot etdi",
    "summary": "Baffet dunyoning eng buyuk investorlaridan biri hisoblanardi. Shunga qaramay, maqtovlarga qaramay, u Omahaning oddiy o'g'li bo'lib qoldi.",
    "link": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "AQSh",
    "source": "NPR",
    "ts": 1796167245,
    "date": "2026-12-01"
@@ -26,19 +126,9 @@
    "summary": "Qonun loyihasida toza energiya va qazilma yoqilg'i loyihalarini qurishni tezlashtirishga yordam berish uchun byurokratiyani kamaytirish ko'zda tutilgan. Buning uchun u bir nechta asosiy ekologik va tarixiy merosni saqlash qonunlarini zaiflashtiradi.",
    "link": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796166401,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Tomas-Asante dubli Koventriga Ipsvich ustidan g'alaba keltirdi",
-   "summary": "Brendon Tomas-Asantening dubli Koventri Siti uchun Premer-ligada Ipsvich Taun ustidan muhim g'alabani ta'minladi. \"Sky Blues\" 14-o'ringa ko'tarilib, quyi ligaga tushib ketish zonasidan olti ochko oldinda bormoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cr8685w9685wo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796165652,
    "date": "2026-12-01"
   },
   {
@@ -122,21 +212,11 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Maykl Keyn 93 yoshida vafot etdi. Britaniyalik yulduz o'nlab yillar davomida tomoshabinlarni o'ziga jalb qilib kelgan",
-   "summary": "Maykl Keyn vafot etdi. U 1966-yilda \"Alfie\" filmi bilan shuhrat qozondi va o'nlab filmlarda rol o'ynadi.",
-   "link": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796153023,
-   "date": "2026-12-01"
-  },
-  {
    "title": "Nima uchun Skott Bessent \"o'zgaruvchan\" G'aznachilik kotibi sifatida ko'riladi",
    "summary": "New Yorker gazetasining xodimi Jeyson Zengerle milliarder Jorj Soros uchun ishlab boylik orttirgan va MAGAga aylangan Bessentning shaxsiy hayoti haqida gapiradi. Endi u AQSh iqtisodiyotini boshqarish vazifasini bajaradi.",
    "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796148624,
    "date": "2026-12-01"
@@ -149,16 +229,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796148607,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Garri Ridning apparat rahbari o'rinbosari Demokratik Senat yetakchiligi bo'yicha ovoz berishni muhokama qilmoqda",
-   "summary": "NPR muxbiri Leyla Fadel Senatning ko'pchilik yetakchisi Garri Ridning apparati boshlig'i o'rinbosari bo'lib ishlagan Adam Jentleson bilan bugungi Demokratik Senat yetakchiligi bo'yicha ovoz berish haqida suhbatlashmoqda.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6060138/deputy-chief-of-staff-to-harry-reid-discusses-the-vote-on-democratic-senate-leadership",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796148540,
    "date": "2026-12-01"
   },
   {
@@ -236,7 +306,7 @@
    "summary": "Bugungi yashirin ovoz berishdan oldin senator Chak Shumer senator Kris Van Xollenga qaraganda ko'proq jamoatchilik tomonidan qo'llab-quvvatlanmoqda. Va SCOTUS yarim avtomatik qurollar bo'yicha qarorlarga oid shtatlarning huquqlari bo'yicha ishlarni ko'rib chiqmoqda.",
    "link": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796127179,
    "date": "2026-12-01"
@@ -249,16 +319,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796124600,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Thames Water kreditorlari so'nggi qutqaruv rejasini taqdim etishdi",
-   "summary": "Kreditorlar Thames Water kompaniyasining 17 milliard funt sterlinglik qarzining 40 foizini bekor qilishni, yangi mablag'lar kiritishni va kelajakdagi jarimalarni to'lash uchun 1,5 milliard funt sterling ajratishni taklif qilmoqdalar.",
-   "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796121968,
    "date": "2026-12-01"
   },
   {
@@ -276,15 +336,15 @@
    "summary": "Bir necha yil ichida chip ishlab chiqaruvchi kompaniya dunyodagi eng muhim texnologiya kompaniyalaridan biriga aylandi. BBC uning ajoyib yuksalishini batafsil bayon qiladi.",
    "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796120548,
    "date": "2026-12-01"
   },
   {
-   "title": "Nvidia bosh direktori Jensen Huangning Kapitoliy tepaligidagi haftasi yopiq eshiklar ortidagi sud majlisi bilan boshlanadi",
-   "summary": "Nvidia kompaniyasining yangi tiklangan bosh direktori bu hafta Vakillar palatasi va Senat qo'mitalarida ko'rsatma berib, kompaniyaning eng yaxshi sun'iy intellekt chiplari Xitoyga qanday kelib qolgani bo'yicha uzoq muddatli tergovlarni boshlashi kutilmoqda.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+   "title": "Kamroq mijozlar, kamroq ish o'rinlari: Trampning ommaviy deportatsiyalarining iqtisodiy bahosi",
+   "summary": "Iqtisodchilar Trampning tarixiy immigratsiya siyosati qanday oqibatlarga olib kelishini aniqroq tasavvurga ega bo'lmoqdalar.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
    "ok": true,
    "cat": "Iqtisod",
    "source": "NPR",
@@ -292,9 +352,9 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Kamroq mijozlar, kamroq ish o'rinlari: Trampning ommaviy deportatsiyalarining iqtisodiy bahosi",
-   "summary": "Iqtisodchilar Trampning tarixiy immigratsiya siyosati qanday oqibatlarga olib kelishini aniqroq tasavvurga ega bo'lmoqdalar.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
+   "title": "Nvidia bosh direktori Jensen Huangning Kapitoliy tepaligidagi haftasi yopiq eshiklar ortidagi sud majlisi bilan boshlanadi",
+   "summary": "Nvidia kompaniyasining yangi tiklangan bosh direktori bu hafta Vakillar palatasi va Senat qo'mitalarida ko'rsatma berib, kompaniyaning eng yaxshi sun'iy intellekt chiplari Xitoyga qanday kelib qolgani bo'yicha uzoq muddatli tergovlarni boshlashi kutilmoqda.",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
    "ok": true,
    "cat": "Iqtisod",
    "source": "NPR",
@@ -332,26 +392,6 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Shimoliy Koreya rahbari Kim Chen In Xitoyga ilk davlat tashrifini amalga oshirmoqda",
-   "summary": "Bu Kimning bir oy ichida Xitoyga ikkinchi tashrifi. Kuzatuvchilarning aytishicha, Kimning poyezdi seshanba kuni Pekinga yetib kelishi kutilgan edi.",
-   "link": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796089644,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Livanda insoniyatga qarshi jinoyatlar uchun qidiruvda bo'lgan sobiq suriyalik general hibsga olindi",
-   "summary": "Insoniyatga qarshi jinoyatlar uchun qidiruvda bo'lgan va bedarak yo'qolgan amerikalik jurnalist Ostin Taysni o'g'irlashda ishtirok etgan sobiq suriyalik general Bassam al-Hassan Livanda hibsga olindi.",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796071576,
-   "date": "2026-11-30"
-  },
-  {
    "title": "Anthropic ilg'or shifrlashni buzishning nazariy usulini topdi",
    "summary": "Mutaxassislarning ta'kidlashicha, hujum jamoatchilik uchun hech qanday bevosita xavf tug'dirmaydi va hech qachon haqiqatan ham foydalanishga yaroqli bo'lmasligi mumkin.",
    "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
@@ -372,16 +412,6 @@
    "date": "2026-11-30"
   },
   {
-   "title": "Nvidia vakili Jensen Xuang Kongress oldida chiqish qilar ekan, uchta savolga duch kelmoqda",
-   "summary": "Sun'iy intellekt chiplarini ishlab chiqaruvchi kompaniyaning qayta tiklangan rahbari AQSh qonun chiqaruvchilari tomonidan yopiq eshiklar ortida muhokama qilinadi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796033830,
-   "date": "2026-11-30"
-  },
-  {
    "title": "Bugungi sun'iy intellekt ma'lumotlar markazlari ertaga tashlab ketilgan ko'zga ko'rinadigan narsaga aylanishi mumkinmi?",
    "summary": "Mutaxassislar va mahalliy jamoalar texnologiya rivojlanib ketsa yoki ishlab chiquvchilar bankrot bo'lsa, ma'lumotlar markazlari kampuslarini demontaj qilish va buzib tashlash uchun kim pul to'lashi haqida xavotir bildirmoqdalar.",
    "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
@@ -399,6 +429,16 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1795990848,
+   "date": "2026-11-29"
+  },
+  {
+   "title": "Thriftmas: Bayram xaridorlari bu yil pulni tejash uchun ikkinchi qo'l do'konlarni tanlamoqdalar",
+   "summary": "Ko'plab xaridorlar ushbu bayram mavsumida tejamkorlik do'konlarida xarid qilish orqali yuqori narxlarni pasaytirishmoqda. NPR muxbiri Emili Feng Post muxbiri Maggie Penman bilan birgalikda Vashingtondagi Fia Thomasning tejamkorlik do'koniga tashrif buyurmoqda.",
+   "link": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1795959075,
    "date": "2026-11-29"
   },
   {
