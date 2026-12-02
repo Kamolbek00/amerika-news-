@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-02 05:53 UTC",
+ "updated": "2026-12-02 08:22 UTC",
  "items": [
+  {
+   "title": "Institut sun'iy intellekt yordamida matematik 1 million dollarlik mukofotni talab qila olishiga ishonch hosil qilmadi",
+   "summary": "Levent Alpöge matematikaning eng qadimgi masalalaridan biri bo'lgan Riman gipotezasini yechdi - lekin faqat Anthropicning Claude yordamida.",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796195718,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Emegha - Chelsini qutqarib qolishi mumkin bo'lgan obro'li yigit",
+   "summary": "Hujumchi Emmanuel Emeganing ta'siri so'nggi paytlarda \"Chelsi\" uchun yagona ijobiy omil bo'ldi - bu muvaffaqiyat hikoyasining ortida nima bor va u Joao Pedroning o'rnini bosa oladimi?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c61k900r0yleo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796194285,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Londonda 53 kun qolish - \"Arsenal\"ning raqiblar bilan taqqoslanadigan jadvali",
+   "summary": "Bayramona o'yinlar jadvali futboldagi eng tartibsiz davrlardan biri, ammo \"Arsenal\" 16-yanvargacha Londondan tashqariga chiqmaydi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq0mdx42exzgo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796192158,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "\"Man Siti\" \"Trafford\"ni \"Lids\"ga sotishda xato qildimi?",
+   "summary": "Jeyms Trafford chorshanba kuni formadagi \"Lids Yunayted\" Premer-ligada \"Manchester Siti\"ga qarshi o'yinda Janluiji Donnarumma bilan darvozabonlik raqobatini yangilaydi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796191811,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Omaxadan ukulelelarga: Milliarder Baffetni super boylardan nima ajratib turardi",
+   "summary": "Baffetning hayot va biznesga sodda yondashuvi uni moliya dunyosida ham, super boylar orasida ham tengdoshlaridan ajratib turardi.",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796190950,
+   "date": "2026-12-02"
+  },
   {
    "title": "MLB 2027 yilgi mavsumni xavf ostiga qo'yadigan ish haqi chegarasi bo'yicha kurashda o'z o'yinchilarini bloklaydi",
    "summary": "Beysbol Oliy Ligasi o'z o'yinchilarini kasaba uyushmasi kurashishga va'da bergan ish haqi chegarasini qo'lga kiritish uchun diskvalifikatsiya qildi va bu sportning ochilish kuni va 2027 yilgi mavsumga tahdid soladigan nizo tufayli 10-ish to'xtatilishini boshladi.",
@@ -12,11 +62,31 @@
    "date": "2026-12-02"
   },
   {
+   "title": "Shimoliy Koreya va Xitoy Kimning birinchi davlat tashrifida yaqinroq aloqalarga va'da berishdi",
+   "summary": "Tramp hozirgacha AQSh prezidentining takliflarini rad etib kelgan Kim Chen In bilan uchrashuvni juda xohlashi ma'lum.",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796187842,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Tomosha qiling: Uorren Baffet investitsiya orqali qanday qilib milliarderga aylandi",
+   "summary": "Amerikalik biznesmen va xayriyachi Uorren Baffet 96 yoshida vafot etdi, u qanday qilib investitsiya orqali boylik orttirgan.",
+   "link": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796186966,
+   "date": "2026-12-02"
+  },
+  {
    "title": "Respublikachilar Jensen Huangning tinglovdan qochganini va Xitoy josuslik mojarosida \"qasddan ko'r bo'lganini\" aytishmoqda",
    "summary": "Nvidia bosh direktori qonun chiqaruvchilar tomonidan kompaniyadan qisqa muddatli ketishiga sabab bo'lgan voqealar bo'yicha taxminan 12 soat davomida so'roq qilindi.",
    "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "AQSh",
    "source": "BBC",
    "ts": 1796186743,
    "date": "2026-12-02"
@@ -26,19 +96,39 @@
    "summary": "Nvidia bosh direktori bugun Kapitoliy tepaligida ikkita Kongress qo'mitasi a'zolarining savollariga javob beradi.",
    "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796186445,
    "date": "2026-12-02"
   },
   {
-   "title": "Omaxadan ukulelelarga: Milliarder Baffetni super boylardan nima ajratib turardi",
-   "summary": "Baffetning hayot va biznesga sodda yondashuvi uni moliya dunyosida ham, super boylar orasida ham tengdoshlaridan ajratib turardi.",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+   "title": "Pentagon Xitoy yangi kosmik qurolni sinovdan o'tkazganini ma'lum qildi",
+   "summary": "Kosmosda qurollarni sinovdan o'tkazgan AQSh, Xitoy milliy xavfsizlik manfaatlariga tahdid soluvchi qurollar ishlab chiqayotganini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796186079,
+   "ts": 1796185033,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Kaliforniya rasmiylari Jon Ueyn nomini aeroportdan olib tashlash uchun ovoz berishdi",
+   "summary": "Kaliforniya rasmiylari marhum yulduzning irqchi so'zlari tufayli uning nomini Orange okrugi aeroportidan olib tashlashga ovoz berishdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796179216,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Hindiston kattaroq parlamentni xohlaydi - lekin kim yutadi, kim yutqazadi?",
+   "summary": "Hindistonning delimitatsiyasi saylov chegaralarini qayta belgilaydi va aholi soni va federal adolat o'rtasidagi muvozanatni sinovdan o'tkazadi.",
+   "link": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796174113,
    "date": "2026-12-02"
   },
   {
@@ -46,9 +136,19 @@
    "summary": "Avtomobil xavfsizligi bo'yicha mutaxassislar avtomobillarga xakerlar hujumi ehtimoli ortib borayotgani haqida ogohlantirmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Texnologiya",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796172582,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Havodagi asbest: Rossiya zarbalari Ukrainada yashirin sog'liqni saqlash inqirozi qo'rquvini kuchaytirmoqda",
+   "summary": "BMT hisob-kitoblariga ko'ra, Ukraina tomlarining qariyb 70 foizida halokatli kanserogen material bo'lgan asbest mavjud.",
+   "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796171016,
    "date": "2026-12-02"
   },
   {
@@ -79,16 +179,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796169708,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Ligadan tashqaridan Premer-ligaga - Tomas-Asante ertaklardagi yuksalishdan zavqlanmoqda",
-   "summary": "\"Koventri Siti\" hujumchisi Brendon Tomas-Asante Premer-ligadagi ilk gollarini \"Ipsvich\"ga qarshi o'yinda urdi va chempionatdan tashqaridagi ajoyib o'sishni yakunladi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796168680,
    "date": "2026-12-01"
   },
   {
@@ -132,16 +222,6 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Salvadorda 560 dan ortiq gumon qilingan to'da a'zolari ustidan ommaviy sud jarayoni boshlandi",
-   "summary": "Sudlanuvchilarning aksariyati yillar davomida ayblovsiz va ularga qarshi dalillar taqdim etilmasdan qamoqda ushlab kelinmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796164349,
-   "date": "2026-12-01"
-  },
-  {
    "title": "Senatdagi demokratlar ko'pchilik yetakchisi Van Xollen ustidan Shumerni qo'llab-quvvatlamoqda",
    "summary": "Merilendlik Kris Van Xollen ko'pchilik yetakchisi roli uchun Shumerga qarshi kurashdi, ammo oxir-oqibat Nyu-Yorklik demokrat progressiv demokratlar tomonidan qo'zg'atilgan qiyinchilikni bartaraf etishga muvaffaq bo'ldi.",
    "link": "https://www.npr.org/2026/12/01/nx-s1-6058295/senate-democrats-go-with-schumer-over-van-hollen-for-majority-leader",
@@ -162,16 +242,6 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Kuzatuv: Bo'ron Kaliforniyaning janubiga kuchli yomg'ir va suv toshqinlarini olib keldi",
-   "summary": "AQSh Milliy ob-havo xizmati ba'zi hududlarda atigi 24 soat ichida bir oylik yomg'ir yog'ishi mumkinligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796155258,
-   "date": "2026-12-01"
-  },
-  {
    "title": "Kanada sun'iy intellekt kibertahdidlaridan so'ng ba'zi ommaviy veb-saytlar ishlamay qolishi mumkinligi haqida ogohlantirmoqda",
    "summary": "Ottavaning aytishicha, o'tgan hafta veb-asosidagi tizimlaridan birida ruxsatsiz faoliyat aniqlangan va bu yangi ehtiyot choralarini ko'rishga undagan.",
    "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
@@ -179,16 +249,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796153747,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Uilkoks ketdimi, boshqa kimdir? Bu Pochettino va \"Manchester Yunayted\" uchun nimani anglatadi?",
-   "summary": "\"Manchester Yunayted\" futbol direktori Jeyson Uilkoks bosh murabbiy Maykl Kerrikning ortidan klubdan ketdi. \"Old Trafford\"da nimalar bo'lyapti?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796153645,
    "date": "2026-12-01"
   },
   {
@@ -202,16 +262,6 @@
    "date": "2026-12-01"
   },
   {
-   "title": "BMT Isroil va Hizbulloh Livandagi mojaroda urush jinoyatlarini sodir etgan bo'lishi mumkinligini aytdi",
-   "summary": "Isroil hisobotni tarafkashlik deb rad etib, BMTning inson huquqlari bo'yicha idorasining xabari \"terrorizm foyda keltiradi\" ekanligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796147249,
-   "date": "2026-12-01"
-  },
-  {
    "title": "Demokratlar Chak Shumerni AQSh Senatining ko'pchilik yetakchisi etib sayladilar",
    "summary": "Shumer Merilend shtati senatori Kris Van-Xollenning amerikaliklar partiyada yangi yetakchilik to'lqinini xohlashlarini ta'kidlagan e'tirozini rad etdi.",
    "link": "https://www.bbc.co.uk/news/articles/c6ly52eezxd7o?at_medium=RSS&at_campaign=rss",
@@ -222,36 +272,6 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Arteta: \"Arsenal\" VAR tufayli \"katta qarzdor\" bo'lib qoldi",
-   "summary": "Mikel Arteta Viktor Gyokeresning qo'l to'pi bilan bog'liq voqeaga qarshi norozilik bildirilganidan so'ng, \"Arsenal\" hali ham o'z foydasiga qarorlar qabul qilishi kerakligi haqida gapirdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cj1dvzpd63zlo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796142396,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Nvidia vakili Huang qonun chiqaruvchilarning savollariga javob berishdan oldin olomondan qochib ketdi",
-   "summary": "Nvidia kompaniyasining bosh direktori qonun chiqaruvchilar bilan uchrashib, kompaniyasining kompyuter chiplarining Xitoyga olib kelinishi haqidagi savollarga javob berish uchun kelganida, BBC muxbiri Tom Bateman u yerda edi.",
-   "link": "https://www.bbc.co.uk/news/videos/cq98x9l42z0ro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796139658,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Ispaniyada ovoz berishda g'olib chiqqan nomzod boshqaruvga va'da berdi, lekin hech qanday holatda ham hokimiyatga yopishib olmadi",
-   "summary": "Yakshanba kuni bo'lib o'tgan saylovlarda konservatorlar g'alaba qozonishdi, ammo immigratsiyaga qarshi Vox partiyasining ko'magisiz ko'pchilikni tashkil qila olmaydi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796139417,
-   "date": "2026-12-01"
-  },
-  {
    "title": "Ford 100 yildan ortiq vaqtdan so'ng Germaniyada avtomobil ishlab chiqarishni to'xtatadi",
    "summary": "Avtomobil ishlab chiqaruvchisi Kölndagi zavodida avtomobillar ishlab chiqarishni to'xtatishni rejalashtirmoqda, chunki u saytni daromadli qilish yo'lini ko'rmayapti.",
    "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
@@ -259,16 +279,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796133249,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Isroillik ekstremistlar G'arbiy Sohilda cherkovlarga o't qo'yib, g'azabga sabab bo'lishdi",
-   "summary": "Ikkita cherkovga jiddiy zarar yetgan, ulardan biri jiddiy zarar ko'rgan, hujumchilar \"muqaddas urush\" deb yozilgan graffiti qoldirgan.",
-   "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796132787,
    "date": "2026-12-01"
   },
   {
@@ -339,16 +349,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796118302,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Anthropic shifrlash texnologiyasida nazariy kamchiliklarni topganini aytdi",
-   "summary": "Unda aytilishicha, natijalar bugungi xavfsizlik tizimlari uchun oqibatlarga olib kelmaydi, ammo onlayn xavfsizlikning kelajagi haqida savollar tug'diradi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796114434,
    "date": "2026-12-01"
   },
   {
