@@ -1,14 +1,24 @@
 {
- "updated": "2026-12-02 19:34 UTC",
+ "updated": "2026-12-02 21:40 UTC",
  "items": [
   {
-   "title": "Epstein shaffofligi bo'yicha ikkinchi qonun loyihasi Senatning bir ovozdan ovoz berishidan so'ng Trampga yo'l oldi",
-   "summary": "Jabrlanganlarga Adliya vazirligiga da'vo qilish imkonini beruvchi ikkinchi Epstein shaffofligi to'g'risidagi qonun loyihasi Kongressning ikkala palatasidan ham o'tdi. Endi uning kelajagi prezident stoliga yo'naltirilgani sababli noma'lum.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+   "title": "Ford uglerod oksidi sizib chiqishi mumkinligi sababli 700 mingdan ortiq avtomobilni qaytarib oladi",
+   "summary": "Ford egalari \"transport vositalarini boshqarishda davom etishlari\" mumkinligini aytdi, ammo odamlarni chiqindi gazlarining hidi kabi muammolarga hushyor bo'lishga chaqirdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796247309,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "AQSh Senati Epsteinning boshqa hujjatlarini oshkor qilishni talab qiluvchi qonun loyihasini qabul qildi",
+   "summary": "Bu seshanba kuni Vakillar palatasi qonun loyihasini qabul qilganidan keyin sodir bo'ldi, ammo uni hali ham prezident Donald Tramp tasdiqlashi kerak.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796238702,
+   "source": "BBC",
+   "ts": 1796247089,
    "date": "2026-12-02"
   },
   {
@@ -18,7 +28,27 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796238099,
+   "ts": 1796246628,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Gollivud yulduzi Jekman \"Norvich Siti\"ga investitsiya kiritish arafasida",
+   "summary": "\"The Greatest Shoumen\" yulduzi bolaligidan beri Chempionship jamoasining ashaddiy muxlisi bo'lib kelgan.",
+   "link": "https://www.bbc.co.uk/news/articles/cr3wg72nzjq7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796245945,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Epstein shaffofligi bo'yicha ikkinchi qonun loyihasi Senatning bir ovozdan ovoz berishidan so'ng Trampga yo'l oldi",
+   "summary": "Jabrlanganlarga Adliya vazirligiga da'vo qilish imkonini beruvchi ikkinchi Epstein shaffofligi to'g'risidagi qonun loyihasi Kongressning ikkala palatasidan ham o'tdi. Endi uning kelajagi prezident stoliga yo'naltirilgani sababli noma'lum.",
+   "link": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796238702,
    "date": "2026-12-02"
   },
   {
@@ -49,16 +79,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796233400,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Sautgempton va Boro bayramona to'qnashuvdan keyin hujumga o'tdilar",
-   "summary": "\"Sautgempton\" va \"Midlsbro\" jamoalari Chempionship doirasida \"Sent-Meri\" stadionida bo'lib o'tgan qizg'in o'yindan so'ng Futbol Assotsiatsiyasi tomonidan jarimaga tortildi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmkgk9pvw3v1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796232792,
    "date": "2026-12-02"
   },
   {
@@ -102,16 +122,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Bellinghamning sho'ng'in ishdan bo'shatish to'g'risidagi apellyatsiyasi rad etildi",
-   "summary": "\"Real\" yarim himoyachisi Jude Bellingham \"Alaves\"ga qarshi o'yinda (2:1) uning chetlatilishiga qarshi apellyatsiya shikoyatini Ispaniya futbol assotsiatsiyasi rad etdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/crd91zpll9gpo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796228361,
-   "date": "2026-12-02"
-  },
-  {
    "title": "Respublikachilar Jensen Huangning tinglovdan qochganini va Xitoy josuslik mojarosida \"qasddan ko'r bo'lganini\" aytishmoqda",
    "summary": "Nvidia bosh direktori qonun chiqaruvchilar tomonidan kompaniyadan qisqa muddatli ketishiga sabab bo'lgan voqealar bo'yicha taxminan 12 soat davomida so'roq qilindi.",
    "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
@@ -149,6 +159,16 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796222883,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Rew & Tribe qiyin debyutlar uchun \"yaxshiroq bo'ladi\" - Makkallum",
+   "summary": "Murabbiy Brendon Makkallum Tomas Rew va Asa Tribe Avstraliyaga qarshi qiyin debyut o'yinlaridan so'ng \"tajriba uchun yaxshiroq\" bo'lishlarini ta'kidlamoqda.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c6n908qy88v2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796220370,
    "date": "2026-12-02"
   },
   {
@@ -282,16 +302,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Tomosha qiling: Uorren Baffet investitsiya orqali qanday qilib milliarderga aylandi",
-   "summary": "Amerikalik biznesmen va xayriyachi Uorren Baffet 96 yoshida vafot etdi, u qanday qilib investitsiya orqali boylik orttirgan.",
-   "link": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796186966,
-   "date": "2026-12-02"
-  },
-  {
    "title": "Xakerlar sizning mashinangizni nazorat ostiga olishlari mumkinmi?",
    "summary": "Avtomobil xavfsizligi bo'yicha mutaxassislar avtomobillarga xakerlar hujumi ehtimoli ortib borayotgani haqida ogohlantirmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
@@ -299,16 +309,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796172582,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Uorren Baffet: boyligini xayriya qilishga va'da bergan \"dunyodagi eng buyuk investor\"",
-   "summary": "\"Omaha donishmand\" laqabli amerikalik xayriyachi boshqa milliarderlarni boyliklarining katta qismini xayriya qilishga chaqirdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796170176,
    "date": "2026-12-02"
   },
   {
