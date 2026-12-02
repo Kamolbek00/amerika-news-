@@ -1,12 +1,52 @@
 {
- "updated": "2026-12-02 03:40 UTC",
+ "updated": "2026-12-02 05:53 UTC",
  "items": [
+  {
+   "title": "MLB 2027 yilgi mavsumni xavf ostiga qo'yadigan ish haqi chegarasi bo'yicha kurashda o'z o'yinchilarini bloklaydi",
+   "summary": "Beysbol Oliy Ligasi o'z o'yinchilarini kasaba uyushmasi kurashishga va'da bergan ish haqi chegarasini qo'lga kiritish uchun diskvalifikatsiya qildi va bu sportning ochilish kuni va 2027 yilgi mavsumga tahdid soladigan nizo tufayli 10-ish to'xtatilishini boshladi.",
+   "link": "https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796189372,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Respublikachilar Jensen Huangning tinglovdan qochganini va Xitoy josuslik mojarosida \"qasddan ko'r bo'lganini\" aytishmoqda",
+   "summary": "Nvidia bosh direktori qonun chiqaruvchilar tomonidan kompaniyadan qisqa muddatli ketishiga sabab bo'lgan voqealar bo'yicha taxminan 12 soat davomida so'roq qilindi.",
+   "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796186743,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Jensen Huang qonun chiqaruvchilarga Xitoy josusi deb gumon qilingan shaxsga maxfiy ma'lumotlarni berganiga ishonmasligini aytdi",
+   "summary": "Nvidia bosh direktori bugun Kapitoliy tepaligida ikkita Kongress qo'mitasi a'zolarining savollariga javob beradi.",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796186445,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Omaxadan ukulelelarga: Milliarder Baffetni super boylardan nima ajratib turardi",
+   "summary": "Baffetning hayot va biznesga sodda yondashuvi uni moliya dunyosida ham, super boylar orasida ham tengdoshlaridan ajratib turardi.",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796186079,
+   "date": "2026-12-02"
+  },
   {
    "title": "Xakerlar sizning mashinangizni nazorat ostiga olishlari mumkinmi?",
    "summary": "Avtomobil xavfsizligi bo'yicha mutaxassislar avtomobillarga xakerlar hujumi ehtimoli ortib borayotgani haqida ogohlantirmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796172582,
    "date": "2026-12-02"
@@ -76,7 +116,7 @@
    "summary": "Jeffrey Epstein bilan bog'liq millionlab fayllarni oshkor qilishga majburlovchi qonun qabul qilinganidan bir yil o'tgach, ushbu fayllarning qanday oshkor qilingani bilan bog'liq muammolarni hal qilishga qaratilgan ikkinchi qonun loyihasi Senatga yuborildi.",
    "link": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796166852,
    "date": "2026-12-01"
@@ -102,16 +142,6 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Chegirmali Poundstretcher sotuvchisi sotuvga qo'yildi, deb xabar berdi boshliq xodimlarga",
-   "summary": "Chegirma zanjiri raqobatchisi Poundland qulaganidan bir necha kun o'tgach bozorga chiqarildi.",
-   "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796163805,
-   "date": "2026-12-01"
-  },
-  {
    "title": "Senatdagi demokratlar ko'pchilik yetakchisi Van Xollen ustidan Shumerni qo'llab-quvvatlamoqda",
    "summary": "Merilendlik Kris Van Xollen ko'pchilik yetakchisi roli uchun Shumerga qarshi kurashdi, ammo oxir-oqibat Nyu-Yorklik demokrat progressiv demokratlar tomonidan qo'zg'atilgan qiyinchilikni bartaraf etishga muvaffaq bo'ldi.",
    "link": "https://www.npr.org/2026/12/01/nx-s1-6058295/senate-democrats-go-with-schumer-over-van-hollen-for-majority-leader",
@@ -129,16 +159,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796161097,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Jensen Huang qonun chiqaruvchilarga Xitoy josusi deb gumon qilingan shaxsga maxfiy ma'lumotlarni berganiga ishonmasligini aytdi",
-   "summary": "Nvidia bosh direktori bugun Kapitoliy tepaligida ikkita Kongress qo'mitasi a'zolarining savollariga javob beradi.",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796159426,
    "date": "2026-12-01"
   },
   {
@@ -179,16 +199,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796148624,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Chak Shumer Senat ko'pchilik yetakchisi etib saylandi",
-   "summary": "Seshanba kuni Nyu-Yorklik Chak Shumer Merilend shtatidan Kris Van Xollenning raqibini ortda qoldirib, o'zining hamkasblari demokratlar tomonidan Senatdagi ko'pchilik yetakchisi etib saylandi.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6060276/chuck-schumer-elected-senate-majority-leader",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796148607,
    "date": "2026-12-01"
   },
   {
@@ -359,16 +369,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796069435,
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Burnhamning aytishicha, DWP kiberhujumi sun'iy intellekt yordamida amalga oshirilgan bo'lishi mumkin",
-   "summary": "Payshanba kuni boshlangan hujumdan so'ng onlayn pensiya va nafaqa tizimlari hali ham oflayn rejimda.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796062983,
    "date": "2026-11-30"
   },
   {
