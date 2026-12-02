@@ -1,34 +1,94 @@
 {
- "updated": "2026-12-02 15:29 UTC",
+ "updated": "2026-12-02 17:31 UTC",
  "items": [
   {
-   "title": "Paragvayning sobiq birinchi xonimi bankrotlik ortidan hibsga olindi",
-   "summary": "Qamoqdagi sobiq prezident Santyago Penyaning rafiqasi Letisiya Okampos pul yuvishda gumon qilinmoqda, ammo u buni rad etmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796225049,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Omaxadan ukulelelarga: Milliarder Baffetni super boylardan nima ajratib turardi",
-   "summary": "Baffetning hayot va biznesga sodda yondashuvi uni moliya dunyosida ham, super boylar orasida ham tengdoshlaridan ajratib turardi.",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796224551,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "RFU ketma-ket uchinchi yil moliyaviy zarar ko'rmoqda",
-   "summary": "Bosh ijrochi direktor Bill Suinining aytishicha, Regbi Futbol Ittifoqi ketma-ket uchinchi yil millionlab funt sterling miqdoridagi zararlarga qaramay, moliyaviy jihatdan yaxshi holatda.",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqwy0x2pe17no?at_medium=RSS&at_campaign=rss",
+   "title": "Parker giyohvand moddalar testidan ijobiy natija olganidan so'ng, faoliyatini tugatgan deb o'ylagan",
+   "summary": "Sobiq og'ir vazn toifasidagi jahon chempioni Jozef Parker kokain testi ijobiy chiqqanidan so'ng, faoliyati tugagan deb o'ylaganini aytdi.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/c65y19ej3n58o?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1796224522,
+   "ts": 1796232112,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Rubio Ukrainadagi urush boshqa mamlakatlarga ham tarqalishi mumkinligi haqida ogohlantirdi",
+   "summary": "AQSh Davlat kotibi Bryusselda bo'lib o'tgan NATO sammitida nutq so'zladi, ittifoqchilar orasida NATO hududida dushmanona harakatlar tarqalishi mumkinligi haqidagi xavotirlar kuchayib borayotgan bir paytda.",
+   "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796231914,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "\"Gavana sindromi\" mualliflari AQSh diplomatlari va josuslariga qilingan sirli hujumlarni batafsil bayon qilishdi",
+   "summary": "\"60 daqiqa\" prodyuserlari Maykl Rey va Oriana Zill de Granados xorijiy agentlar butun dunyo bo'ylab AQSh xodimlariga doimiy jarohatlar yetkazish uchun maxsus energiya qurollaridan qanday foydalanganliklarini tushuntirib berishadi.",
+   "link": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796231772,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Rosebank neft koni bo'yicha qaror kelasi yilga qoldirilishi mumkin",
+   "summary": "Neft konini tasdiqlash-tasdiqlamaslik haqidagi munozaralar Leyboristlar partiyasidan deputatlar orasida juda katta kelishmovchiliklarga sabab bo'lmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796231496,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Ukraina Rossiyaning dron hujumlari oqibatida sakkiz kishi halok bo'lganini ma'lum qildi, deb xabar bermoqda Kiyevdagi Germaniya elchixonasi",
+   "summary": "Ukrainaning ikkinchi yirik shahri Xarkovdagi asosiy avtobus terminaliga Rossiya havo hujumi oqibatida yana olti kishi halok bo'ldi, deya xabar beradi mahalliy rasmiylar.",
+   "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796229099,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Bellinghamning sho'ng'in ishdan bo'shatish to'g'risidagi apellyatsiyasi rad etildi",
+   "summary": "\"Real\" yarim himoyachisi Jude Bellingham \"Alaves\"ga qarshi o'yinda (2:1) uning chetlatilishiga qarshi apellyatsiya shikoyatini Ispaniya futbol assotsiatsiyasi rad etdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crd91zpll9gpo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796228361,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Respublikachilar Jensen Huangning tinglovdan qochganini va Xitoy josuslik mojarosida \"qasddan ko'r bo'lganini\" aytishmoqda",
+   "summary": "Nvidia bosh direktori qonun chiqaruvchilar tomonidan kompaniyadan qisqa muddatli ketishiga sabab bo'lgan voqealar bo'yicha taxminan 12 soat davomida so'roq qilindi.",
+   "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796227927,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Suratlar: Janubiy Kaliforniyada yomg'ir toshqini va sel ko'chkilariga sabab bo'ldi",
+   "summary": "Seshanba kuni Janubiy Kaliforniyada sekin harakatlanayotgan bo'ron bir necha dyuym yomg'ir yog'dirdi, bu esa suv toshqini va ko'chkilarga sabab bo'ldi.",
+   "link": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796227641,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Janubiy Afrika politsiyasi Keyptaunda 122 jasad topilganidan keyin dafn marosimi zalidagi firibgarlikni tekshirmoqda",
+   "summary": "Tergovchilarning fikricha, ba'zi jasadlar ikki yil oldin kuydirilgan, ammo keyinchalik muassasada topilgan.",
+   "link": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796223233,
    "date": "2026-12-02"
   },
   {
@@ -42,16 +102,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Respublikachilar Jensen Huangning tinglovdan qochganini va Xitoy josuslik mojarosida \"qasddan ko'r bo'lganini\" aytishmoqda",
-   "summary": "Nvidia bosh direktori qonun chiqaruvchilar tomonidan kompaniyadan qisqa muddatli ketishiga sabab bo'lgan voqealar bo'yicha taxminan 12 soat davomida so'roq qilindi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796222217,
-   "date": "2026-12-02"
-  },
-  {
    "title": "Rew & Tribe qiyin debyutlar uchun \"yaxshiroq bo'ladi\" - Makkallum",
    "summary": "Murabbiy Brendon Makkallum Tomas Rew va Asa Tribe Avstraliyaga qarshi qiyin debyut o'yinlaridan so'ng \"tajriba uchun yaxshiroq\" bo'lishlarini ta'kidlamoqda.",
    "link": "https://www.bbc.co.uk/sport/cricket/articles/c6n908qy88v2o?at_medium=RSS&at_campaign=rss",
@@ -59,16 +109,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796220370,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Yevropa Ittifoqi kuchlari kengashlari Arab dengizida Rossiyaning \"soya floti\" kemasidan shubhalanmoqda",
-   "summary": "BBC Verify tomonidan olib borilgan yuk tashish ma'lumotlari tahlili shuni ko'rsatadiki, tankerning Eron bilan uzoq vaqtdan beri aloqalari bor.",
-   "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796219457,
    "date": "2026-12-02"
   },
   {
@@ -126,7 +166,7 @@
    "summary": "Xitoy va Shimoliy Koreya chorshanba kuni Shimoliy Koreya yetakchisi Kim Chen Inning Xitoyga birinchi davlat tashrifining ikkinchi kunida, Pekin va Pxenyan yaqinlashib borayotgan bir paytda, chuqurlashib borayotgan hamkorlikni yuqori baholadilar.",
    "link": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796206946,
    "date": "2026-12-02"
@@ -146,7 +186,7 @@
    "summary": "Prezident Tramp birinchi muddatidan beri federal imtiyozlar chegarasidan biroz yuqori daromadga ega millionlab odamlarga oziq-ovqat imtiyozlaridan foydalanish imkonini beruvchi siyosatni cheklashga harakat qilib kelmoqda.",
    "link": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796205600,
    "date": "2026-12-02"
@@ -172,11 +212,31 @@
    "date": "2026-12-02"
   },
   {
+   "title": "Qonun chiqaruvchilar Nvidia vakili Jensen Xuangning yopiq eshiklardagi ko'rsatmalarini tasvirlab berishdi",
+   "summary": "Respublikachilar va demokratlarning ta'kidlashicha, Jensen Xuangning yopiq eshiklar ortidagi ko'rsatmasi bosh direktorning xatti-harakatlari va Tramp ma'muriyatining Xitoy bilan sun'iy intellekt chiplari savdosini boshqarishi borasida xavotirlarni kuchaytiradi.",
+   "link": "https://www.npr.org/2026/12/02/nx-s1-6060363/lawmakers-describe-closed-door-testimony-by-nvidias-jensen-huang",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796204582,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Ekspertning fikricha, nima uchun Nvidia’ning AI chiplari Xitoy harbiylari uchun muhim?",
+   "summary": "Pentagonda sun'iy intellekt qurollarini ishlab chiqishda yordam bergan Gregori Allen nima uchun Xitoyga yetib boradigan ilg'or Amerika chiplari AQSh harbiy ustunligiga tahdid solishi mumkinligini tushuntiradi.",
+   "link": "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796204574,
+   "date": "2026-12-02"
+  },
+  {
    "title": "Obama va Klinton milliarder investor Uorren Baffetning 96 yoshida vafot etganidan keyin xotirlash marosimida ishtirok etishdi",
    "summary": "Forbes ma'lumotlariga ko'ra, Baffet dunyoning yettinchi eng boy odami bo'lgan va uning katta qismini xayriya qilishga va'da bergani bilan mashhur bo'lgan.",
    "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "AQSh",
    "source": "BBC",
    "ts": 1796204260,
    "date": "2026-12-02"
@@ -189,16 +249,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796195718,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "\"Man Siti\" \"Trafford\"ni \"Lids\"ga sotishda xato qildimi?",
-   "summary": "Jeyms Trafford chorshanba kuni formadagi \"Lids Yunayted\" Premer-ligada \"Manchester Siti\"ga qarshi o'yinda Janluiji Donnarumma bilan darvozabonlik raqobatini yangilaydi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796191811,
    "date": "2026-12-02"
   },
   {
@@ -242,16 +292,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Havodagi asbest: Rossiya zarbalari Ukrainada yashirin sog'liqni saqlash inqirozi qo'rquvini kuchaytirmoqda",
-   "summary": "BMT hisob-kitoblariga ko'ra, Ukraina tomlarining qariyb 70 foizida halokatli kanserogen material bo'lgan asbest mavjud.",
-   "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796171016,
-   "date": "2026-12-02"
-  },
-  {
    "title": "Uorren Baffet: boyligini xayriya qilishga va'da bergan \"dunyodagi eng buyuk investor\"",
    "summary": "\"Omaha donishmand\" laqabli amerikalik xayriyachi boshqa milliarderlarni boyliklarining katta qismini xayriya qilishga chaqirdi.",
    "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
@@ -272,16 +312,6 @@
    "date": "2026-12-01"
   },
   {
-   "title": "Oliy sud sudyalari Alyaskada pivo olib ketayotgan samolyot uchun jarima solish borasida ikkiga bo'lingan ko'rinadi",
-   "summary": "Oliy sud seshanba kuni Alyaskadagi quruq qishloqqa spirtli ichimliklar olib kelganlik uchun samolyotni musodara qilish ortiqcha jarima ekanligi haqidagi bahslarni tingladi.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796168032,
-   "date": "2026-12-01"
-  },
-  {
    "title": "Afsonaviy investor Uorren Baffet vafot etdi",
    "summary": "Baffet dunyoning eng buyuk investorlaridan biri hisoblanardi. Shunga qaramay, maqtovlarga qaramay, u Omahaning oddiy o'g'li bo'lib qoldi.",
    "link": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
@@ -289,26 +319,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796167245,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Epsteindan omon qolganlarga Adliya vazirligiga qarshi sudga berishga ruxsat beruvchi qonun loyihasi Vakillar palatasida ma'qullandi",
-   "summary": "Jeffrey Epstein bilan bog'liq millionlab fayllarni oshkor qilishga majburlovchi qonun qabul qilinganidan bir yil o'tgach, ushbu fayllarning qanday oshkor qilingani bilan bog'liq muammolarni hal qilishga qaratilgan ikkinchi qonun loyihasi Senatga yuborildi.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796166852,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Vakillar palatasi ekologlarni ikkiga bo'lib yuborgan keng ko'lamli ruxsatnomalar to'g'risidagi qonun loyihasini Trampning stoliga yubordi",
-   "summary": "Qonun loyihasida toza energiya va qazilma yoqilg'i loyihalarini qurishni tezlashtirishga yordam berish uchun byurokratiyani kamaytirish ko'zda tutilgan. Buning uchun u bir nechta asosiy ekologik va tarixiy merosni saqlash qonunlarini zaiflashtiradi.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796166401,
    "date": "2026-12-01"
   },
   {
@@ -359,16 +369,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796119200,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Ukrainaliklar Rossiyaning temir yo'l tizimiga hujumlariga moslashmoqda",
-   "summary": "Urush boshlanganidan beri Ukrainada samolyotlar endi ucha olmaydi, shuning uchun odamlar poyezdlarga tayanishga majbur. O'tgan yili Rossiya harakatlanayotgan poyezdlarga hujum qila boshladi.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796118302,
    "date": "2026-12-01"
   },
   {
