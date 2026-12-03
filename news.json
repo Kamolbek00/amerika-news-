@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-03 19:00 UTC",
+ "updated": "2026-12-03 21:07 UTC",
  "items": [
+  {
+   "title": "Jensen Huangning aytishicha, sun'iy intellekt chiplari Senatning shafqatsiz tinglovida Xitoyga noqonuniy ravishda olib kirilgan bo'lishi mumkin",
+   "summary": "Nvidia rahbari sun'iy intellekt chiplari kontrabandasi, xitoylik josus bilan nikohdan tashqari munosabatlari va milliy xavfsizlik bilan bog'liq muammolar tufayli AQSh qonun chiqaruvchilari tomonidan qattiq tanqidlarga duch kelmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796328717,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Rossiya Kiyevda tartibsizliklarga sabab bo'lgan halokatli hujumlar tufayli savdo markaziga hujum qildi",
+   "summary": "Dronlar va raketalarning ko'pligi havo mudofaasini bosib oldi va Kiyevda qon to'kilishiga sabab bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796328517,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Tomosha qiling: Kaliforniyada dunyodagi eng katta yovvoyi tabiat o'tish joyi ochildi",
+   "summary": "Los-Anjeles yaqinidagi Wallis Annenberg yovvoyi tabiat o'tish joyi 114 million dollarga tushdi va uni qurish uchun to'rt yildan ko'proq vaqt ketdi.",
+   "link": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796328209,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Nvidia bosh direktori Jensen Huangning Senatdagi ko'rsatmasidan nimani o'rgandik",
+   "summary": "Huang birinchi marta Nvidia kompaniyasining ilg'or AI chiplari Xitoyga yashirincha olib kirilganini tan oldi. Uning ko'rsatmalari Xitoy razvedkasi bilan bog'liqligi taxmin qilingan ayol bilan bo'lgan ishqiy munosabatlariga yangi oydinlik kiritdi.",
+   "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796325422,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Suriya harbiy-dengiz kuchlari qo'mondoni Saudiya Arabistoni mashqlari paytida o'ldirilganini ma'lum qildi, husiylar hujumni o'z zimmalariga olganliklarini aytishdi",
+   "summary": "Suriya rasmiylari Reuters axborot agentligiga Yamandagi hutiylarning hujumida halok bo'lganliklarini aytishdi, ular Saudiya Arabistonining ikkita bazasiga hujum qilganliklarini aytishdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796325057,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "VAR uchun yomon oy - lekin aslida yomonlashdimi?",
+   "summary": "Premer-ligada VAR bilan bog'liq bahslar bir oy davom etdi, eng qizig'i Viktor Gyokeres haqidagi voqea. Vaziyat yomonlashyaptimi?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cklyew1d45xjo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796324575,
+   "date": "2026-12-03"
+  },
   {
    "title": "Xitoy odamlar va robotlar o'rtasidagi munosabatlarni tartibga solishga harakat qilmoqda",
    "summary": "Taklif etilayotgan qoidalar odamlarning robotlarga oshiq bo'lishining oldini olish va \"ortiqcha hissiy hamrohlik\"ni cheklashga qaratilgan.",
@@ -9,6 +69,16 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796323983,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Efiopiya Bosh vazir Abiyning prezident bo'lish rejalarini qo'llab-quvvatlaydi",
+   "summary": "O'zgarishlarga ko'ra, u kelasi aprel oyida olti yillik muddatga qasamyod qiladi va bir marta qayta saylanishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796323825,
    "date": "2026-12-03"
   },
   {
@@ -72,16 +142,6 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Rossiya Kiyevda tartibsizliklarga sabab bo'lgan halokatli hujumlar tufayli savdo markaziga hujum qildi",
-   "summary": "Dronlar va raketalarning ko'pligi havo mudofaasini bosib oldi va Kiyevda qon to'kilishiga sabab bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796316583,
-   "date": "2026-12-03"
-  },
-  {
    "title": "\"Mening yetti qarindoshim Senegaldan Yevropaga yashirincha qayiqda jo'nab ketishdi, ularning barchasi vafot etdi\"",
    "summary": "Ispaniya Ichki ishlar vazirligi ma'lumotlariga ko'ra, noyabr oyida G'arbiy Afrikadan Ispaniyaning Kanar orollariga qayiqda rekord darajadagi 15 754 migrant yetib keldi.",
    "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
@@ -126,7 +186,7 @@
    "summary": "Kichkina bolalar bilan video chat barcha ishtirokchilar uchun tartibsiz bo'lishi mumkin. Buni yanada yoqimli va mazmunli qilish yo'llari.",
    "link": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796311696,
    "date": "2026-12-03"
@@ -149,16 +209,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796307960,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Isroilda yangi hukmron koalitsiya tuzish poygasi ultimatum ostida qoldi",
-   "summary": "Naftali Bennett arab partiyasining qo'llab-quvvatlashiga tayanadigan va ultra-ortodoks yahudiy partiyalarining qo'shilishi uchun qattiq shartlar qo'yadigan hukumatga qo'shilmasligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796305878,
    "date": "2026-12-03"
   },
   {
@@ -192,26 +242,6 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Pro Ref Gyokeres gandbolidagi VAR xatosini tan oldi",
-   "summary": "Pro Ref \"Manchester Siti\"ga \"Arsenal\" futbolchisi Viktor Gyokeresning qo'l bilan o'ynagan to'pi uchun VAR penaltisi qayta ko'rib chiqilishi kerakligini tan olgan xat yozdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796296131,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "AQSh Oliy sudi ko'plab ommaviy otishmalarda ishlatiladigan hujum miltiqlarini taqiqlash bo'yicha ikkiga bo'lindi",
-   "summary": "To'qqiz nafar sudya yaqinda ommaviy otishmalarda qo'llanilgan AR-15 kabi miltiqlarga taqiqlar konstitutsiyaga zidmi yoki yo'qmi degan bahslarni tinglamoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796295860,
-   "date": "2026-12-03"
-  },
-  {
    "title": "Qonun chiqaruvchining so'zlariga ko'ra, Xitoy josusi bo'lgan gumon qilinayotgan Elis Xuang Jensen Xuangdan Nvidia ishini so'ragan",
    "summary": "Bu vahiy payshanba kuni Jensen Huangning ko'proq ko'rsatmasidan oldin Demokrat kongressmen Gregori Miks tomonidan e'lon qilindi.",
    "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
@@ -219,16 +249,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796293110,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Immigratsiya himoyachilari Tramp ma'muriyatini sudga berish uchun noaniq qonunga murojaat qilmoqdalar",
-   "summary": "Prezident Trampning immigratsiyaga qarshi choralari ularga zarar yetkazganini aytgan odamlar, oxir-oqibat federal hukumatni sudga berish umidida, tobora ko'proq 1940-yillardagi noaniq qonunga murojaat qilmoqdalar.",
-   "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796292000,
    "date": "2026-12-03"
   },
   {
@@ -242,13 +262,13 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Rekord darajadagi El-Ninyo global haroratni yangi cho'qqilarga ko'tarmoqda",
-   "summary": "BMTning ob-havo va iqlim agentligi ma'lumotlariga ko'ra, bu yilgi El-Ninyo 1950-yilda qayd etilganidan beri eng kuchlisi bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+   "title": "Immigratsiya himoyachilari Tramp ma'muriyatini sudga berish uchun noaniq qonunga murojaat qilmoqdalar",
+   "summary": "Prezident Trampning immigratsiyaga qarshi choralari ularga zarar yetkazganini aytgan odamlar, oxir-oqibat federal hukumatni sudga berish umidida, tobora ko'proq 1940-yillardagi noaniq qonunga murojaat qilmoqdalar.",
+   "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
    "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796291352,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796292000,
    "date": "2026-12-03"
   },
   {
@@ -309,16 +329,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796259158,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "\"Bu ilgari mening axloqimga zid edi\": Yosh mudofaa tadbirkorlari",
-   "summary": "Ukrainadagi urush mudofaa sohasidagi startaplarni tashkil etayotgan yoshlar sonining global miqyosda o'sishiga olib keldi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796256485,
    "date": "2026-12-03"
   },
   {
@@ -390,16 +400,6 @@
    "source": "NPR",
    "ts": 1796106111,
    "date": "2026-12-01"
-  },
-  {
-   "title": "Anthropic ilg'or shifrlashni buzishning nazariy usulini topdi",
-   "summary": "Mutaxassislarning ta'kidlashicha, hujum jamoatchilik uchun hech qanday bevosita xavf tug'dirmaydi va hech qachon haqiqatan ham foydalanishga yaroqli bo'lmasligi mumkin.",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1796069435,
-   "date": "2026-11-30"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
