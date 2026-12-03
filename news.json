@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 23:41 UTC",
+ "updated": "2026-12-03 01:42 UTC",
  "items": [
   {
    "title": "Jensen Huang jamoatchilik muhokamasida so'zga chiqqanida biz nimani o'rgandik va hali nimani bilmaymiz",
@@ -8,7 +8,147 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796254079,
+   "ts": 1796261986,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Pass rusher Miller staying in NFC East after Giants claim him off waivers",
+   "summary": "Pass rusher Von Miller was claimed off waivers by the Giants on Wednesday, a day after he was waived by the Cowboys.",
+   "link": "https://www.espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796261030,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Aiyuk 'grateful' to get his No. 11, leaves $1.1M payment for it unconfirmed",
+   "summary": "Brandon Aiyuk said he and Luke McCaffrey \"worked out a great deal\" so he could wear No. 11 with the Commanders, but didn't confirm or deny paying $1.1 million for it.",
+   "link": "https://www.espn.com/nfl/story/_/id/50667468/commanders-brandon-aiyuk-say-paid-11m-no-11",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796261030,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Miami lands No. 1 recruiting class in first for Hurricanes since 2008",
+   "summary": "Coach Mario Cristobal called it a \"historic day for us\" after Miami signed 28 high school prospects in the 2027 cycle, including eight of the top 100 recruits.",
+   "link": "https://www.espn.com/college-football/story/_/id/50669667/miami-top-ranked-recruiting-class-first-2008",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796261030,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Pochettino targets signings after making worst Man United start in 105 years",
+   "summary": "Mauricio Pochettino said he will tell the Manchester United hierarchy they must be \"clinical\" in the January transfer market after a third straight league loss.",
+   "link": "https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796261030,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+   "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+   "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796259158,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
+   "summary": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796258217,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+   "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+   "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796257867,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+   "summary": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796257010,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Ukraina Rossiyaning dron hujumlari oqibatida sakkiz kishi halok bo'lganini ma'lum qildi, deb xabar bermoqda Kiyevdagi Germaniya elchixonasi",
+   "summary": "Ukrainaning ikkinchi yirik shahri Xarkovdagi asosiy avtobus terminaliga Rossiya havo hujumi oqibatida yana olti kishi halok bo'ldi, deya xabar beradi mahalliy rasmiylar.",
+   "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796256942,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "'It used to be against my morals': The young defence entrepreneurs",
+   "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796256485,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+   "summary": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+   "link": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796256093,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+   "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+   "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796256075,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+   "summary": "The Supreme Court heard arguments Tuesday in a case about whether states can ban AR-15-style weapons.",
+   "link": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796255637,
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Rubio Ukrainadagi urush boshqa mamlakatlarga ham tarqalishi mumkinligi haqida ogohlantirdi",
+   "summary": "AQSh Davlat kotibi Bryusselda bo'lib o'tgan NATO sammitida nutq so'zladi, ittifoqchilar orasida NATO hududida dushmanona harakatlar tarqalishi mumkinligi haqidagi xavotirlar kuchayib borayotgan bir paytda.",
+   "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796254876,
    "date": "2026-12-02"
   },
   {
@@ -62,16 +202,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Ukraina Rossiyaning dron hujumlari oqibatida sakkiz kishi halok bo'lganini ma'lum qildi, deb xabar bermoqda Kiyevdagi Germaniya elchixonasi",
-   "summary": "Ukrainaning ikkinchi yirik shahri Xarkovdagi asosiy avtobus terminaliga Rossiya havo hujumi oqibatida yana olti kishi halok bo'ldi, deya xabar beradi mahalliy rasmiylar.",
-   "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796250212,
-   "date": "2026-12-02"
-  },
-  {
    "title": "Senator Elizabet Uorren tinglashdan oldin Nvidia va Jensen Huang haqida gapirdi",
    "summary": "NPR muxbiri Sacha Pfayffer, Massachusets shtatidan senator Elizabeth Warren bilan Senat Bank qo'mitasining bosh direktor Jensen Huang bilan bo'lib o'tgan eshituvi haqida suhbatlashmoqda.",
    "link": "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing",
@@ -79,16 +209,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796249942,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Hukumat 1,7 milliard funt sterlinglik \"tarixiy\" temir yo'l floti shartnomasini tasdiqladi",
-   "summary": "Alstom Derbidagi bazasida quriladigan yangi flotni yetkazib berish uchun tanlangan.",
-   "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796248836,
    "date": "2026-12-02"
   },
   {
@@ -122,36 +242,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Rubio Ukrainadagi urush boshqa mamlakatlarga ham tarqalishi mumkinligi haqida ogohlantirdi",
-   "summary": "AQSh Davlat kotibi Bryusselda bo'lib o'tgan NATO sammitida nutq so'zladi, ittifoqchilar orasida NATO hududida dushmanona harakatlar tarqalishi mumkinligi haqidagi xavotirlar kuchayib borayotgan bir paytda.",
-   "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796233400,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Verstappen Daytona 24 soatlik poygasida debyut qiladi",
-   "summary": "Formula-1 bo'yicha to'rt karra jahon chempioni Maks Verstappen F1 mavsum oralig'ida Amerika avtosportining eng yirik tadbirlaridan birini yutib olishga harakat qiladi.",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796232691,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Parker giyohvand moddalar testidan ijobiy natija olganidan so'ng, faoliyatini tugatgan deb o'ylagan",
-   "summary": "Sobiq og'ir vazn toifasidagi jahon chempioni Jozef Parker kokain testi ijobiy chiqqanidan so'ng, faoliyati tugagan deb o'ylaganini aytdi.",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/c65y19ej3n58o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796232112,
-   "date": "2026-12-02"
-  },
-  {
    "title": "\"Gavana sindromi\" mualliflari AQSh diplomatlari va josuslariga qilingan sirli hujumlarni batafsil bayon qilishdi",
    "summary": "\"60 daqiqa\" prodyuserlari Maykl Rey va Oriana Zill de Granados xorijiy agentlar butun dunyo bo'ylab AQSh xodimlariga doimiy jarohatlar yetkazish uchun maxsus energiya qurollaridan qanday foydalanganliklarini tushuntirib berishadi.",
    "link": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
@@ -159,26 +249,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796231772,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Respublikachilar Jensen Huangning tinglovdan qochganini va Xitoy josuslik mojarosida \"qasddan ko'r bo'lganini\" aytishmoqda",
-   "summary": "Nvidia bosh direktori qonun chiqaruvchilar tomonidan kompaniyadan qisqa muddatli ketishiga sabab bo'lgan voqealar bo'yicha taxminan 12 soat davomida so'roq qilindi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796227927,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Suratlar: Janubiy Kaliforniyada yomg'ir toshqini va sel ko'chkilariga sabab bo'ldi",
-   "summary": "Seshanba kuni Janubiy Kaliforniyada sekin harakatlanayotgan bo'ron bir necha dyuym yomg'ir yog'dirdi, bu esa suv toshqini va ko'chkilarga sabab bo'ldi.",
-   "link": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796227641,
    "date": "2026-12-02"
   },
   {
@@ -192,16 +262,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Britaniyaliklarga kiberxavfsizlik o'chirilgan taqdirda ikkinchi bank hisobini ochish aytildi",
-   "summary": "Sun'iy intellekt vaziri BBCga odamlar ehtiyot chorasi sifatida ikkita bank hisobiga ega bo'lishni ko'rib chiqishlari kerakligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796222883,
-   "date": "2026-12-02"
-  },
-  {
    "title": "Uorren Baffetning milliardlab dollarlari qayerga ketadi?",
    "summary": "Dunyodagi eng muvaffaqiyatli investor sifatida keng e'tirof etilgan Baffet o'z boyligining 99% dan ortig'ini xayriya ishlariga xayriya qilishga va'da berdi.",
    "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
@@ -209,16 +269,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1796217085,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Universal Credit DWPga kiberhujumdan olti kun o'tgach, qayta ishga tushirildi",
-   "summary": "Kiberhujumdan so'ng millionlab odamlar onlayn xizmatlardan foydalanish imkoniyatini yo'qotdilar.",
-   "link": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796217016,
    "date": "2026-12-02"
   },
   {
@@ -309,16 +359,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1796204260,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Institut sun'iy intellekt yordamida matematik 1 million dollarlik mukofotni talab qila olishiga ishonch hosil qilmadi",
-   "summary": "Levent Alpöge matematikaning eng qadimgi masalalaridan biri bo'lgan Riman gipotezasini yechdi - lekin faqat Anthropicning Claude yordamida.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796195718,
    "date": "2026-12-02"
   },
   {
