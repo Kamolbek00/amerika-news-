@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-03 14:50 UTC",
+ "updated": "2026-12-03 16:58 UTC",
  "items": [
+  {
+   "title": "Rossiya Kiyevda tartibsizliklarga sabab bo'lgan halokatli hujumlar tufayli savdo markaziga hujum qildi",
+   "summary": "Dronlar va raketalarning ko'pligi havo mudofaasini bosib oldi va Kiyevda qon to'kilishiga sabab bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796316583,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "\"Mening yetti qarindoshim Senegaldan Yevropaga yashirincha qayiqda jo'nab ketishdi, ularning barchasi vafot etdi\"",
+   "summary": "Ispaniya Ichki ishlar vazirligi ma'lumotlariga ko'ra, noyabr oyida G'arbiy Afrikadan Ispaniyaning Kanar orollariga qayiqda rekord darajadagi 15 754 migrant yetib keldi.",
+   "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796316395,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Yosh dramaturg Adrienne Kennedy 95 yoshida vafot etdi",
+   "summary": "Kennedi tanqidchilar tomonidan hurmatga sazovor bo'lgan yigirmata pyesaning, jumladan, \"Qora tanlilarning kulgili uyi\"ning muallifi edi. U irq va jinsning ong osti asoslarini chuqur o'rganadigan lirik xususiyat bilan yozgan.",
+   "link": "https://www.npr.org/2026/12/03/1186267326/adrienne-kennedy-obit",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796314855,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Hamiltonning so'zlariga ko'ra, Leclerc poygasida yaxshiroq natija ko'rsata olaman.",
+   "summary": "Lyuis Xemilton Ferrari jamoadoshi Sharl Lekler bilan trassada mojarolardan qochish borasida \"yaxshiroq ish qila olishini\" aytdi.",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796312907,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Nima uchun texnologik kompaniyalar bizning onlayn xavfsizligimiz haqida xavotirda?",
+   "summary": "OpenAI, Anthropic, Microsoft va Google kuchliroq shifrlash standartlarini talab qilayotgan sakkizta yirik texnologik firmalar qatoriga kiradi.",
+   "link": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796311834,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Nevaralaringiz bilan FaceTime orqali suhbatlashishning yaxshiroq usuli bor",
+   "summary": "Kichkina bolalar bilan video chat barcha ishtirokchilar uchun tartibsiz bo'lishi mumkin. Buni yanada yoqimli va mazmunli qilish yo'llari.",
+   "link": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796311696,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Texnologiya kompaniyalari sun'iy intellekt tahdidi tufayli ilg'or xavfsizlik choralarini ko'rishga shoshilinch chaqiriq bildirishdi",
+   "summary": "OpenAI, Anthropic, Microsoft va Google kompaniyalari tashkilotlarni shifrlash standartlarini kuchaytirishga chaqiruvchi texnologiya gigantlari guruhi qatoriga kiradi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796309741,
+   "date": "2026-12-03"
+  },
   {
    "title": "Elektr tarmog'i operatori rahbari hukumat yangi rahbariyatni qo'llab-quvvatlagani sababli iste'foga chiqdi",
    "summary": "Hukumat Neso boshqaruvining yangi rahbariyat zarurligi haqidagi qarorini qo'llab-quvvatlashini aytdi",
@@ -8,7 +78,7 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796308476,
+   "ts": 1796309589,
    "date": "2026-12-03"
   },
   {
@@ -22,16 +92,6 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Texnologiya kompaniyalari sun'iy intellekt tahdidi tufayli ilg'or xavfsizlik choralarini ko'rishga shoshilinch chaqiriq bildirishdi",
-   "summary": "OpenAI, Anthropic, Microsoft va Google kompaniyalari tashkilotlarni shifrlash standartlarini kuchaytirishga chaqiruvchi texnologiya gigantlari guruhi qatoriga kiradi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796306282,
-   "date": "2026-12-03"
-  },
-  {
    "title": "Isroilda yangi hukmron koalitsiya tuzish poygasi ultimatum ostida qoldi",
    "summary": "Naftali Bennett arab partiyasining qo'llab-quvvatlashiga tayanadigan va ultra-ortodoks yahudiy partiyalarining qo'shilishi uchun qattiq shartlar qo'yadigan hukumatga qo'shilmasligini aytdi.",
    "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
@@ -42,13 +102,13 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Hamiltonning so'zlariga ko'ra, Leclerc poygasida yaxshiroq natija ko'rsata olaman.",
-   "summary": "Lyuis Xemilton Ferrari jamoadoshi Sharl Lekler bilan trassada mojarolardan qochish borasida \"yaxshiroq ish qila olishini\" aytdi.",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
+   "title": "Genk darvozabonlari qanday qilib Yevropaga hasad qilishdi",
+   "summary": "Yevropaning eng yaxshi klublari Genk qanday qilib ta'sirchan yosh darvozabonlarni yetishtirishda bunchalik sermahsul bo'lib qolganini bilishni istaydilar.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwr7gl1p8zvyo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1796303714,
+   "ts": 1796303791,
    "date": "2026-12-03"
   },
   {
@@ -59,16 +119,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796302108,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Rossiya Kiyevda tartibsizliklarga sabab bo'lgan halokatli hujumlar tufayli savdo markaziga hujum qildi",
-   "summary": "Dronlar va raketalarning ko'pligi havo mudofaasini bosib oldi va Kiyevda qon to'kilishiga sabab bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796300679,
    "date": "2026-12-03"
   },
   {
@@ -92,16 +142,6 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Hayotning yangi maqsadini topishga tayyormisiz? Keyingi bobingizni rejalashtirish uchun vosita.",
-   "summary": "Agar siz o'rta yoshda yangi yo'nalish izlayotgan bo'lsangiz, ehtirosingizni topish uchun ushbu bosimsiz yondashuvni sinab ko'ring.",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796299260,
-   "date": "2026-12-03"
-  },
-  {
    "title": "Marko Rubio Rossiya-Ukraina urushi boshqa mamlakatlarga ham ta'sir qilishi mumkinligini aytdi",
    "summary": "Davlat kotibi Marko Rubio Rossiyaning Ukrainaga qarshi urushi uning chegaralaridan tashqariga ham tarqalishi mumkinligi haqida ogohlantirmoqda, chunki dron hujumlarining kuchayishi NATOning kengroq mojarosi xavfini kuchaytirmoqda.",
    "link": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
@@ -109,16 +149,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796298282,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Bil-Biarey oyog'idagi sinish tufayli \"Olti Millat\" musobaqasini o'tkazib yuboradi",
-   "summary": "Fransiya terma jamoasining yulduz qanot himoyachisi Lui Bil-Biarrey Millatlar chempionati finalida Janubiy Afrikaga qarshi o'yinda oyog'idan jarohat oldi.",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3174zeprqr4o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796297745,
    "date": "2026-12-03"
   },
   {
@@ -146,25 +176,25 @@
    "summary": "Bu vahiy payshanba kuni Jensen Huangning ko'proq ko'rsatmasidan oldin Demokrat kongressmen Gregori Miks tomonidan e'lon qilindi.",
    "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "AQSh",
    "source": "BBC",
    "ts": 1796293110,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Nvidia vakili Huang Senatga Xitoyning geosiyosiy xavflarini \"aniq ko'rmaganligini\" aytadi",
-   "summary": "Bosh direktor o'z kompaniyasining ilg'or AI chiplari Xitoyga qanday yetib borayotgani, shuningdek, AQSh rasmiylarining ta'kidlashicha, Xitoy razvedkasi bilan aloqada bo'lgan Elis Xuan bilan munosabatlari borasida savollarga duch keladi.",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796292000,
    "date": "2026-12-03"
   },
   {
    "title": "Immigratsiya himoyachilari Tramp ma'muriyatini sudga berish uchun noaniq qonunga murojaat qilmoqdalar",
    "summary": "Prezident Trampning immigratsiyaga qarshi choralari ularga zarar yetkazganini aytgan odamlar, oxir-oqibat federal hukumatni sudga berish umidida, tobora ko'proq 1940-yillardagi noaniq qonunga murojaat qilmoqdalar.",
    "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796292000,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Nvidia vakili Huang Senatga Xitoyning geosiyosiy xavflarini \"aniq ko'rmaganligini\" aytadi",
+   "summary": "Bosh direktor o'z kompaniyasining ilg'or AI chiplari Xitoyga qanday yetib borayotgani, shuningdek, AQSh rasmiylarining ta'kidlashicha, Xitoy razvedkasi bilan aloqada bo'lgan Elis Xuan bilan munosabatlari borasida savollarga duch keladi.",
+   "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
@@ -189,26 +219,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796291336,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Og'ir vazn toifasidagi buyuk Luis Tramp tomonidan vafotidan keyin afv etildi",
-   "summary": "Prezident Donald Tramp amerikalik og'ir vazn toifasidagi afsonaviy bokschi Jo Luisni soliq muammolari uchun \"to'liq va to'liq\" o'limidan keyin afv etdi.",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796284637,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "\"Mening yetti qarindoshim Senegaldan Yevropaga yashirincha qayiqda jo'nab ketishdi, ularning barchasi vafot etdi\"",
-   "summary": "Ispaniya Ichki ishlar vazirligi ma'lumotlariga ko'ra, noyabr oyida G'arbiy Afrikadan Ispaniyaning Kanar orollariga qayiqda rekord darajadagi 15 754 migrant yetib keldi.",
-   "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796282188,
    "date": "2026-12-03"
   },
   {
@@ -252,26 +262,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Fort-Xud hujumchisi otishmalarning qatl etilishi bo'yicha AQSh Oliy sudiga shikoyat qiladi",
-   "summary": "Shanba kuni amalga oshirilishi rejalashtirilgan qatl bo'yicha Oliy sud qaror qabul qiladimi yoki yo'qmi, noma'lum.",
-   "link": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796270614,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Tramp Kaliforniya aeroportidan Jon Ueyn nomini olib tashlash qarorini qoraladi",
-   "summary": "Prezident Orange okrugidagi amaldorlarni Jon Ueyn aeroportini qayta nomlash uchun \"nohaq\" ovoz berganlikda tanqid qildi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796269566,
-   "date": "2026-12-03"
-  },
-  {
    "title": "Kasalxonalar, maktablar va elektr stansiyalariga xakerlik to'lovlarini to'lash taqiqlanadi",
    "summary": "Davlat tomonidan moliyalashtiriladigan tashkilotlar va milliy infratuzilma ortidagi firmalar xakerlarga pul to'lasalar, jarimaga tortilishi mumkin.",
    "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
@@ -292,6 +282,26 @@
    "date": "2026-12-03"
   },
   {
+   "title": "\"Bu ilgari mening axloqimga zid edi\": Yosh mudofaa tadbirkorlari",
+   "summary": "Ukrainadagi urush mudofaa sohasidagi startaplarni tashkil etayotgan yoshlar sonining global miqyosda o'sishiga olib keldi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796256485,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "\"Chelsi\" futbolchisi Jeymi Leyn: Ishonch qozonish uchun ko'p vaqt kerak bo'ldi",
+   "summary": "Candy Kittens asoschisi qisqa yo'llarni tanlash va shaxsiy brendni yaratish xarajatlari haqida.",
+   "link": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796256093,
+   "date": "2026-12-03"
+  },
+  {
    "title": "Oliy sudda qurol ishi bo'yicha tortishuvlarda ikkala tomon ham tezkorlik bilan harakat qilishlari shart emas",
    "summary": "Oliy sud seshanba kuni shtatlar AR-15 uslubidagi qurollarni taqiqlashi mumkinmi yoki yo'qmi degan ish bo'yicha bahslarni tingladi.",
    "link": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
@@ -299,16 +309,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796255637,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Senator Elizabet Uorren tinglashdan oldin Nvidia va Jensen Huang haqida gapirdi",
-   "summary": "NPR muxbiri Sacha Pfayffer, Massachusets shtatidan senator Elizabeth Warren bilan Senat Bank qo'mitasining bosh direktor Jensen Huang bilan bo'lib o'tgan eshituvi haqida suhbatlashmoqda.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796249942,
    "date": "2026-12-02"
   },
   {
