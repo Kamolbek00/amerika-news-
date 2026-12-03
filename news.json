@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-03 12:20 UTC",
+ "updated": "2026-12-03 14:50 UTC",
  "items": [
+  {
+   "title": "Elektr tarmog'i operatori rahbari hukumat yangi rahbariyatni qo'llab-quvvatlagani sababli iste'foga chiqdi",
+   "summary": "Hukumat Neso boshqaruvining yangi rahbariyat zarurligi haqidagi qarorini qo'llab-quvvatlashini aytdi",
+   "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796308476,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Hindiston parlamentining kengayishi gerrymandering ustidan jiddiy e'tiborga sazovor bo'ldi, Modi g'alaba qozondi",
+   "summary": "Kengayish delimitatsiya bilan bog'liq bo'lib, shimoliy va janubiy shtatlar o'rtasidagi vakillikka ta'sir qilishi mumkin. Tanqidchilar hukumatning adolatli bo'lishiga qaramay, bu Modining tayanch nuqtalariga foyda keltirishi mumkinligidan xavotirda.",
+   "link": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796307960,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Texnologiya kompaniyalari sun'iy intellekt tahdidi tufayli ilg'or xavfsizlik choralarini ko'rishga shoshilinch chaqiriq bildirishdi",
+   "summary": "OpenAI, Anthropic, Microsoft va Google kompaniyalari tashkilotlarni shifrlash standartlarini kuchaytirishga chaqiruvchi texnologiya gigantlari guruhi qatoriga kiradi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796306282,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Isroilda yangi hukmron koalitsiya tuzish poygasi ultimatum ostida qoldi",
+   "summary": "Naftali Bennett arab partiyasining qo'llab-quvvatlashiga tayanadigan va ultra-ortodoks yahudiy partiyalarining qo'shilishi uchun qattiq shartlar qo'yadigan hukumatga qo'shilmasligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796305878,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Hamiltonning so'zlariga ko'ra, Leclerc poygasida yaxshiroq natija ko'rsata olaman.",
+   "summary": "Lyuis Xemilton Ferrari jamoadoshi Sharl Lekler bilan trassada mojarolardan qochish borasida \"yaxshiroq ish qila olishini\" aytdi.",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796303714,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Kiberxavfsizlik va kvant ogohlantirishi - biz qanchalik xavotirlanishimiz kerak?",
+   "summary": "AQSh hukumati kompaniyalarni texnologiyadagi yutuqlarga javoban kiberxavfsizlikni yangilashlari kerakligi haqida ogohlantirmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796302108,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Rossiya Kiyevda tartibsizliklarga sabab bo'lgan halokatli hujumlar tufayli savdo markaziga hujum qildi",
+   "summary": "Dronlar va raketalarning ko'pligi havo mudofaasini bosib oldi va Kiyevda qon to'kilishiga sabab bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796300679,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "SCOTUS qurol ishi bo'yicha shubha bilan qaraydi. Va Nolan Uellsning ota-onasi javoblar uchun kurashishni muhokama qilmoqda",
+   "summary": "Konservativ Oliy sud ko'pchilik qismi shtat va mahalliy hukumatlarga yarim avtomatik qurollarga taqiq qo'yishni taqiqlashga moyil ko'rinadi. Nolan Uellsning ota-onasi NPR bilan suhbatlashish uchun o'tirishdi.",
+   "link": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796300642,
+   "date": "2026-12-03"
+  },
   {
    "title": "O'yinchilarning to'rtdan bir qismi testlar eng muhim format deb aytishadi",
    "summary": "Global o'yinchilar uyushmasi tomonidan o'tkazilgan yangi so'rovda butun dunyo bo'ylab professional kriketchilarning atigi 26 foizi Test kriketini eng muhim format sifatida tanladi.",
@@ -19,16 +99,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796299260,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Rossiya Kiyevda tartibsizliklarga sabab bo'lgan halokatli hujumlar tufayli savdo markaziga hujum qildi",
-   "summary": "Dronlar va raketalarning ko'pligi havo mudofaasini bosib oldi va Kiyevda qon to'kilishiga sabab bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796299128,
    "date": "2026-12-03"
   },
   {
@@ -72,26 +142,6 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Texnologiya kompaniyalari sun'iy intellekt tahdidi tufayli ilg'or xavfsizlik choralarini ko'rishga shoshilinch chaqiriq bildirishdi",
-   "summary": "OpenAI, Anthropic, Microsoft va Google kompaniyalari tashkilotlarni shifrlash standartlarini kuchaytirishga chaqiruvchi texnologiya gigantlari guruhi qatoriga kiradi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796295143,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Modining parlamentni keskin kengaytirishga oid qonun loyihalari qonun chiqaruvchilar tomonidan ma'qullandi",
-   "summary": "Delimitatsiya to'g'risidagi qonun loyihasi Hindistonning o'nlab yillardagi eng muhim saylov islohotlaridan biri hisoblanadi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796294477,
-   "date": "2026-12-03"
-  },
-  {
    "title": "Qonun chiqaruvchining so'zlariga ko'ra, Xitoy josusi bo'lgan gumon qilinayotgan Elis Xuang Jensen Xuangdan Nvidia ishini so'ragan",
    "summary": "Bu vahiy payshanba kuni Jensen Huangning ko'proq ko'rsatmasidan oldin Demokrat kongressmen Gregori Miks tomonidan e'lon qilindi.",
    "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
@@ -116,7 +166,7 @@
    "summary": "Prezident Trampning immigratsiyaga qarshi choralari ularga zarar yetkazganini aytgan odamlar, oxir-oqibat federal hukumatni sudga berish umidida, tobora ko'proq 1940-yillardagi noaniq qonunga murojaat qilmoqdalar.",
    "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796292000,
    "date": "2026-12-03"
@@ -136,7 +186,7 @@
    "summary": "Nvidia rahbari payshanba kuni AQSh Senatida bo'lib o'tadigan eshituvda yana so'roq qilinishi rejalashtirilgan.",
    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796291336,
    "date": "2026-12-03"
@@ -176,7 +226,7 @@
    "summary": "Noyabr oyida Yerning o'rtacha harorati ko'plab iqlim modellari yetti yoki sakkiz yil davomida kutmagan darajada issiqqa ko'tarildi. Olimlar bu ko'rsatkichlarni \"dahshatli\", \"aqldan ozgan\" va \"telba\" deb atashdi.",
    "link": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796280946,
    "date": "2026-12-03"
@@ -212,6 +262,16 @@
    "date": "2026-12-03"
   },
   {
+   "title": "Tramp Kaliforniya aeroportidan Jon Ueyn nomini olib tashlash qarorini qoraladi",
+   "summary": "Prezident Orange okrugidagi amaldorlarni Jon Ueyn aeroportini qayta nomlash uchun \"nohaq\" ovoz berganlikda tanqid qildi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796269566,
+   "date": "2026-12-03"
+  },
+  {
    "title": "Kasalxonalar, maktablar va elektr stansiyalariga xakerlik to'lovlarini to'lash taqiqlanadi",
    "summary": "Davlat tomonidan moliyalashtiriladigan tashkilotlar va milliy infratuzilma ortidagi firmalar xakerlarga pul to'lasalar, jarimaga tortilishi mumkin.",
    "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
@@ -229,36 +289,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796257867,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Pochettino \"Manchester Yunayted\"da 105 yil ichidagi eng yomon startini amalga oshirdi - keyingi o'yin \"g'alaba qozonish shart\"",
-   "summary": "Maurisio Pochettino \"Manchester Yunayted\"ning yangi murabbiylari orasida 105 yil ichida eng yomon startni amalga oshirdi va ularni oldinda \"ulkan\" o'yin kutmoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796257010,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "\"Bu ilgari mening axloqimga zid edi\": Yosh mudofaa tadbirkorlari",
-   "summary": "Ukrainadagi urush mudofaa sohasidagi startaplarni tashkil etayotgan yoshlar sonining global miqyosda o'sishiga olib keldi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796256485,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "\"Chelsi\" futbolchisi Jeymi Leyn: Ishonch qozonish uchun ko'p vaqt kerak bo'ldi",
-   "summary": "Candy Kittens asoschisi qisqa yo'llarni tanlash va shaxsiy brendni yaratish xarajatlari haqida.",
-   "link": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796256093,
    "date": "2026-12-03"
   },
   {
@@ -282,26 +312,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Epstein shaffofligi bo'yicha ikkinchi qonun loyihasi Senatning bir ovozdan ovoz berishidan so'ng Trampga yo'l oldi",
-   "summary": "Jabrlanganlarga Adliya vazirligiga da'vo qilish imkonini beruvchi ikkinchi Epstein shaffofligi to'g'risidagi qonun loyihasi Kongressning ikkala palatasidan ham o'tdi. Endi uning kelajagi prezident stoliga yo'naltirilgani sababli noma'lum.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796238702,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Kanada sun'iy intellekt kibertahdidlaridan so'ng ba'zi ommaviy veb-saytlar ishlamay qolishi mumkinligi haqida ogohlantirmoqda",
-   "summary": "Ottavaning aytishicha, o'tgan hafta veb-asosidagi tizimlaridan biridan qariyb 125 000 ta fayl o'g'irlangan, bu esa yangi ehtiyot choralarini ko'rishga undagan.",
-   "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796233408,
-   "date": "2026-12-02"
-  },
-  {
    "title": "Kattaroq parlament, qayta chizilgan okruglar: Modining rejasi Hindiston uchun nimani anglatishi mumkin",
    "summary": "Kengayish siyosiy ta'sirni aholi zich joylashgan shimoliy shtatlarga yo'naltirishi mumkin, bu esa tengsiz vakillik haqida xavotirlarni kuchaytiradi.",
    "link": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
@@ -309,16 +319,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796216353,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Nvidia bosh direktorining yopiq eshiklar oldidagi so'roqlaridan xulosalar. Va Uorren Baffetni eslab",
-   "summary": "Nvidia rahbari Jensen Huangni so'roq qilgan qonunchilar, guvohlik ularga javob berishdan ko'ra ko'proq savollar qoldirganini aytishdi. Va Uorren Baffet Berkshire Hathawayni o'nlab yillar boshqarganidan so'ng 96 yoshida vafot etdi.",
-   "link": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796213190,
    "date": "2026-12-02"
   },
   {
