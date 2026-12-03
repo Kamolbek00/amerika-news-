@@ -1,6 +1,146 @@
 {
- "updated": "2026-12-03 07:01 UTC",
+ "updated": "2026-12-03 09:52 UTC",
  "items": [
+  {
+   "title": "Rekord darajadagi El-Ninyo global haroratni yangi cho'qqilarga ko'tarmoqda",
+   "summary": "BMTning ob-havo va iqlim agentligi ma'lumotlariga ko'ra, bu yilgi El-Ninyo 1950-yilda qayd etilganidan beri eng kuchlisi bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796291352,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Jensen Huang jamoatchilik muhokamasida so'zga chiqqanida biz nimani o'rgandik va hali nimani bilmaymiz",
+   "summary": "Nvidia rahbari payshanba kuni AQSh Senatida bo'lib o'tadigan eshituvda yana so'roq qilinishi rejalashtirilgan.",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796291336,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Pro Ref Gyokeres gandbolidagi VAR xatosini tan oldi",
+   "summary": "Pro Ref \"Manchester Siti\"ga \"Arsenal\" futbolchisi Viktor Gyokeresning qo'l bilan o'ynagan to'pi uchun VAR penaltisi qayta ko'rib chiqilishi kerakligini tan olgan xat yozdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796291296,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Tashqi ishlar xodimlarining so'rovi Davlat departamentidagi taranglikni ko'rsatdi",
+   "summary": "Davlat departamenti kasaba uyushmasi Tramp ma'muriyati USAIDni tarqatib yuborganidan va elchilar ish o'rinlarini bo'sh qoldirganidan keyin notinch va keskin vaziyatda bo'lgan departamentni ko'rsatadigan yangi so'rovnoma bilan chiqdi.",
+   "link": "https://www.npr.org/2026/12/03/nx-s1-6060260/survey-of-foreign-service-officers-reveals-strain-within-state-department",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796291005,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Germaniyaning o'ng qanot AfD partiyasi muxoliflari yangi hukumatga qarshi chiqish uchun safarbar bo'lishdi",
+   "summary": "O'ng qanot AfD partiyasi sharqiy Saksoniya-Anhalt shtatini boshqarishga tayyorlanayotgan bir paytda, unga qarshi bo'lganlar dissident sifatida yashashga tayyorlanmoqda.",
+   "link": "https://www.npr.org/2026/12/03/nx-s1-6060345/opponents-of-germanys-far-right-afd-mobilize-to-stand-up-to-new-government",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1796290991,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Jeffrey Epstein bilan bog'liq ko'proq fayllarni oshkor qilishga majburlovchi qonun loyihasi Trampga yuborildi",
+   "summary": "Kongress Jeffrey Epstein bilan bog'liq hujjatlarni oshkor qilishga majburlash uchun mo'ljallangan ikkinchi qonun loyihasini qabul qildi. Qonun loyihasi prezident tomonidan ko'rib chiqilishini kutmoqda.",
+   "link": "https://www.npr.org/2026/12/03/nx-s1-6062451/bill-to-force-the-release-of-more-files-related-to-jeffrey-epstein-goes-to-trump",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796290967,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Fort-Huddagi otishmani sodir etgan shaxs shanba kuni qatl etilishi rejalashtirilgan, deydi rasmiylar",
+   "summary": "Texas shtatining Fort-Xud shahrida otishma sodir etgan Nidal Hasanning qatl etilishi federal apellyatsiya sudi quyi sudning uni to'xtatish to'g'risidagi qarorini bekor qilganidan so'ng qayta boshlandi.",
+   "link": "https://www.npr.org/2026/12/03/nx-s1-6062533/execution-of-fort-hood-shooter-set-to-take-place-saturday-authorities-say",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796290958,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Qonun chiqaruvchilarning ta'kidlashicha, Nvidia bosh kengashining ko'rsatmalari bosh direktorning aytganlariga zid keladi",
+   "summary": "Nvidia Bosh Kengashi Tim Teter Vakillar Palatasining Tashqi ishlar va Xitoy bo'yicha maxsus qo'mitalari oldida ko'rsatma berdi. Qonunchilarning ta'kidlashicha, u bosh direktor Jensen Xuang ularga aytgan ba'zi gaplarga zid kelgan.",
+   "link": "https://www.npr.org/2026/12/03/nx-s1-6062407/lawmakers-say-testimony-from-nvidias-general-council-contradicted-what-ceo-said",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796290945,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Bayram savdolari mavsumida harakatlanish qiyin bo'lishi mumkin. Chegirmalarni qanday kuzatish mumkin",
+   "summary": "NPR muxbiri A Martinez Washington Post shaxsiy moliya sharhlovchisi Mishel Singletary bilan bayramona xaridlar paytida chinakamiga yaxshi kelishuvga erishish nega bunchalik qiyinligi va bu qiyinchilikni yengib o'tish bo'yicha maslahatlar haqida suhbatlashdi.",
+   "link": "https://www.npr.org/2026/12/03/nx-s1-6060317/navigating-the-holiday-sales-season-can-be-tough-heres-how-to-track-deals",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1796290931,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Texnologiya kompaniyalari sun'iy intellekt tahdidi tufayli ilg'or xavfsizlik choralarini ko'rishga shoshilinch chaqiriq bildirishdi",
+   "summary": "OpenAI, Anthropic, Microsoft va Google kompaniyalari tashkilotlarni shifrlash standartlarini kuchaytirishga chaqiruvchi texnologiya gigantlari guruhi qatoriga kiradi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796290683,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Angliya \"kameralardan 2017-18 yilgi mavsumdagi \"Ashes\" to'pini buzib ko'rsatishni so'radi\"",
+   "summary": "Pol Farbracening so'zlariga ko'ra, Angliya Avstraliyaning 2017-18 yilgi mavsumda to'pni buzib kirishiga \"mutlaqo amin\" bo'lgan va suratga olish guruhlaridan dalil izlashni so'ragan.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ev4nzgqqo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796289396,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Rossiya Kiyevda tartibsizliklarga sabab bo'lgan halokatli hujumlar tufayli savdo markaziga hujum qildi",
+   "summary": "Dronlar va raketalarning ko'pligi havo mudofaasini bosib oldi va Kiyevda qon to'kilishiga sabab bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796287350,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "\"Mening yetti qarindoshim Senegaldan Yevropaga yashirincha qayiqda jo'nab ketishdi, ularning barchasi vafot etdi\"",
+   "summary": "Ispaniya Ichki ishlar vazirligi ma'lumotlariga ko'ra, noyabr oyida G'arbiy Afrikadan Ispaniyaning Kanar orollariga qayiqda rekord darajadagi 15 754 migrant yetib keldi.",
+   "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796282188,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Noyabr oyida benzin narxi rekord darajadagi eng katta oylik pasayish bo'lib, 16 pensga tushdi",
+   "summary": "Pasayishga qaramay, benzin va dizel yoqilg'isi narxlari AQSh-Isroil mojarosidan oldingiga qaraganda ancha qimmatligicha qolmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796281978,
+   "date": "2026-12-03"
+  },
   {
    "title": "Noyabr oyidagi rekord darajadagi issiqlik 2030-yillarga qadar kutilmaydi",
    "summary": "Noyabr oyida Yerning o'rtacha harorati ko'plab iqlim modellari yetti yoki sakkiz yil davomida kutmagan darajada issiqqa ko'tarildi. Olimlar bu ko'rsatkichlarni \"dahshatli\", \"aqldan ozgan\" va \"telba\" deb atashdi.",
@@ -29,16 +169,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796278540,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Jensen Huang jamoatchilik muhokamasida so'zga chiqqanida biz nimani o'rgandik va hali nimani bilmaymiz",
-   "summary": "Nvidia rahbari payshanba kuni AQSh Senatida bo'lib o'tadigan eshituvda yana so'roq qilinishi rejalashtirilgan.",
-   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796274875,
    "date": "2026-12-03"
   },
   {
@@ -72,16 +202,6 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Hujumchi o'zgarishi, ammo qotil instinktining yo'qligi bilan bir xil voqea \"Arsenal\"ga zarar yetkazmoqda",
-   "summary": "\"Arsenal\" ketma-ket to'rtinchi o'yinda durang o'ynadi, chunki imkoniyatlardan foydalana olmayotgani ularga zarar yetkazishda davom etmoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796258217,
-   "date": "2026-12-03"
-  },
-  {
    "title": "Texnologiya yetakchilarining ta'kidlashicha, Huangning Nvidia kompaniyasiga qaytishi ayollarga tashvishli xabar yuboradi",
    "summary": "Texnologiya boshlig'i o'tgan oy iste'foga chiqishga majbur bo'lganidan so'ng, 23-noyabr kuni yana Nvidia kompaniyasiga rahbarlik qilish uchun qaytdi.",
    "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
@@ -99,16 +219,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796257010,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Ukraina Rossiyaning dron hujumlari oqibatida sakkiz kishi halok bo'lganini ma'lum qildi, deb xabar bermoqda Kiyevdagi Germaniya elchixonasi",
-   "summary": "Ukrainaning ikkinchi yirik shahri Xarkovdagi asosiy avtobus terminaliga Rossiya havo hujumi oqibatida yana olti kishi halok bo'ldi, deya xabar beradi mahalliy rasmiylar.",
-   "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796256942,
    "date": "2026-12-03"
   },
   {
@@ -132,16 +242,6 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Noyabr oyida benzin narxi rekord darajadagi eng katta oylik pasayish bo'lib, 16 pensga tushdi",
-   "summary": "Pasayishga qaramay, benzin va dizel yoqilg'isi narxlari AQSh-Isroil mojarosidan oldingiga qaraganda ancha qimmatligicha qolmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796256075,
-   "date": "2026-12-03"
-  },
-  {
    "title": "Oliy sudda qurol ishi bo'yicha tortishuvlarda ikkala tomon ham tezkorlik bilan harakat qilishlari shart emas",
    "summary": "Oliy sud seshanba kuni shtatlar AR-15 uslubidagi qurollarni taqiqlashi mumkinmi yoki yo'qmi degan ish bo'yicha bahslarni tingladi.",
    "link": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
@@ -149,26 +249,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796255637,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Rubio Ukrainadagi urush boshqa mamlakatlarga ham tarqalishi mumkinligi haqida ogohlantirdi",
-   "summary": "AQSh Davlat kotibi Bryusselda bo'lib o'tgan NATO sammitida nutq so'zladi, ittifoqchilar orasida NATO hududida dushmanona harakatlar tarqalishi mumkinligi haqidagi xavotirlar kuchayib borayotgan bir paytda.",
-   "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796254876,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Fernandesning \"qurbonligi\" Mareska va \"Man Siti\" uchun fazilatlarni ochib beradi",
-   "summary": "Enzo Mareskaning yakshanba kuni bo'lib o'tadigan Premer-liga chempioni \"Arsenal\"ga qarshi bahsli durang o'yinida yarim himoyachi Rayan Cherkini asosiy tarkibdan chiqarib yuborish qarori uning murabbiyligi uchun juda muhim voqea bo'ldi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796252743,
    "date": "2026-12-02"
   },
   {
@@ -182,36 +262,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "Rosebank neft koni bo'yicha qaror kelasi yilga qoldirilishi mumkin",
-   "summary": "Neft konini tasdiqlash-tasdiqlamaslik haqidagi munozaralar Leyboristlar partiyasidan deputatlar orasida juda katta kelishmovchiliklarga sabab bo'lmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796251023,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Senator Elizabet Uorren tinglashdan oldin Nvidia va Jensen Huang haqida gapirdi",
-   "summary": "NPR muxbiri Sacha Pfayffer, Massachusets shtatidan senator Elizabeth Warren bilan Senat Bank qo'mitasining bosh direktor Jensen Huang bilan bo'lib o'tgan eshituvi haqida suhbatlashmoqda.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6058318/sen-elizabeth-warren-speaks-on-nvidia-and-jensen-huang-ahead-of-hearing",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796249942,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Epstein shaffofligi bo'yicha ikkinchi qonun loyihasi Senatning bir ovozdan ovoz berishidan so'ng Trampga yo'l oldi",
-   "summary": "Jabrlanganlarga Adliya vazirligiga da'vo qilish imkonini beruvchi ikkinchi Epstein shaffofligi to'g'risidagi qonun loyihasi Kongressning ikkala palatasidan ham o'tdi. Endi uning kelajagi prezident stoliga yo'naltirilgani sababli noma'lum.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796238702,
-   "date": "2026-12-02"
-  },
-  {
    "title": "Kanada sun'iy intellekt kibertahdidlaridan so'ng ba'zi ommaviy veb-saytlar ishlamay qolishi mumkinligi haqida ogohlantirmoqda",
    "summary": "Ottavaning aytishicha, o'tgan hafta veb-asosidagi tizimlaridan biridan qariyb 125 000 ta fayl o'g'irlangan, bu esa yangi ehtiyot choralarini ko'rishga undagan.",
    "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
@@ -222,16 +272,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "\"Gavana sindromi\" mualliflari AQSh diplomatlari va josuslariga qilingan sirli hujumlarni batafsil bayon qilishdi",
-   "summary": "\"60 daqiqa\" prodyuserlari Maykl Rey va Oriana Zill de Granados xorijiy agentlar butun dunyo bo'ylab AQSh xodimlariga doimiy jarohatlar yetkazish uchun maxsus energiya qurollaridan qanday foydalanganliklarini tushuntirib berishadi.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796231772,
-   "date": "2026-12-02"
-  },
-  {
    "title": "Respublikachilarning ta'kidlashicha, Huang Xitoy josuslik mojarosida ko'rsatma berishdan bosh tortgan va \"qasddan ko'r bo'lgan\".",
    "summary": "Nvidia bosh direktori qonun chiqaruvchilar tomonidan taxminan 12 soat davomida so'roq qilindi va chorshanba kuni Vakillar palatasining razvedka hay'ati bilan uchrashmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
@@ -239,16 +279,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796227927,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Janubiy Afrika politsiyasi Keyptaunda 122 jasad topilganidan keyin dafn marosimi zalidagi firibgarlikni tekshirmoqda",
-   "summary": "Tergovchilarning fikricha, ba'zi jasadlar ikki yil oldin kuydirilgan, ammo keyinchalik muassasada topilgan.",
-   "link": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796223233,
    "date": "2026-12-02"
   },
   {
@@ -276,7 +306,7 @@
    "summary": "Nvidia rahbari Jensen Huangni so'roq qilgan qonunchilar, guvohlik ularga javob berishdan ko'ra ko'proq savollar qoldirganini aytishdi. Va Uorren Baffet Berkshire Hathawayni o'nlab yillar boshqarganidan so'ng 96 yoshida vafot etdi.",
    "link": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796213190,
    "date": "2026-12-02"
@@ -322,16 +352,6 @@
    "date": "2026-12-02"
   },
   {
-   "title": "G'azoda yo'lda avtomobilni ushlab turish favqulodda muammoga aylandi",
-   "summary": "Uch yildan ortiq davom etgan urushdan so'ng, G'azoda avtomobilni yo'lda ushlab turish juda qiyin va qimmatga tushdi, haydovchilar shinalarini shishirmaslik uchun yoqilg'i va pichan o'rniga pishirish moyidan foydalanishga o'tmoqdalar.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796169708,
-   "date": "2026-12-01"
-  },
-  {
    "title": "Afsonaviy investor Uorren Baffet vafot etdi",
    "summary": "Baffet dunyoning eng buyuk investorlaridan biri hisoblanardi. Shunga qaramay, maqtovlarga qaramay, u Omahaning oddiy o'g'li bo'lib qoldi.",
    "link": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
@@ -349,26 +369,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796148624,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Senat demokratlari ko'pchilik yetakchisini saylaydi. Va SCOTUS qurol qonuni bo'yicha ishni ko'rib chiqadi",
-   "summary": "Bugungi yashirin ovoz berishdan oldin senator Chak Shumer senator Kris Van Xollenga qaraganda ko'proq jamoatchilik tomonidan qo'llab-quvvatlanmoqda. Va SCOTUS yarim avtomatik qurollar bo'yicha qarorlarga oid shtatlarning huquqlari bo'yicha ishlarni ko'rib chiqmoqda.",
-   "link": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796127179,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Sun'iy intellekt Santa Klausning ishi uchun kelmoqda. Inson ho-ho-ho aslida qancha turadi?",
-   "summary": "\"Elf Annie\" Santa Klaus bilan jonli telefon qo'ng'iroqlarini sotish biznesini qurdi. Endi u Shimoliy qutbdan tashqaridagi ishchilarga tanish bo'lgan savolga duch kelmoqda. Sun'iy intellekt sizning ishingizni arzonroqqa bajara olsa nima bo'ladi?",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1796124600,
    "date": "2026-12-01"
   },
   {
