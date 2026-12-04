@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-04 21:58 UTC",
+ "updated": "2026-12-04 22:56 UTC",
  "items": [
+  {
+   "title": "AQShda noyabr oyida ish o'rinlarining o'sishi to'xtab qoldi, 6000 ta ish o'rni yo'qoldi",
+   "summary": "AQSh mehnat bozori o'tgan oyda to'xtab qoldi. Ish beruvchilar noyabr oyida 6000 ta ish o'rnini qisqartirishdi va sentyabr va oktyabr oylari uchun ish o'rinlarining o'sishi kamaytirildi.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1796424530,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Trampning sobiq maslahatchisi Jon Bolton maxfiy materiallar bilan noto'g'ri ishlashda ayblanib qamoqqa olindi",
+   "summary": "Trampning sobiq milliy xavfsizlik bo'yicha maslahatchisi olti oylik qamoq jazosiga hukm qilindi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796423189,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Demokratlar Trampni tergov qilish bo'yicha saboq oldilar. Bu safar ularni qo'llay olishadimi?",
+   "summary": "Demokratlar qo'mita bolg'alarini o'z qo'llariga olishga tayyorgarlik ko'rayotgan bir paytda, ular ko'pchilikni qo'lga kiritgan oxirgi paytdagi saboqlar ma'muriyatni ularning nazorat talablarini bajarishga qanday majburlash mumkinligini ko'rsatmoqda.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796422615,
+   "date": "2026-12-04"
+  },
   {
    "title": "Tramp jazz afsonasi Billi Holideyni vafotidan keyin afv etdi",
    "summary": "Trampning avfi jazz qo'shiqchisi giyohvand moddalar saqlagani uchun sudlanganidan deyarli 80 yil o'tgach yuz berdi.",
@@ -62,16 +92,6 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Trampning sobiq maslahatchisi Jon Bolton maxfiy materiallar bilan noto'g'ri ishlashda ayblanib qamoqqa olindi",
-   "summary": "Trampning sobiq milliy xavfsizlik bo'yicha maslahatchisi olti oylik qamoq jazosiga hukm qilindi.",
-   "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796415229,
-   "date": "2026-12-04"
-  },
-  {
    "title": "Tahlil: Trampning Nvidia rahbarini to'liq qo'llab-quvvatlashi jiddiy siyosiy xavf bilan birga keladi",
    "summary": "Entoni Zurcherning yozishicha, prezidentning Jensen Xuangni qo'llab-quvvatlashi uning partiyasidagi ko'pchiliknikidan ancha past va hatto uning merosini shakllantirishi mumkin.",
    "link": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
@@ -109,16 +129,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796410939,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Pochettino: \"Manchester Yunayted\" g'alaba qozonganida muxlislar menga ishonishni boshlaydilar\"",
-   "summary": "\"Manchester Yunayted\" bosh murabbiyi Maurisio Pochettino klubning ba'zi muxlislari unga hozircha \"ishonmasligini\" tan oldi, ammo \"qizil iblislar\" o'yinlarda g'alaba qozona boshlaganda bu o'zgarishini aytdi.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796410140,
    "date": "2026-12-04"
   },
   {
@@ -179,6 +189,16 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796401305,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "O'smir Dowmanni ijaraga berish rejasi yo'q - Arteta",
+   "summary": "\"Arsenal\" bosh murabbiyi Mikel Arteta Premer-liga chempionlari yanvar oyida o'smir yarim himoyachi Maks Doumanni ijaraga berishni rejalashtirayotgani haqidagi savolga \"buni amalga oshirish rejasi yo'q\" deb javob berdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796400012,
    "date": "2026-12-04"
   },
   {
@@ -276,7 +296,7 @@
    "summary": "Nvidia bosh direktori Jensen Huangning ko'rsatmalaridan qoniqmagan senatorlar kompaniya bilgan narsalar bo'yicha tergovlarni kuchaytirishga qaror qilishdi. Va Eron urushi suriyalik zobitlar o'ldirilganidan keyin kengayishi mumkin.",
    "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796384442,
    "date": "2026-12-04"
@@ -352,16 +372,6 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Venesuela saylovlarida g'olib chiqqan Edmundo Gonsales Ispaniyadagi surgundan qaytdi",
-   "summary": "Venesuelaning so'nggi prezidentlik saylovlarida g'olib sifatida tan olingan iste'fodagi elchi Gonsales payshanba kuni surgundan qaytdi, bu hibsga olinmaslik uchun mamlakatni tark etganidan ikki yildan ko'proq vaqt o'tgach sodir bo'ldi.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796365942,
-   "date": "2026-12-04"
-  },
-  {
    "title": "Nvidia bosh direktori Jensen Huangning Senatdagi ko'rsatmasidan nimani o'rgandik",
    "summary": "Huang birinchi marta Nvidia kompaniyasining ilg'or AI chiplari Xitoyga yashirincha olib kirilganini tan oldi. Uning ko'rsatmalari Xitoy razvedkasi bilan bog'liqligi taxmin qilingan ayol bilan bo'lgan ishqiy munosabatlariga yangi oydinlik kiritdi.",
    "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
@@ -390,16 +400,6 @@
    "source": "NPR",
    "ts": 1796292000,
    "date": "2026-12-03"
-  },
-  {
-   "title": "Ish qidirishmi? Ish beruvchilar sun'iy intellektdan ko'ra tanqidiy fikrlash ko'nikmalarini afzal ko'rishadi",
-   "summary": "Texnologiyalar juda tez o'zgarib borayotgan bir paytda, ish beruvchilar yangi ishchilarga hamqadam bo'lishga yordam beradi deb o'ylaydigan narsa eski uslubdagi yumshoq ko'nikmalar ekanligi ma'lum bo'ldi.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1796205600,
-   "date": "2026-12-02"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
