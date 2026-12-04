@@ -1,12 +1,52 @@
 {
- "updated": "2026-12-03 22:53 UTC",
+ "updated": "2026-12-04 01:14 UTC",
  "items": [
+  {
+   "title": "Nima uchun odamlar ijtimoiy tarmoqlarda mutlaqo boshqa izohlarni ko'rishadi",
+   "summary": "Nima uchun Facebook va Instagram turli odamlarga turli xil izohlarni ko'rsatadi va bu muhimmi?",
+   "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796343294,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Uch juft qaychi? Secret Santa sovg'alarida qanday yutib olish mumkin",
+   "summary": "Xaridorlar sovg'a almashinuvining nima uchun yaxshi ekanligi va u qanday qilib noto'g'ri ketishi mumkinligi haqida o'z fikrlarini bildiradilar.",
+   "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796342989,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Jensen Huangning aytishicha, sun'iy intellekt chiplari Senatning shafqatsiz tinglovida Xitoyga noqonuniy ravishda olib kirilgan bo'lishi mumkin",
+   "summary": "Nvidia rahbari sun'iy intellekt chiplari kontrabandasi, xitoylik josus bilan nikohdan tashqari munosabatlari va milliy xavfsizlik bilan bog'liq muammolar tufayli AQSh qonun chiqaruvchilari tomonidan qattiq tanqidlarga duch kelmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796338951,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Jensen Huangning Senatdagi keskin tinglovidan nimani o'rgandik",
+   "summary": "Tinglov davomida senatorlar Nvidia rahbariga Xitoyga chip kontrabandasi, uning nikohdan tashqari munosabatlari va kompaniyadagi faoliyatiga qayta tiklanishi haqidagi xabarlar yuzasidan bosim o'tkazdilar.",
+   "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796338663,
+   "date": "2026-12-03"
+  },
   {
    "title": "Jensen Huang jamoatchilik muhokamasida so'zga chiqqanida biz nimani o'rgandik va hali nimani bilmaymiz",
    "summary": "Nvidia rahbari payshanba kuni AQSh Senatida bo'lib o'tadigan eshituvda yana so'roq qilinishi rejalashtirilgan.",
    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Texnologiya",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796338287,
    "date": "2026-12-03"
@@ -19,36 +59,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796338004,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "LSU SECda maktab sifatida qoladi, konferensiya qaror qabul qildi",
-   "summary": "LSU va SEC payshanba kuni \"Yo'lbarslar\" sobiq professional sportchilarni taqiqlovchi qoidalarni buzganidan so'ng, maktabni konferensiyada saqlab qolish to'g'risida kelishuvga erishdilar.",
-   "link": "https://www.espn.com/college-football/story/_/id/50678211/sec-lsu-reach-resolution-ending-threat-expelling-school",
-   "ok": true,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796337967,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Kings mavsumni NBAdagi eng yomon 2-19 hisobidagi g'alabadan so'ng Kristini ishdan bo'shatdi",
-   "summary": "NBA tarixidagi eng yomon natijaga 2-19 hisobida ega bo'lgan \"Kings\" jamoasi bosh murabbiy Dag Kristini ishdan bo'shatdi, vaqtinchalik bosh murabbiy vazifasini Mayk Vudson bajaradi.",
-   "link": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season",
-   "ok": true,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796337967,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "ACC Virjiniya shtatining Klemson va Virjiniya Tech jamoalarini jazoladi va beshta o'yinchini diskvalifikatsiya qildi",
-   "summary": "ACC o'tgan haftagi o'yinlarda sportga xos bo'lmagan xatti-harakatlar uchun Clemson, Virginia va Virginia Tech jamoalarini jarimaga tortdi va besh nafar o'yinchini janjal uchun diskvalifikatsiya qildi.",
-   "link": "https://www.espn.com/college-football/story/_/id/50678635/acc-penalizes-clemson-virginia-va-tech-suspends-5-players",
-   "ok": true,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796337967,
    "date": "2026-12-03"
   },
   {
@@ -92,16 +102,6 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Xanna Hidalgoning ko'plab rekordlari bor -- endi u chempionlik uchun kurashmoqda",
-   "summary": "Notre Dame yulduzi birinchi kursdan beri tarix yaratib kelmoqda. Endi u boshqa sovrinni qo'lga kiritishga intiladi.",
-   "link": "https://www.espn.com/womens-college-basketball/story/_/id/50670155/hannah-hidalgo-notre-dame-women-basketball",
-   "ok": true,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796335241,
-   "date": "2026-12-03"
-  },
-  {
    "title": "Oliy sud ota-onalarning shtatning vaksinatsiya qonunlariga diniy asosda e'tiroz bildirishiga qarshi qaror chiqardi",
    "summary": "Sud Meyn shtatidan bo'lgan ota-onaning o'g'lini davlat tomonidan majburiy vaksinalardan ozod qilish haqidagi iltimosini rad etdi.",
    "link": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
@@ -109,16 +109,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796334901,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Jensen Huangning aytishicha, sun'iy intellekt chiplari Senatning shafqatsiz tinglovida Xitoyga noqonuniy ravishda olib kirilgan bo'lishi mumkin",
-   "summary": "Nvidia rahbari sun'iy intellekt chiplari kontrabandasi, xitoylik josus bilan nikohdan tashqari munosabatlari va milliy xavfsizlik bilan bog'liq muammolar tufayli AQSh qonun chiqaruvchilari tomonidan qattiq tanqidlarga duch kelmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796333735,
    "date": "2026-12-03"
   },
   {
@@ -212,16 +202,6 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Tomosha qiling: Jensen Huangning AQSh Senatidagi birinchi ommaviy eshituvidan asosiy lahzalar",
-   "summary": "AQSh senatori Elizabet Uorren Nvidia bosh direktori Jensen Xuangga chiplar Xitoyga yo'naltirilgani haqidagi xabarlar yuzasidan bosim o'tkazdi va uni jamoatchilikni chalg'itishda aybladi. Xuangning aytishicha, u rostgo'y javob bergan.",
-   "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796318249,
-   "date": "2026-12-03"
-  },
-  {
    "title": "Nima uchun texnologik kompaniyalar bizning onlayn xavfsizligimiz haqida xavotirda?",
    "summary": "OpenAI, Anthropic, Microsoft va Google kuchliroq shifrlash standartlarini talab qilayotgan sakkizta yirik texnologik firmalar qatoriga kiradi.",
    "link": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
@@ -282,19 +262,9 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Qonun chiqaruvchining so'zlariga ko'ra, Xitoy josusi bo'lgan gumon qilinayotgan Elis Xuang Jensen Xuangdan Nvidia ishini so'ragan",
-   "summary": "Bu vahiy payshanba kuni Jensen Huangning ko'proq ko'rsatmasidan oldin Demokrat kongressmen Gregori Miks tomonidan e'lon qilindi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796293110,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Nvidia vakili Huang Senatga Xitoyning geosiyosiy xavflarini \"aniq ko'rmaganligini\" aytadi",
-   "summary": "Bosh direktor o'z kompaniyasining ilg'or AI chiplari Xitoyga qanday yetib borayotgani, shuningdek, AQSh rasmiylarining ta'kidlashicha, Xitoy razvedkasi bilan aloqada bo'lgan Elis Xuan bilan munosabatlari borasida savollarga duch keladi.",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+   "title": "Immigratsiya himoyachilari Tramp ma'muriyatini sudga berish uchun noaniq qonunga murojaat qilmoqdalar",
+   "summary": "Prezident Trampning immigratsiyaga qarshi choralari ularga zarar yetkazganini aytgan odamlar, oxir-oqibat federal hukumatni sudga berish umidida, tobora ko'proq 1940-yillardagi noaniq qonunga murojaat qilmoqdalar.",
+   "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
@@ -302,9 +272,9 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Immigratsiya himoyachilari Tramp ma'muriyatini sudga berish uchun noaniq qonunga murojaat qilmoqdalar",
-   "summary": "Prezident Trampning immigratsiyaga qarshi choralari ularga zarar yetkazganini aytgan odamlar, oxir-oqibat federal hukumatni sudga berish umidida, tobora ko'proq 1940-yillardagi noaniq qonunga murojaat qilmoqdalar.",
-   "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+   "title": "Nvidia vakili Huang Senatga Xitoyning geosiyosiy xavflarini \"aniq ko'rmaganligini\" aytadi",
+   "summary": "Bosh direktor o'z kompaniyasining ilg'or AI chiplari Xitoyga qanday yetib borayotgani, shuningdek, AQSh rasmiylarining ta'kidlashicha, Xitoy razvedkasi bilan aloqada bo'lgan Elis Xuan bilan munosabatlari borasida savollarga duch keladi.",
+   "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
@@ -359,16 +329,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796259158,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "\"Bu ilgari mening axloqimga zid edi\": Yosh mudofaa tadbirkorlari",
-   "summary": "Ukrainadagi urush mudofaa sohasidagi startaplarni tashkil etayotgan yoshlar sonining global miqyosda o'sishiga olib keldi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796256485,
    "date": "2026-12-03"
   },
   {
