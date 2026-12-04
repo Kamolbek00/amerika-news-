@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 18:51 UTC",
+ "updated": "2026-12-04 20:08 UTC",
  "items": [
   {
    "title": "Trampning sobiq maslahatchisi Jon Bolton maxfiy materiallar bilan noto'g'ri ishlashda ayblanib qamoqqa olindi",
@@ -8,7 +8,47 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1796409726,
+   "ts": 1796414598,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "AQSh Oliy sudi Fort-Xud hujumchisining qatl etilishini to'xtatmaydi",
+   "summary": "2009-yilda Texasdagi bazada 13 nafar qurolsiz askarni o'ldirgan Nidal Hasanning qatl etilishi bir necha bor kechiktirilgan edi.",
+   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796414189,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Oliy sud Fort-Xudda otishma uyushtirgan Nidal Hasanning qatl etilishini tasdiqladi",
+   "summary": "Hasan va uning yuridik jamoasi chorshanba kuni kechqurun qatlni to'xtatish uchun favqulodda so'rov yuborishdi.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796413397,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Jon Bolton maxfiy materiallarni tarqatgani uchun 6 oylik qamoq jazosiga hukm qilindi",
+   "summary": "Bolton Prezident Trampning sobiq milliy xavfsizlik bo'yicha maslahatchisi bo'lgan, keyinchalik prezidentning ashaddiy tanqidchisiga aylangan.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796412831,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Kiberhujumdan so'ng davlat pensiya va bolalarni qo'llab-quvvatlash saytlari qayta ishga tushirildi",
+   "summary": "Millionlab odamlar xizmatlarning o'chirilishidan zarar ko'rdi, rasmiylar esa tizimlarni asta-sekin tikladilar.",
+   "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796412558,
    "date": "2026-12-04"
   },
   {
@@ -26,7 +66,7 @@
    "summary": "Texnologiya va sun'iy intellekt sohasidagi bir nechta muhim muammolar investorlarga og'irlik tushirish, asosiy sun'iy intellekt aktsiyalari va kengroq AQSh bozorlarining pasayishiga olib keldi.",
    "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796409239,
    "date": "2026-12-04"
@@ -82,33 +122,23 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Tramp O'Sallivanni mag'lub etib, Buyuk Britaniya yarim finaliga chiqdi",
-   "summary": "Judd Trump York Barbican shahrida bo'lib o'tayotgan Buyuk Britaniya chempionatining yarim finalida Ronnie O'Sullivanni 6:4 hisobida mag'lub etdi.",
-   "link": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796405953,
-   "date": "2026-12-04"
-  },
-  {
    "title": "Moskva ICE hibsxonasida saqlanayotgan rossiyalik telejurnalistni ozod qilishni talab qilmoqda",
    "summary": "\"Agar Vashington jurnalistimizni darhol ozod qilmasa... Rossiya tomoni o'zaro kelishuv tamoyiliga muvofiq harakat qilishga majbur bo'ladi\", dedi Tashqi ishlar vazirligi vakili.",
    "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796401305,
    "date": "2026-12-04"
   },
   {
-   "title": "Oskar mukofotiga sazovor bo'lgan aktyor Maykl Keynni xotirlash",
-   "summary": "1-dekabr kuni vafot etgan Keyn o'z faoliyati davomida 100 dan ortiq filmlarda, jumladan, \"Alfie\", \"The Ipcress File\" va \"The Dark Knight Batman\" filmlarida rol o'ynagan. Dastlab 1992 va 2010-yillarda namoyish etilgan.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+   "title": "O'smir Dowmanni ijaraga berish rejasi yo'q - Arteta",
+   "summary": "\"Arsenal\" bosh murabbiyi Mikel Arteta Premer-liga chempionlari yanvar oyida o'smir yarim himoyachi Maks Doumanni ijaraga berishni rejalashtirayotgani haqidagi savolga \"buni amalga oshirish rejasi yo'q\" deb javob berdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796398408,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796400012,
    "date": "2026-12-04"
   },
   {
@@ -332,26 +362,6 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Nima uchun odamlar ijtimoiy tarmoqlarda mutlaqo boshqa izohlarni ko'rishadi",
-   "summary": "Nima uchun Facebook va Instagram turli odamlarga turli xil izohlarni ko'rsatadi va bu muhimmi?",
-   "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796343294,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Jensen Huang jamoatchilik muhokamasida so'zga chiqqanida biz nimani o'rgandik va hali nimani bilmaymiz",
-   "summary": "Nvidia rahbari payshanba kuni AQSh Senatida bo'lib o'tadigan eshituvda yana so'roq qilinishi rejalashtirilgan.",
-   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796338287,
-   "date": "2026-12-03"
-  },
-  {
    "title": "Nvidia bosh direktori Jensen Huangning Senatdagi ko'rsatmasidan nimani o'rgandik",
    "summary": "Huang birinchi marta Nvidia kompaniyasining ilg'or AI chiplari Xitoyga yashirincha olib kirilganini tan oldi. Uning ko'rsatmalari Xitoy razvedkasi bilan bog'liqligi taxmin qilingan ayol bilan bo'lgan ishqiy munosabatlariga yangi oydinlik kiritdi.",
    "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
@@ -359,16 +369,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796325422,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Imperiyalar kelib-ketib turgan qadimiy qal'asi joylashgan Bahrayndan salomlar",
-   "summary": "Bahraynning Qalʼat al-Bahrayn nomi bilan tanilgan qalʼasi YUNESKO tomonidan qariyb 4500 yillik uzluksiz istiloning \"ajoyib namunasi\" deb atalgan narsani ifodalaydi.",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796319294,
    "date": "2026-12-03"
   },
   {
