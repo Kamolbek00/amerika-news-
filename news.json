@@ -1,14 +1,74 @@
 {
- "updated": "2026-12-04 08:33 UTC",
+ "updated": "2026-12-04 09:50 UTC",
  "items": [
   {
-   "title": "Velosiped bo'yicha Olimpiya oltin medali sovrindori Barker avariyadan so'ng nafaqaga chiqdi",
-   "summary": "Elinor Barkerning aytishicha, o'tgan yozda mashg'ulotlar paytida olgan avariyadan keyin tiklanishda davom etar ekan, velosipeddan voz kechishdan boshqa chorasi qolmagan.",
-   "link": "https://www.bbc.co.uk/sport/olympics/articles/cq2d970k769po?at_medium=RSS&at_campaign=rss",
+   "title": "Ishsizlik nafaqasi uchun yangi arizalar soni 1960-yillardan beri eng past darajaga tushdi",
+   "summary": "Ishsizlik nafaqasi uchun yangi arizalar o'nlab yillardagi eng past darajaga tushdi. Mehnat departamenti juma kuni noyabr oyi uchun ishga yollash bo'yicha hisobot beradi.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
    "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796371256,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796377428,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Ertalabki yangiliklar qisqacha mazmuni",
+   "summary": "Nvidia bosh direktori Jensen Huang Senatdagi bahsli eshituvda ko'plab savollarga duch keldi, NSA sun'iy intellekt laboratoriyalari shifrlash uchun potentsial tahdidni aniqlagani haqida ogohlantirmoqda, AQSh-Eron urushi kengayib borayotganidan xavotirlar kuchaymoqda.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6060041/morning-news-brief",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796377373,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Sudya Vashingtondagi transgender qizlarni maktab sport turlaridan chetlashtiruvchi qonunni bekor qildi",
+   "summary": "Vashingtonda saylovchilar tomonidan ma'qullangan trans qizlarning qizlar maktab sport turlaridan foydalanishini taqiqlovchi tashabbus payshanba kuni qisqa vaqt ichida kuchga kirdi, keyin sudya tomonidan vaqtincha bloklandi.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6064084/judge-halts-washington-law-banning-transgender-girls-from-girls-school-sports",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796377345,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "NSA sun'iy intellekt laboratoriyalari shifrlash vositalarida zaifliklarni aniqlaganini aytdi",
+   "summary": "Milliy xavfsizlik agentligining ta'kidlashicha, sun'iy intellekt laboratoriyalari butun internet xavfsizligining matematik asoslarini nishonga olgan holda shifrlashga potentsial tahdidni aniqlagan.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1796377330,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Professor shifrlarni buzib kirishi mumkin bo'lgan sun'iy intellektga tayyorgarlik ko'rish bo'yicha olib borilayotgan sa'y-harakatlar haqida gapirdi",
+   "summary": "NPR muxbiri A. Martinez Michigan universiteti professori Kris Peykert bilan AQSh hukumati va AQSh texnologik kompaniyalarining postkvant kriptografiyasiga o'tishining ahamiyati haqida suhbatlashmoqda.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6063612/professor-discusses-the-efforts-underway-to-prepare-for-ai-that-can-crack-encryptions",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1796377325,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Saudiya Arabistonida suriyalik zobitlar o'ldirilganidan keyin Eron urushi kengayib borayotganidan xavotirlar kuchaymoqda",
+   "summary": "Saudiya Arabistonida hutiylarning hujumi natijasida Suriya dengiz floti boshlig'i o'ldirilgani sababli Fors ko'rfazi urushi kengaymoqda.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6063947/fears-grow-that-iran-war-is-expanding-after-syrian-officers-killed-in-saudi-arabia",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1796377265,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Venesuelaliklar AQSh yuzlab siyosiy mahbuslarni ozod qilish uchun yetarli ish qilmayotganini aytishmoqda",
+   "summary": "Maduro hokimiyatdan ag'darilganidan deyarli bir yil o'tgach, Venesuelaning AQSh tomonidan qo'llab-quvvatlanadigan yangi hukumati hali ham 300 dan ortiq siyosiy mahbusni ushlab turibdi va ularning oilalari Vashington ularni ozod qilish uchun yetarli ish qilmayapti, deyishmoqda.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6058176/venezuelans-says-u-s-isnt-doing-enough-to-free-hundreds-of-political-prisoners",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1796377253,
    "date": "2026-12-04"
   },
   {
@@ -18,7 +78,27 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796371174,
+   "ts": 1796377037,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Rossiya yadroviy markazidagi jiddiy hodisada besh kishi halok bo'ldi, deyishmoqda rasmiylar",
+   "summary": "Sarovning yopiq shaharchasidagi muhim tadqiqot muassasasi baxtsiz hodisa haqida xabar berdi, ammo mahalliy rasmiylar xavotirga o'rin yo'qligini aytishmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796376084,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Velosiped bo'yicha Olimpiya oltin medali sovrindori Barker avariyadan so'ng nafaqaga chiqdi",
+   "summary": "Elinor Barkerning aytishicha, o'tgan yozda mashg'ulotlar paytida olgan avariyadan keyin tiklanishda davom etar ekan, velosipeddan voz kechishdan boshqa chorasi qolmagan.",
+   "link": "https://www.bbc.co.uk/sport/olympics/articles/cq2d970k769po?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796371256,
    "date": "2026-12-04"
   },
   {
@@ -89,16 +169,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796349116,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Karni yirik loyihalari bo'yicha qonun loyihasi ilgari surilishi bilan 2030-yilgi iqlim maqsadidan voz kechdi",
-   "summary": "Karnining aytishicha, avvalgi iqlim maqsadlari Kanada duch kelayotgan hozirgi muammolarga javob bermaydi, yirik loyihalarni tasdiqlashni tezlashtiradigan C-39 qonun loyihasi esa Jamoatlar palatasining asosiy ovoz berishini qo'llab-quvvatlaydi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796348478,
    "date": "2026-12-04"
   },
   {
@@ -186,7 +256,7 @@
    "summary": "Huang birinchi marta Nvidia kompaniyasining ilg'or AI chiplari Xitoyga yashirincha olib kirilganini tan oldi. Uning ko'rsatmalari Xitoy razvedkasi bilan bog'liqligi taxmin qilingan ayol bilan bo'lgan ishqiy munosabatlariga yangi oydinlik kiritdi.",
    "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796325422,
    "date": "2026-12-03"
@@ -272,54 +342,14 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Marko Rubio Rossiya-Ukraina urushi boshqa mamlakatlarga ham ta'sir qilishi mumkinligini aytdi",
-   "summary": "Davlat kotibi Marko Rubio Rossiyaning Ukrainaga qarshi urushi uning chegaralaridan tashqariga ham tarqalishi mumkinligi haqida ogohlantirmoqda, chunki dron hujumlarining kuchayishi NATOning kengroq mojarosi xavfini kuchaytirmoqda.",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796298282,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Immigratsiya himoyachilari Tramp ma'muriyatini sudga berish uchun noaniq qonunga murojaat qilmoqdalar",
-   "summary": "Prezident Trampning immigratsiyaga qarshi choralari ularga zarar yetkazganini aytgan odamlar, oxir-oqibat federal hukumatni sudga berish umidida, tobora ko'proq 1940-yillardagi noaniq qonunga murojaat qilmoqdalar.",
-   "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796292000,
-   "date": "2026-12-03"
-  },
-  {
    "title": "Nvidia vakili Huang Senatga Xitoyning geosiyosiy xavflarini \"aniq ko'rmaganligini\" aytadi",
    "summary": "Bosh direktor o'z kompaniyasining ilg'or AI chiplari Xitoyga qanday yetib borayotgani, shuningdek, AQSh rasmiylarining ta'kidlashicha, Xitoy razvedkasi bilan aloqada bo'lgan Elis Xuan bilan munosabatlari borasida savollarga duch keladi.",
    "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796292000,
    "date": "2026-12-03"
-  },
-  {
-   "title": "Noyabr oyidagi rekord darajadagi issiqlik 2030-yillarga qadar kutilmaydi",
-   "summary": "Noyabr oyida Yerning o'rtacha harorati ko'plab iqlim modellari yetti yoki sakkiz yil davomida kutmagan darajada issiqqa ko'tarildi. Olimlar bu ko'rsatkichlarni \"dahshatli\", \"aqldan ozgan\" va \"telba\" deb atashdi.",
-   "link": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796280946,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Tramp ma'muriyati maktab tushliklarining yangi qoidalarini va ultra qayta ishlangan oziq-ovqat ta'rifini taklif qilmoqda",
-   "summary": "Tramp ma'muriyatining taklifi talabalar ovqatida shakar miqdorini kamaytirish va oqsil miqdorini ko'paytirishni talab qiladi.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796272356,
-   "date": "2026-12-02"
   },
   {
    "title": "Kasalxonalar, maktablar va elektr stansiyalariga xakerlik to'lovlarini to'lash taqiqlanadi",
@@ -339,16 +369,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796205600,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Ekspertning fikricha, nima uchun Nvidia’ning AI chiplari Xitoy harbiylari uchun muhim?",
-   "summary": "Pentagonda sun'iy intellekt qurollarini ishlab chiqishda yordam bergan Gregori Allen nima uchun Xitoyga yetib boradigan ilg'or Amerika chiplari AQSh harbiy ustunligiga tahdid solishi mumkinligini tushuntiradi.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1796204574,
    "date": "2026-12-02"
   },
   {
@@ -379,26 +399,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796124600,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Nvidia bosh direktori Jensen Huangning Kapitoliy tepaligidagi haftasi yopiq eshiklar ortidagi sud majlisi bilan boshlanadi",
-   "summary": "Nvidia kompaniyasining yangi tiklangan bosh direktori bu hafta Vakillar palatasi va Senat qo'mitalarida ko'rsatma berib, kompaniyaning eng yaxshi sun'iy intellekt chiplari Xitoyga qanday kelib qolgani bo'yicha uzoq muddatli tergovlarni boshlashi kutilmoqda.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1796119200,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Kanada hukumati sun'iy intellekt yordamida amalga oshirilgan kiberhujumni aniqladi",
-   "summary": "Kanada hukumati oʻz tarmoqlarida sunʼiy intellekt vositalari bilan bogʻliq ruxsatsiz faoliyatni aniqlaganini maʼlum qildi va baʼzi ommaviy veb-saytlar va xizmatlar oflayn rejimga oʻtishi mumkinligi haqida ogohlantirdi.",
-   "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1796106111,
    "date": "2026-12-01"
   },
   {
