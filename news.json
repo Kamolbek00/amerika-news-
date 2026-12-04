@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-04 15:49 UTC",
+ "updated": "2026-12-04 16:49 UTC",
  "items": [
+  {
+   "title": "Michigan hires Kerr as interim AD to determine Whittingham's future",
+   "summary": "Michigan has chosen Derek Kerr, a former airline executive and Wolverines baseball alumnus, as interim athletic director. He is set to be charged with assessing the future of football coach Kyle Whitt",
+   "link": "https://www.espn.com/college-football/story/_/id/50679424/michigan-picks-derek-kerr-interim-athletic-director",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796402436,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Sources: Wade suspension for playing Luis part of LSU-SEC aftermath",
+   "summary": "Will Wade will serve a multigame suspension as part of LSU's punishment for playing RJ Luis Jr. last month, sources told ESPN.",
+   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50681025/sources-lsu-wade-serve-multigame-suspension",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796402436,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "NFL Week 13 is here! We're previewing the 13 remaining games with buzz, predictions, key stats and picks",
+   "summary": "49ers at Giants. Jaguars at Bears. Jahmyr Gibbs vs. Bijan Robinson. We have picks and more for every game.",
+   "link": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796402100,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Red zone kings? How the 49ers are on a record pace for TDs, FGs inside the 20-yard line",
+   "summary": "The Niners have elite red zone efficiency. What makes them so unstoppable inside the 20?",
+   "link": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796402100,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+   "summary": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
+   "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796401305,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Tramp Nvidia bosh direktori Kongressdagi tanqididan keyin Jensen Huangni himoya qildi",
+   "summary": "AQSh prezidenti chiplarni \"dunyodagi eng kuchli qurol\" deb atadi va Huangni himoya qilish kerakligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796400579,
+   "date": "2026-12-04"
+  },
   {
    "title": "Rossiya yadroviy markazidagi jiddiy hodisada besh kishi halok bo'ldi, deyishmoqda rasmiylar",
    "summary": "Sarovning yopiq shaharchasidagi muhim tadqiqot muassasasi baxtsiz hodisa haqida xabar berdi, ammo mahalliy rasmiylar xavotirga o'rin yo'qligini aytishmoqda.",
@@ -42,16 +102,6 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Tramp Nvidia bosh direktori Kongressdagi tanqididan keyin Jensen Huangni himoya qildi",
-   "summary": "AQSh prezidenti chiplarni \"dunyodagi eng kuchli qurol\" deb atadi va Huangni himoya qilish kerakligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796396892,
-   "date": "2026-12-04"
-  },
-  {
    "title": "Fed stavkasi bo'yicha qaror qabul qilinishidan oldin, noyabr oyida AQShda ish o'rinlari soni kutilmaganda 6000 ga kamaydi",
    "summary": "Iqtisodchilar oy davomida iqtisodiyot 90 mingga qo'shilishini taxmin qilishgan edi.",
    "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
@@ -89,6 +139,16 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796391434,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Wall Street to launch all-night share trading",
+   "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+   "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796390760,
    "date": "2026-12-04"
   },
   {
@@ -146,7 +206,7 @@
    "summary": "NPR muxbiri A. Martinez Merilend shtatidan demokrat senator Kris Van Xollendan Nvidia bosh direktori Jensen Xuang qonun chiqaruvchilar oldida paydo bo'lganidan keyin qanday savollar qolganini so'radi.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796384557,
    "date": "2026-12-04"
@@ -199,6 +259,16 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796378400,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "U.S. employers cut more jobs in November than they added",
+   "summary": "New applications for unemployment benefits have fallen to their lowest level in decades. The Labor Department will report on hiring for the month of November on Friday.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
+   "ok": false,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796377428,
    "date": "2026-12-04"
   },
   {
@@ -272,16 +342,6 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Nima uchun odamlar ijtimoiy tarmoqlarda mutlaqo boshqa izohlarni ko'rishadi",
-   "summary": "Nima uchun Facebook va Instagram turli odamlarga turli xil izohlarni ko'rsatadi va bu muhimmi?",
-   "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796343294,
-   "date": "2026-12-04"
-  },
-  {
    "title": "Ahmoqona, amaliy yoki o'ychan - eng yaxshi Yashirin Santa sovg'asi nima?",
    "summary": "Xaridorlar sovg'a almashinuvining nima uchun yaxshi ekanligi va u qanday qilib noto'g'ri ketishi mumkinligi haqida o'z fikrlarini bildiradilar.",
    "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
@@ -326,7 +386,7 @@
    "summary": "Huang birinchi marta Nvidia kompaniyasining ilg'or AI chiplari Xitoyga yashirincha olib kirilganini tan oldi. Uning ko'rsatmalari Xitoy razvedkasi bilan bog'liqligi taxmin qilingan ayol bilan bo'lgan ishqiy munosabatlariga yangi oydinlik kiritdi.",
    "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796325422,
    "date": "2026-12-03"
@@ -349,16 +409,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796311696,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "SCOTUS qurol ishi bo'yicha shubha bilan qaraydi. Va Nolan Uellsning ota-onasi javoblar uchun kurashishni muhokama qilmoqda",
-   "summary": "Konservativ Oliy sud ko'pchilik qismi shtat va mahalliy hukumatlarga yarim avtomatik qurollarga taqiq qo'yishni taqiqlashga moyil ko'rinadi. Nolan Uellsning ota-onasi NPR bilan suhbatlashish uchun o'tirishdi.",
-   "link": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796300642,
    "date": "2026-12-03"
   },
   {
@@ -389,16 +439,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796167245,
-   "date": "2026-12-01"
-  },
-  {
-   "title": "Nima uchun Skott Bessent \"o'zgaruvchan\" G'aznachilik kotibi sifatida ko'riladi",
-   "summary": "New Yorker gazetasining xodimi Jeyson Zengerle milliarder Jorj Soros uchun ishlab boylik orttirgan va MAGAga aylangan Bessentning shaxsiy hayoti haqida gapiradi. Endi u AQSh iqtisodiyotini boshqarish vazifasini bajaradi.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1796148624,
    "date": "2026-12-01"
   },
   {
