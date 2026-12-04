@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-04 12:04 UTC",
+ "updated": "2026-12-04 13:29 UTC",
  "items": [
+  {
+   "title": "Rossiya yadroviy markazidagi jiddiy hodisada besh kishi halok bo'ldi, deyishmoqda rasmiylar",
+   "summary": "Sarovning yopiq shaharchasidagi muhim tadqiqot muassasasi baxtsiz hodisa haqida xabar berdi, ammo mahalliy rasmiylar xavotirga o'rin yo'qligini aytishmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796390831,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Texnologiya gigantlari qirol bilan uchrashuvdan so'ng sun'iy intellektni rivojlantirish bo'yicha 10 ta qoidaga rozi bo'lishdi",
+   "summary": "Texnologiya yetakchilari bilan uchrashuvdan so'ng, Dumfries House tamoyillari mas'uliyat va insonga yo'naltirilgan AIga qaratilgan.",
+   "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796390240,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Jensen Huangning aytishicha, sun'iy intellekt chiplari Senatning shafqatsiz tinglovida Xitoyga noqonuniy ravishda olib kirilgan bo'lishi mumkin",
+   "summary": "Nvidia rahbari sun'iy intellekt chiplari kontrabandasi, xitoylik josus bilan nikohdan tashqari munosabatlari va milliy xavfsizlik bilan bog'liq muammolar tufayli AQSh qonun chiqaruvchilari tomonidan qattiq tanqidlarga duch kelmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796388068,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "OECD Buyuk Britaniyaning o'sish istiqbollarini yaxshiladi, ammo inflyatsiya xavfi saqlanib qolishini aytdi",
+   "summary": "Tadqiqot tashkilotining ta'kidlashicha, energiya xarajatlarining oshishi va ob-havo o'zgaruvchanligi kelgusi yilgi o'sishga putur etkazishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796386641,
+   "date": "2026-12-04"
+  },
   {
    "title": "AQSh BBCni striming xizmati uchun to'lovlar bilan moliyalashtirish rejalari haqidagi xabarlardan \"xavotirda\"",
    "summary": "Buyuk Britaniya hukumati jonli efirni tomosha qilmaydigan yoki iPlayer-dan foydalanmaydigan striming mijozlari uchun qo'shimcha to'lovlar haqidagi so'nggi mish-mishlarni tasdiqlamadi.",
@@ -22,16 +62,6 @@
    "date": "2026-12-04"
   },
   {
-   "title": "OECD Buyuk Britaniyaning o'sish istiqbollarini yaxshiladi, ammo inflyatsiya xavfi saqlanib qolishini aytdi",
-   "summary": "Tadqiqot tashkilotining ta'kidlashicha, energiya xarajatlarining oshishi va ob-havo o'zgaruvchanligi kelgusi yilgi o'sishga putur etkazishi mumkin.",
-   "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796385009,
-   "date": "2026-12-04"
-  },
-  {
    "title": "Senatorlar Nvidia boshqaruv kengashiga chaqiruv qog'ozi yuborishdi. Va Fors ko'rfazidagi urush yaqinda sodir bo'lgan hujumlardan keyin kengayishi mumkin.",
    "summary": "Nvidia bosh direktori Jensen Huangning ko'rsatmalaridan qoniqmagan senatorlar kompaniya bilgan narsalar bo'yicha tergovlarni kuchaytirishga qaror qilishdi. Va Eron urushi suriyalik zobitlar o'ldirilganidan keyin kengayishi mumkin.",
    "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
@@ -42,6 +72,16 @@
    "date": "2026-12-04"
   },
   {
+   "title": "WSLning ikki futbolchisi irqchi so'zlar uchun uzr so'rashdi",
+   "summary": "WSL o'yinchilari Keytlin Deykstra va Marisa Olislagerlar, Niderlandiya terma jamoasidagi o'rtog'i Yanu Levels bilan birgalikda tarixiy ijtimoiy tarmoqlardagi izohlarida irqchi tildan foydalanganliklari uchun uzr so'rashdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796384373,
+   "date": "2026-12-04"
+  },
+  {
    "title": "Muzlatilgan ko'rshapalaklar bo'laklari keyingi virus tarqalishi haqida ishora qilishi mumkin",
    "summary": "Hayvonlardan odamlarga yuqishi mumkin bo'lgan keyingi virusni qanday topasiz? Dala ishlari juda muhim. Lekin muzlatilgan hayvonlarning qismlari muzey kolleksiyalarini qazish haqida nima deyish mumkin?",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
@@ -49,16 +89,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796381912,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Verstappen Abu-Dabidagi mashg'ulotlarda Ferrari poygasiga boshchilik qilmoqda",
-   "summary": "Red Bull jamoasi a'zosi Maks Verstappen Abu-Dabi Gran-prisida birinchi mashg'ulotdayoq tezlikni oshirdi, garchi u eng tezkor shinalarda yugurmagan bo'lsa ham.",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796381130,
    "date": "2026-12-04"
   },
   {
@@ -102,16 +132,6 @@
    "date": "2026-12-04"
   },
   {
-   "title": "ECB Afg'oniston ligasidagi o'yinchilarni bloklashi mumkin",
-   "summary": "Xalqaro kriket kengashi tomonidan musobaqa ratifikatsiya qilinganiga qaramay, ba'zi ingliz futbolchilariga bahsli Afg'oniston Premer-ligasida o'ynashga ruxsat berilmasligi mumkin.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/c9vg2d627gn6o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796378339,
-   "date": "2026-12-04"
-  },
-  {
    "title": "NSA sun'iy intellekt laboratoriyalari shifrlash vositalarida zaifliklarni aniqlaganini aytdi",
    "summary": "Milliy xavfsizlik agentligining ta'kidlashicha, sun'iy intellekt laboratoriyalari butun internet xavfsizligining matematik asoslarini nishonga olgan holda shifrlashga potentsial tahdidni aniqlagan.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools",
@@ -132,33 +152,13 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Rossiya yadroviy markazidagi jiddiy hodisada besh kishi halok bo'ldi, deyishmoqda rasmiylar",
-   "summary": "Sarovning yopiq shaharchasidagi muhim tadqiqot muassasasi baxtsiz hodisa haqida xabar berdi, ammo mahalliy rasmiylar xavotirga o'rin yo'qligini aytishmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796376084,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Velosiped bo'yicha Olimpiya oltin medali sovrindori Barker avariyadan so'ng nafaqaga chiqdi",
-   "summary": "Elinor Barkerning aytishicha, o'tgan yozda mashg'ulotlar paytida olgan avariyadan keyin tiklanishda davom etar ekan, velosipeddan voz kechishdan boshqa chorasi qolmagan.",
-   "link": "https://www.bbc.co.uk/sport/olympics/articles/cq2d970k769po?at_medium=RSS&at_campaign=rss",
+   "title": "Wimbornening Angliya kubogidagi rekord natijasining markazida chililik \"mo'jizakor bola\" bor",
+   "summary": "Chili terma jamoasida mashg'ulot o'tkazgan o'smir janubiy amerikalik hujumkor iqtidorli futbolchi qanday qilib Angliya futbolining yettinchi divizionida o'ynab qoldi?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw62pz5pnrdno?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1796371256,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Jensen Huangning aytishicha, sun'iy intellekt chiplari Senatning shafqatsiz tinglovida Xitoyga noqonuniy ravishda olib kirilgan bo'lishi mumkin",
-   "summary": "Nvidia rahbari sun'iy intellekt chiplari kontrabandasi, xitoylik josus bilan nikohdan tashqari munosabatlari va milliy xavfsizlik bilan bog'liq muammolar tufayli AQSh qonun chiqaruvchilari tomonidan qattiq tanqidlarga duch kelmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796368592,
+   "ts": 1796370428,
    "date": "2026-12-04"
   },
   {
@@ -216,19 +216,9 @@
    "summary": "Nima uchun Facebook va Instagram turli odamlarga turli xil izohlarni ko'rsatadi va bu muhimmi?",
    "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796343294,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Uch juft qaychi? Secret Santa sovg'alarida qanday yutib olish mumkin",
-   "summary": "Xaridorlar sovg'a almashinuvining nima uchun yaxshi ekanligi va u qanday qilib noto'g'ri ketishi mumkinligi haqida o'z fikrlarini bildiradilar.",
-   "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796342989,
+   "ts": 1796343294,
    "date": "2026-12-04"
   },
   {
@@ -239,6 +229,16 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1796338663,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Kim bema'ni gaplarni gapiryapti? Suttonning bashoratlari Count Binfacega qarshi",
+   "summary": "BBC Sport futbol mutaxassisi Kris Satton galaktikalararo kosmik jangchi Count Binface, shuningdek, BBC o'quvchilari va sun'iy intellekt bilan ushbu hafta oxiri bo'lib o'tadigan Premer-liga o'yinlari uchun o'z bashoratlari bilan kurashadi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796338388,
    "date": "2026-12-03"
   },
   {
@@ -352,11 +352,21 @@
    "date": "2026-12-03"
   },
   {
+   "title": "Immigratsiya himoyachilari Tramp ma'muriyatini sudga berish uchun noaniq qonunga murojaat qilmoqdalar",
+   "summary": "Prezident Trampning immigratsiyaga qarshi choralari ularga zarar yetkazganini aytgan odamlar, oxir-oqibat federal hukumatni sudga berish umidida, tobora ko'proq 1940-yillardagi noaniq qonunga murojaat qilmoqdalar.",
+   "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796292000,
+   "date": "2026-12-03"
+  },
+  {
    "title": "Nvidia vakili Huang Senatga Xitoyning geosiyosiy xavflarini \"aniq ko'rmaganligini\" aytadi",
    "summary": "Bosh direktor o'z kompaniyasining ilg'or AI chiplari Xitoyga qanday yetib borayotgani, shuningdek, AQSh rasmiylarining ta'kidlashicha, Xitoy razvedkasi bilan aloqada bo'lgan Elis Xuan bilan munosabatlari borasida savollarga duch keladi.",
    "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796292000,
    "date": "2026-12-03"
@@ -369,16 +379,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796205600,
-   "date": "2026-12-02"
-  },
-  {
-   "title": "Ekspertning fikricha, nima uchun Nvidia’ning AI chiplari Xitoy harbiylari uchun muhim?",
-   "summary": "Pentagonda sun'iy intellekt qurollarini ishlab chiqishda yordam bergan Gregori Allen nima uchun Xitoyga yetib boradigan ilg'or Amerika chiplari AQSh harbiy ustunligiga tahdid solishi mumkinligini tushuntiradi.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1796204574,
    "date": "2026-12-02"
   },
   {
