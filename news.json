@@ -1,12 +1,72 @@
 {
- "updated": "2026-12-04 17:49 UTC",
+ "updated": "2026-12-04 18:51 UTC",
  "items": [
+  {
+   "title": "Trampning sobiq maslahatchisi Jon Bolton maxfiy materiallar bilan noto'g'ri ishlashda ayblanib qamoqqa olindi",
+   "summary": "Trampning sobiq milliy xavfsizlik bo'yicha maslahatchisi olti oylik qamoq jazosiga hukm qilindi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796409726,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Buyuk Britaniya va Fransiya Rossiyaning Burnham-Makron haqidagi da'volarini \"yangi eng past daraja\" deb atamoqda",
+   "summary": "Ikki hukumat Moskvaning oʻz rahbarlari oʻrtasidagi qoʻngʻiroqning sizib chiqqani va elchilari chaqirilgani haqidagi daʼvolarini qoralaydi.",
+   "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796409287,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Nvidia aksiyalari pasayib ketdi va AQSh bozorlari sun'iy intellekt bilan bog'liq davom etayotgan muammolar tufayli pasayib ketdi",
+   "summary": "Texnologiya va sun'iy intellekt sohasidagi bir nechta muhim muammolar investorlarga og'irlik tushirish, asosiy sun'iy intellekt aktsiyalari va kengroq AQSh bozorlarining pasayishiga olib keldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796409239,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Texnologiya gigantlari qirol bilan uchrashuvdan so'ng sun'iy intellektni rivojlantirish bo'yicha 10 ta qoidaga rozi bo'lishdi",
+   "summary": "Texnologiya yetakchilari bilan uchrashuvdan so'ng, Dumfries House tamoyillari mas'uliyat va insonga yo'naltirilgan AIga qaratilgan.",
+   "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796408760,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Tramp Nvidia bosh direktori Kongressdagi tanqididan keyin Jensen Huangni himoya qildi",
+   "summary": "AQSh prezidenti chiplarni \"dunyodagi eng kuchli qurol\" deb atadi va Huangni himoya qilish kerakligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796408650,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Rossiya yadroviy markazidagi jiddiy hodisada besh kishi halok bo'ldi, deyishmoqda rasmiylar",
+   "summary": "Sarovning yopiq shaharchasidagi muhim tadqiqot muassasasi baxtsiz hodisa haqida xabar berdi, ammo mahalliy rasmiylar xavotirga o'rin yo'qligini aytishmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796408392,
+   "date": "2026-12-04"
+  },
   {
    "title": "Samolyotlar Gavana ustidan Kubada erkin saylovlar o'tkazishga chaqiruvchi varaqalar tashlamoqda",
    "summary": "Ikkita kichik samolyot Gavana ustidan erkin saylovlar va so'z erkinligini talab qiluvchi varaqalar tashladi, bu Kuba prezidenti Migel Dias-Kanel tomonidan hukumatga qarshi provokatsiya sifatida qoralandi.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "AQSh",
    "source": "NPR",
    "ts": 1796406322,
    "date": "2026-12-04"
@@ -16,7 +76,7 @@
    "summary": "Tramp agentlikni tarqatib yuborganidan beri Qo'shma Shtatlar Xalqaro Taraqqiyot Agentligi veb-sayti muzlatib qo'yilgan edi. Yangi hujjatlar endigina e'lon qilindi va FQB ba'zi xodimlar bilan suhbatlashdi.",
    "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "AQSh",
    "source": "NPR",
    "ts": 1796406160,
    "date": "2026-12-04"
@@ -32,26 +92,6 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Buyuk Britaniya va Fransiya Rossiyaning Burnham-Makron haqidagi da'volarini \"yangi eng past daraja\" deb atamoqda",
-   "summary": "Ikki hukumat Moskvaning oʻz rahbarlari oʻrtasidagi qoʻngʻiroqning sizib chiqqani va elchilari chaqirilgani haqidagi daʼvolarini qoralaydi.",
-   "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796405448,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Nvidia aksiyalari pasayib ketdi va AQSh bozorlari sun'iy intellekt bilan bog'liq davom etayotgan muammolar tufayli pasayib ketdi",
-   "summary": "Texnologiya va sun'iy intellekt sohasidagi bir nechta muhim muammolar investorlarga og'irlik tushirish, asosiy sun'iy intellekt aktsiyalari va kengroq AQSh bozorlarining pasayishiga olib keldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796403681,
-   "date": "2026-12-04"
-  },
-  {
    "title": "Moskva ICE hibsxonasida saqlanayotgan rossiyalik telejurnalistni ozod qilishni talab qilmoqda",
    "summary": "\"Agar Vashington jurnalistimizni darhol ozod qilmasa... Rossiya tomoni o'zaro kelishuv tamoyiliga muvofiq harakat qilishga majbur bo'ladi\", dedi Tashqi ishlar vazirligi vakili.",
    "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
@@ -59,26 +99,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796401305,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Tramp Nvidia bosh direktori Kongressdagi tanqididan keyin Jensen Huangni himoya qildi",
-   "summary": "AQSh prezidenti chiplarni \"dunyodagi eng kuchli qurol\" deb atadi va Huangni himoya qilish kerakligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796400579,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Rossiya yadroviy markazidagi jiddiy hodisada besh kishi halok bo'ldi, deyishmoqda rasmiylar",
-   "summary": "Sarovning yopiq shaharchasidagi muhim tadqiqot muassasasi baxtsiz hodisa haqida xabar berdi, ammo mahalliy rasmiylar xavotirga o'rin yo'qligini aytishmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796398898,
    "date": "2026-12-04"
   },
   {
@@ -126,7 +146,7 @@
    "summary": "1098 karatli olmos Yer yuzasidan 100 mildan ko'proq chuqurlikda hosil bo'lgan va dunyodagi eng katta olmoslardan biridir.",
    "link": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796396125,
    "date": "2026-12-04"
@@ -136,7 +156,7 @@
    "summary": "Vashingtondagi Sharqiy Potomak bog'i sudya qarori bilan ochiq, ammo golf maydonchasi operatorisiz. Aholi sevimli bog'ni saqlab qolish uchun boshqa sa'y-harakatlar bilan bir qatorda axlat yig'ishga ham qo'shilishdi.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796394302,
    "date": "2026-12-04"
@@ -162,16 +182,6 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Texnologiya gigantlari qirol bilan uchrashuvdan so'ng sun'iy intellektni rivojlantirish bo'yicha 10 ta qoidaga rozi bo'lishdi",
-   "summary": "Texnologiya yetakchilari bilan uchrashuvdan so'ng, Dumfries House tamoyillari mas'uliyat va insonga yo'naltirilgan AIga qaratilgan.",
-   "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796390240,
-   "date": "2026-12-04"
-  },
-  {
    "title": "Jensen Huangning aytishicha, sun'iy intellekt chiplari Senatning shafqatsiz tinglovida Xitoyga noqonuniy ravishda olib kirilgan bo'lishi mumkin",
    "summary": "Nvidia rahbari sun'iy intellekt chiplari kontrabandasi, xitoylik josus bilan nikohdan tashqari munosabatlari va milliy xavfsizlik bilan bog'liq muammolar tufayli AQSh qonun chiqaruvchilari tomonidan qattiq tanqidlarga duch kelmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
@@ -192,21 +202,11 @@
    "date": "2026-12-04"
   },
   {
-   "title": "AQSh BBCni striming xizmati uchun to'lovlar bilan moliyalashtirish rejalari haqidagi xabarlardan \"xavotirda\"",
-   "summary": "Buyuk Britaniya hukumati jonli efirni tomosha qilmaydigan yoki iPlayer-dan foydalanmaydigan striming mijozlari uchun qo'shimcha to'lovlar haqidagi so'nggi mish-mishlarni tasdiqlamadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796385642,
-   "date": "2026-12-04"
-  },
-  {
    "title": "Ishonch sizga qanday zarar yetkazadi (sportga pul tikishda)",
    "summary": "Sport qimorbozlari allaqachon o'rtacha hisobda o'zlaridan ko'ra ko'proq pul ishlayapman deb o'ylashadi. Ammo bir tadqiqot shuni ko'rsatadiki, bu turdagi garov ayniqsa qimmatga tushadi.",
    "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796385600,
    "date": "2026-12-04"
@@ -332,14 +332,14 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Jensen Huangning Senatdagi keskin tinglovidan nimani o'rgandik",
-   "summary": "Tinglov davomida senatorlar Nvidia rahbariga Xitoyga chip kontrabandasi, uning nikohdan tashqari munosabatlari va kompaniyadagi faoliyatiga qayta tiklanishi haqidagi xabarlar yuzasidan bosim o'tkazdilar.",
-   "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+   "title": "Nima uchun odamlar ijtimoiy tarmoqlarda mutlaqo boshqa izohlarni ko'rishadi",
+   "summary": "Nima uchun Facebook va Instagram turli odamlarga turli xil izohlarni ko'rsatadi va bu muhimmi?",
+   "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796338663,
-   "date": "2026-12-03"
+   "ts": 1796343294,
+   "date": "2026-12-04"
   },
   {
    "title": "Jensen Huang jamoatchilik muhokamasida so'zga chiqqanida biz nimani o'rgandik va hali nimani bilmaymiz",
@@ -359,6 +359,16 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796325422,
+   "date": "2026-12-03"
+  },
+  {
+   "title": "Imperiyalar kelib-ketib turgan qadimiy qal'asi joylashgan Bahrayndan salomlar",
+   "summary": "Bahraynning Qalʼat al-Bahrayn nomi bilan tanilgan qalʼasi YUNESKO tomonidan qariyb 4500 yillik uzluksiz istiloning \"ajoyib namunasi\" deb atalgan narsani ifodalaydi.",
+   "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1796319294,
    "date": "2026-12-03"
   },
   {
@@ -390,16 +400,6 @@
    "source": "NPR",
    "ts": 1796205600,
    "date": "2026-12-02"
-  },
-  {
-   "title": "Afsonaviy investor Uorren Baffet vafot etdi",
-   "summary": "Baffet dunyoning eng buyuk investorlaridan biri hisoblanardi. Shunga qaramay, maqtovlarga qaramay, u Omahaning oddiy o'g'li bo'lib qoldi.",
-   "link": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1796167245,
-   "date": "2026-12-01"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
