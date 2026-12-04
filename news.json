@@ -1,51 +1,61 @@
 {
- "updated": "2026-12-04 16:49 UTC",
+ "updated": "2026-12-04 17:49 UTC",
  "items": [
   {
-   "title": "Michigan hires Kerr as interim AD to determine Whittingham's future",
-   "summary": "Michigan has chosen Derek Kerr, a former airline executive and Wolverines baseball alumnus, as interim athletic director. He is set to be charged with assessing the future of football coach Kyle Whitt",
-   "link": "https://www.espn.com/college-football/story/_/id/50679424/michigan-picks-derek-kerr-interim-athletic-director",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796402436,
+   "title": "Samolyotlar Gavana ustidan Kubada erkin saylovlar o'tkazishga chaqiruvchi varaqalar tashlamoqda",
+   "summary": "Ikkita kichik samolyot Gavana ustidan erkin saylovlar va so'z erkinligini talab qiluvchi varaqalar tashladi, bu Kuba prezidenti Migel Dias-Kanel tomonidan hukumatga qarshi provokatsiya sifatida qoralandi.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1796406322,
    "date": "2026-12-04"
   },
   {
-   "title": "Sources: Wade suspension for playing Luis part of LSU-SEC aftermath",
-   "summary": "Will Wade will serve a multigame suspension as part of LSU's punishment for playing RJ Luis Jr. last month, sources told ESPN.",
-   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50681025/sources-lsu-wade-serve-multigame-suspension",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796402436,
+   "title": "FQB agentlik veb-saytida yangi joylashtirilgan hujjatlar bo'yicha USAIDning sobiq amaldorlari bilan suhbatlashdi",
+   "summary": "Tramp agentlikni tarqatib yuborganidan beri Qo'shma Shtatlar Xalqaro Taraqqiyot Agentligi veb-sayti muzlatib qo'yilgan edi. Yangi hujjatlar endigina e'lon qilindi va FQB ba'zi xodimlar bilan suhbatlashdi.",
+   "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796406160,
    "date": "2026-12-04"
   },
   {
-   "title": "NFL Week 13 is here! We're previewing the 13 remaining games with buzz, predictions, key stats and picks",
-   "summary": "49ers at Giants. Jaguars at Bears. Jahmyr Gibbs vs. Bijan Robinson. We have picks and more for every game.",
-   "link": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026",
-   "ok": false,
+   "title": "Tramp O'Sallivanni mag'lub etib, Buyuk Britaniya yarim finaliga chiqdi",
+   "summary": "Judd Trump York Barbican shahrida bo'lib o'tayotgan Buyuk Britaniya chempionatining yarim finalida Ronnie O'Sullivanni 6:4 hisobida mag'lub etdi.",
+   "link": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss",
+   "ok": true,
    "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796402100,
+   "source": "BBC",
+   "ts": 1796405953,
    "date": "2026-12-04"
   },
   {
-   "title": "Red zone kings? How the 49ers are on a record pace for TDs, FGs inside the 20-yard line",
-   "summary": "The Niners have elite red zone efficiency. What makes them so unstoppable inside the 20?",
-   "link": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796402100,
+   "title": "Buyuk Britaniya va Fransiya Rossiyaning Burnham-Makron haqidagi da'volarini \"yangi eng past daraja\" deb atamoqda",
+   "summary": "Ikki hukumat Moskvaning oʻz rahbarlari oʻrtasidagi qoʻngʻiroqning sizib chiqqani va elchilari chaqirilgani haqidagi daʼvolarini qoralaydi.",
+   "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796405448,
    "date": "2026-12-04"
   },
   {
-   "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
-   "summary": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
+   "title": "Nvidia aksiyalari pasayib ketdi va AQSh bozorlari sun'iy intellekt bilan bog'liq davom etayotgan muammolar tufayli pasayib ketdi",
+   "summary": "Texnologiya va sun'iy intellekt sohasidagi bir nechta muhim muammolar investorlarga og'irlik tushirish, asosiy sun'iy intellekt aktsiyalari va kengroq AQSh bozorlarining pasayishiga olib keldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796403681,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Moskva ICE hibsxonasida saqlanayotgan rossiyalik telejurnalistni ozod qilishni talab qilmoqda",
+   "summary": "\"Agar Vashington jurnalistimizni darhol ozod qilmasa... Rossiya tomoni o'zaro kelishuv tamoyiliga muvofiq harakat qilishga majbur bo'ladi\", dedi Tashqi ishlar vazirligi vakili.",
    "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796401305,
@@ -142,10 +152,10 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Wall Street to launch all-night share trading",
-   "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+   "title": "Wall Street aksiyalar savdosini tun bo'yi boshlaydi",
+   "summary": "Yakshanba kuni texnologiyaga asoslangan Nasdaqni ham o'z ichiga olgan beshta AQSh fond birjasi uchun tunu kun savdo boshlanadi.",
    "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796390760,
@@ -262,10 +272,10 @@
    "date": "2026-12-04"
   },
   {
-   "title": "U.S. employers cut more jobs in November than they added",
-   "summary": "New applications for unemployment benefits have fallen to their lowest level in decades. The Labor Department will report on hiring for the month of November on Friday.",
+   "title": "AQSh ish beruvchilari noyabr oyida qo'shilganidan ko'proq ish o'rinlarini qisqartirishdi",
+   "summary": "Ishsizlik nafaqasi uchun yangi arizalar o'nlab yillardagi eng past darajaga tushdi. Mehnat departamenti juma kuni noyabr oyi uchun ishga yollash bo'yicha hisobot beradi.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
-   "ok": false,
+   "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796377428,
@@ -302,16 +312,6 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Angliya kubogidagi eng tezkor va boshqa hech qachon ko'rilmaydigan gol",
-   "summary": "Garet Morris Angliya kubogi folklorida alohida o'rin tutadi, chunki u musobaqada kiritilgan eng tezkor gol deb hisoblanadi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796366158,
-   "date": "2026-12-04"
-  },
-  {
    "title": "Venesuela saylovlarida g'olib chiqqan Edmundo Gonsales Ispaniyadagi surgundan qaytdi",
    "summary": "Venesuelaning so'nggi prezidentlik saylovlarida g'olib sifatida tan olingan iste'fodagi elchi Gonsales payshanba kuni surgundan qaytdi, bu hibsga olinmaslik uchun mamlakatni tark etganidan ikki yildan ko'proq vaqt o'tgach sodir bo'ldi.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
@@ -329,26 +329,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796359128,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Surgundagi muxolifat yetakchisi Edmundo Gonsales Venesuelaga qaytdi",
-   "summary": "Ko'pchilik uni Nikolas Maduro da'vo qilgan bahsli 2024-yilgi saylovlarning qonuniy g'olibi sifatida ko'radi.",
-   "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796358151,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Ahmoqona, amaliy yoki o'ychan - eng yaxshi Yashirin Santa sovg'asi nima?",
-   "summary": "Xaridorlar sovg'a almashinuvining nima uchun yaxshi ekanligi va u qanday qilib noto'g'ri ketishi mumkinligi haqida o'z fikrlarini bildiradilar.",
-   "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796342989,
    "date": "2026-12-04"
   },
   {
@@ -372,16 +352,6 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Oliy sud ota-onalarning shtatning vaksinatsiya qonunlariga diniy asosda e'tiroz bildirishiga qarshi qaror chiqardi",
-   "summary": "Sud Meyn shtatidan bo'lgan ota-onaning o'g'lini davlat tomonidan majburiy vaksinalardan ozod qilish haqidagi iltimosini rad etdi.",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796334901,
-   "date": "2026-12-03"
-  },
-  {
    "title": "Nvidia bosh direktori Jensen Huangning Senatdagi ko'rsatmasidan nimani o'rgandik",
    "summary": "Huang birinchi marta Nvidia kompaniyasining ilg'or AI chiplari Xitoyga yashirincha olib kirilganini tan oldi. Uning ko'rsatmalari Xitoy razvedkasi bilan bog'liqligi taxmin qilingan ayol bilan bo'lgan ishqiy munosabatlariga yangi oydinlik kiritdi.",
    "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
@@ -389,16 +359,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796325422,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Imperiyalar kelib-ketib turgan qadimiy qal'asi joylashgan Bahrayndan salomlar",
-   "summary": "Bahraynning Qalʼat al-Bahrayn nomi bilan tanilgan qalʼasi YUNESKO tomonidan qariyb 4500 yillik uzluksiz istiloning \"ajoyib namunasi\" deb atalgan narsani ifodalaydi.",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796319294,
    "date": "2026-12-03"
   },
   {
