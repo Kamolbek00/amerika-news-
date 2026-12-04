@@ -1,14 +1,84 @@
 {
- "updated": "2026-12-04 09:50 UTC",
+ "updated": "2026-12-04 10:57 UTC",
  "items": [
   {
-   "title": "Ishsizlik nafaqasi uchun yangi arizalar soni 1960-yillardan beri eng past darajaga tushdi",
-   "summary": "Ishsizlik nafaqasi uchun yangi arizalar o'nlab yillardagi eng past darajaga tushdi. Mehnat departamenti juma kuni noyabr oyi uchun ishga yollash bo'yicha hisobot beradi.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
+   "title": "OECD Buyuk Britaniyaning o'sish istiqbollarini yaxshiladi, ammo inflyatsiya xavfi saqlanib qolishini aytdi",
+   "summary": "Tadqiqot tashkilotining ta'kidlashicha, energiya xarajatlarining oshishi va ob-havo o'zgaruvchanligi kelgusi yilgi o'sishga putur etkazishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796381482,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Verstappen Abu-Dabidagi mashg'ulotlarda Ferrari poygasiga boshchilik qilmoqda",
+   "summary": "Red Bull jamoasi a'zosi Maks Verstappen Abu-Dabi Gran-prisida birinchi mashg'ulotdayoq tezlikni oshirdi, garchi u eng tezkor shinalarda yugurmagan bo'lsa ham.",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796381130,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "O'yin kompaniyalariga bolalarni talon-taroj qutilaridan himoya qilish uchun ko'proq ish qilish buyurildi",
+   "summary": "Hukumat o'yin kompaniyalari bilan tuzilgan kelishuvlar ish bermayotganini aytmoqda, ammo qonunchilikka amal qilmayapti.",
+   "link": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796380289,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Bitcoin sun'iy intellekt shifrlash qo'rquvi tufayli ikki yillik eng past ko'rsatkichga yetdi",
+   "summary": "Dunyoning eng yirik texnologiya firmalaridan ba'zilari tashkilotlarni shifrlash tizimlarini yangilashga chaqirdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796378972,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Ular yaxshiroq hayot izlab Iroqni tark etishdi. Ular Rossiya urushining front chizig'ida halok bo'lishdi.",
+   "summary": "Katta maosh va'dalariga berilib yoki yollovchilar tomonidan aldanib, chet elda yaxshiroq hayot izlayotgan iroqliklar o'zlarini Rossiyaning Ukrainaga qarshi urushining front chizig'ida jang qilayotgan va halok bo'layotgan holda topmoqdalar.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+   "ok": true,
+   "cat": "AQSh",
    "source": "NPR",
-   "ts": 1796377428,
+   "ts": 1796378400,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Sun'iy intellekt agentlari sizga pulni tejashga yordam beradi — ammo siz aynan shu narsadan voz kechishingiz kerak",
+   "summary": "Agentlardan maksimal darajada foydalanish uchun foydalanuvchi ma'lumotlari bo'yicha aralash yozuvlarga ega bo'lgan texnologik kompaniyalarga ko'proq maxfiylikni topshirish kerak.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796378400,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Sun'iy intellekt kompaniyasi endi nima qildi?! Viktorinada javob bor",
+   "summary": "Bundan tashqari: o'limlar, aeroportlar, beysbol va boshqalar!",
+   "link": "https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796378400,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "ECB Afg'oniston ligasidagi o'yinchilarni bloklashi mumkin",
+   "summary": "Xalqaro kriket kengashi tomonidan musobaqa ratifikatsiya qilinganiga qaramay, ba'zi ingliz futbolchilariga bahsli Afg'oniston Premer-ligasida o'ynashga ruxsat berilmasligi mumkin.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c9vg2d627gn6o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796378339,
    "date": "2026-12-04"
   },
   {
@@ -19,16 +89,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796377373,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Sudya Vashingtondagi transgender qizlarni maktab sport turlaridan chetlashtiruvchi qonunni bekor qildi",
-   "summary": "Vashingtonda saylovchilar tomonidan ma'qullangan trans qizlarning qizlar maktab sport turlaridan foydalanishini taqiqlovchi tashabbus payshanba kuni qisqa vaqt ichida kuchga kirdi, keyin sudya tomonidan vaqtincha bloklandi.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6064084/judge-halts-washington-law-banning-transgender-girls-from-girls-school-sports",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796377345,
    "date": "2026-12-04"
   },
   {
@@ -49,36 +109,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796377325,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Saudiya Arabistonida suriyalik zobitlar o'ldirilganidan keyin Eron urushi kengayib borayotganidan xavotirlar kuchaymoqda",
-   "summary": "Saudiya Arabistonida hutiylarning hujumi natijasida Suriya dengiz floti boshlig'i o'ldirilgani sababli Fors ko'rfazi urushi kengaymoqda.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6063947/fears-grow-that-iran-war-is-expanding-after-syrian-officers-killed-in-saudi-arabia",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796377265,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Venesuelaliklar AQSh yuzlab siyosiy mahbuslarni ozod qilish uchun yetarli ish qilmayotganini aytishmoqda",
-   "summary": "Maduro hokimiyatdan ag'darilganidan deyarli bir yil o'tgach, Venesuelaning AQSh tomonidan qo'llab-quvvatlanadigan yangi hukumati hali ham 300 dan ortiq siyosiy mahbusni ushlab turibdi va ularning oilalari Vashington ularni ozod qilish uchun yetarli ish qilmayapti, deyishmoqda.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6058176/venezuelans-says-u-s-isnt-doing-enough-to-free-hundreds-of-political-prisoners",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796377253,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Bitcoin sun'iy intellekt shifrlash qo'rquvi tufayli ikki yillik eng past ko'rsatkichga yetdi",
-   "summary": "Dunyoning eng yirik texnologiya firmalaridan ba'zilari tashkilotlarni shifrlash tizimlarini yangilashga chaqirdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796377037,
    "date": "2026-12-04"
   },
   {
@@ -116,7 +146,7 @@
    "summary": "Ushbu qadam Prezident Trampning tinchlik mukofoti siyosiy va Norvegiya hukumati bilan bog'liq degan da'volaridan keyin qo'yilgan. Tramp uzoq vaqtdan beri dunyodagi eng nufuzli mukofotlardan biri deb hisoblangan mukofotni o'zi uchun orzu qilib kelgan.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796368354,
    "date": "2026-12-04"
@@ -132,11 +162,21 @@
    "date": "2026-12-04"
   },
   {
+   "title": "Angliya kubogidagi eng tezkor va boshqa hech qachon ko'rilmaydigan gol",
+   "summary": "Garet Morris Angliya kubogi folklorida alohida o'rin tutadi, chunki u musobaqada kiritilgan eng tezkor gol deb hisoblanadi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796366158,
+   "date": "2026-12-04"
+  },
+  {
    "title": "Venesuela saylovlarida g'olib chiqqan Edmundo Gonsales Ispaniyadagi surgundan qaytdi",
    "summary": "Venesuelaning so'nggi prezidentlik saylovlarida g'olib sifatida tan olingan iste'fodagi elchi Gonsales payshanba kuni surgundan qaytdi, bu hibsga olinmaslik uchun mamlakatni tark etganidan ikki yildan ko'proq vaqt o'tgach sodir bo'ldi.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796365942,
    "date": "2026-12-04"
@@ -162,16 +202,6 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Bank giganti milliarderlar soni rekord darajaga yetdi, deb xabar berdi",
-   "summary": "Shveytsariyaning UBS banki ma'lumotlariga ko'ra, dunyo milliarderlarining umumiy boyligi hozirda qariyb 20 trillion dollarni tashkil etadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796349116,
-   "date": "2026-12-04"
-  },
-  {
    "title": "Nima uchun odamlar ijtimoiy tarmoqlarda mutlaqo boshqa izohlarni ko'rishadi",
    "summary": "Nima uchun Facebook va Instagram turli odamlarga turli xil izohlarni ko'rsatadi va bu muhimmi?",
    "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
@@ -189,16 +219,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796342989,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Troyning Premer-ligadagi haftaning eng yaxshi jamoasi kim bo'ldi?",
-   "summary": "Bu mavsumda Premer-liganing har bir turidan so'ng, Troy Deeney bizga haftaning eng yaxshi jamoasini taqdim etadi. Uning tanlovlariga qo'shilasizmi?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796342694,
    "date": "2026-12-04"
   },
   {
@@ -222,31 +242,11 @@
    "date": "2026-12-03"
   },
   {
-   "title": "\"Tottenxem\"ning Maddison muammosi, tinkerman De Zerbi esa uni hal qilishga qiynaladi",
-   "summary": "\"Fulxem\"ga qarshi o'yinda muvaffaqiyatsiz o'yindan so'ng javob izlayotgan \"Tottenxem\" bosh murabbiyi Roberto de Zerbi uch karra almashtirishni amalga oshirdi va tarkibini o'zgartirdi. Afsuski, u uchun haqiqatan ham kerakli odam maydonda edi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796338004,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "\"Liverpul\"ning ochilish o'yinida xatolik yuz berdi, deb xabar berdi bosh hakam \"Sanderlend\"ga.",
-   "summary": "\"Sanderlend\" bosh hakami \"Liverpul\"ning \"Enfild\"da \"Qora mushuklar\"ning 2:1 hisobidagi mag'lubiyatidagi dastlabki golga tayyorgarlik jarayonida \"xatolik\" bo'lganini tan oldi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796336000,
-   "date": "2026-12-03"
-  },
-  {
    "title": "Oliy sud ota-onalarning shtatning vaksinatsiya qonunlariga diniy asosda e'tiroz bildirishiga qarshi qaror chiqardi",
    "summary": "Sud Meyn shtatidan bo'lgan ota-onaning o'g'lini davlat tomonidan majburiy vaksinalardan ozod qilish haqidagi iltimosini rad etdi.",
    "link": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796334901,
    "date": "2026-12-03"
@@ -342,6 +342,16 @@
    "date": "2026-12-03"
   },
   {
+   "title": "Immigratsiya himoyachilari Tramp ma'muriyatini sudga berish uchun noaniq qonunga murojaat qilmoqdalar",
+   "summary": "Prezident Trampning immigratsiyaga qarshi choralari ularga zarar yetkazganini aytgan odamlar, oxir-oqibat federal hukumatni sudga berish umidida, tobora ko'proq 1940-yillardagi noaniq qonunga murojaat qilmoqdalar.",
+   "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796292000,
+   "date": "2026-12-03"
+  },
+  {
    "title": "Nvidia vakili Huang Senatga Xitoyning geosiyosiy xavflarini \"aniq ko'rmaganligini\" aytadi",
    "summary": "Bosh direktor o'z kompaniyasining ilg'or AI chiplari Xitoyga qanday yetib borayotgani, shuningdek, AQSh rasmiylarining ta'kidlashicha, Xitoy razvedkasi bilan aloqada bo'lgan Elis Xuan bilan munosabatlari borasida savollarga duch keladi.",
    "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
@@ -349,16 +359,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796292000,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Kasalxonalar, maktablar va elektr stansiyalariga xakerlik to'lovlarini to'lash taqiqlanadi",
-   "summary": "Davlat tomonidan moliyalashtiriladigan tashkilotlar va milliy infratuzilma ortidagi firmalar xakerlarga pul to'lasalar, jarimaga tortilishi mumkin.",
-   "link": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796259158,
    "date": "2026-12-03"
   },
   {
