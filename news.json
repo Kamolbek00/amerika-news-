@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-04 20:08 UTC",
+ "updated": "2026-12-04 21:03 UTC",
  "items": [
-  {
-   "title": "Trampning sobiq maslahatchisi Jon Bolton maxfiy materiallar bilan noto'g'ri ishlashda ayblanib qamoqqa olindi",
-   "summary": "Trampning sobiq milliy xavfsizlik bo'yicha maslahatchisi olti oylik qamoq jazosiga hukm qilindi.",
-   "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796414598,
-   "date": "2026-12-04"
-  },
   {
    "title": "AQSh Oliy sudi Fort-Xud hujumchisining qatl etilishini to'xtatmaydi",
    "summary": "2009-yilda Texasdagi bazada 13 nafar qurolsiz askarni o'ldirgan Nidal Hasanning qatl etilishi bir necha bor kechiktirilgan edi.",
@@ -18,7 +8,37 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1796414189,
+   "ts": 1796418052,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Federal sud Kennedi markazining asosiy binosini ta'mirlash uchun yopishga ruxsat berdi",
+   "summary": "Sudya markazning asosiy inshootlari va uning moliyaviy ahvoli shunchalik \"juda achinarli holatda\"ki, to'liq yopilishdan boshqa har qanday narsa \"jamoatchilik manfaatlariga zarar yetkazishi\" mumkinligini yozdi.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796417752,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Vuds hali ham qaytish turnirida tempdan orqada qolmoqda",
+   "summary": "Tayger Vuds Bagama orollarida o'tkazilgan Hero World Challenge musobaqasining ikkinchi raundida biroz yaxshilangan natija bilan beshta bogey va ikkita \"birdi\"ni qo'lga kiritdi.",
+   "link": "https://www.bbc.co.uk/sport/golf/articles/c6m2lxdgjjx2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796417421,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Trampning sobiq maslahatchisi Jon Bolton maxfiy materiallar bilan noto'g'ri ishlashda ayblanib qamoqqa olindi",
+   "summary": "Trampning sobiq milliy xavfsizlik bo'yicha maslahatchisi olti oylik qamoq jazosiga hukm qilindi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796415229,
    "date": "2026-12-04"
   },
   {
@@ -49,6 +69,16 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796412558,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "U sobiq eri va uning oilasiga millionlab pul sarfladi - keyin ular uni shafqatsizlarcha o'ldirishdi",
+   "summary": "Abbi Choyning o'ldirilishi Gonkongni larzaga solgan eng mashhur qotilliklardan biridir.",
+   "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796410939,
    "date": "2026-12-04"
   },
   {
@@ -116,7 +146,7 @@
    "summary": "Tramp agentlikni tarqatib yuborganidan beri Qo'shma Shtatlar Xalqaro Taraqqiyot Agentligi veb-sayti muzlatib qo'yilgan edi. Yangi hujjatlar endigina e'lon qilindi va FQB ba'zi xodimlar bilan suhbatlashdi.",
    "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796406160,
    "date": "2026-12-04"
@@ -139,16 +169,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796400012,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Norris Abu-Dabidagi mashg'ulotlarda Verstappenga boshchilik qilmoqda",
-   "summary": "McLaren vakili Lando Norris Abu-Dabi Gran-prisida juma kuni bo'lib o'tgan mashg'ulotda Red Bull vakili Maks Verstappendan eng tezkori bo'ldi.",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796397592,
    "date": "2026-12-04"
   },
   {
@@ -302,16 +322,6 @@
    "date": "2026-12-04"
   },
   {
-   "title": "AQSh ish beruvchilari noyabr oyida qo'shilganidan ko'proq ish o'rinlarini qisqartirishdi",
-   "summary": "Ishsizlik nafaqasi uchun yangi arizalar o'nlab yillardagi eng past darajaga tushdi. Mehnat departamenti juma kuni noyabr oyi uchun ishga yollash bo'yicha hisobot beradi.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796377428,
-   "date": "2026-12-04"
-  },
-  {
    "title": "NSA sun'iy intellekt laboratoriyalari shifrlash vositalarida zaifliklarni aniqlaganini aytdi",
    "summary": "Milliy xavfsizlik agentligining ta'kidlashicha, sun'iy intellekt laboratoriyalari butun internet xavfsizligining matematik asoslarini nishonga olgan holda shifrlashga potentsial tahdidni aniqlagan.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools",
@@ -349,16 +359,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796365942,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Gonkonglik taniqli shaxs Abbi Choyning sobiq eri va qaynonalari qotillikda aybdor deb topildi",
-   "summary": "Choyning mashhurligi va uning o'limining dahshatli tabiati tufayli bu ish Gonkongda shov-shuvga sabab bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796359128,
    "date": "2026-12-04"
   },
   {
