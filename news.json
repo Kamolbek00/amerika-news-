@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-04 05:47 UTC",
+ "updated": "2026-12-04 06:52 UTC",
  "items": [
+  {
+   "title": "Angliya kubogidagi eng tezkor va hech qachon ko'rilmaydigan gol",
+   "summary": "Garet Morris Angliya kubogi folklorida alohida o'rin tutadi, chunki u musobaqada kiritilgan eng tezkor gol deb hisoblanadi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796366158,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Venesuela saylovlarida g'olib chiqqan Edmundo Gonsales Ispaniyadagi surgundan qaytdi",
+   "summary": "Venesuelaning so'nggi prezidentlik saylovlarida g'olib sifatida tan olingan iste'fodagi elchi Gonsales payshanba kuni surgundan qaytdi, bu hibsga olinmaslik uchun mamlakatni tark etganidan ikki yildan ko'proq vaqt o'tgach sodir bo'ldi.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796365942,
+   "date": "2026-12-04"
+  },
   {
    "title": "Bitcoin sun'iy intellekt shifrlash qo'rquvi tufayli ikki yillik eng past ko'rsatkichga yetdi",
    "summary": "Dunyoning eng yirik texnologiya firmalaridan ba'zilari tashkilotlarni shifrlash tizimlarini yangilashga chaqirdi.",
@@ -82,6 +102,16 @@
    "date": "2026-12-04"
   },
   {
+   "title": "Troyning Premer-ligadagi haftaning eng yaxshi jamoasi kim bo'ldi?",
+   "summary": "Bu mavsumda Premer-liganing har bir turidan so'ng, Troy Deeney bizga haftaning eng yaxshi jamoasini taqdim etadi. Uning tanlovlariga qo'shilasizmi?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796342694,
+   "date": "2026-12-04"
+  },
+  {
    "title": "Jensen Huangning aytishicha, sun'iy intellekt chiplari Senatning shafqatsiz tinglovida Xitoyga noqonuniy ravishda olib kirilgan bo'lishi mumkin",
    "summary": "Nvidia rahbari sun'iy intellekt chiplari kontrabandasi, xitoylik josus bilan nikohdan tashqari munosabatlari va milliy xavfsizlik bilan bog'liq muammolar tufayli AQSh qonun chiqaruvchilari tomonidan qattiq tanqidlarga duch kelmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
@@ -122,16 +152,6 @@
    "date": "2026-12-03"
   },
   {
-   "title": "\"Men poygada edim\" - Vuds Turga qaytishda 77 ochko to'pladi",
-   "summary": "Tiger Vuds ikki yildan ortiq vaqt ichida birinchi marta PGA turida raqobatbardosh golfga qaytganida o'zini \"kun bo'yi poyga qilayotgandek\" his qilganini aytdi.",
-   "link": "https://www.bbc.co.uk/sport/golf/articles/ckx27y6231yxo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796336698,
-   "date": "2026-12-03"
-  },
-  {
    "title": "\"Liverpul\"ning ochilish o'yinida xatolik yuz berdi, deb xabar berdi bosh hakam \"Sanderlend\"ga.",
    "summary": "\"Sanderlend\" bosh hakami \"Liverpul\"ning \"Enfild\"da \"Qora mushuklar\"ning 2:1 hisobidagi mag'lubiyatidagi dastlabki golga tayyorgarlik jarayonida \"xatolik\" bo'lganini tan oldi.",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqd01y7zvdp1o?at_medium=RSS&at_campaign=rss",
@@ -162,16 +182,6 @@
    "date": "2026-12-03"
   },
   {
-   "title": "VAR uchun yomon oy - lekin aslida yomonlashdimi?",
-   "summary": "Premer-ligada VAR bilan bog'liq bahslar bir oy davom etdi, eng qizig'i Viktor Gyokeres haqidagi voqea. Vaziyat yomonlashyaptimi?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cklyew1d45xjo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796324575,
-   "date": "2026-12-03"
-  },
-  {
    "title": "Xitoy odamlar va robotlar o'rtasidagi munosabatlarni tartibga solishga harakat qilmoqda",
    "summary": "Taklif etilayotgan qoidalar odamlarning robotlarga oshiq bo'lishining oldini olish va \"ortiqcha hissiy hamrohlik\"ni cheklashga qaratilgan.",
    "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
@@ -196,7 +206,7 @@
    "summary": "Bahraynning Qalʼat al-Bahrayn nomi bilan tanilgan qalʼasi YUNESKO tomonidan qariyb 4500 yillik uzluksiz istiloning \"ajoyib namunasi\" deb atalgan narsani ifodalaydi.",
    "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796319294,
    "date": "2026-12-03"
@@ -272,9 +282,9 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Nvidia vakili Huang Senatga Xitoyning geosiyosiy xavflarini \"aniq ko'rmaganligini\" aytadi",
-   "summary": "Bosh direktor o'z kompaniyasining ilg'or AI chiplari Xitoyga qanday yetib borayotgani, shuningdek, AQSh rasmiylarining ta'kidlashicha, Xitoy razvedkasi bilan aloqada bo'lgan Elis Xuan bilan munosabatlari borasida savollarga duch keladi.",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+   "title": "Immigratsiya himoyachilari Tramp ma'muriyatini sudga berish uchun noaniq qonunga murojaat qilmoqdalar",
+   "summary": "Prezident Trampning immigratsiyaga qarshi choralari ularga zarar yetkazganini aytgan odamlar, oxir-oqibat federal hukumatni sudga berish umidida, tobora ko'proq 1940-yillardagi noaniq qonunga murojaat qilmoqdalar.",
+   "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
@@ -282,9 +292,9 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Immigratsiya himoyachilari Tramp ma'muriyatini sudga berish uchun noaniq qonunga murojaat qilmoqdalar",
-   "summary": "Prezident Trampning immigratsiyaga qarshi choralari ularga zarar yetkazganini aytgan odamlar, oxir-oqibat federal hukumatni sudga berish umidida, tobora ko'proq 1940-yillardagi noaniq qonunga murojaat qilmoqdalar.",
-   "link": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+   "title": "Nvidia vakili Huang Senatga Xitoyning geosiyosiy xavflarini \"aniq ko'rmaganligini\" aytadi",
+   "summary": "Bosh direktor o'z kompaniyasining ilg'or AI chiplari Xitoyga qanday yetib borayotgani, shuningdek, AQSh rasmiylarining ta'kidlashicha, Xitoy razvedkasi bilan aloqada bo'lgan Elis Xuan bilan munosabatlari borasida savollarga duch keladi.",
+   "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
@@ -299,16 +309,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796280946,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Kubaliklar cho'kib ketgan yuk kemasidan tovarlarni olib chiqish uchun dengizda jasorat ko'rsatishdi",
-   "summary": "O'tgan hafta Kuba porti yaqinida Halima konteyner kemasining cho'kib ketishi mamlakatdagi og'ir iqtisodiy inqirozdan aziyat chekayotgan aholi uchun kutilmagan sovg'a bo'ldi.",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796280171,
    "date": "2026-12-03"
   },
   {
