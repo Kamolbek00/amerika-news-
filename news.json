@@ -1,14 +1,24 @@
 {
- "updated": "2026-12-04 22:56 UTC",
+ "updated": "2026-12-04 23:55 UTC",
  "items": [
   {
-   "title": "AQShda noyabr oyida ish o'rinlarining o'sishi to'xtab qoldi, 6000 ta ish o'rni yo'qoldi",
-   "summary": "AQSh mehnat bozori o'tgan oyda to'xtab qoldi. Ish beruvchilar noyabr oyida 6000 ta ish o'rnini qisqartirishdi va sentyabr va oktyabr oylari uchun ish o'rinlarining o'sishi kamaytirildi.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
+   "title": "Hormuz bo'g'ozida AQSh qiruvchi samolyoti urib tushirilgan uchuvchi qutqarildi",
+   "summary": "Juma kuni Hormuz bo'g'ozida Amerikaning F-16 qiruvchi samolyoti halokatga uchradi va uning uchuvchisi AQSh dron kemasi tomonidan qutqarib qolindi.",
+   "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796427889,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "10 yil o'tgach, \"Pizzagate\" AQShdagi siyosiy munozarani qanday o'zgartirdi",
+   "summary": "O'n yil oldin, bir kishi Vashingtondagi (Kolumbiya okrugi) mahalladagi pitsa do'koniga kirib, o'q uza boshladi. \"Pizzagate\" — hozirda nomi bilan tanilgan — Amerika siyosatida o'chmas iz qoldirdi.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6060531/10-years-on-how-pizzagate-changed-political-discourse-in-the-u-s",
+   "ok": true,
+   "cat": "Siyosat",
    "source": "NPR",
-   "ts": 1796424530,
+   "ts": 1796426939,
    "date": "2026-12-04"
   },
   {
@@ -29,16 +39,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796422615,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Tramp jazz afsonasi Billi Holideyni vafotidan keyin afv etdi",
-   "summary": "Trampning avfi jazz qo'shiqchisi giyohvand moddalar saqlagani uchun sudlanganidan deyarli 80 yil o'tgach yuz berdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796421357,
    "date": "2026-12-04"
   },
   {
@@ -286,7 +286,7 @@
    "summary": "NPR muxbiri A. Martinez Merilend shtatidan demokrat senator Kris Van Xollendan Nvidia bosh direktori Jensen Xuang qonun chiqaruvchilar oldida paydo bo'lganidan keyin qanday savollar qolganini so'radi.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796384557,
    "date": "2026-12-04"
@@ -392,14 +392,14 @@
    "date": "2026-12-03"
   },
   {
-   "title": "Nvidia vakili Huang Senatga Xitoyning geosiyosiy xavflarini \"aniq ko'rmaganligini\" aytadi",
-   "summary": "Bosh direktor o'z kompaniyasining ilg'or AI chiplari Xitoyga qanday yetib borayotgani, shuningdek, AQSh rasmiylarining ta'kidlashicha, Xitoy razvedkasi bilan aloqada bo'lgan Elis Xuan bilan munosabatlari borasida savollarga duch keladi.",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+   "title": "Kompaniyalarning ta'kidlashicha, yangi ishga qabul qilinganlarga sun'iy intellekt fokuslaridan ko'ra tanqidiy fikrlash ko'nikmalari ko'proq kerak",
+   "summary": "Texnologiyalar juda tez o'zgarib borayotgan bir paytda, ish beruvchilar yangi ishchilarga hamqadam bo'lishga yordam beradi deb o'ylaydigan narsa eski uslubdagi yumshoq ko'nikmalar ekanligi ma'lum bo'ldi.",
+   "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
    "ok": true,
-   "cat": "Texnologiya",
+   "cat": "Iqtisod",
    "source": "NPR",
-   "ts": 1796292000,
-   "date": "2026-12-03"
+   "ts": 1796205600,
+   "date": "2026-12-02"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
