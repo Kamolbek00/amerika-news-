@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-05 09:00 UTC",
+ "updated": "2026-12-05 10:01 UTC",
  "items": [
+  {
+   "title": "AQSh Nikaragua fuqarosini Meksikaga deportatsiya qilganini aytdi. U aslida Afrikada qoldi",
+   "summary": "Himoyachilarning ta'kidlashicha, Ruddi Senteno Morales ishi Tramp ma'muriyatining migrantlarni ular bilan hech qanday aloqasi bo'lmagan mamlakatlarga tezda deportatsiya qilishining ba'zi xavflarini ta'kidlaydi.",
+   "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796464800,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Ba'zi bemorlar uchun psixodelik davolash yangi muammolarni keltirib chiqaradi",
+   "summary": "Psixodelik dorilar ruhiy salomatlikni saqlashni o'zgartirishi mumkin, ammo ba'zi tarafdorlar va tadqiqotchilar ushbu dorilarni qo'llaganidan keyin doimiy muammolarga duch kelgan odamlarga ko'proq e'tibor qaratish kerakligini ta'kidlaydilar.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796464800,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "\"Bu favqulodda holat.\" Shaharlar falokat rejalari bilan Medicaid chegirmalariga tayyorlanmoqda",
+   "summary": "\"Hodisa buyrug'i\" protokollari birinchi marta 1970-yillarda o'rmon yong'inlari bilan kurashish uchun ishlab chiqilgan. Hozirda bir nechta shaharlar ulardan Medicaidning keskin qisqartirishlarini joriy etishda yordam berish uchun foydalanmoqda. 40 000 kishi uchun tibbiy sug'urta",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796464800,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Antropik investor sun'iy intellektdan kelib chiqadigan \"insoniyatning yo'q bo'lib ketishi\" xavfi haqida ogohlantirmoqda",
+   "summary": "Skype asoschilaridan biri va antropik investor Jaan Tallinn BBCga hukumatlar sun'iy intellektning haqiqiy ta'siriga tayyor emasligini va uni tartibga solish choralarini ko'rishlari kerakligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796462094,
+   "date": "2026-12-05"
+  },
   {
    "title": "Makilroy Avstraliya ochiq chempionatida peshqadamdan to'qqiz ochko ortda qoldi",
    "summary": "Rori Makilroy Xoakin Nimannga ko'proq imkoniyatni boy berganidan so'ng, Avstraliya ochiq chempionatida g'alaba qozonishi ehtimoli kamligini aytdi.",
@@ -19,6 +59,26 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796460039,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Cummins bilan bog'liq muammolarga qaramay, Bancroft sinov bahslarida",
+   "summary": "Avstraliya terma jamoasi bosh murabbiyi Endryu Makdonaldning aytishicha, Kameron Bankroft zımpara qog'ozi bilan bog'liq mojaro tufayli Pat Kammins bilan bo'lgan muammolarga qaramay, Yangi Zelandiya test seriyasida ishtirok etishi mumkin.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796459367,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Pokistondagi konga qilingan jangarilar hujumida besh kishi halok bo'ldi va xorijlik garovga olindi",
+   "summary": "Xabarlarga ko'ra, Balujistondagi Reko Diq kon qazish loyihasida garovga olinganlar orasida avstraliyaliklar va janubiy afrikaliklar ham bor.",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796458236,
    "date": "2026-12-05"
   },
   {
@@ -86,7 +146,7 @@
    "summary": "AQSh Vakillar palatasi qonun chiqaruvchilari Jensen Huangning Senatdagi shov-shuvli tinglovidan oldin shu hafta boshida uning qariyb 12 soatlik yopiq eshiklar ortidagi ko'rsatmalaridan 253 sahifalik transkriptni e'lon qilishdi.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796442594,
    "date": "2026-12-04"
@@ -162,16 +222,6 @@
    "date": "2026-12-04"
   },
   {
-   "title": "MakKenna chempionlik kamarini himoya qilishdan oldin og'ir vazn toifasidagi jangda janjal chiqdi",
-   "summary": "Vladislav Sirenko Ar-Riyoddagi jang paytida sobiq og'ir vazn toifasidagi chempion Charlz Martin uni tishlab olganini aytmoqda, irlandiyalik Aaron MakKenna esa o'rta vazn toifasidagi chempionlik kamarini himoya qilmoqda.",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/c54gnwgrjmxvo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796422722,
-   "date": "2026-12-04"
-  },
-  {
    "title": "Demokratlar Trampni tergov qilish bo'yicha saboq oldilar. Bu safar ularni qo'llay olishadimi?",
    "summary": "Demokratlar qo'mita bolg'alarini o'z qo'llariga olishga tayyorgarlik ko'rayotgan bir paytda, ular ko'pchilikni qo'lga kiritgan oxirgi paytdagi saboqlar ma'muriyatni ularning nazorat talablarini bajarishga qanday majburlash mumkinligini ko'rsatmoqda.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time",
@@ -192,53 +242,13 @@
    "date": "2026-12-04"
   },
   {
-   "title": "Federal sud Kennedi markazining asosiy binosini ta'mirlash uchun yopishga ruxsat berdi",
-   "summary": "Sudya markazning asosiy inshootlari va uning moliyaviy ahvoli shunchalik \"juda achinarli holatda\"ki, to'liq yopilishdan boshqa har qanday narsa \"jamoatchilik manfaatlariga zarar yetkazishi\" mumkinligini yozdi.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796417752,
-   "date": "2026-12-04"
-  },
-  {
    "title": "Oliy sud Fort-Xudda otishma uyushtirgan Nidal Hasanning qatl etilishini tasdiqladi",
    "summary": "Hasan va uning yuridik jamoasi chorshanba kuni kechqurun qatlni to'xtatish uchun favqulodda so'rov yuborishdi.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
    "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796413397,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Jon Bolton maxfiy materiallarni tarqatgani uchun 6 oylik qamoq jazosiga hukm qilindi",
-   "summary": "Bolton Prezident Trampning sobiq milliy xavfsizlik bo'yicha maslahatchisi bo'lgan, keyinchalik prezidentning ashaddiy tanqidchisiga aylangan.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
-   "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
-   "ts": 1796412831,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "U sobiq eri va uning oilasiga millionlab pul sarfladi - keyin ular uni shafqatsizlarcha o'ldirishdi",
-   "summary": "Abbi Choyning o'ldirilishi Gonkongni larzaga solgan eng mashhur qotilliklardan biridir.",
-   "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796410939,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Texnologiya gigantlari qirol bilan uchrashuvdan so'ng sun'iy intellektni rivojlantirish bo'yicha 10 ta qoidaga rozi bo'lishdi",
-   "summary": "Texnologiya yetakchilari bilan uchrashuvdan so'ng, Dumfries House tamoyillari mas'uliyat va insonga yo'naltirilgan AIga qaratilgan.",
-   "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796408760,
+   "ts": 1796413397,
    "date": "2026-12-04"
   },
   {
@@ -249,16 +259,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796406322,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "FQB agentlik veb-saytida yangi joylashtirilgan hujjatlar bo'yicha USAIDning sobiq amaldorlari bilan suhbatlashdi",
-   "summary": "Tramp agentlikni tarqatib yuborganidan beri Qo'shma Shtatlar Xalqaro Taraqqiyot Agentligi veb-sayti muzlatib qo'yilgan edi. Yangi hujjatlar endigina e'lon qilindi va FQB ba'zi xodimlar bilan suhbatlashdi.",
-   "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796406160,
    "date": "2026-12-04"
   },
   {
