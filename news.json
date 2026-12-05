@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 23:55 UTC",
+ "updated": "2026-12-05 01:19 UTC",
  "items": [
   {
    "title": "Hormuz bo'g'ozida AQSh qiruvchi samolyoti urib tushirilgan uchuvchi qutqarildi",
@@ -8,7 +8,47 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1796427889,
+   "ts": 1796433002,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Mora sues CSU, alleges school used false claims to fire him, avoid $8M buyout",
+   "summary": "Jim Mora sued Colorado State system chancellor Tony Frank and the system's board of governors on Friday, alleging the school manufactured reasons to fire him to avoid paying a roughly $8 million buyou",
+   "link": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796429729,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Buckeyes opt against playing in bowl game, citing 'health and safety' reasons",
+   "summary": "Ohio State, citing \"the health and safety of our team\" being at risk, opted not to play in a bowl game after missing out on the College Football Playoff.",
+   "link": "https://www.espn.com/college-football/story/_/id/50686570/ohio-state-opts-bowl-game-missing-cfp",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796429729,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "UMass puts hoops coach Martin on leave after leaked audio recording",
+   "summary": "UMass has put basketball coach Frank Martin on administrative leave with pay, with sources telling ESPN that the decision is tied to a leaked audio recording.",
+   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50685324/sources-umass-put-frank-martin-administrative-leave",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796429728,
+   "date": "2026-12-04"
+  },
+  {
+   "title": "Kelly headed back to Oregon as offensive coordinator, sources say",
+   "summary": "Kelly, the former Ducks head coach who led them to the national title game, agreed to become Oregon's offensive coordinator, sources told ESPN's Pete Thamel.",
+   "link": "https://www.espn.com/college-football/story/_/id/50687731/chip-kelly-returning-oregon-ducks-offensive-coordinator",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796429728,
    "date": "2026-12-04"
   },
   {
