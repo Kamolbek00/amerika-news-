@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-05 04:45 UTC",
+ "updated": "2026-12-05 05:45 UTC",
  "items": [
+  {
+   "title": "Tramp Signal suhbatiga jurnalist qo'shgan BMT elchisi Mayk Valtsni matbuot kotibi etib tayinladi",
+   "summary": "O'tgan yili Signal telekanalidagi Husiy isyonchilariga qarshi zarbalar haqidagi nozik suhbatga tasodifan jurnalistni qo'shganidan so'ng, milliy xavfsizlik bo'yicha yuqori lavozimni tark etgan Birlashgan Millatlar Tashkiloti elchisi Mayk Valts bo'ladi.",
+   "link": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796448806,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Hormuz bo'g'ozida AQSh qiruvchi samolyoti urib tushirilgan uchuvchi qutqarildi",
+   "summary": "Donald Trampning aytishicha, uchuvchi \"juda yaxshi holatda\" va \"samolyotga nima bo'lganini hech kim aniq bilmaydi\".",
+   "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796443062,
+   "date": "2026-12-05"
+  },
   {
    "title": "Nvidia vakili Huang Vakillar palatasi tomonidan so'roq qilinganida 138 marta \"esimda yo'q\" deb aytdi",
    "summary": "AQSh Vakillar palatasi qonun chiqaruvchilari Jensen Huangning Senatdagi shov-shuvli tinglovidan oldin shu hafta boshida uning qariyb 12 soatlik yopiq eshiklar ortidagi ko'rsatmalaridan 253 sahifalik transkriptni e'lon qilishdi.",
@@ -136,7 +156,7 @@
    "summary": "Bolton Prezident Trampning sobiq milliy xavfsizlik bo'yicha maslahatchisi bo'lgan, keyinchalik prezidentning ashaddiy tanqidchisiga aylangan.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796412831,
    "date": "2026-12-04"
@@ -169,16 +189,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796408760,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Rossiya yadroviy markazidagi jiddiy hodisada besh kishi halok bo'ldi, deyishmoqda rasmiylar",
-   "summary": "Sarovning yopiq shaharchasidagi muhim tadqiqot muassasasi baxtsiz hodisa haqida xabar berdi, ammo mahalliy rasmiylar xavotirga o'rin yo'qligini aytishmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796408392,
    "date": "2026-12-04"
   },
   {
@@ -239,16 +249,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796396382,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Sharqiy Potomakning kelajagi noma'lum. Golfchilar to'p va axlat qutilari bilan kelishda davom etmoqdalar",
-   "summary": "Vashingtondagi Sharqiy Potomak bog'i sudya qarori bilan ochiq, ammo golf maydonchasi operatorisiz. Aholi sevimli bog'ni saqlab qolish uchun boshqa sa'y-harakatlar bilan bir qatorda axlat yig'ishga ham qo'shilishdi.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796394302,
    "date": "2026-12-04"
   },
   {
