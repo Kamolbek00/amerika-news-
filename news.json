@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-05 20:29 UTC",
+ "updated": "2026-12-05 21:25 UTC",
  "items": [
-  {
-   "title": "\"Lester\" ligadan tashqari \"Dover\"ni beshta gol bilan mag'lub etib, uchinchi bosqichga yo'l oldi",
-   "summary": "Emil Riis va Caleb Okoli ikkitadan gol urib, \"Lester\" ligadan tashqari \"Dover Athletic\"ni 5:0 hisobida mag'lub etib, Angliya Kubogining uchinchi bosqichiga yo'l oldi.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796501412,
-   "date": "2026-12-05"
-  },
   {
    "title": "AQSh harbiylari Fort-Xudga hujum qilgan shaxsni otib tashlash yo'li bilan qatl etdi",
    "summary": "1961-yildan beri AQSh harbiylari tomonidan birinchi marta amalga oshirilgan qatl uzoq yillar davom etgan sud jarayonining mavzusi bo'lib kelgan.",
@@ -18,7 +8,57 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1796501299,
+   "ts": 1796504562,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "OpenAI va Anthropic’ning ta’kidlashicha, ularning kashfiyoti AQSh shifrlash bo‘yicha ogohlantirishiga sabab bo‘lgan",
+   "summary": "Ikkala firma xavfsizlik tizimlaridagi zaif tomonlarni aniqlaganliklarini va bu haqda Milliy xavfsizlik agentligiga ma'lum qilganliklarini aytishmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796504186,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Luigi Mangionening advokatlari unga 25 yillik maksimal qamoq jazosini so'rashmoqda",
+   "summary": "28 yoshli Luigi Mangione avgust oyida UnitedHealthcare bosh direktori Brayan Tompsonning 2024-yilda o'ldirilgani uchun federal ayblovlarga iqror bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796503573,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Pokistondagi konga qilingan jangarilar hujumida besh kishi halok bo'ldi va xorijlik garovga olindi",
+   "summary": "Xabarlarga ko'ra, Balujistondagi Reko Diq kon qazish loyihasida garovga olinganlar orasida avstraliyaliklar va janubiy afrikaliklar ham bor.",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796502655,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Wiegman Jahon chempionati yaqinlashib kelayotgan bir paytda Angliya 2.0 ni tashkil qiladi",
+   "summary": "Angliya terma jamoasining 2027 yilgi ayollar o'rtasidagi jahon chempionatiga yo'llanmasi ishonchli, ammo murabbiy Sarina Vigman tarkibni unga tayyorgarlik ko'rish jarayonida qanday rivojlantirmoqda?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796499075,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "\"Manchester Yunayted\" - \"Koventri\" o'yini muxlislarning to'sig'idan so'ng 95 daqiqa kechikish bilan boshlandi",
+   "summary": "Shanba kuni \"Manchester Yunayted\"ning \"Koventri Siti\"ga qarshi o'yini belgilangan vaqtdan bir soat 35 daqiqa keyin boshlanadi, chunki muxlislar o'yinchilarning \"Old Trafford\" klubining Carrington mashg'ulot maydonidan chiqib ketishiga to'sqinlik qilishgan.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796498855,
    "date": "2026-12-05"
   },
   {
@@ -72,16 +112,6 @@
    "date": "2026-12-05"
   },
   {
-   "title": "Pokistondagi konga qilingan jangarilar hujumida besh kishi halok bo'ldi va xorijlik garovga olindi",
-   "summary": "Xabarlarga ko'ra, Balujistondagi Reko Diq kon qazish loyihasida garovga olinganlar orasida avstraliyaliklar va janubiy afrikaliklar ham bor.",
-   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796494087,
-   "date": "2026-12-05"
-  },
-  {
    "title": "Tramp Changni mag'lub etib, ketma-ket uchinchi marta Buyuk Britaniya finaliga chiqdi",
    "summary": "Dunyoning sobiq birinchi raqamli tennischisi Judd Tramp xitoylik Chang Bingyu ustidan g'alaba qozonib, ketma-ket uchinchi yil Buyuk Britaniya chempionati finaliga yo'l oldi.",
    "link": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
@@ -89,26 +119,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796493483,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Tramp Kaliforniya o'rmoniga kino yulduzi Jon Ueyn sharafiga nom berdi",
-   "summary": "Trampning San-Bernardino milliy o'rmonining nomini o'zgartirishi aktyorning ismi yaqin atrofdagi aeroportdan olib tashlanganidan keyin yuz berdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796489978,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Letargik holatdagi \"Liverpul\" \"Iraola\"ning intensivligini saqlab qolish uchun kurashmoqda",
-   "summary": "\"Liverpul\" \"Chelsi\"ga qarshi 3:0 hisobidagi mag'lubiyatda mavsumning eng yomon yarmini o'tkazganidan so'ng, bu hafta Andoni Iraolaning \"oyoqli\" jamoasi uchun haqiqat sinovi bo'ldi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796488783,
    "date": "2026-12-05"
   },
   {
@@ -279,16 +289,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796438055,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Jensen Huangning Vashingtondagi haftasidagi eng katta kashfiyotlar",
-   "summary": "Nvidia rahbari qonun chiqaruvchilar tomonidan ommaviy va xususiy tinglovlarda bir necha soat davomida so'roq qilindi.",
-   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796436506,
    "date": "2026-12-05"
   },
   {
