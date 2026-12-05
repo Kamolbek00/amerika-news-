@@ -1,55 +1,45 @@
 {
- "updated": "2026-12-05 01:19 UTC",
+ "updated": "2026-12-05 02:39 UTC",
  "items": [
   {
-   "title": "Hormuz bo'g'ozida AQSh qiruvchi samolyoti urib tushirilgan uchuvchi qutqarildi",
-   "summary": "Juma kuni Hormuz bo'g'ozida Amerikaning F-16 qiruvchi samolyoti halokatga uchradi va uning uchuvchisi AQSh dron kemasi tomonidan qutqarib qolindi.",
-   "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+   "title": "Tramp Nvidia bosh direktori Kongressdagi tanqididan keyin Jensen Huangni himoya qildi",
+   "summary": "AQSh prezidenti chiplarni \"dunyodagi eng kuchli qurol\" deb atadi va Huangni himoya qilish kerakligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1796433002,
+   "ts": 1796438055,
    "date": "2026-12-05"
   },
   {
-   "title": "Mora sues CSU, alleges school used false claims to fire him, avoid $8M buyout",
-   "summary": "Jim Mora sued Colorado State system chancellor Tony Frank and the system's board of governors on Friday, alleging the school manufactured reasons to fire him to avoid paying a roughly $8 million buyou",
-   "link": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796429729,
-   "date": "2026-12-04"
+   "title": "Jensen Huangning Vashingtondagi haftasidagi eng katta kashfiyotlar",
+   "summary": "Nvidia rahbari qonun chiqaruvchilar tomonidan ommaviy va xususiy tinglovlarda bir necha soat davomida so'roq qilindi.",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796436506,
+   "date": "2026-12-05"
   },
   {
-   "title": "Buckeyes opt against playing in bowl game, citing 'health and safety' reasons",
-   "summary": "Ohio State, citing \"the health and safety of our team\" being at risk, opted not to play in a bowl game after missing out on the College Football Playoff.",
-   "link": "https://www.espn.com/college-football/story/_/id/50686570/ohio-state-opts-bowl-game-missing-cfp",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796429729,
-   "date": "2026-12-04"
+   "title": "Huangning yopiq eshiklar ortidagi ko'rsatmalarida yuzlab \"esimda yo'q\" va \"bilmayman\" degan gaplar bor edi.",
+   "summary": "Yaqinda e'lon qilingan transkriptlarga ko'ra, qariyb 12 soatlik ko'rsatma davomida Nvidia rahbari 138 marta \"esimda yo'q\" va 122 marta \"bilmayman\" deb aytgan.",
+   "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796436138,
+   "date": "2026-12-05"
   },
   {
-   "title": "UMass puts hoops coach Martin on leave after leaked audio recording",
-   "summary": "UMass has put basketball coach Frank Martin on administrative leave with pay, with sources telling ESPN that the decision is tied to a leaked audio recording.",
-   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50685324/sources-umass-put-frank-martin-administrative-leave",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796429728,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Kelly headed back to Oregon as offensive coordinator, sources say",
-   "summary": "Kelly, the former Ducks head coach who led them to the national title game, agreed to become Oregon's offensive coordinator, sources told ESPN's Pete Thamel.",
-   "link": "https://www.espn.com/college-football/story/_/id/50687731/chip-kelly-returning-oregon-ducks-offensive-coordinator",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796429728,
-   "date": "2026-12-04"
+   "title": "AQSh Oliy sudi Fort-Xud hujumchisining qatl etilishini to'xtatmaydi",
+   "summary": "2009-yilda Texasdagi bazada 13 nafar qurolsiz askarni o'ldirgan Nidal Hasanning qatl etilishi bir necha bor kechiktirilgan edi.",
+   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796436024,
+   "date": "2026-12-05"
   },
   {
    "title": "10 yil o'tgach, \"Pizzagate\" AQShdagi siyosiy munozarani qanday o'zgartirdi",
@@ -89,26 +79,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796418882,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Tramp Nvidia bosh direktori Kongressdagi tanqididan keyin Jensen Huangni himoya qildi",
-   "summary": "AQSh prezidenti chiplarni \"dunyodagi eng kuchli qurol\" deb atadi va Huangni himoya qilish kerakligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796418816,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "AQSh Oliy sudi Fort-Xud hujumchisining qatl etilishini to'xtatmaydi",
-   "summary": "2009-yilda Texasdagi bazada 13 nafar qurolsiz askarni o'ldirgan Nidal Hasanning qatl etilishi bir necha bor kechiktirilgan edi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796418052,
    "date": "2026-12-04"
   },
   {
@@ -349,16 +319,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796380289,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Bitcoin sun'iy intellekt shifrlash qo'rquvi tufayli ikki yillik eng past ko'rsatkichga yetdi",
-   "summary": "Dunyoning eng yirik texnologiya firmalaridan ba'zilari tashkilotlarni shifrlash tizimlarini yangilashga chaqirdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796378972,
    "date": "2026-12-04"
   },
   {
