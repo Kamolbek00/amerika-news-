@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-05 05:45 UTC",
+ "updated": "2026-12-05 06:46 UTC",
  "items": [
+  {
+   "title": "Regulate AI worldwide or risk extinction, Anthropic investor warns",
+   "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796453123,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Florida's Murray confirms she was 'physically attacked' in detailed social media post",
+   "summary": "In the hope of addressing \"speculation\" about the incident, Florida Gators guard Moriah Murray, in a statement posted to social media on Friday, said that she was \"physically attacked\" during an incid",
+   "link": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796450807,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Kelly headed back to Oregon as offensive coordinator",
+   "summary": "Chip Kelly, the former Ducks head coach who led them to the national title game, is returning to Oregon as its new offensive coordinator, agreeing to a three-year, $8.5 million deal.",
+   "link": "https://www.espn.com/college-football/story/_/id/50687731/chip-kelly-returning-oregon-ducks-offensive-coordinator",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796450807,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Buckeyes opt against playing in bowl game, citing 'health and safety' reasons",
+   "summary": "Ohio State, citing \"the health and safety of our team\" being at risk, opted not to play in a bowl game after missing out on the College Football Playoff.",
+   "link": "https://www.espn.com/college-football/story/_/id/50686570/ohio-state-opts-bowl-game-missing-cfp",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796450807,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Hawks end Sixers' perfect run in clutch games, advance to NBA Cup semifinals",
+   "summary": "The Hawks rode 18 fourth-quarter points from Aaron Wiggins to hand the Sixers their first loss of the season in a clutch game Friday night to advance to the NBA Cup semifinals.",
+   "link": "https://www.espn.com/nba/story/_/id/50690040/hawks-rally-sixers-clutch-advance-nba-cup-semifinals",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796450807,
+   "date": "2026-12-05"
+  },
   {
    "title": "Tramp Signal suhbatiga jurnalist qo'shgan BMT elchisi Mayk Valtsni matbuot kotibi etib tayinladi",
    "summary": "O'tgan yili Signal telekanalidagi Husiy isyonchilariga qarshi zarbalar haqidagi nozik suhbatga tasodifan jurnalistni qo'shganidan so'ng, milliy xavfsizlik bo'yicha yuqori lavozimni tark etgan Birlashgan Millatlar Tashkiloti elchisi Mayk Valts bo'ladi.",
@@ -9,6 +59,16 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796448806,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+   "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+   "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796448310,
    "date": "2026-12-05"
   },
   {
@@ -82,6 +142,16 @@
    "date": "2026-12-05"
   },
   {
+   "title": "Trump overcomes O'Sullivan to reach UK semi-finals",
+   "summary": "Judd Trump holds off Ronnie O'Sullivan to win 6-4 and move into the semi-finals of the UK Championship at York Barbican.",
+   "link": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796429129,
+   "date": "2026-12-05"
+  },
+  {
    "title": "10 yil o'tgach, \"Pizzagate\" AQShdagi siyosiy munozarani qanday o'zgartirdi",
    "summary": "O'n yil oldin, bir kishi Vashingtondagi (Kolumbiya okrugi) mahalladagi pitsa do'koniga kirib, o'q uza boshladi. \"Pizzagate\" — hozirda nomi bilan tanilgan — Amerika siyosatida o'chmas iz qoldirdi.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6060531/10-years-on-how-pizzagate-changed-political-discourse-in-the-u-s",
@@ -129,16 +199,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796417421,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Tahlil: Trampning Nvidia rahbarini to'liq qo'llab-quvvatlashi jiddiy siyosiy xavf bilan birga keladi",
-   "summary": "Entoni Zurcherning yozishicha, prezidentning Jensen Xuangni qo'llab-quvvatlashi uning partiyasidagi ko'pchiliknikidan ancha past va hatto uning merosini shakllantirishi mumkin.",
-   "link": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796414592,
    "date": "2026-12-04"
   },
   {
@@ -222,13 +282,13 @@
    "date": "2026-12-04"
   },
   {
-   "title": "O'smir Dowmanni ijaraga berish rejasi yo'q - Arteta",
-   "summary": "\"Arsenal\" bosh murabbiyi Mikel Arteta Premer-liga chempionlari yanvar oyida o'smir yarim himoyachi Maks Doumanni ijaraga berishni rejalashtirayotgani haqidagi savolga \"buni amalga oshirish rejasi yo'q\" deb javob berdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
+   "title": "Norris heads Verstappen in Abu Dhabi practice",
+   "summary": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1796400012,
+   "ts": 1796397592,
    "date": "2026-12-04"
   },
   {
@@ -249,16 +309,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796396382,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Angliyani 150 ta bronza medalisiz tasavvur qilib bo'lmaydi",
-   "summary": "Angliya shanba kuni 2027-yilgi ayollar o'rtasidagi Jahon chempionatida o'z o'rnini tasdiqlashga harakat qilayotgan bir paytda, Lyusi Bronz o'z terma jamoasi safida 150-uchrashuvini o'tkazishi mumkin.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796391434,
    "date": "2026-12-04"
   },
   {
@@ -319,16 +369,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796384442,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "O'yin kompaniyalariga bolalarni talon-taroj qutilaridan himoya qilish uchun ko'proq ish qilish buyurildi",
-   "summary": "Hukumat o'yin kompaniyalari bilan tuzilgan kelishuvlar ish bermayotganini aytmoqda, ammo qonunchilikka amal qilmayapti.",
-   "link": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796380289,
    "date": "2026-12-04"
   },
   {
