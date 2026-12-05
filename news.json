@@ -1,14 +1,54 @@
 {
- "updated": "2026-12-05 11:58 UTC",
+ "updated": "2026-12-05 13:02 UTC",
  "items": [
   {
-   "title": "Pokistondagi konga qilingan jangarilar hujumida besh kishi halok bo'ldi va xorijlik garovga olindi",
-   "summary": "Xabarlarga ko'ra, Balujistondagi Reko Diq kon qazish loyihasida garovga olinganlar orasida avstraliyaliklar va janubiy afrikaliklar ham bor.",
-   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "title": "\"Manchester Yunayted\" muxlislari jamoasining mashg'ulot maydonidan chiqishiga to'sqinlik qilishga urinishdi",
+   "summary": "\"Manchester Yunayted\"ning bir guruh muxlislari klubning Carrington mashg'ulot maydonida to'p surishmoqda va shanba kuni \"Old Trafford\"da bo'lib o'tadigan Premer-liga o'yiniga jamoaning ketishiga to'sqinlik qilishni rejalashtirishmoqda.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "Sport",
    "source": "BBC",
-   "ts": 1796471171,
+   "ts": 1796475249,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Bloomberg News muxbiri Devid Pan Bitcoinning qulashi va kripto xavfsizligiga sun'iy intellekt tahdidlari haqida",
+   "summary": "NPR muxbiri Eyder Peralta Bloomberg News muxbiri Devid Pan bilan Bitcoin narxlarining yaqinda pasayishi va sun'iy intellektdagi yutuqlar virtual valyutaning xavfsizligini xavf ostiga qo'yishi mumkinligidan xavotirlar haqida suhbatlashdi.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1796474403,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Uorren Baffetning boyligi global oilani rejalashtirish sa'y-harakatlarini qanday qilib jimgina rag'batlantirdi",
+   "summary": "Bu hafta 96 yoshida vafot etgan Uorren Baffet deyarli barcha boyligini oilaviy jamg'armalarga vasiyat qildi. Bir kishi jimgina global oilani rejalashtirishning asosiy homiysiga aylandi.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1796474395,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Tarixchi Aleksandr Avina Lotin Amerikasidagi Tramp ma'muriyati siyosatini o'rganadi",
+   "summary": "NPR muxbiri Eyder Peralta Arizona shtati universitetining Lotin Amerikasi tarixi bo'yicha dotsenti Aleksandr Avina bilan mintaqadagi Tramp ma'muriyatining siyosati haqida suhbatlashmoqda.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6062156/historian-alexander-avina-examines-trump-administration-policies-in-latin-america",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796474390,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Siyosat haftasi: Jensen Huangning Senatdagi eshituvi; moliyalashtirish to'g'risidagi qonun loyihasi bo'yicha qo'shimcha fikrlar",
+   "summary": "Biz Nvidia Jensen Huangning Senat Bank qo'mitasi oldidagi ajoyib eshituvini, shuningdek, Kongressda shoshilinch zarur bo'lgan hukumat moliyalashtirish qonun loyihasini qabul qilish bo'yicha qarama-qarshi fikrlarni ko'rib chiqamiz.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796474385,
    "date": "2026-12-05"
   },
   {
@@ -18,7 +58,47 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796469656,
+   "ts": 1796473719,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Yalang'och bokschi jang paytida hushidan ketib vafot etdi",
+   "summary": "Polshalik bokschi Yanush Magdon Jordy Fambouma qarshi jang paytida hushidan ketib vafot etdi.",
+   "link": "https://www.bbc.co.uk/sport/articles/cmzx94w3wr1lo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796472647,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "AQSh Oliy sudi Fort-Xud hujumchisining qatl etilishini to'xtatmaydi",
+   "summary": "2009-yilda Texasdagi bazada 13 nafar qurolsiz askarni o'ldirgan Nidal Hasanning qatl etilishi bir necha bor kechiktirilgan edi.",
+   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796472435,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Zimbabvelik yozuvchi nufuzli adabiy mukofotni qo'lga kiritdi, keyin esa sun'iy intellekt ayblovlari paydo bo'ldi",
+   "summary": "Zimbabvelik yozuvchining sun'iy intellekt yozish ayblovlaridan oqlanishi irqiy tarafkashlik, sun'iy intellekt detektorlarining ishonchliligi va inson yozuvini kim belgilashi haqida savollar tug'dirdi.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796472000,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Pokistondagi konga qilingan jangarilar hujumida besh kishi halok bo'ldi va xorijlik garovga olindi",
+   "summary": "Xabarlarga ko'ra, Balujistondagi Reko Diq kon qazish loyihasida garovga olinganlar orasida avstraliyaliklar va janubiy afrikaliklar ham bor.",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796471171,
    "date": "2026-12-05"
   },
   {
@@ -72,31 +152,11 @@
    "date": "2026-12-05"
   },
   {
-   "title": "\"Bu favqulodda holat.\" Shaharlar falokat rejalari bilan Medicaid chegirmalariga tayyorlanmoqda",
-   "summary": "\"Hodisa buyrug'i\" protokollari birinchi marta 1970-yillarda o'rmon yong'inlari bilan kurashish uchun ishlab chiqilgan. Hozirda bir nechta shaharlar ulardan Medicaidning keskin qisqartirishlarini joriy etishda yordam berish uchun foydalanmoqda. 40 000 kishi uchun tibbiy sug'urta",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796464800,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Ba'zi bemorlar uchun psixodelik davolash yangi muammolarni keltirib chiqaradi",
-   "summary": "Psixodelik dorilar ruhiy salomatlikni saqlashni o'zgartirishi mumkin, ammo ba'zi tarafdorlar va tadqiqotchilar ushbu dorilarni qo'llaganidan keyin doimiy muammolarga duch kelgan odamlarga ko'proq e'tibor qaratish kerakligini ta'kidlaydilar.",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796464800,
-   "date": "2026-12-05"
-  },
-  {
    "title": "AQSh Nikaragua fuqarosini Meksikaga deportatsiya qilganini aytdi. U aslida Afrikada qoldi",
    "summary": "Himoyachilarning ta'kidlashicha, Ruddi Senteno Morales ishi Tramp ma'muriyatining migrantlarni ular bilan hech qanday aloqasi bo'lmagan mamlakatlarga tezda deportatsiya qilishining ba'zi xavflarini ta'kidlaydi.",
    "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "AQSh",
    "source": "NPR",
    "ts": 1796464800,
    "date": "2026-12-05"
@@ -109,16 +169,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796462094,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Makilroy Avstraliya ochiq chempionatida peshqadamdan to'qqiz ochko ortda qoldi",
-   "summary": "Rori Makilroy Xoakin Nimannga ko'proq imkoniyatni boy berganidan so'ng, Avstraliya ochiq chempionatida g'alaba qozonishi ehtimoli kamligini aytdi.",
-   "link": "https://www.bbc.co.uk/sport/golf/articles/cwdd1nyj0vv5o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796460979,
    "date": "2026-12-05"
   },
   {
@@ -139,16 +189,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796456913,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "\"Enfild\"dan \"Garvard\"ga: Origi \"Liverpul\" va futboldan keyingi hayot haqida",
-   "summary": "Divok Origi futbolni Garvardga almashtirdi. BBC Sport Liverpulning sobiq hujumchisi bilan suhbatlashdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796453278,
    "date": "2026-12-05"
   },
   {
@@ -212,16 +252,6 @@
    "date": "2026-12-05"
   },
   {
-   "title": "AQSh Oliy sudi Fort-Xud hujumchisining qatl etilishini to'xtatmaydi",
-   "summary": "2009-yilda Texasdagi bazada 13 nafar qurolsiz askarni o'ldirgan Nidal Hasanning qatl etilishi bir necha bor kechiktirilgan edi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796436024,
-   "date": "2026-12-05"
-  },
-  {
    "title": "10 yil o'tgach, \"Pizzagate\" AQShdagi siyosiy munozarani qanday o'zgartirdi",
    "summary": "O'n yil oldin, bir kishi Vashingtondagi (Kolumbiya okrugi) mahalladagi pitsa do'koniga kirib, o'q uza boshladi. \"Pizzagate\" — hozirda nomi bilan tanilgan — Amerika siyosatida o'chmas iz qoldirdi.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6060531/10-years-on-how-pizzagate-changed-political-discourse-in-the-u-s",
@@ -229,16 +259,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796426939,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Demokratlar Trampni tergov qilish bo'yicha saboq oldilar. Bu safar ularni qo'llay olishadimi?",
-   "summary": "Demokratlar qo'mita bolg'alarini o'z qo'llariga olishga tayyorgarlik ko'rayotgan bir paytda, ular ko'pchilikni qo'lga kiritgan oxirgi paytdagi saboqlar ma'muriyatni ularning nazorat talablarini bajarishga qanday majburlash mumkinligini ko'rsatmoqda.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796422615,
    "date": "2026-12-04"
   },
   {
@@ -380,26 +400,6 @@
    "source": "NPR",
    "ts": 1796325422,
    "date": "2026-12-03"
-  },
-  {
-   "title": "Nevaralaringiz bilan FaceTime orqali suhbatlashishning yaxshiroq usuli bor",
-   "summary": "Kichkina bolalar bilan video chat barcha ishtirokchilar uchun tartibsiz bo'lishi mumkin. Buni yanada yoqimli va mazmunli qilish yo'llari.",
-   "link": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1796311696,
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Kompaniyalarning ta'kidlashicha, yangi ishga qabul qilinganlarga sun'iy intellekt fokuslaridan ko'ra tanqidiy fikrlash ko'nikmalari ko'proq kerak",
-   "summary": "Texnologiyalar juda tez o'zgarib borayotgan bir paytda, ish beruvchilar yangi ishchilarga hamqadam bo'lishga yordam beradi deb o'ylaydigan narsa eski uslubdagi yumshoq ko'nikmalar ekanligi ma'lum bo'ldi.",
-   "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1796205600,
-   "date": "2026-12-02"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
