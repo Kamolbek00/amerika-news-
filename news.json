@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-05 03:44 UTC",
+ "updated": "2026-12-05 04:45 UTC",
  "items": [
+  {
+   "title": "Nvidia vakili Huang Vakillar palatasi tomonidan so'roq qilinganida 138 marta \"esimda yo'q\" deb aytdi",
+   "summary": "AQSh Vakillar palatasi qonun chiqaruvchilari Jensen Huangning Senatdagi shov-shuvli tinglovidan oldin shu hafta boshida uning qariyb 12 soatlik yopiq eshiklar ortidagi ko'rsatmalaridan 253 sahifalik transkriptni e'lon qilishdi.",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796442594,
+   "date": "2026-12-04"
+  },
   {
    "title": "Trampning sobiq maslahatchisi Jon Bolton maxfiy materiallar bilan noto'g'ri ishlashda ayblanib qamoqqa olindi",
    "summary": "Trampning sobiq milliy xavfsizlik bo'yicha maslahatchisi olti oylik qamoq jazosiga hukm qilindi.",
@@ -8,7 +18,7 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796441653,
+   "ts": 1796442488,
    "date": "2026-12-05"
   },
   {
@@ -18,7 +28,7 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1796441177,
+   "ts": 1796442246,
    "date": "2026-12-05"
   },
   {
@@ -176,7 +186,7 @@
    "summary": "Ikkita kichik samolyot Gavana ustidan erkin saylovlar va so'z erkinligini talab qiluvchi varaqalar tashladi, bu Kuba prezidenti Migel Dias-Kanel tomonidan hukumatga qarshi provokatsiya sifatida qoralandi.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796406322,
    "date": "2026-12-04"
@@ -359,16 +369,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796377325,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Nobel tinchlik mukofoti qo'mitasi rahbari noyob harakat tufayli ikkinchi muddatga saylanmaydi",
-   "summary": "Ushbu qadam Prezident Trampning tinchlik mukofoti siyosiy va Norvegiya hukumati bilan bog'liq degan da'volaridan keyin qo'yilgan. Tramp uzoq vaqtdan beri dunyodagi eng nufuzli mukofotlardan biri deb hisoblangan mukofotni o'zi uchun orzu qilib kelgan.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796368354,
    "date": "2026-12-04"
   },
   {
