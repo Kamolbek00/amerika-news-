@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-05 22:17 UTC",
+ "updated": "2026-12-05 23:07 UTC",
  "items": [
+  {
+   "title": "Xaos, tartibsizlik va deyarli sodir bo'lmagan o'yin",
+   "summary": "\"Manchester Yunayted\" futbolchilari muxlislarning norozilik namoyishi paytida uch yarim soat davomida avtobuslarda qolib ketishdi, bu esa ularning Premer-ligadagi \"Koventri\"ga qarshi o'yinining bekor qilinishiga sabab bo'lishi mumkin edi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796511515,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "XUANG ESHITISHLARI, AI VA XITOY",
+   "summary": "",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6062185/huang-hearings-ai-and-china",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1796510480,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "\"Manchester Yunayted\" Pochettino qo'l ostida \"Koventri\" ustidan qozonilgan ilk g'alabasini qo'lga kiritdi",
+   "summary": "\"Manchester Yunayted\" avgust oyidan beri Premer-ligadagi ilk g'alabasini \"Koventri\" ustidan 3:1 hisobidagi hal qiluvchi g'alaba bilan qo'lga kiritdi. Avvalroq muxlislarning noroziligi tufayli o'yin 95 daqiqaga kechiktirilgan edi.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796509864,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Fort-Xud otishmasi armiya otishma guruhi tomonidan qatl etilgan",
+   "summary": "AQSh harbiylari Fort-Xudda otishma uyushtirgan Nidal Xassanni otib o'ldirdi. U 2009-yilda Texasning Fort-Xud shahrida sodir bo'lgan ommaviy otishmada 13 kishini o'ldirgan va 30 dan ortiq odamni yaralagan edi.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6065766/fort-hood-shooter-executed-by-army-firing-squad",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796509854,
+   "date": "2026-12-05"
+  },
   {
    "title": "Pokistondagi konga qilingan jangarilar hujumida besh kishi halok bo'ldi va xorijlik garovga olindi",
    "summary": "Xabarlarga ko'ra, Balujistondagi Reko Diq kon qazish loyihasida garovga olinganlar orasida avstraliyaliklar va janubiy afrikaliklar ham bor.",
@@ -19,26 +59,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796508060,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Igor Tiago mukofotga sazovor bo'lganida Anderson porlaydi - Brentford - Man City o'yini uchun o'yinchilar reytingi",
-   "summary": "Brentford va Manchester Siti futbolchilari Premer-ligada 1:1 hisobida durang o'ynagan o'yinni qanday baholadilar.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796507898,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Yakshanba kuni Foden \"Man Siti\"ni tark etishi mumkinligi haqida mish-mishlar tarqaldi",
-   "summary": "Fil Foden yanvar oyida \"Manchester Siti\"ni tark etishi mumkin, \"Milan\" \"Manchester Yunayted\" sardori Bruno Fernandesni sotib olmoqchi, Premer-liganing bir qator klublari Jobe Bellinghamga qiziqish bildirmoqda va boshqalar.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796507754,
    "date": "2026-12-05"
   },
   {
@@ -266,7 +286,7 @@
    "summary": "AQSh Vakillar palatasi qonun chiqaruvchilari Jensen Huangning Senatdagi shov-shuvli tinglovidan oldin shu hafta boshida uning qariyb 12 soatlik yopiq eshiklar ortidagi ko'rsatmalaridan 253 sahifalik transkriptni e'lon qilishdi.",
    "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796442594,
    "date": "2026-12-04"
@@ -369,26 +389,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796378400,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "NSA sun'iy intellekt laboratoriyalari shifrlash vositalarida zaifliklarni aniqlaganini aytdi",
-   "summary": "Milliy xavfsizlik agentligining ta'kidlashicha, sun'iy intellekt laboratoriyalari butun internet xavfsizligining matematik asoslarini nishonga olgan holda shifrlashga potentsial tahdidni aniqlagan.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1796377330,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Professor shifrlarni buzib kirishi mumkin bo'lgan sun'iy intellektga tayyorgarlik ko'rish bo'yicha olib borilayotgan sa'y-harakatlar haqida gapirdi",
-   "summary": "NPR muxbiri A. Martinez Michigan universiteti professori Kris Peykert bilan AQSh hukumati va AQSh texnologik kompaniyalarining postkvant kriptografiyasiga o'tishining ahamiyati haqida suhbatlashmoqda.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6063612/professor-discusses-the-efforts-underway-to-prepare-for-ai-that-can-crack-encryptions",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1796377325,
    "date": "2026-12-04"
   },
   {
