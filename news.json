@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-05 14:16 UTC",
+ "updated": "2026-12-05 15:06 UTC",
  "items": [
+  {
+   "title": "Pokistondagi konga qilingan jangarilar hujumida besh kishi halok bo'ldi va xorijlik garovga olindi",
+   "summary": "Xabarlarga ko'ra, Balujistondagi Reko Diq kon qazish loyihasida garovga olinganlar orasida avstraliyaliklar va janubiy afrikaliklar ham bor.",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796482477,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Atlantadagi jamoalar hali ham Florida qirg'oqlariga urilgan bo'rondan tiklanmoqda",
+   "summary": "Florida qirg'oqlaridan uzoqda joylashgan ichki jamoalar hali ham Debbi tropik bo'roni keltirib chiqargan suv toshqini oqibatlarini bartaraf etmoqda.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796480561,
+   "date": "2026-12-05"
+  },
   {
    "title": "Bloomberg News muxbiri Devid Pan Bitcoinning qulashi va kripto xavfsizligiga sun'iy intellekt tahdidlari haqida",
    "summary": "NPR muxbiri Eyder Peralta Bloomberg News muxbiri Devid Pan bilan Bitcoin narxlarining yaqinda pasayishi va sun'iy intellektdagi yutuqlar virtual valyutaning xavfsizligini xavf ostiga qo'yishi mumkinligidan xavotirlar haqida suhbatlashdi.",
@@ -92,16 +112,6 @@
    "date": "2026-12-05"
   },
   {
-   "title": "Pokistondagi konga qilingan jangarilar hujumida besh kishi halok bo'ldi va xorijlik garovga olindi",
-   "summary": "Xabarlarga ko'ra, Balujistondagi Reko Diq kon qazish loyihasida garovga olinganlar orasida avstraliyaliklar va janubiy afrikaliklar ham bor.",
-   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796471171,
-   "date": "2026-12-05"
-  },
-  {
    "title": "Antropik investor ogohlantirishicha, sun'iy intellektni inson nazorati ostida saqlang, aks holda yo'q bo'lib ketish xavfi mavjud",
    "summary": "Milliarder Jaan Tallin BBCga bergan intervyusida agar hukumatlar sun'iy intellekt bo'yicha choralar ko'rmasa, u \"keyingi bir necha yil ichida insoniyatning yo'q bo'lib ketishi\"ni kutayotganini aytdi.",
    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
@@ -122,16 +132,6 @@
    "date": "2026-12-05"
   },
   {
-   "title": "Ris-Zammit Uelsning \"Olti Millat\" jamoasidagi jarohatlar haqidagi xavotirlarni kuchaytirdi",
-   "summary": "Bristol qanot himoyachisi Luis Ris-Zammit va Ospreys yarim himoyachisi Reuben Morgan-Uilyamsning jarohatlari tufayli Uels terma jamoasida dastlabki jarohatlar borasida xavotirlar mavjud.",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw053v7j072zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796466475,
-   "date": "2026-12-05"
-  },
-  {
    "title": "\"Signalgate\"dan Oq uy matbuot kotibigacha: Trampning yangi vakili Mayk Valts kim?",
    "summary": "Waltz yanvar oyida lavozimini egallashi kutilmoqda, chunki oktyabr oyida Keti Zaxariyaning besh kunlik lavozimidan keyin bu lavozim bo'sh qolgan edi.",
    "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
@@ -139,16 +139,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796465048,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Yaxshi qo'shnichilik bo'yicha mutaxassis sifatida, qo'shnilar uchun qanday tilaklar bildirgan bo'lardingiz?",
-   "summary": "Devid Berton odamlarga yaxshiroq qo'shni bo'lishga yordam berish dasturini boshladi. Uning fikricha, bizga ko'proq \"yaxshi\" qo'shnilar kerak emas. Bizga unashtirilgan qo'shnilar kerak.",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796464920,
    "date": "2026-12-05"
   },
   {
@@ -260,6 +250,16 @@
    "source": "BBC",
    "ts": 1796436506,
    "date": "2026-12-05"
+  },
+  {
+   "title": "Yevropa gigantlari Donnarummaga ko'z tikmoqda - shanba kuni mish-mishlar",
+   "summary": "\"Manchester Siti\" Yevropa klublarining qiziqishlari orasida Janluiji Donnarummani saqlab qolishga harakat qilmoqda, \"Liverpul\" Ronald Araujoni doimiy ravishda sotib olish yoki olmaslik masalasini ko'rib chiqmoqda, \"Napoli\" esa \"Aston Villa\"dan Temmi Abrahamni sotib olishga ko'z tikmoqda.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796424684,
+   "date": "2026-12-04"
   },
   {
    "title": "Nvidia aksiyalari pasayib ketdi va AQSh bozorlari sun'iy intellekt bilan bog'liq davom etayotgan muammolar tufayli pasayib ketdi",
