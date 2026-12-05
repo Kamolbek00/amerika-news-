@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-05 13:02 UTC",
+ "updated": "2026-12-05 14:16 UTC",
  "items": [
-  {
-   "title": "\"Manchester Yunayted\" muxlislari jamoasining mashg'ulot maydonidan chiqishiga to'sqinlik qilishga urinishdi",
-   "summary": "\"Manchester Yunayted\"ning bir guruh muxlislari klubning Carrington mashg'ulot maydonida to'p surishmoqda va shanba kuni \"Old Trafford\"da bo'lib o'tadigan Premer-liga o'yiniga jamoaning ketishiga to'sqinlik qilishni rejalashtirishmoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796475249,
-   "date": "2026-12-05"
-  },
   {
    "title": "Bloomberg News muxbiri Devid Pan Bitcoinning qulashi va kripto xavfsizligiga sun'iy intellekt tahdidlari haqida",
    "summary": "NPR muxbiri Eyder Peralta Bloomberg News muxbiri Devid Pan bilan Bitcoin narxlarining yaqinda pasayishi va sun'iy intellektdagi yutuqlar virtual valyutaning xavfsizligini xavf ostiga qo'yishi mumkinligidan xavotirlar haqida suhbatlashdi.",
@@ -19,6 +9,16 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796474403,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Florida shtati komissari Jorj Kruze mulk solig'ining kamayishi mahalliy byudjetlarga qanday ta'sir qilishi haqida",
+   "summary": "NPR muxbiri Eyder Peralta Manatee okrugi komissari Jorj Kruse bilan mulk solig'i tushumlarini qisqartirgan Florida konstitutsiyaviy tuzatishining byudjetga ta'siri haqida suhbatlashmoqda.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796474398,
    "date": "2026-12-05"
   },
   {
@@ -156,7 +156,7 @@
    "summary": "Himoyachilarning ta'kidlashicha, Ruddi Senteno Morales ishi Tramp ma'muriyatining migrantlarni ular bilan hech qanday aloqasi bo'lmagan mamlakatlarga tezda deportatsiya qilishining ba'zi xavflarini ta'kidlaydi.",
    "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796464800,
    "date": "2026-12-05"
@@ -169,6 +169,16 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796462094,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Makilroy Avstraliya ochiq chempionatida peshqadamdan to'qqiz ochko ortda qoldi",
+   "summary": "Rori Makilroy Xoakin Nimannga ko'proq imkoniyatni boy berganidan so'ng, Avstraliya ochiq chempionatida g'alaba qozonishi ehtimoli kamligini aytdi.",
+   "link": "https://www.bbc.co.uk/sport/golf/articles/cwdd1nyj0vv5o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796460979,
    "date": "2026-12-05"
   },
   {
@@ -250,16 +260,6 @@
    "source": "BBC",
    "ts": 1796436506,
    "date": "2026-12-05"
-  },
-  {
-   "title": "10 yil o'tgach, \"Pizzagate\" AQShdagi siyosiy munozarani qanday o'zgartirdi",
-   "summary": "O'n yil oldin, bir kishi Vashingtondagi (Kolumbiya okrugi) mahalladagi pitsa do'koniga kirib, o'q uza boshladi. \"Pizzagate\" — hozirda nomi bilan tanilgan — Amerika siyosatida o'chmas iz qoldirdi.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6060531/10-years-on-how-pizzagate-changed-political-discourse-in-the-u-s",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796426939,
-   "date": "2026-12-04"
   },
   {
    "title": "Nvidia aksiyalari pasayib ketdi va AQSh bozorlari sun'iy intellekt bilan bog'liq davom etayotgan muammolar tufayli pasayib ketdi",
