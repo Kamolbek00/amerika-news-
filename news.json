@@ -1,30 +1,60 @@
 {
- "updated": "2026-12-05 10:01 UTC",
+ "updated": "2026-12-05 11:02 UTC",
  "items": [
   {
-   "title": "AQSh Nikaragua fuqarosini Meksikaga deportatsiya qilganini aytdi. U aslida Afrikada qoldi",
-   "summary": "Himoyachilarning ta'kidlashicha, Ruddi Senteno Morales ishi Tramp ma'muriyatining migrantlarni ular bilan hech qanday aloqasi bo'lmagan mamlakatlarga tezda deportatsiya qilishining ba'zi xavflarini ta'kidlaydi.",
-   "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+   "title": "Antropik investor ogohlantirishicha, sun'iy intellektni inson nazorati ostida saqlang, aks holda yo'q bo'lib ketish xavfi mavjud",
+   "summary": "Milliarder Jaan Tallin BBCga bergan intervyusida agar hukumatlar sun'iy intellekt bo'yicha choralar ko'rmasa, u \"keyingi bir necha yil ichida insoniyatning yo'q bo'lib ketishi\"ni kutayotganini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796464800,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796468380,
    "date": "2026-12-05"
   },
   {
-   "title": "Ba'zi bemorlar uchun psixodelik davolash yangi muammolarni keltirib chiqaradi",
-   "summary": "Psixodelik dorilar ruhiy salomatlikni saqlashni o'zgartirishi mumkin, ammo ba'zi tarafdorlar va tadqiqotchilar ushbu dorilarni qo'llaganidan keyin doimiy muammolarga duch kelgan odamlarga ko'proq e'tibor qaratish kerakligini ta'kidlaydilar.",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+   "title": "Pokiston rasmiysi Balujistondagi kon lageriga hujumda 5 kishi halok bo'lganini va ko'plari garovga olinganini aytdi",
+   "summary": "Pokistonning Balujiston shahridagi konchilik lageriga qurolli shaxslar hujum qilib, to'rt nafar tinch aholi va xavfsizlik kuchlari xodimini o'ldirdi. Shanba kuni yuqori lavozimli amaldorning so'zlariga ko'ra, xorijiy fuqarolar ham kiradigan yigirma kishiga yaqin odam...",
+   "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
    "ok": true,
    "cat": "AQSh",
    "source": "NPR",
-   "ts": 1796464800,
+   "ts": 1796467388,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Ris-Zammit Uelsning \"Olti Millat\" jamoasidagi jarohatlar haqidagi xavotirlarni kuchaytirdi",
+   "summary": "Bristol qanot himoyachisi Luis Ris-Zammit va Ospreys yarim himoyachisi Reuben Morgan-Uilyamsning jarohatlari tufayli Uels terma jamoasida dastlabki jarohatlar borasida xavotirlar mavjud.",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw053v7j072zo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796466475,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Yaxshi qo'shnichilik bo'yicha mutaxassis sifatida, qo'shnilar uchun qanday tilaklar bildirgan bo'lardingiz?",
+   "summary": "Devid Berton odamlarga yaxshiroq qo'shni bo'lishga yordam berish dasturini boshladi. Uning fikricha, bizga ko'proq \"yaxshi\" qo'shnilar kerak emas. Bizga unashtirilgan qo'shnilar kerak.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796464920,
    "date": "2026-12-05"
   },
   {
    "title": "\"Bu favqulodda holat.\" Shaharlar falokat rejalari bilan Medicaid chegirmalariga tayyorlanmoqda",
    "summary": "\"Hodisa buyrug'i\" protokollari birinchi marta 1970-yillarda o'rmon yong'inlari bilan kurashish uchun ishlab chiqilgan. Hozirda bir nechta shaharlar ulardan Medicaidning keskin qisqartirishlarini joriy etishda yordam berish uchun foydalanmoqda. 40 000 kishi uchun tibbiy sug'urta",
    "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796464800,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "AQSh Nikaragua fuqarosini Meksikaga deportatsiya qilganini aytdi. U aslida Afrikada qoldi",
+   "summary": "Himoyachilarning ta'kidlashicha, Ruddi Senteno Morales ishi Tramp ma'muriyatining migrantlarni ular bilan hech qanday aloqasi bo'lmagan mamlakatlarga tezda deportatsiya qilishining ba'zi xavflarini ta'kidlaydi.",
+   "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
    "ok": true,
    "cat": "AQSh",
    "source": "NPR",
@@ -92,16 +122,6 @@
    "date": "2026-12-05"
   },
   {
-   "title": "Antropik investor ogohlantirishicha, sun'iy intellektni inson nazorati ostida saqlang, aks holda yo'q bo'lib ketish xavfi mavjud",
-   "summary": "Milliarder Jaan Tallin BBCga bergan intervyusida agar hukumatlar sun'iy intellekt bo'yicha choralar ko'rmasa, u \"keyingi bir necha yil ichida insoniyatning yo'q bo'lib ketishi\"ni kutayotganini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796453822,
-   "date": "2026-12-05"
-  },
-  {
    "title": "\"Enfild\"dan \"Garvard\"ga: Origi \"Liverpul\" va futboldan keyingi hayot haqida",
    "summary": "Divok Origi futbolni Garvardga almashtirdi. BBC Sport Liverpulning sobiq hujumchisi bilan suhbatlashdi.",
    "link": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
@@ -119,16 +139,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796450738,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Tramp Signal suhbatiga jurnalist qo'shgan BMT elchisi Mayk Valtsni matbuot kotibi etib tayinladi",
-   "summary": "O'tgan yili Signal telekanalidagi Husiy isyonchilariga qarshi zarbalar haqidagi nozik suhbatga tasodifan jurnalistni qo'shganidan so'ng, milliy xavfsizlik bo'yicha yuqori lavozimni tark etgan Birlashgan Millatlar Tashkiloti elchisi Mayk Valts bo'ladi.",
-   "link": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796448806,
    "date": "2026-12-05"
   },
   {
@@ -199,16 +209,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1796436024,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Tramp O'Sallivanni mag'lub etib, Buyuk Britaniya yarim finaliga chiqdi",
-   "summary": "Judd Trump York Barbican shahrida bo'lib o'tayotgan Buyuk Britaniya chempionatining yarim finalida Ronnie O'Sullivanni 6:4 hisobida mag'lub etdi.",
-   "link": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796429129,
    "date": "2026-12-05"
   },
   {
