@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 15:06 UTC",
+ "updated": "2026-12-05 15:55 UTC",
  "items": [
   {
    "title": "Pokistondagi konga qilingan jangarilar hujumida besh kishi halok bo'ldi va xorijlik garovga olindi",
@@ -8,7 +8,17 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796482477,
+   "ts": 1796485173,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "AQSh Oliy sudi Fort-Xud hujumchisining qatl etilishini to'xtatmaydi",
+   "summary": "2009-yilda Texasdagi bazada 13 nafar qurolsiz askarni o'ldirgan Nidal Hasanning qatl etilishi bir necha bor kechiktirilgan edi.",
+   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796483497,
    "date": "2026-12-05"
   },
   {
@@ -89,16 +99,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796472647,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "AQSh Oliy sudi Fort-Xud hujumchisining qatl etilishini to'xtatmaydi",
-   "summary": "2009-yilda Texasdagi bazada 13 nafar qurolsiz askarni o'ldirgan Nidal Hasanning qatl etilishi bir necha bor kechiktirilgan edi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796472435,
    "date": "2026-12-05"
   },
   {
