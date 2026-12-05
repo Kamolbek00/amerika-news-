@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-05 11:02 UTC",
+ "updated": "2026-12-05 11:58 UTC",
  "items": [
+  {
+   "title": "Pokistondagi konga qilingan jangarilar hujumida besh kishi halok bo'ldi va xorijlik garovga olindi",
+   "summary": "Xabarlarga ko'ra, Balujistondagi Reko Diq kon qazish loyihasida garovga olinganlar orasida avstraliyaliklar va janubiy afrikaliklar ham bor.",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796471171,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Hormuz bo'g'ozida AQSh qiruvchi samolyoti urib tushirilgan uchuvchi qutqarildi",
+   "summary": "Donald Trampning aytishicha, uchuvchi \"juda yaxshi holatda\" va \"samolyotga nima bo'lganini hech kim aniq bilmaydi\".",
+   "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796469656,
+   "date": "2026-12-05"
+  },
   {
    "title": "Antropik investor ogohlantirishicha, sun'iy intellektni inson nazorati ostida saqlang, aks holda yo'q bo'lib ketish xavfi mavjud",
    "summary": "Milliarder Jaan Tallin BBCga bergan intervyusida agar hukumatlar sun'iy intellekt bo'yicha choralar ko'rmasa, u \"keyingi bir necha yil ichida insoniyatning yo'q bo'lib ketishi\"ni kutayotganini aytdi.",
@@ -32,6 +52,16 @@
    "date": "2026-12-05"
   },
   {
+   "title": "\"Signalgate\"dan Oq uy matbuot kotibigacha: Trampning yangi vakili Mayk Valts kim?",
+   "summary": "Waltz yanvar oyida lavozimini egallashi kutilmoqda, chunki oktyabr oyida Keti Zaxariyaning besh kunlik lavozimidan keyin bu lavozim bo'sh qolgan edi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796465048,
+   "date": "2026-12-05"
+  },
+  {
    "title": "Yaxshi qo'shnichilik bo'yicha mutaxassis sifatida, qo'shnilar uchun qanday tilaklar bildirgan bo'lardingiz?",
    "summary": "Devid Berton odamlarga yaxshiroq qo'shni bo'lishga yordam berish dasturini boshladi. Uning fikricha, bizga ko'proq \"yaxshi\" qo'shnilar kerak emas. Bizga unashtirilgan qo'shnilar kerak.",
    "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
@@ -52,11 +82,21 @@
    "date": "2026-12-05"
   },
   {
+   "title": "Ba'zi bemorlar uchun psixodelik davolash yangi muammolarni keltirib chiqaradi",
+   "summary": "Psixodelik dorilar ruhiy salomatlikni saqlashni o'zgartirishi mumkin, ammo ba'zi tarafdorlar va tadqiqotchilar ushbu dorilarni qo'llaganidan keyin doimiy muammolarga duch kelgan odamlarga ko'proq e'tibor qaratish kerakligini ta'kidlaydilar.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796464800,
+   "date": "2026-12-05"
+  },
+  {
    "title": "AQSh Nikaragua fuqarosini Meksikaga deportatsiya qilganini aytdi. U aslida Afrikada qoldi",
    "summary": "Himoyachilarning ta'kidlashicha, Ruddi Senteno Morales ishi Tramp ma'muriyatining migrantlarni ular bilan hech qanday aloqasi bo'lmagan mamlakatlarga tezda deportatsiya qilishining ba'zi xavflarini ta'kidlaydi.",
    "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796464800,
    "date": "2026-12-05"
@@ -82,16 +122,6 @@
    "date": "2026-12-05"
   },
   {
-   "title": "Hormuz bo'g'ozida AQSh qiruvchi samolyoti urib tushirilgan uchuvchi qutqarildi",
-   "summary": "Donald Trampning aytishicha, uchuvchi \"juda yaxshi holatda\" va \"samolyotga nima bo'lganini hech kim aniq bilmaydi\".",
-   "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796460039,
-   "date": "2026-12-05"
-  },
-  {
    "title": "Cummins bilan bog'liq muammolarga qaramay, Bancroft sinov bahslarida",
    "summary": "Avstraliya terma jamoasi bosh murabbiyi Endryu Makdonaldning aytishicha, Kameron Bankroft zımpara qog'ozi bilan bog'liq mojaro tufayli Pat Kammins bilan bo'lgan muammolarga qaramay, Yangi Zelandiya test seriyasida ishtirok etishi mumkin.",
    "link": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
@@ -99,16 +129,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796459367,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Pokistondagi konga qilingan jangarilar hujumida besh kishi halok bo'ldi va xorijlik garovga olindi",
-   "summary": "Xabarlarga ko'ra, Balujistondagi Reko Diq kon qazish loyihasida garovga olinganlar orasida avstraliyaliklar va janubiy afrikaliklar ham bor.",
-   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796458236,
    "date": "2026-12-05"
   },
   {
@@ -160,16 +180,6 @@
    "source": "NPR",
    "ts": 1796442594,
    "date": "2026-12-04"
-  },
-  {
-   "title": "Trampning sobiq maslahatchisi Jon Bolton maxfiy materiallar bilan noto'g'ri ishlashda ayblanib qamoqqa olindi",
-   "summary": "Trampning sobiq milliy xavfsizlik bo'yicha maslahatchisi olti oylik qamoq jazosiga hukm qilindi.",
-   "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796442488,
-   "date": "2026-12-05"
   },
   {
    "title": "Huangning yopiq eshiklar ortidagi ko'rsatmalarida yuzlab \"esimda yo'q\" va \"bilmayman\" degan gaplar bor edi.",
@@ -239,16 +249,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796418882,
-   "date": "2026-12-04"
-  },
-  {
-   "title": "Oliy sud Fort-Xudda otishma uyushtirgan Nidal Hasanning qatl etilishini tasdiqladi",
-   "summary": "Hasan va uning yuridik jamoasi chorshanba kuni kechqurun qatlni to'xtatish uchun favqulodda so'rov yuborishdi.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796413397,
    "date": "2026-12-04"
   },
   {
