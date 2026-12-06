@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-05 23:53 UTC",
+ "updated": "2026-12-06 01:03 UTC",
  "items": [
+  {
+   "title": "2026-yilga oid o'yinlar - xitlar, muvaffaqiyatsizliklar va yashirin marvaridlar",
+   "summary": "Bu bizning e'tiborimizni tortgan o'yinlar va ular bizga kengroq video o'yinlar sanoati haqida nimalarni aytib berishdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796517466,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Tramp aeroport nomini o'zgartirganidan so'ng, Kaliforniyadagi ikkita yodgorlikni Jon Ueyn sharafiga qayta nomladi",
+   "summary": "Prezident Tramp Orange okrugi aeroportidan film yulduzi nomini olib tashlash qarorini \"dahshatli\" deb atadi.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796516929,
+   "date": "2026-12-05"
+  },
+  {
+   "title": "Yillar davomida eng past sifatli chempionlik poygasi? \"Man Siti\" va \"Kolumbiya\" yana qoqilib ketishdi",
+   "summary": "Brentford 1-1 Man City: Premer-liga chempionligi uchun kurashayotganlar soni sustlashishda davom etmoqda",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796514616,
+   "date": "2026-12-05"
+  },
   {
    "title": "Tramp Buyuk Britaniya finalida jahon chempioni Vuga qarshi o'ynaydi",
    "summary": "Dunyoning sobiq birinchi raqamli tennischisi Judd Tramp yakshanba kuni York Barbican stadionida bo'lib o'tadigan hayajonli Buyuk Britaniya chempionati finalida xitoylik amaldagi jahon chempioni Vu Yize bilan o'ynaydi.",
@@ -42,23 +72,13 @@
    "date": "2026-12-05"
   },
   {
-   "title": "XUANG ESHITISHLARI, AI VA XITOY",
-   "summary": "",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6062185/huang-hearings-ai-and-china",
+   "title": "Jensen Huangning Kongress oldidagi qizg'in chiqishining xavflarini tushunish",
+   "summary": "NPR muxbiri Feliks Kontreras Texnologiya va davlat boshqaruvi markazining asoschi direktori Saif Xon bilan bu hafta Kapitoliy tepaligida bo'lib o'tadigan Nvidia tinglovlari haqida suhbatlashdi.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress",
    "ok": true,
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796510480,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Fort-Xud otishmasi armiya otishma guruhi tomonidan qatl etilgan",
-   "summary": "AQSh harbiylari Fort-Xudda otishma uyushtirgan Nidal Xassanni otib o'ldirdi. U 2009-yilda Texasning Fort-Xud shahrida sodir bo'lgan ommaviy otishmada 13 kishini o'ldirgan va 30 dan ortiq odamni yaralagan edi.",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6065766/fort-hood-shooter-executed-by-army-firing-squad",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796509854,
    "date": "2026-12-05"
   },
   {
@@ -146,19 +166,9 @@
    "summary": "Nufuzli qo'shiqchi 1947-yilda federal giyohvand moddalar bilan bog'liq ayblov bilan bir yil va bir kunlik qamoq jazosiga hukm qilingan.",
    "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796495134,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Hamilton Abu-Dabi poygasida ajoyib natija ko'rsatganidan so'ng Hadjar uchun \"xursand\"",
-   "summary": "Lyuis Xemilton mavsum yakunidagi Abu-Dabi Gran-prisida Isak Xadjarning Formula 1dagi birinchi pog'onasini egallashini ko'rib \"juda xursand\" ekanligini aytdi.",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796494152,
    "date": "2026-12-05"
   },
   {
@@ -269,16 +279,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1796460880,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Virusli AI chatbotining orqasidagi yuz bilan tanishing",
-   "summary": "Haqiqiy odam asosida yaratilgan sun'iy intellekt chatboti internetda tarqaldi - uning o'zaro ta'siri aks etgan ba'zi videolar 70 million martadan ortiq ko'rildi.",
-   "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796456913,
    "date": "2026-12-05"
   },
   {
