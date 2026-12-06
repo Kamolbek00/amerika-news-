@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-06 08:59 UTC",
+ "updated": "2026-12-06 09:56 UTC",
  "items": [
+  {
+   "title": "Who has qualified for 2027 Women's World Cup?",
+   "summary": "BBC Sport breaks down the teams that have made it to the 2027 Women's World Cup in Brazil.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796549570,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Australia prepared for boos and Bancroft misses out",
+   "summary": "Travis Head says the Australia team are \"prepared\" for a hostile reception from their own fans in the Test series against New Zealand as fellow batter Cameron Bancroft misses out on a place in the squ",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796548944,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+   "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+   "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796548825,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+   "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+   "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796548343,
+   "date": "2026-12-06"
+  },
   {
    "title": "Isroil kechasi G'azoga qilingan hujumda Hamas harbiy rahbarini nishonga olganini aytdi",
    "summary": "G'azo urushi boshlanganidan beri Hamas harbiy qanotining beshinchi rahbari Nafiz Sabih hujumda halok bo'lganmi yoki yo'qmi, noma'lum.",
@@ -8,7 +48,17 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796544835,
+   "ts": 1796548088,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+   "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+   "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796547194,
    "date": "2026-12-06"
   },
   {
@@ -22,6 +72,26 @@
    "date": "2026-12-06"
   },
   {
+   "title": "'Get this man to New York': Stockton leads top-ranked UGA to 3rd straight SEC title",
+   "summary": "Georgia coach Kirby Smart made a plea for Bulldogs' quarterback Gunner Stockton to be invited to the Heisman Trophy ceremony after Stockton led Georgia to its third straight SEC title Saturday.",
+   "link": "https://www.espn.com/college-football/story/_/id/50697469/stockton-makes-heisman-case-leads-georgia-sec-three-peat",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796541161,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+   "summary": "Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt t",
+   "link": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796541161,
+   "date": "2026-12-06"
+  },
+  {
    "title": "Nima uchun Yevro-2028 qur'asi shunchalik murakkab - va bu mezbonlar uchun nimani anglatadi",
    "summary": "Yevro-2028 saralashi qur'asi yakshanba kuni bo'lib o'tadi va u tarixdagi eng murakkablaridan biri bo'lishini va'da qilmoqda.",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss",
@@ -29,6 +99,26 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796538219,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Bowl, CFP projections: Conference title games shift postseason picture",
+   "summary": "Our bowl gurus take a look at the postseason picture following conference title games.",
+   "link": "https://www.espn.com/college-football/story/_/id/50696853/2026-champ-week-college-football-playoff-bowl-projections",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796534591,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Projecting the final College Football Playoff field",
+   "summary": "One last time, we assess how the selection committee could stack the top teams in the country.",
+   "link": "https://www.espn.com/college-football/story/_/id/50692840/projecting-final-2026-playoff-field",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796534590,
    "date": "2026-12-06"
   },
   {
@@ -49,6 +139,16 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796526285,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+   "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+   "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796519076,
    "date": "2026-12-06"
   },
   {
@@ -82,16 +182,6 @@
    "date": "2026-12-05"
   },
   {
-   "title": "Xaos, tartibsizlik va deyarli sodir bo'lmagan o'yin",
-   "summary": "\"Manchester Yunayted\" futbolchilari muxlislarning norozilik namoyishi paytida uch yarim soat davomida avtobuslarda qolib ketishdi, bu esa ularning Premer-ligadagi \"Koventri\"ga qarshi o'yinining bekor qilinishiga sabab bo'lishi mumkin edi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796511515,
-   "date": "2026-12-05"
-  },
-  {
    "title": "Ijtimoiy media sanoati gullab-yashnashi bilan yosh nigeriyaliklar kampusdan chiqib, internetga kirishmoqda",
    "summary": "Nigeriyaning yaratuvchi iqtisodiyoti gullab-yashnashi bilan, tobora ko'proq yoshlar ijtimoiy tarmoqlardagi shuhrat va boylik uchun kollejni tashlab ketmoqdalar, bu esa ta'limning kelajagi borasida qizg'in munozaralarga sabab bo'lmoqda.",
    "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
@@ -116,7 +206,7 @@
    "summary": "Prezident Tramp yozdan beri asosan bo'sh turgan lavozimni egallash uchun BMT elchisini tayinladi. Valts o'tgan yili \"Signalgate\" mojarosidan keyin milliy xavfsizlik bo'yicha maslahatchisi lavozimini tark etdi.",
    "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796508060,
    "date": "2026-12-05"
@@ -142,31 +232,11 @@
    "date": "2026-12-05"
   },
   {
-   "title": "Luigi Mangionening advokatlari unga 25 yillik maksimal qamoq jazosini so'rashmoqda",
-   "summary": "28 yoshli Luigi Mangione avgust oyida UnitedHealthcare bosh direktori Brayan Tompsonning 2024-yilda o'ldirilgani uchun federal ayblovlarga iqror bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796503573,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Wiegman Jahon chempionati yaqinlashib kelayotgan bir paytda Angliya 2.0 ni tashkil qiladi",
-   "summary": "Angliya terma jamoasining 2027 yilgi ayollar o'rtasidagi jahon chempionatiga yo'llanmasi ishonchli, ammo murabbiy Sarina Vigman tarkibni unga tayyorgarlik ko'rish jarayonida qanday rivojlantirmoqda?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796499075,
-   "date": "2026-12-05"
-  },
-  {
    "title": "\"Men, albatta, qahramon emasman\", - dedi Luigi Mangione hukm chiqarilishidan oldin uzr so'rab xat yozdi.",
    "summary": "Shanba kuni sudga bergan arizasida Mangione unga nisbatan har qanday hayrat \"asossiz va befoyda\" ekanligini aytdi. Uning advokatlari 25 yildan kam muddatga ozodlikdan mahrum qilishni so'rashmoqda.",
    "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796498833,
    "date": "2026-12-05"
@@ -222,16 +292,6 @@
    "date": "2026-12-05"
   },
   {
-   "title": "Siyosat haftasi: Jensen Huangning Senatdagi eshituvi; moliyalashtirish to'g'risidagi qonun loyihasi bo'yicha qo'shimcha fikrlar",
-   "summary": "Biz Nvidia Jensen Huangning Senat Bank qo'mitasi oldidagi ajoyib eshituvini, shuningdek, Kongressda shoshilinch zarur bo'lgan hukumat moliyalashtirish qonun loyihasini qabul qilish bo'yicha qarama-qarshi fikrlarni ko'rib chiqamiz.",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796474385,
-   "date": "2026-12-05"
-  },
-  {
    "title": "Zimbabvelik yozuvchi nufuzli adabiy mukofotni qo'lga kiritdi, keyin esa sun'iy intellekt ayblovlari paydo bo'ldi",
    "summary": "Zimbabvelik yozuvchining sun'iy intellekt yozish ayblovlaridan oqlanishi irqiy tarafkashlik, sun'iy intellekt detektorlarining ishonchliligi va inson yozuvini kim belgilashi haqida savollar tug'dirdi.",
    "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
@@ -269,16 +329,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1796465048,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "AQSh Nikaragua fuqarosini Meksikaga deportatsiya qilganini aytdi. U aslida Afrikada qoldi",
-   "summary": "Himoyachilarning ta'kidlashicha, Ruddi Senteno Morales ishi Tramp ma'muriyatining migrantlarni ular bilan hech qanday aloqasi bo'lmagan mamlakatlarga tezda deportatsiya qilishining ba'zi xavflarini ta'kidlaydi.",
-   "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796464800,
    "date": "2026-12-05"
   },
   {
@@ -329,16 +379,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1796442246,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Uorren Baffet milliardlab dollar ishlab topdi - uning pulga bo'lgan yondashuvidan nimani o'rganishingiz mumkin",
-   "summary": "Mutaxassislarning ta'kidlashicha, oddiy odamlar Baffetning pulga bo'lgan yondashuvidan o'rganishlari mumkin bo'lgan narsalar mavjud - hatto siz professional investor bo'lmasangiz ham.",
-   "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796434348,
    "date": "2026-12-05"
   },
   {
