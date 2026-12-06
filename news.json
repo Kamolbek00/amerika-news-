@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-06 12:40 UTC",
+ "updated": "2026-12-06 13:52 UTC",
  "items": [
+  {
+   "title": "Biznes kotibi sun'iy intellekt rivojlanishini sekinlashtiradigan qonunlarga qarshi ogohlantirmoqda",
+   "summary": "Jonatan Reynoldsning aytishicha, sektordagi taraqqiyotni to'xtatish Buyuk Britaniyaning yangi modellarga kirish imkoniyatini yo'qotishiga olib keladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796564955,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Avstraliyaning sharqida serfer akula hujumidan halok bo'ldi",
+   "summary": "Politsiyaning ma'lum qilishicha, Yangi Janubiy Uelsdagi Handkerchief plyajida qidiruv-qutqaruv missiyasi davomida 20 yoshlardagi erkakning jasadi topilgan.",
+   "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796563481,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Siyosat suhbati: Huang eshituvi, G20 sammiti, Shumerning so'nggi muddati",
+   "summary": "119-Kongressning so'nggi bir necha haftasi gavjum bo'lishi kutilmoqda va keyingi ikki yil senator Chak Shumer, D.Y. uchun oxirgisi bo'ladi.",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796562751,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Kaliforniya kuchli sun'iy intellekt modellari uchun standartlarni talab qiladigan birinchi shtat bo'lishi mumkin",
+   "summary": "Kaliforniya qonun chiqaruvchilari sun'iy intellekt keltirib chiqaradigan \"falokatlarning\" oldini olishga qaratilgan qonun loyihasini qabul qilishdi. Yirik sun'iy intellekt modellarini yaratadigan kompaniyalar o'z mahsulotlarini odamlarga zarar yetkazmasligiga ishonch hosil qilish uchun sinovdan o'tkazishlari shart bo'ladi.",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796560724,
+   "date": "2026-12-06"
+  },
   {
    "title": "Senatdagi demokratlar yetakchisi Chak Shumer 2028-yilda qayta saylanishga da'vogarlik qilmasligini aytdi",
    "summary": "Shumer The New York Times gazetasiga bergan intervyusida \"mash'alani keyingi avlodga o'tkazish vaqti keldi\" dedi.",
@@ -42,13 +82,13 @@
    "date": "2026-12-06"
   },
   {
-   "title": "Biznes kotibi sun'iy intellekt rivojlanishini sekinlashtiradigan qonunlarga qarshi ogohlantirmoqda",
-   "summary": "Jonatan Reynoldsning aytishicha, sektordagi taraqqiyotni to'xtatish Buyuk Britaniyaning yangi modellarga kirish imkoniyatini yo'qotishiga olib keladi.",
-   "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+   "title": "Dubay qamoqxonasida 18 yillik qamoqdan keyin ikki britaniyalik ozod qilindi",
+   "summary": "Rayan Kornelius va Charlz Ridli 10 yillik qamoq jazosini 2018-yilda tugatgan, ammo BAA rasmiylari ularning hibsda saqlash muddatini uzaytirgan.",
+   "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796558195,
+   "ts": 1796555048,
    "date": "2026-12-06"
   },
   {
@@ -82,26 +122,6 @@
    "date": "2026-12-06"
   },
   {
-   "title": "Tonga Janubiy Afrikaga gastrol safariga qo'yilmadi",
-   "summary": "Angliya terma jamoasining tezkor boulingchisi Josh Tonge oyog'idagi jarohati tufayli Janubiy Afrikadagi test o'yinlarini va bir kunlik seriyani o'tkazib yuboradi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796551236,
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Endi siz aksiyalar bilan deyarli kunu tun, haftada 5 kun savdo qilishingiz mumkin. Ko'pchilik bundan mamnun emas",
-   "summary": "Bu 23/5 deb ataladi — va bu odamlar yakshanba oqshomidan juma oqshomiga qadar kuniga 23 soat davomida aksiyalar bilan savdo qilishlari mumkinligini anglatadi. Bu katta oqibatlarga olib kelishi mumkin, ammo Uoll-stritdagi ko'pchilik bundan qo'rqmaydi.",
-   "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796551200,
-   "date": "2026-12-06"
-  },
-  {
    "title": "Sobiq IShID jangchisi AQShda hayotini qayta tiklamoqda. Tarafdorlari uning ikkinchi imkoniyatga loyiqligini aytishmoqda.",
    "summary": "O'ttiz yoshli Abdulhamid Al-Madium IShID safida jang qilganidan keyin Minneapolisdagi uyiga qaytdi. Og'ir jarohat olgan u hozir AQShga yordam bermoqda va yangi hayot boshlashga harakat qilmoqda.",
    "link": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
@@ -109,6 +129,26 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796551200,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Endi siz aksiyalar bilan deyarli kunu tun, haftada 5 kun savdo qilishingiz mumkin. Ko'pchilik bundan mamnun emas",
+   "summary": "Bu 23/5 deb ataladi — va bu odamlar yakshanba oqshomidan juma oqshomiga qadar kuniga 23 soat davomida aksiyalar bilan savdo qilishlari mumkinligini anglatadi. Bu katta oqibatlarga olib kelishi mumkin, ammo Uoll-stritdagi ko'pchilik bundan qo'rqmaydi.",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1796551200,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Avstraliya shov-shuvlarga tayyor va Bancroft imkoniyatni boy berdi",
+   "summary": "Travis Headning aytishicha, Avstraliya terma jamoasi Yangi Zelandiyaga qarshi test seriyasida o'z muxlislarining dushmanona qabuliga \"tayyor\" bo'lgan, chunki hamkasbi hujumchi Kameron Bankroft maydonga tushish imkoniyatini boy berdi.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796548944,
    "date": "2026-12-06"
   },
   {
@@ -139,16 +179,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796538219,
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Avstraliyaning sharqida serfer akula hujumidan halok bo'ldi",
-   "summary": "Politsiyaning ma'lum qilishicha, Yangi Janubiy Uelsdagi Handkerchief plyajida qidiruv-qutqaruv missiyasi davomida 20 yoshlardagi erkakning jasadi topilgan.",
-   "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796526285,
    "date": "2026-12-06"
   },
   {
@@ -252,16 +282,6 @@
    "date": "2026-12-05"
   },
   {
-   "title": "Tramp jazz qo'shiqchisi Billi Holiday va boshqa o'nlab odamlarni afv etdi",
-   "summary": "Nufuzli qo'shiqchi 1947-yilda federal giyohvand moddalar bilan bog'liq ayblov bilan bir yil va bir kunlik qamoq jazosiga hukm qilingan.",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796495134,
-   "date": "2026-12-05"
-  },
-  {
    "title": "Bloomberg News muxbiri Devid Pan Bitcoinning qulashi va kripto xavfsizligiga sun'iy intellekt tahdidlari haqida",
    "summary": "NPR muxbiri Eyder Peralta Bloomberg News muxbiri Devid Pan bilan Bitcoin narxlarining yaqinda pasayishi va sun'iy intellektdagi yutuqlar virtual valyutaning xavfsizligini xavf ostiga qo'yishi mumkinligidan xavotirlar haqida suhbatlashdi.",
    "link": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security",
@@ -296,7 +316,7 @@
    "summary": "Milliarder Jaan Tallin BBCga bergan intervyusida agar hukumatlar sun'iy intellekt bo'yicha choralar ko'rmasa, u \"keyingi bir necha yil ichida insoniyatning yo'q bo'lib ketishi\"ni kutayotganini aytdi.",
    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796468380,
    "date": "2026-12-05"
@@ -329,16 +349,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1796460880,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Virusli AI chatbotining orqasidagi yuz bilan tanishing",
-   "summary": "Haqiqiy odam asosida yaratilgan sun'iy intellekt chatboti internetda tarqaldi - uning o'zaro ta'siri aks etgan ba'zi videolar 70 million martadan ortiq ko'rildi.",
-   "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796456913,
    "date": "2026-12-05"
   },
   {
@@ -390,16 +400,6 @@
    "source": "NPR",
    "ts": 1796378400,
    "date": "2026-12-04"
-  },
-  {
-   "title": "Nvidia bosh direktori Jensen Huangning Senatdagi ko'rsatmasidan nimani o'rgandik",
-   "summary": "Huang birinchi marta Nvidia kompaniyasining ilg'or AI chiplari Xitoyga yashirincha olib kirilganini tan oldi. Uning ko'rsatmalari Xitoy razvedkasi bilan bog'liqligi taxmin qilingan ayol bilan bo'lgan ishqiy munosabatlariga yangi oydinlik kiritdi.",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1796325422,
-   "date": "2026-12-03"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
