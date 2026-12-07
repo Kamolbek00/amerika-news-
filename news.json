@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-07 00:10 UTC",
+ "updated": "2026-12-07 01:47 UTC",
  "items": [
+  {
+   "title": "Eysenkot Isroil hukumatini tuzishga tayyorligini aytdi",
+   "summary": "Uning deklaratsiyasi uni Benyamin Netanyaxuning o'rnini ozchilik hukumatiga olib borish yo'lida bir qadam yaqinlashtiradi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796607152,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "AQSh harbiylari Hormuz yaqinida urib tushirilgan qiruvchi samolyot \"do'stona otishma\" bo'lganini aytishdi",
+   "summary": "F-16 qiruvchi samolyoti tasodifan boshqa bir AQSh samolyoti tomonidan nishonga olinganidan so'ng, uchuvchi samolyotdan sakrab chiqdi va dron yordamida qutqarildi.",
+   "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796604321,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Hindistonning chip ishlab chiqarish ambitsiyalari kuchayib bormoqda, ammo haqiqiy qiyinchilik oldinda",
+   "summary": "Mutaxassislarning fikricha, hukumatning sa'y-harakatlariga qaramay, Tayvan yoki Janubiy Koreyaga yetib olish vaqt talab etadi.",
+   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796603293,
+   "date": "2026-12-07"
+  },
   {
    "title": "Ko'proq byudjetli aviakompaniyalar bankrot bo'ladimi va chiptalar narxi ko'tariladimi?",
    "summary": "Aviakompaniyalar Yaqin Sharqdagi mojaro tufayli yoqilg'i narxining keskin va barqaror o'sishi bilan kurashmoqda.",
@@ -9,6 +39,16 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796601938,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Dekabr oyida pulni tejashning uchta usuli - xaridlardan qochish va impulsiv xaridlardan voz kechish",
+   "summary": "Byudjetga rioya qilish hech narsani qo'ldan boy berishni anglatmaydi va uchta mutaxassis xarajatlaringizni nazorat qilish bo'yicha o'z maslahatlari bilan o'rtoqlashadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796601933,
    "date": "2026-12-07"
   },
   {
@@ -72,16 +112,6 @@
    "date": "2026-12-06"
   },
   {
-   "title": "Eysenkot Isroil hukumatini tuzishga tayyorligini aytdi",
-   "summary": "Uning deklaratsiyasi uni Benyamin Netanyaxuning o'rnini ozchilik hukumatiga olib borish yo'lida bir qadam yaqinlashtiradi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796597026,
-   "date": "2026-12-06"
-  },
-  {
    "title": "Favqulodda davr tugadi - ammo \"Arsenal\" mavsumning so'nggi daqiqalarida o'z o'rnini egalladi",
    "summary": "Oddiy holatning bir qismi sifatida Premer-ligaga g'ayrioddiy o'yin-kulgi davridan so'ng qaytish mumkin - ammo \"Arsenal\"ning \"Tottenxem\" bilan durang o'yini \"kanonirlar\"ning mag'lubiyatga uchragan jamoa bo'lib qolishini isbotladi.",
    "link": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
@@ -139,16 +169,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796577218,
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Eron ayollarga mototsikl minish huquqini beradi - lekin faqat hijob kiygan taqdirdagina",
-   "summary": "Tehron ayollarga politsiya shartlari bilan mototsikl haydovchilik guvohnomasini olishga imkon beruvchi dasturni ishga tushirdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796575542,
    "date": "2026-12-06"
   },
   {
@@ -302,16 +322,6 @@
    "date": "2026-12-06"
   },
   {
-   "title": "Sizga zaxira bank hisobi kerakmi? Nima uchun millionlab odamlar allaqachon shunday hisob raqamiga ega?",
-   "summary": "Pulni chetga surib qo'yishdan tortib, byudjetni osonlashtirishgacha, odamlarning bir nechta hisob qaydnomasiga ega bo'lishining ko'plab sabablari bor.",
-   "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796518669,
-   "date": "2026-12-06"
-  },
-  {
    "title": "Jensen Huangning Kongress oldidagi qizg'in chiqishining xavflarini tushunish",
    "summary": "NPR muxbiri Feliks Kontreras Texnologiya va davlat boshqaruvi markazining asoschi direktori Saif Xon bilan bu hafta Kapitoliy tepaligida bo'lib o'tadigan Nvidia tinglovlari haqida suhbatlashdi.",
    "link": "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress",
@@ -369,16 +379,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796468380,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Antropik investor sun'iy intellektdan kelib chiqadigan \"insoniyatning yo'q bo'lib ketishi\" xavfi haqida ogohlantirmoqda",
-   "summary": "Skype asoschilaridan biri va antropik investor Jaan Tallinn BBCga hukumatlar sun'iy intellektning haqiqiy ta'siriga tayyor emasligini va uni tartibga solish choralarini ko'rishlari kerakligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796462094,
    "date": "2026-12-05"
   },
   {
