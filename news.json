@@ -1,74 +1,74 @@
 {
- "updated": "2026-12-07 09:54 UTC",
+ "updated": "2026-12-07 11:12 UTC",
  "items": [
   {
-   "title": "Ertalabki yangiliklar qisqacha mazmuni",
-   "summary": "Gadi Eisenkot Isroilning keyingi bosh vaziri bo'lishi kutilmoqda, qonun chiqaruvchilar muzokaralar olib borayotgan bir paytda hukumatning yopilishi ehtimoli yuqori, Nvidia bosh direktori Vakillar palatasining razvedka qo'mitasi oldida javob beradi.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6063436/morning-news-brief",
+   "title": "AQSh harbiylari Hormuz yaqinida urib tushirilgan qiruvchi samolyot \"do'stona otishma\" bo'lganini aytishdi",
+   "summary": "F-16 qiruvchi samolyoti tasodifan boshqa bir AQSh samolyoti tomonidan nishonga olinganidan so'ng, uchuvchi samolyotdan sakrab chiqdi va dron yordamida qutqarildi.",
+   "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796640572,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "OpenAI rahbari AQSh hukumati xavfsizlik xavflari tufayli AI firmalari bilan yaqinroq aloqalarni istashini aytdi",
+   "summary": "Ushbu izohlar OpenAI va Anthropic kompaniyalari tomonidan ularning AI modellari xavfsizlik tizimlarida kamchiliklarni topgani haqidagi bayonotdan keyin paydo bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796640472,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Jamoat radiostansiyasi \"Amerika ko'rfazi\" deb aytishi kerak edi. Uning rahbari iste'foga chiqdi.",
+   "summary": "Uill Dalberg Alabama shtati WBHM jamoat radiostansiyasini boshqargan, shtat esa Prezident Trampning yo'lidan borguncha va janubiy qirg'og'idagi suv havzasini qayta nomlamaguncha.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
    "ok": true,
    "cat": "AQSh",
    "source": "NPR",
-   "ts": 1796636754,
+   "ts": 1796637660,
    "date": "2026-12-07"
   },
   {
-   "title": "Nikolas Maduroning lavozimidan chetlatilishiga garov tikishdan foyda ko'rganlikda ayblangan askar sudga tortildi",
-   "summary": "Nikolas Maduroni ag'darishga yordam bergan askar sobiq prezidentning Venesueladan ketishi vaqtiga pul tikishda ayblanib sud qilinmoqda. U 400 000 dollardan ortiq pul ishlash uchun ichki ma'lumotlardan foydalanganlikda ayblanmoqda.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6067181/soldier-accused-of-profiting-from-bet-on-nicolas-maduros-removal-goes-on-trial",
+   "title": "Sobiq xodimlarning so'zlariga ko'ra, agressiv terini parvarish qilish do'konlarining o'yin daftarida",
+   "summary": "Mijozlarning ishonchsizliklaridan foydalanishdan tortib, keksa xaridorlarni nishonga olishgacha, taktikalar savdoni maksimal darajada oshirishga mo'ljallangan. Ishchilar haftasiga minglab dollar ishlab topishlari mumkin.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796637600,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Kaliforniyalik qonun chiqaruvchi shtat qonunlarini yozishda sun'iy intellektdan foydalanishni to'xtatmoqchi",
+   "summary": "\"Sun'iy intellekt hukumatning to'rtinchi tarmog'i emas\", dedi taklif qilingan tuzatish ortidagi qonun chiqaruvchi. Bu sa'y-harakatlar shtatlar va Kongressdagi qonun chiqaruvchilar qonun loyihalarini tayyorlashda sun'iy intellektdan foydalanishni oshkor qilgan bir paytda amalga oshirildi.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796637600,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Bayramlarda shishib ketdingizmi? Qo'shimcha ovqatlarni qabul qilishdan oldin buni o'qing",
+   "summary": "Gastroenterologlarning ta'kidlashicha, ijtimoiy tarmoqlar shishib ketish kabi keng tarqalgan muammoni diqqat markaziga olib chiqdi. Ko'plab reklamalar va ta'sir o'tkazuvchilar ichak salomatligi va ovqat hazm qilishni yaxshilashni va'da qiladigan qo'shimchalarni maqtashadi.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796637600,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Nvidia bosh direktori Vakillar palatasining razvedka qo'mitasi oldida tinglov o'tkazmoqda",
+   "summary": "Prezident Tramp Nvidia bosh direktori Vakillar palatasining razvedka qo'mitasi bilan tinglovga tayyorgarlik ko'rayotgan bir paytda, Jensen Huangni qayta tiklashdagi roliga javoban siyosiy voqeliklarga duch kelmoqda.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6065244/nvidia-ceo-faces-hearing-with-house-intelligence-committee",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
-   "ts": 1796636698,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Mustaqil san'atkorlar sud jarayoni ularning musiqasidan sun'iy intellekt bo'yicha mashg'ulotlarda foydalanishni to'xtatishiga umid qilmoqdalar",
-   "summary": "Mustaqil musiqachilar o'z qo'shiqlari ularning roziligisiz sun'iy intellektni o'rgatish uchun ishlatilmasligiga ishonch hosil qilishni xohlashadi.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6053028/independent-artists-hope-lawsuit-stops-their-music-from-being-used-for-ai-training",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796636689,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Gadi Eisenkot Isroilning keyingi bosh vaziri bo'ladi",
-   "summary": "Isroil vakili Gadi Eisenkot prezident Gertsogga koalitsiya tuzganini va Knessetning roziligini olishga tayyorligini, bu esa Isroilning 15-bosh vaziri bo'lish yo'lini ochishini aytdi.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6065583/gadi-eisenkot-to-become-israels-next-prime-minister",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796636683,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Tahlilchi Isroilning yangi hukumati haqida gapirdi",
-   "summary": "Xalqaro inqiroz guruhining Isroilda istiqomat qiluvchi tahlilchisi Mairav ​​Zonszein Isroilning yangi hukumati mamlakat ichki va mintaqaviy ishlari uchun nimani anglatishi mumkinligi haqida gapirib berdi.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6065218/analyst-discusses-israels-new-government",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796636678,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Alyaskaning yigirma yil ichidagi birinchi demokrat gubernatori qasamyod qildi",
-   "summary": "Jonatan Kreiss-Tomkins dushanba kuni Alyaskaning bir avloddagi birinchi demokrat gubernatori sifatida qasamyod qiladi. U shuningdek, uning eng yosh gubernatori bo'ladi.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6067331/alaskas-first-democratic-governor-in-two-decades-to-be-sworn-in",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796636674,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Buffalo supermarketida ommaviy otishmada qurolli shaxsga nisbatan o'lim jazosi bo'yicha sud jarayoni boshlandi",
-   "summary": "Buffalo supermarketida 10 nafar qora tanli odamni o'ldirgan Payton Gendronning o'lim jazosi bo'yicha sud jarayoni dushanba kuni boshlanadi. U davlat ayblovlariga iqror bo'lganidan keyin allaqachon umrbod qamoq jazosini o'tamoqda.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6067280/death-penalty-trial-for-gunman-in-buffalo-supermarket-mass-shooting-begins",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796636668,
+   "ts": 1796636637,
    "date": "2026-12-07"
   },
   {
@@ -99,6 +99,16 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1796635658,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Kirgios Keshning ayollarga nisbatan zo'ravonlik haqidagi da'volarini rad etadi",
+   "summary": "Nik Kirgios Pet Keshning xayriya tadbirida ayol tennischini \"asossiz ayollarga nisbatan zo'ravonlik\"ga duchor qilgani haqidagi ayblovlarini rad etdi.",
+   "link": "https://www.bbc.co.uk/sport/tennis/articles/cwp9dv8gv243o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796635113,
    "date": "2026-12-07"
   },
   {
@@ -142,13 +152,13 @@
    "date": "2026-12-07"
   },
   {
-   "title": "Ikkinchi Jahon urushidan omon qolgan Navajo kodlovchilaridan biri Tomas Begay vafot etdi",
-   "summary": "Begay Ikkinchi Jahon urushi paytida AQSh dengiz piyodalari korpusi tomonidan o'sha paytda yozilmagan navaxo tiliga asoslangan murakkab harbiy kodni o'rganish uchun yollangan 400 ga yaqin navaxo askarlari orasida edi.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6067814/thomas-begay-navajo-code-talker-obit",
+   "title": "12 yil oldin g'oyib bo'lgan MH370 samolyotini qidirish oilalar umid bilan davom etmoqda",
+   "summary": "Malaysia Airlines samolyoti 2014-yilda g'oyib bo'ldi va bu aviatsiya tarixidagi eng yirik qidiruv operatsiyalaridan biriga turtki bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796628510,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796629155,
    "date": "2026-12-07"
   },
   {
@@ -159,16 +169,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796617500,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "AQSh harbiylari Hormuz yaqinida urib tushirilgan qiruvchi samolyot \"do'stona otishma\" bo'lganini aytishdi",
-   "summary": "F-16 qiruvchi samolyoti tasodifan boshqa bir AQSh samolyoti tomonidan nishonga olinganidan so'ng, uchuvchi samolyotdan sakrab chiqdi va dron yordamida qutqarildi.",
-   "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796604321,
    "date": "2026-12-07"
   },
   {
@@ -189,6 +189,16 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796597347,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Senator Shumer nafaqaga chiqish rejalarini e'lon qildi",
+   "summary": "Demokratlarning Senatdagi yangi yetakchisi Chak Shumer yarim asrlik jamoatchilik faoliyatidan so'ng 2028-yilda iste'foga chiqishini aytdi.",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796597346,
    "date": "2026-12-06"
   },
   {
@@ -236,19 +246,9 @@
    "summary": "Isroil muxolifati yetakchisi Gadi Eisenkot koalitsion hukumat tuzish uchun yetarli qo'llab-quvvatlashga ega bo'ldi va bu uni Isroilning 15-bosh vaziri bo'lishiga olib keladigan Knesset ovoz berishiga yo'l ochdi.",
    "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796590017,
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Gabrielning so'nggi daqiqalardagi boshi bilan urgan goli \"Arsenal\"ga \"Tottenxem\"ga qarshi o'yinda ochko keltirdi",
-   "summary": "Gabrielning 74-daqiqada Deklan Raysning ajoyib uzatmasidan so'ng boshi bilan urgan goli \"Arsenal\"ga Shimoliy London derbisida \"Tottenxem\"ga qarshi durang natija keltirdi.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796587211,
    "date": "2026-12-06"
   },
   {
@@ -276,7 +276,7 @@
    "summary": "Yakshanba kuni Saudiya Arabistoni poytaxtidagi osmono'par binoga qo'shni Yamanda joylashgan Eron tomonidan qo'llab-quvvatlangan husiylar hujum qildi. Bu Eron urushidagi eng so'nggi frontda isyonchilarning so'nggi yuqori darajadagi hujumi bo'ldi.",
    "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796577218,
    "date": "2026-12-06"
@@ -289,6 +289,26 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796575542,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Siyosat suhbati: Huang eshituvi, G20 sammiti, Shumerning so'nggi muddati",
+   "summary": "119-Kongressning so'nggi bir necha haftasi gavjum bo'lishi kutilmoqda va keyingi ikki yil senator Chak Shumer, D.Y. uchun oxirgisi bo'ladi.",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796562751,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Demokratik partiya yetakchisi Chak Shumer 2028-yil oxirida nafaqaga chiqadi",
+   "summary": "Shumer yakshanba kuni qilgan nutqida \"estafetani keyingi avlodga topshirish\" vaqti kelganini aytdi.",
+   "link": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796559935,
    "date": "2026-12-06"
   },
   {
@@ -332,16 +352,6 @@
    "date": "2026-12-05"
   },
   {
-   "title": "AQSh harbiylari Fort-Xudga hujum qilgan shaxsni otib tashlash yo'li bilan qatl etdi",
-   "summary": "1961-yildan beri AQSh harbiylari tomonidan birinchi marta amalga oshirilgan qatl uzoq yillar davom etgan sud jarayonining mavzusi bo'lib kelgan.",
-   "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796507309,
-   "date": "2026-12-05"
-  },
-  {
    "title": "OpenAI va Anthropic’ning ta’kidlashicha, ularning kashfiyoti AQSh shifrlash bo‘yicha ogohlantirishiga sabab bo‘lgan",
    "summary": "Ikkala firma xavfsizlik tizimlaridagi zaif tomonlarni aniqlaganliklarini va bu haqda Milliy xavfsizlik agentligiga ma'lum qilganliklarini aytishmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
@@ -379,16 +389,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796468380,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Antropik investor sun'iy intellektdan kelib chiqadigan \"insoniyatning yo'q bo'lib ketishi\" xavfi haqida ogohlantirmoqda",
-   "summary": "Skype asoschilaridan biri va antropik investor Jaan Tallinn BBCga hukumatlar sun'iy intellektning haqiqiy ta'siriga tayyor emasligini va uni tartibga solish choralarini ko'rishlari kerakligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796462094,
    "date": "2026-12-05"
   },
   {
