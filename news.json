@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-07 11:12 UTC",
+ "updated": "2026-12-07 12:26 UTC",
  "items": [
+  {
+   "title": "Elon Maskning Tesla va SpaceX kompaniyalari qo'shilish bo'yicha muzokaralarni bekor qildi",
+   "summary": "Elon Mask boshchiligidagi ikkala kompaniya ham baholash borasida kelishuvga erisha olmaganliklarini aytishdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796646238,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Gadi Eisenkot Isroilning yangi bosh vaziri bo'lishga tayyor. Va Chak Shumer qayta saylanishga da'vogarlik qilmaydi",
+   "summary": "Gadi Eisenkotning aytishicha, u hukumat koalitsiyasini tuzish va Benyamin Netanyaxuni lavozimidan chetlatish uchun yetarli darajada qo'llab-quvvatlagan. Va Senatdagi ko'pchilik yetakchisi lavozimini egallaganidan so'ng, Shumer 2028-yilda nafaqaga chiqishini aytmoqda.",
+   "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796645348,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Osiyoda Wall Street aksiyalari savdosi kuniga 23 soat davom etadigan yangi savdo boshlandi",
+   "summary": "Osiyoning asosiy moliyaviy markazlaridagi investorlar uchun endi o'z ish kunlari davomida AQSh aktsiyalari bilan savdo qilish osonroq.",
+   "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796644604,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Nigeriya 42 kunlik monitoring davridan so'ng Eboladan xoli deb e'lon qilindi",
+   "summary": "Tasdiqlangan yagona holat shveytsariyalik diplomat eri bilan Nigeriyaga sayohat qilgan 42 yoshli ugandalik ayol edi.",
+   "link": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796644370,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Germaniyaning \"Oq yo'lbars\" onlayn yirtqichi to'qqiz yildan ortiq qamoq jazosiga hukm qilindi",
+   "summary": "Sudlanuvchi internetda bir nechta jinoyatlarda, jumladan, jonli efir paytida 13 yoshli bolani o'z joniga qasd qilishga majburlashda ayblangan.",
+   "link": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796644358,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Eisenkot Netanyaxuni Isroil bosh vaziri lavozimidan chetlatadigan ovoz berishdan oldin koalitsiyani kengaytirish bo'yicha muzokaralar olib bormoqda",
+   "summary": "Gadi Eisenkot bir necha haftadan beri Benyamin Netanyaxuning sobiq koalitsiya sheriklari bilan muzokaralar olib bormoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796644014,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "12 yil oldin g'oyib bo'lgan MH370 samolyotini qidirish oilalar umid bilan davom etmoqda",
+   "summary": "Malaysia Airlines samolyoti 2014-yilda g'oyib bo'ldi va bu aviatsiya tarixidagi eng yirik qidiruv operatsiyalaridan biriga turtki bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796642926,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Ikkinchi Jahon urushidagi so'nggi Navajo kod so'zlovchilaridan biri vafot etdi",
+   "summary": "Tomas Begay yaponlar yecha olmaydigan kodni yaratish va qo'llash uchun o'z tillaridan foydalangan yuzlab navaxoliklardan biri edi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796642170,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Bezos konsorsiumi Liverpul ulushini sotib olish uchun ruxsat oldi",
+   "summary": "Amazon asoschisi Jeff Bezos va Facebook asoschilaridan biri Eduardo Saverinni o'z ichiga olgan konsorsium Liverpul aktsiyalarini sotib olish uchun regulyatorlardan ruxsat oldi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796641743,
+   "date": "2026-12-07"
+  },
   {
    "title": "AQSh harbiylari Hormuz yaqinida urib tushirilgan qiruvchi samolyot \"do'stona otishma\" bo'lganini aytishdi",
    "summary": "F-16 qiruvchi samolyoti tasodifan boshqa bir AQSh samolyoti tomonidan nishonga olinganidan so'ng, uchuvchi samolyotdan sakrab chiqdi va dron yordamida qutqarildi.",
@@ -16,7 +106,7 @@
    "summary": "Ushbu izohlar OpenAI va Anthropic kompaniyalari tomonidan ularning AI modellari xavfsizlik tizimlarida kamchiliklarni topgani haqidagi bayonotdan keyin paydo bo'ldi.",
    "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Texnologiya",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796640472,
    "date": "2026-12-07"
@@ -32,16 +122,6 @@
    "date": "2026-12-07"
   },
   {
-   "title": "Sobiq xodimlarning so'zlariga ko'ra, agressiv terini parvarish qilish do'konlarining o'yin daftarida",
-   "summary": "Mijozlarning ishonchsizliklaridan foydalanishdan tortib, keksa xaridorlarni nishonga olishgacha, taktikalar savdoni maksimal darajada oshirishga mo'ljallangan. Ishchilar haftasiga minglab dollar ishlab topishlari mumkin.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796637600,
-   "date": "2026-12-07"
-  },
-  {
    "title": "Kaliforniyalik qonun chiqaruvchi shtat qonunlarini yozishda sun'iy intellektdan foydalanishni to'xtatmoqchi",
    "summary": "\"Sun'iy intellekt hukumatning to'rtinchi tarmog'i emas\", dedi taklif qilingan tuzatish ortidagi qonun chiqaruvchi. Bu sa'y-harakatlar shtatlar va Kongressdagi qonun chiqaruvchilar qonun loyihalarini tayyorlashda sun'iy intellektdan foydalanishni oshkor qilgan bir paytda amalga oshirildi.",
    "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
@@ -52,9 +132,9 @@
    "date": "2026-12-07"
   },
   {
-   "title": "Bayramlarda shishib ketdingizmi? Qo'shimcha ovqatlarni qabul qilishdan oldin buni o'qing",
-   "summary": "Gastroenterologlarning ta'kidlashicha, ijtimoiy tarmoqlar shishib ketish kabi keng tarqalgan muammoni diqqat markaziga olib chiqdi. Ko'plab reklamalar va ta'sir o'tkazuvchilar ichak salomatligi va ovqat hazm qilishni yaxshilashni va'da qiladigan qo'shimchalarni maqtashadi.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research",
+   "title": "Sobiq xodimlarning so'zlariga ko'ra, agressiv terini parvarish qilish do'konlarining o'yin daftarida",
+   "summary": "Mijozlarning ishonchsizliklaridan foydalanishdan tortib, keksa xaridorlarni nishonga olishgacha, taktikalar savdoni maksimal darajada oshirishga mo'ljallangan. Ishchilar haftasiga minglab dollar ishlab topishlari mumkin.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
    "ok": true,
    "cat": "AQSh",
    "source": "NPR",
@@ -82,16 +162,6 @@
    "date": "2026-12-07"
   },
   {
-   "title": "Eysenkot Isroil hukumatini tuzishga tayyorligini aytdi",
-   "summary": "Uning deklaratsiyasi uni Benyamin Netanyaxuning o'rnini ozchilik hukumatiga olib borish yo'lida bir qadam yaqinlashtiradi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796636092,
-   "date": "2026-12-07"
-  },
-  {
    "title": "Nyu-Yorkliklar metro hujumida halok bo'lgan immigrant oshpazni xotirlash uchun yurish qilishdi",
    "summary": "42 yoshli oshpaz va xitoylik muhojir Liang Jie Cai noyabr oyida ishdan poyezdda uyga ketayotganida, uch o'smir unga hujum qildi.",
    "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
@@ -99,16 +169,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1796635658,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Kirgios Keshning ayollarga nisbatan zo'ravonlik haqidagi da'volarini rad etadi",
-   "summary": "Nik Kirgios Pet Keshning xayriya tadbirida ayol tennischini \"asossiz ayollarga nisbatan zo'ravonlik\"ga duchor qilgani haqidagi ayblovlarini rad etdi.",
-   "link": "https://www.bbc.co.uk/sport/tennis/articles/cwp9dv8gv243o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796635113,
    "date": "2026-12-07"
   },
   {
@@ -142,41 +202,11 @@
    "date": "2026-12-07"
   },
   {
-   "title": "Zelenskiy Buyuk Britaniyani Rossiya haqida ogohlantirdi: \"Ular sizdan nafratlanishadi\"",
-   "summary": "Buyuk Britaniyaga tashrifi chog'ida Ukraina prezidenti Rossiya, ayniqsa, moliyaviy bozorlariga gibrid hujumlarini kuchaytirishini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796629317,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "12 yil oldin g'oyib bo'lgan MH370 samolyotini qidirish oilalar umid bilan davom etmoqda",
-   "summary": "Malaysia Airlines samolyoti 2014-yilda g'oyib bo'ldi va bu aviatsiya tarixidagi eng yirik qidiruv operatsiyalaridan biriga turtki bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796629155,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Osiyoda Wall Street aksiyalari savdosi kuniga 23 soat davom etadigan yangi savdo boshlandi",
-   "summary": "Osiyoning asosiy moliyaviy markazlaridagi investorlar uchun endi o'z ish kunlari davomida AQSh aktsiyalari bilan savdo qilish osonroq.",
-   "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796617500,
-   "date": "2026-12-07"
-  },
-  {
    "title": "Hindistonning chip ishlab chiqarish ambitsiyalari kuchayib bormoqda, ammo haqiqiy qiyinchilik oldinda",
    "summary": "Mutaxassislarning fikricha, hukumatning sa'y-harakatlariga qaramay, Tayvan yoki Janubiy Koreyaga yetib olish vaqt talab etadi.",
    "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796603293,
    "date": "2026-12-07"
@@ -262,16 +292,6 @@
    "date": "2026-12-06"
   },
   {
-   "title": "Demokratik Senat yetakchisi Chak Shumer 2028-yilda qayta saylanishga da'vogarlik qilmaydi",
-   "summary": "Shumer birinchi marta 1974-yilda davlat lavozimiga saylovda g'alaba qozongan va Kongressdagi so'nggi ikki yilida Senatning ko'pchilik yetakchisi bo'lib xizmat qiladi.",
-   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796580164,
-   "date": "2026-12-06"
-  },
-  {
    "title": "Saudiya Arabistoni poytaxtidagi osmono'par binoga hujum Eron tomonidan qo'llab-quvvatlangan husiylar tomonidan uyushtirilganini da'vo qildi",
    "summary": "Yakshanba kuni Saudiya Arabistoni poytaxtidagi osmono'par binoga qo'shni Yamanda joylashgan Eron tomonidan qo'llab-quvvatlangan husiylar hujum qildi. Bu Eron urushidagi eng so'nggi frontda isyonchilarning so'nggi yuqori darajadagi hujumi bo'ldi.",
    "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
@@ -279,16 +299,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796577218,
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Eron ayollarga mototsikl minish huquqini beradi - lekin faqat hijob kiygan taqdirdagina",
-   "summary": "Tehron ayollarga politsiya shartlari bilan mototsikl haydovchilik guvohnomasini olishga imkon beruvchi dasturni ishga tushirdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796575542,
    "date": "2026-12-06"
   },
   {
@@ -329,16 +339,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796551200,
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Jensen Huangning Senatdagi gril taomlari shunchaki katta texnologiyalar kelayotganining oldindan ko'rishi bo'lishi mumkin",
-   "summary": "Katta texnologiyalar Trampning respublikachilari bilan ittifoq tuzdi. Tez orada demokratlar Kongressni nazorat qiladi - va rahbarlar qayta o'ylamoqda",
-   "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796519076,
    "date": "2026-12-06"
   },
   {
