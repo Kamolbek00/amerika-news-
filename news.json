@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-07 16:19 UTC",
+ "updated": "2026-12-07 17:27 UTC",
  "items": [
+  {
+   "title": "Belgiyalik qotil qamoqdan qochish uchun qizi bilan kiyim almashdi",
+   "summary": "Jessika Lanchini 2019-yilda sobiq erini o'ldirgani uchun Bryussel yaqinida 30 yillik qamoq jazosini o'tagan edi.",
+   "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796663303,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Huangning ishi moliyaviy hujjatlarni topshirishni kechiktirgani sababli Nvidia aksiyalari yanada pasaydi",
+   "summary": "Chip ishlab chiqaruvchisi bu kamchiliklar Huangning ishi va boshqa siyosat buzilishlari bilan bog'liqligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796661999,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Nyu-York metrosida oshpaz Liang Jie Cayning o'ldirilishi haqida nimalarni bilamiz",
+   "summary": "Metro platformasida xitoylik muhojirni o'lim bilan kaltaklaganlikda ikki o'smir va 12 yoshli bola ayblanmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796661023,
+   "date": "2026-12-07"
+  },
   {
    "title": "Pochettino Yoroning jarohati tufayli Premer-ligani tanqid qildi",
    "summary": "\"Manchester Yunayted\" Leni Yoroning mushaklaridan olgan jarohatiga Premer-liganing \"Koventri\"ga qarshi kechiktirilgan o'yindan oldin isinish uchun ko'proq vaqt berishdan bosh tortgani sabab bo'lgan deb hisoblamoqda.",
@@ -56,7 +86,7 @@
    "summary": "Elon Mask boshchiligidagi ikkala kompaniya ham baholash borasida kelishuvga erisha olmaganliklarini aytishdi.",
    "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796655045,
    "date": "2026-12-07"
@@ -79,16 +109,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796651502,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Notre-Dame soborida yangi vitrajlar namoyish etildi",
-   "summary": "Yangi derazalar 1860-yillardagi derazalarni almashtiradi, ular 2019-yilda soborning katta qismini vayron qilgan yong'indan zarar ko'rmagan.",
-   "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796651005,
    "date": "2026-12-07"
   },
   {
@@ -122,16 +142,6 @@
    "date": "2026-12-07"
   },
   {
-   "title": "12 yil oldin g'oyib bo'lgan MH370 samolyotini qidirish oilalar umid bilan davom etmoqda",
-   "summary": "Malaysia Airlines samolyoti 2014-yilda g'oyib bo'ldi va bu aviatsiya tarixidagi eng yirik qidiruv operatsiyalaridan biriga turtki bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796642926,
-   "date": "2026-12-07"
-  },
-  {
    "title": "Ikkinchi Jahon urushidagi so'nggi Navajo kod so'zlovchilaridan biri vafot etdi",
    "summary": "Tomas Begay yaponlar yecha olmaydigan kodni yaratish va qo'llash uchun o'z tillaridan foydalangan yuzlab navaxoliklardan biri edi.",
    "link": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
@@ -139,16 +149,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1796642170,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Bezos konsorsiumi Liverpul ulushini sotib olish uchun ruxsat oldi",
-   "summary": "Amazon asoschisi Jeff Bezos va Facebook asoschilaridan biri Eduardo Saverinni o'z ichiga olgan konsorsium Liverpul aktsiyalarini sotib olish uchun regulyatorlardan ruxsat oldi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796641743,
    "date": "2026-12-07"
   },
   {
@@ -166,7 +166,7 @@
    "summary": "Ushbu izohlar OpenAI va Anthropic kompaniyalari tomonidan ularning AI modellari xavfsizlik tizimlarida kamchiliklarni topgani haqidagi bayonotdan keyin paydo bo'ldi.",
    "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796640472,
    "date": "2026-12-07"
@@ -259,6 +259,16 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796634560,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Musht mashinasi va tungi poyezdlar - Fury-Joshua suhbat mavzulari",
+   "summary": "BBC Sport Kardiffda boks tarixidagi eng yirik jang oldidan raqiblari Tayson Fyuri va Entoni Joshua o'rtasidagi asosiy bahsli mavzularni ko'rib chiqadi.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/ck0jxv7p5z50o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796630832,
    "date": "2026-12-07"
   },
   {
@@ -389,16 +399,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796474395,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Antropik investor ogohlantirishicha, sun'iy intellektni inson nazorati ostida saqlang, aks holda yo'q bo'lib ketish xavfi mavjud",
-   "summary": "Milliarder Jaan Tallin BBCga bergan intervyusida agar hukumatlar sun'iy intellekt bo'yicha choralar ko'rmasa, u \"keyingi bir necha yil ichida insoniyatning yo'q bo'lib ketishi\"ni kutayotganini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796468380,
    "date": "2026-12-05"
   },
   {
