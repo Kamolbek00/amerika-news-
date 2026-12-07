@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 12:26 UTC",
+ "updated": "2026-12-07 13:56 UTC",
  "items": [
   {
    "title": "Elon Maskning Tesla va SpaceX kompaniyalari qo'shilish bo'yicha muzokaralarni bekor qildi",
@@ -8,7 +8,37 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1796646238,
+   "ts": 1796648664,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "\"Soxta\" moliyalashtirish \"ishonch doirasi\"dagi to'qqizta \"Man Siti\" amaldorlari kimlar?",
+   "summary": "BBC Sport mustaqil komissiya klubning moliyaviy qoidabuzarliklarida markaziy rol o'ynagan deb topgan to'qqiz nafar \"Manchester Siti\" rasmiylarini ko'rib chiqadi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796648572,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "\"Manchester Yunayted\" Yoroning jarohati uchun Premer-ligani aybladi",
+   "summary": "\"Manchester Yunayted\" Leni Yoroning mushaklaridan olgan jarohatiga Premer-liganing \"Koventri\"ga qarshi kechiktirilgan o'yindan oldin isinish uchun ko'proq vaqt berishdan bosh tortgani sabab bo'lgan deb hisoblamoqda.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796648140,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Eisenkot Netanyaxuni Isroil bosh vaziri lavozimidan chetlatadigan ovoz berishdan oldin koalitsiyani kengaytirish bo'yicha muzokaralar olib bormoqda",
+   "summary": "Gadi Eisenkot bir necha haftadan beri Benyamin Netanyaxuning sobiq koalitsiya sheriklari bilan muzokaralar olib bormoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796647722,
    "date": "2026-12-07"
   },
   {
@@ -49,16 +79,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796644358,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Eisenkot Netanyaxuni Isroil bosh vaziri lavozimidan chetlatadigan ovoz berishdan oldin koalitsiyani kengaytirish bo'yicha muzokaralar olib bormoqda",
-   "summary": "Gadi Eisenkot bir necha haftadan beri Benyamin Netanyaxuning sobiq koalitsiya sheriklari bilan muzokaralar olib bormoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796644014,
    "date": "2026-12-07"
   },
   {
@@ -132,13 +152,33 @@
    "date": "2026-12-07"
   },
   {
-   "title": "Sobiq xodimlarning so'zlariga ko'ra, agressiv terini parvarish qilish do'konlarining o'yin daftarida",
-   "summary": "Mijozlarning ishonchsizliklaridan foydalanishdan tortib, keksa xaridorlarni nishonga olishgacha, taktikalar savdoni maksimal darajada oshirishga mo'ljallangan. Ishchilar haftasiga minglab dollar ishlab topishlari mumkin.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
+   "title": "Bayramlarda shishib ketdingizmi? Qo'shimcha ovqatlarni qabul qilishdan oldin buni o'qing",
+   "summary": "Gastroenterologlarning ta'kidlashicha, ijtimoiy tarmoqlar shishib ketish kabi keng tarqalgan muammoni diqqat markaziga olib chiqdi. Ko'plab reklamalar va ta'sir o'tkazuvchilar ichak salomatligi va ovqat hazm qilishni yaxshilashni va'da qiladigan qo'shimchalarni maqtashadi.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research",
    "ok": true,
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796637600,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Sobiq xodimlarning so'zlariga ko'ra, agressiv terini parvarish qilish do'konlarining o'yin daftarida",
+   "summary": "Mijozlarning ishonchsizliklaridan foydalanishdan tortib, keksa xaridorlarni nishonga olishgacha, taktikalar savdoni maksimal darajada oshirishga mo'ljallangan. Ishchilar haftasiga minglab dollar ishlab topishlari mumkin.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1796637600,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Buffalo supermarketida ommaviy otishmada qurolli shaxsga nisbatan o'lim jazosi bo'yicha sud jarayoni boshlandi",
+   "summary": "Buffalo supermarketida 10 nafar qora tanli odamni o'ldirgan Payton Gendronning o'lim jazosi bo'yicha sud jarayoni dushanba kuni boshlanadi. U davlat ayblovlariga iqror bo'lganidan keyin allaqachon umrbod qamoq jazosini o'tamoqda.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6067280/death-penalty-trial-for-gunman-in-buffalo-supermarket-mass-shooting-begins",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796636668,
    "date": "2026-12-07"
   },
   {
@@ -262,16 +302,6 @@
    "date": "2026-12-06"
   },
   {
-   "title": "Favqulodda davr tugadi - ammo \"Arsenal\" mavsumning so'nggi daqiqalarida o'z o'rnini egalladi",
-   "summary": "Oddiy holatning bir qismi sifatida Premer-ligaga g'ayrioddiy o'yin-kulgi davridan so'ng qaytish mumkin - ammo \"Arsenal\"ning \"Tottenxem\" bilan durang o'yini \"kanonirlar\"ning mag'lubiyatga uchragan jamoa bo'lib qolishini isbotladi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796592686,
-   "date": "2026-12-06"
-  },
-  {
    "title": "Gadi Eisenkot Isroilning keyingi bosh vaziri bo'lishi mumkin: Bilishingiz kerak bo'lgan narsalar",
    "summary": "Isroil muxolifati yetakchisi Gadi Eisenkot koalitsion hukumat tuzish uchun yetarli qo'llab-quvvatlashga ega bo'ldi va bu uni Isroilning 15-bosh vaziri bo'lishiga olib keladigan Knesset ovoz berishiga yo'l ochdi.",
    "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
@@ -279,16 +309,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796590017,
-   "date": "2026-12-06"
-  },
-  {
-   "title": "\"Man Siti\"ning \"soxta\" bitimlaridagi firibgarlik tafsilotlari - 958 sahifadan ortiq",
-   "summary": "BBC Sport mustaqil komissiyaning \"Man Siti\"ning moliyaviy qoidabuzarliklari bo'yicha 958 sahifalik qaroridan asosiy fikrlarni ko'rib chiqadi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796582769,
    "date": "2026-12-06"
   },
   {
@@ -309,16 +329,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796562751,
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Demokratik partiya yetakchisi Chak Shumer 2028-yil oxirida nafaqaga chiqadi",
-   "summary": "Shumer yakshanba kuni qilgan nutqida \"estafetani keyingi avlodga topshirish\" vaqti kelganini aytdi.",
-   "link": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796559935,
    "date": "2026-12-06"
   },
   {
@@ -390,16 +400,6 @@
    "source": "BBC",
    "ts": 1796468380,
    "date": "2026-12-05"
-  },
-  {
-   "title": "Ishonch sizga qanday zarar yetkazadi (sportga pul tikishda)",
-   "summary": "Sport qimorbozlari allaqachon o'rtacha hisobda o'zlaridan ko'ra ko'proq pul ishlayapman deb o'ylashadi. Ammo bir tadqiqot shuni ko'rsatadiki, bu turdagi garov ayniqsa qimmatga tushadi.",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1796385600,
-   "date": "2026-12-04"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
