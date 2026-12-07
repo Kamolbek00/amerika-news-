@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 13:56 UTC",
+ "updated": "2026-12-07 15:04 UTC",
  "items": [
   {
    "title": "Elon Maskning Tesla va SpaceX kompaniyalari qo'shilish bo'yicha muzokaralarni bekor qildi",
@@ -8,7 +8,17 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1796648664,
+   "ts": 1796655045,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Agar Angliya Norvegiyani mag'lub etsa, Millatlar Ligasi finaliga mezbonlik qiladi",
+   "summary": "Angliya kelasi yozda Millatlar Ligasi finaliga mezbonlik qiladi - ammo agar \"Uch sher\" mart oyida bo'lib o'tadigan chorak finalda Norvegiyani mag'lub etsa.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796653573,
    "date": "2026-12-07"
   },
   {
@@ -18,17 +28,37 @@
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1796648572,
+   "ts": 1796651850,
    "date": "2026-12-07"
   },
   {
-   "title": "\"Manchester Yunayted\" Yoroning jarohati uchun Premer-ligani aybladi",
-   "summary": "\"Manchester Yunayted\" Leni Yoroning mushaklaridan olgan jarohatiga Premer-liganing \"Koventri\"ga qarshi kechiktirilgan o'yindan oldin isinish uchun ko'proq vaqt berishdan bosh tortgani sabab bo'lgan deb hisoblamoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
+   "title": "Malayziya xavfsizlikka oid xavotirlarga qaramay, 1450 Myanma fuqarosini, jumladan, bolalarni deportatsiya qildi",
+   "summary": "Malayziya Ichki ishlar vazirligining ta'kidlashicha, bu harakat hibsxonalardagi haddan tashqari gavjumlikni bartaraf etish va xarajatlarni kamaytirishga qaratilgan. Birlashgan Millatlar Tashkiloti va inson huquqlari guruhlari xavfsizlik bilan bog'liq muammolarni aytib, qarorni tanqid qilishdi.",
+   "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
    "ok": true,
-   "cat": "Sport",
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796651502,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Notre-Dame soborida yangi vitrajlar namoyish etildi",
+   "summary": "Yangi derazalar 1860-yillardagi derazalarni almashtiradi, ular 2019-yilda soborning katta qismini vayron qilgan yong'indan zarar ko'rmagan.",
+   "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796648140,
+   "ts": 1796651005,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Eisenkotning rejasi uni Isroilning keyingi bosh vaziriga aylantirishi mumkin - ammo bu qimor",
+   "summary": "Bo'lingan parlament keyingi yetti kun ichida noaniq ishonch ovozi orqali Gadi Eisenkotning yangi hukumatini tasdiqlashi kerak.",
+   "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796649026,
    "date": "2026-12-07"
   },
   {
@@ -59,26 +89,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796644604,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Nigeriya 42 kunlik monitoring davridan so'ng Eboladan xoli deb e'lon qilindi",
-   "summary": "Tasdiqlangan yagona holat shveytsariyalik diplomat eri bilan Nigeriyaga sayohat qilgan 42 yoshli ugandalik ayol edi.",
-   "link": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796644370,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Germaniyaning \"Oq yo'lbars\" onlayn yirtqichi to'qqiz yildan ortiq qamoq jazosiga hukm qilindi",
-   "summary": "Sudlanuvchi internetda bir nechta jinoyatlarda, jumladan, jonli efir paytida 13 yoshli bolani o'z joniga qasd qilishga majburlashda ayblangan.",
-   "link": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796644358,
    "date": "2026-12-07"
   },
   {
@@ -145,16 +155,6 @@
    "title": "Kaliforniyalik qonun chiqaruvchi shtat qonunlarini yozishda sun'iy intellektdan foydalanishni to'xtatmoqchi",
    "summary": "\"Sun'iy intellekt hukumatning to'rtinchi tarmog'i emas\", dedi taklif qilingan tuzatish ortidagi qonun chiqaruvchi. Bu sa'y-harakatlar shtatlar va Kongressdagi qonun chiqaruvchilar qonun loyihalarini tayyorlashda sun'iy intellektdan foydalanishni oshkor qilgan bir paytda amalga oshirildi.",
    "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796637600,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Bayramlarda shishib ketdingizmi? Qo'shimcha ovqatlarni qabul qilishdan oldin buni o'qing",
-   "summary": "Gastroenterologlarning ta'kidlashicha, ijtimoiy tarmoqlar shishib ketish kabi keng tarqalgan muammoni diqqat markaziga olib chiqdi. Ko'plab reklamalar va ta'sir o'tkazuvchilar ichak salomatligi va ovqat hazm qilishni yaxshilashni va'da qiladigan qo'shimchalarni maqtashadi.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research",
    "ok": true,
    "cat": "AQSh",
    "source": "NPR",
