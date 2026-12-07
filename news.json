@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-07 15:04 UTC",
+ "updated": "2026-12-07 16:19 UTC",
  "items": [
+  {
+   "title": "Pochettino Yoroning jarohati tufayli Premer-ligani tanqid qildi",
+   "summary": "\"Manchester Yunayted\" Leni Yoroning mushaklaridan olgan jarohatiga Premer-liganing \"Koventri\"ga qarshi kechiktirilgan o'yindan oldin isinish uchun ko'proq vaqt berishdan bosh tortgani sabab bo'lgan deb hisoblamoqda.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796659017,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Tesla va SpaceX qo'shilishni bekor qilishdi — hech bo'lmaganda hozircha",
+   "summary": "Ikki kompaniyaning qo'shilishi Elon Muskning ikkalasi ustidan ham kuchini mustahkamlagan bo'lar edi.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796657903,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Germaniyaning o'ng qanot AfD o'zining birinchi shtatini boshqarishga tayyorgarlik ko'rayotgan bir paytda, qarshilik kuchaymoqda.",
+   "summary": "Germaniya uchun o'ng qanotdagi alternativa partiyasidan Ulrix Zigmund bu hafta AfDning birinchi davlat rahbari bo'lishga tayyorlanayotgan bir paytda, immigrantlar, cherkovlar va boshqalar muxolifatga safarbar bo'lishmoqda.",
+   "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796657893,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Eisenkot Netanyaxuni Isroil bosh vaziri lavozimidan chetlatadigan ovoz berishdan oldin koalitsiyani kengaytirish bo'yicha muzokaralar olib bormoqda",
+   "summary": "Gadi Eisenkot bir necha haftadan beri Benyamin Netanyaxuning sobiq koalitsiya sheriklari bilan muzokaralar olib bormoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796656867,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Mareska \"Man Siti\"ga o'tganida ayblovlar haqida \"aloqa qilmadi\"",
+   "summary": "\"Manchester Siti\" bosh murabbiyi Enzo Mareska Pep Gvardiolaning o'rnini egallaganida klubning moliyaviy muammolari haqida \"gaplashmaganini\" va rahbarlarga \"to'liq ishonishini\" aytdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c39w9qx4ydpzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796656025,
+   "date": "2026-12-07"
+  },
   {
    "title": "Elon Maskning Tesla va SpaceX kompaniyalari qo'shilish bo'yicha muzokaralarni bekor qildi",
    "summary": "Elon Mask boshchiligidagi ikkala kompaniya ham baholash borasida kelishuvga erisha olmaganliklarini aytishdi.",
@@ -9,16 +59,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1796655045,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Agar Angliya Norvegiyani mag'lub etsa, Millatlar Ligasi finaliga mezbonlik qiladi",
-   "summary": "Angliya kelasi yozda Millatlar Ligasi finaliga mezbonlik qiladi - ammo agar \"Uch sher\" mart oyida bo'lib o'tadigan chorak finalda Norvegiyani mag'lub etsa.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796653573,
    "date": "2026-12-07"
   },
   {
@@ -59,16 +99,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796649026,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Eisenkot Netanyaxuni Isroil bosh vaziri lavozimidan chetlatadigan ovoz berishdan oldin koalitsiyani kengaytirish bo'yicha muzokaralar olib bormoqda",
-   "summary": "Gadi Eisenkot bir necha haftadan beri Benyamin Netanyaxuning sobiq koalitsiya sheriklari bilan muzokaralar olib bormoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796647722,
    "date": "2026-12-07"
   },
   {
@@ -146,7 +176,7 @@
    "summary": "Uill Dalberg Alabama shtati WBHM jamoat radiostansiyasini boshqargan, shtat esa Prezident Trampning yo'lidan borguncha va janubiy qirg'og'idagi suv havzasini qayta nomlamaguncha.",
    "link": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796637660,
    "date": "2026-12-07"
@@ -156,7 +186,7 @@
    "summary": "\"Sun'iy intellekt hukumatning to'rtinchi tarmog'i emas\", dedi taklif qilingan tuzatish ortidagi qonun chiqaruvchi. Bu sa'y-harakatlar shtatlar va Kongressdagi qonun chiqaruvchilar qonun loyihalarini tayyorlashda sun'iy intellektdan foydalanishni oshkor qilgan bir paytda amalga oshirildi.",
    "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796637600,
    "date": "2026-12-07"
@@ -232,16 +262,6 @@
    "date": "2026-12-07"
   },
   {
-   "title": "Xant, Keyn, Kerr, Littler, Makilroy va Ueston sportchi shaxs nomzodlari ro'yxatida",
-   "summary": "BBCning 13-dekabr kuni e'lon qilinadigan \"Yilning eng yaxshi sport shaxsi\" mukofotiga oltita da'vogar ro'yxatga kiritilgan.",
-   "link": "https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796632366,
-   "date": "2026-12-07"
-  },
-  {
    "title": "Hindistonning chip ishlab chiqarish ambitsiyalari kuchayib bormoqda, ammo haqiqiy qiyinchilik oldinda",
    "summary": "Mutaxassislarning fikricha, hukumatning sa'y-harakatlariga qaramay, Tayvan yoki Janubiy Koreyaga yetib olish vaqt talab etadi.",
    "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
@@ -259,16 +279,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796597347,
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Senator Shumer nafaqaga chiqish rejalarini e'lon qildi",
-   "summary": "Demokratlarning Senatdagi yangi yetakchisi Chak Shumer yarim asrlik jamoatchilik faoliyatidan so'ng 2028-yilda iste'foga chiqishini aytdi.",
-   "link": "https://www.npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796597346,
    "date": "2026-12-06"
   },
   {
@@ -319,16 +329,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796577218,
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Siyosat suhbati: Huang eshituvi, G20 sammiti, Shumerning so'nggi muddati",
-   "summary": "119-Kongressning so'nggi bir necha haftasi gavjum bo'lishi kutilmoqda va keyingi ikki yil senator Chak Shumer, D.Y. uchun oxirgisi bo'ladi.",
-   "link": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796562751,
    "date": "2026-12-06"
   },
   {
