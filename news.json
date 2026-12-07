@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-07 01:47 UTC",
+ "updated": "2026-12-07 03:53 UTC",
  "items": [
+  {
+   "title": "Osiyoda Wall Street aksiyalari savdosi kuniga 23 soat davom etadigan yangi savdo boshlandi",
+   "summary": "Osiyoning asosiy moliyaviy markazlaridagi investorlar uchun endi o'z ish kunlari davomida AQSh aktsiyalari bilan savdo qilish osonroq.",
+   "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796615279,
+   "date": "2026-12-07"
+  },
   {
    "title": "Eysenkot Isroil hukumatini tuzishga tayyorligini aytdi",
    "summary": "Uning deklaratsiyasi uni Benyamin Netanyaxuning o'rnini ozchilik hukumatiga olib borish yo'lida bir qadam yaqinlashtiradi.",
@@ -132,21 +142,11 @@
    "date": "2026-12-06"
   },
   {
-   "title": "Shvetsiya yoki Serbiya? Angliya Yevro-2028 saralashidagi raqiblarini bilib oldi",
-   "summary": "Agar Angliya mart oyida Millatlar Ligasi chorak finalida Norvegiyani mag'lub etsa, Yevro-2028 saralash guruhining \"E\" guruhida Shvetsiya, Ruminiya va Belarus terma jamoalari bilan to'qnash keladi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796583389,
-   "date": "2026-12-06"
-  },
-  {
    "title": "\"Man Siti\"ning \"soxta\" bitimlaridagi firibgarlik tafsilotlari - 958 sahifadan ortiq",
    "summary": "BBC Sport mustaqil komissiyaning \"Man Siti\"ning moliyaviy qoidabuzarliklari bo'yicha 958 sahifalik qaroridan asosiy fikrlarni ko'rib chiqadi.",
    "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Sport",
    "source": "BBC",
    "ts": 1796582769,
    "date": "2026-12-06"
@@ -169,6 +169,16 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796577218,
+   "date": "2026-12-06"
+  },
+  {
+   "title": "Eron ayollarga mototsikl minish huquqini beradi - lekin faqat hijob kiygan taqdirdagina",
+   "summary": "Tehron ayollarga politsiya shartlari bilan mototsikl haydovchilik guvohnomasini olishga imkon beruvchi dasturni ishga tushirdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796575542,
    "date": "2026-12-06"
   },
   {
@@ -252,16 +262,6 @@
    "date": "2026-12-06"
   },
   {
-   "title": "Isroil kechasi G'azoga qilingan hujumda Hamas harbiy rahbarini nishonga olganini aytdi",
-   "summary": "G'azo urushi boshlanganidan beri Hamas harbiy qanotining beshinchi rahbari Nafiz Sabih hujumda halok bo'lganmi yoki yo'qmi, noma'lum.",
-   "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796559422,
-   "date": "2026-12-06"
-  },
-  {
    "title": "2026-yilga oid o'yinlar - xitlar, muvaffaqiyatsizliklar va yashirin marvaridlar",
    "summary": "Bu bizning e'tiborimizni tortgan o'yinlar va ular bizga kengroq video o'yinlar sanoati haqida nimalarni aytib berishdi.",
    "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
@@ -302,9 +302,9 @@
    "date": "2026-12-06"
   },
   {
-   "title": "Kanadaning Barrick kompaniyasi jangarilar 8 kishini o'ldirganidan keyin Pokistondagi konchilik faoliyatini to'xtatdi",
+   "title": "Pokiston Hindiston josuslik agentligini halokatli mina hujumini uyushtirishda ayblamoqda",
    "summary": "Kanadaning Barrick konchilik kompaniyasi jangarilar sakkiz kishini, jumladan, bir avstraliyalik va ikki janubiy afrikalikni garovga olganini o'ldirganidan so'ng, Pokistondagi Reko Diq mis va oltin loyihasidagi faoliyatini to'xtatdi.",
-   "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+   "link": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
    "ok": true,
    "cat": "Dunyo",
    "source": "NPR",
