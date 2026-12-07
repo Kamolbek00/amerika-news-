@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-07 05:19 UTC",
+ "updated": "2026-12-07 06:44 UTC",
  "items": [
+  {
+   "title": "Zelenskiy Buyuk Britaniyani Rossiya haqida ogohlantirdi: \"Ular sizdan nafratlanishadi\"",
+   "summary": "Buyuk Britaniyaga tashrifi chog'ida Ukraina prezidenti Rossiya, ayniqsa, moliyaviy bozorlariga gibrid hujumlarini kuchaytirishini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796622558,
+   "date": "2026-12-07"
+  },
   {
    "title": "Osiyoda Wall Street aksiyalari savdosi kuniga 23 soat davom etadigan yangi savdo boshlandi",
    "summary": "Osiyoning asosiy moliyaviy markazlaridagi investorlar uchun endi o'z ish kunlari davomida AQSh aktsiyalari bilan savdo qilish osonroq.",
@@ -229,16 +239,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796562751,
-   "date": "2026-12-06"
-  },
-  {
-   "title": "Bondi plyajidagi otishmadan bir yil o'tib, Avstraliya eslaydi",
-   "summary": "Sidneydagi Bondi plyajida yahudiylarning Hanukka bayrami paytida minglab odamlar to'planishdi.",
-   "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796562265,
    "date": "2026-12-06"
   },
   {
