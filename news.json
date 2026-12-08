@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08 09:04 UTC",
+ "updated": "2026-12-08 10:19 UTC",
  "items": [
+  {
+   "title": "Nvidia kompaniyasining bosh advokati Huangning ishqiy munosabati haqida bilish \"yaxshi emas\" bo'lganini aytdi",
+   "summary": "Nvidia kompaniyasining yetakchi advokati Tim Teter o'tgan hafta Kongress oldida Jensen Huang ishi bo'yicha so'roq qilindi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796725037,
+   "date": "2026-12-08"
+  },
   {
    "title": "Germaniya o'ng qanot AfD birinchi marta haqiqiy hokimiyatga yaqinlashayotgani sababli keskin burilish nuqtasiga duch kelmoqda",
    "summary": "Muxoliflar AfDning Saksoniya-Anhaltda o'zining birinchi mintaqaviy hukumatini tuzishiga to'sqinlik qilish uchun kurashmoqda.",
@@ -8,7 +18,87 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796718645,
+   "ts": 1796724414,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Bir kompaniyaning atom energiyasini ommaviy ishlab chiqarish rejalari ichida",
+   "summary": "Ostinda joylashgan Aalo Atomics bir necha yil ichida atom elektr stansiyalarini ishga tushirishga umid qilmoqda.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796724000,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Oliy sud ishi shtatning saylovchilarni ro'yxatga olish bo'yicha vakolatlari chegaralarini sinovdan o'tkazadi",
+   "summary": "Arizona shtatidagi Oliy sud ishi shtatlarning saylovchilar ro'yxatini ommaviy ravishda tozalash va federal saylovlarda saylovchilarni ro'yxatga olishda AQSh fuqaroligi hujjatlarini talab qilish vakolatlari chegaralarini sinovdan o'tkazmoqda.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796724000,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Iqtisodchilarning ta'kidlashicha, AQSh aholisining kamayishi farovonlikka tahdid solmoqda. Nima uchun Oq uy bayram qilmoqda?",
+   "summary": "Aksariyat iqtisodchilar va demograflar AQSh aholisining kamayishi jiddiy oqibatlarga olib kelishi haqida ogohlantirmoqda. Tramp ma'muriyati buni g'alaba sifatida olqishlamoqda.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796724000,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Buyuk Britaniyaning 16 yoshgacha bo'lgan bolalar uchun ijtimoiy tarmoqlarni taqiqlashi haqida yettita asosiy savol",
+   "summary": "Ijtimoiy tarmoqlarga taqiq qachon kuchga kiradi, nimalar kiradi, yoshni tekshirish qanday ishlaydi va boshqa savollarga javoblar.",
+   "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796723979,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Hisobotda aytilishicha, BAA Sudanning RSF jangarilariga qarshi kurashish uchun kolumbiyalik yollanma askarlarni tayyorlagan.",
+   "summary": "Yangi hisobotda Birlashgan Arab Amirliklari Sudanning RSF jangarilari bilan jang qilish uchun kolumbiyalik yollanma askarlarni qurollantirgan va o'qitgani aniqlandi, bu esa uning BMTdagi yuqori lavozimga da'vosini yana bir bor ko'rib chiqishga majbur qildi.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1796723035,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Sandpapergate muammosi hech qachon hal qilinmasligi mumkin - Cummins",
+   "summary": "Avstraliya terma jamoasi sardori Pat Kamminsning fikricha, 2018-yilgi to'pni buzish mojarosiga aloqador tomonlar bir oylik qayta ko'rib chiqilgandan so'ng \"hurmat bilan kelishmovchilikka rozi bo'lishlari\" va \"davom etishlari\" kerak bo'lishi mumkin.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796721423,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Efiopiyalik sportchi Frehiwot Gesese 20 yoshida o'lik holda topildi",
+   "summary": "Jahon va Efiopiya sport tashkilotlari uning \"fojiali o'limi\" uchun motam tutdilar, uning sababi va holatlari tasdiqlanmagan.",
+   "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796720702,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Zimbabve Buyuk Britaniyadan 12 ajdodning qoldiqlarini olib keldi",
+   "summary": "Rasmiylar tarixiy yozuvlarni o'rganib chiqmoqda va qoldiqlarni aniqlash uchun an'anaviy yetakchilar bilan maslahatlashmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796717359,
    "date": "2026-12-08"
   },
   {
@@ -29,16 +119,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1796717054,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Trampga Niks egasi NBA chempionlik uzugini sovg'a qildi",
-   "summary": "\"Nyu-York Niks\" jamoasi egasi Jeyms Dolan jamoa o'yinchilari Oq uyga tashrif buyurmaslikni tanlagani haqidagi xabardan so'ng AQSh prezidenti Donald Trampga NBA chempionlik uzug'ini sovg'a qildi.",
-   "link": "https://www.bbc.co.uk/sport/basketball/articles/cm4gn0qwzj71o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796716484,
    "date": "2026-12-08"
   },
   {
@@ -82,16 +162,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Efiopiyalik sportchi Frehiwot Gesese 20 yoshida o'lik holda topildi",
-   "summary": "Jahon va Efiopiya sport tashkilotlari uning \"fojiali o'limi\" uchun motam tutdilar, uning sababi va holatlari tasdiqlanmagan.",
-   "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796706020,
-   "date": "2026-12-08"
-  },
-  {
    "title": "Shimoliy Koreyaliklarga harbiy kemalar uchun xayriya qilish uchun ilovadan foydalanish buyurildi",
    "summary": "Xabarlarga ko'ra, Shimoliy Koreya soliq tizimini rasman 1974-yilda tugatgan, ammo hukumat mablag' yig'ish uchun badallarni joriy qilmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
@@ -99,16 +169,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796703573,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Avstraliyada hibsda tubjoy amerikaliklarning o'limi rekord darajaga yetdi",
-   "summary": "Qamoqdagi o'lim holatlari soni 30 foizga o'sib, 147 taga yetdi, bu 1979-80 yillarda qayd etish boshlanganidan beri eng yuqori ko'rsatkichdir.",
-   "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796696925,
    "date": "2026-12-08"
   },
   {
@@ -132,36 +192,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Nvidia kompaniyasining bosh advokati Huangning ishqiy munosabati haqida bilish \"yaxshi emas\" bo'lganini aytdi",
-   "summary": "Nvidia kompaniyasining yetakchi advokati Tim Teter o'tgan hafta Kongress oldida Jensen Huang ishi bo'yicha so'roq qilindi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796692169,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Federal sud Tramp ma'muriyatining tahrirlanmagan \"USAID fayllari\"ni joylashtirishini blokladi",
-   "summary": "Tramp ma'muriyati agentlik xodimlari va hamkorlarining ismlarini o'z ichiga olgan tahrirlanmagan elektron pochta xabarlari va USAIDning boshqa xabarlariga shunday murojaat qiladi. Sud qarori dushanba kuni chiqarildi.",
-   "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796684394,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Buyuk Britaniyaning 16 yoshgacha bo'lgan bolalar uchun ijtimoiy tarmoqlarni taqiqlashi haqida yettita asosiy savol",
-   "summary": "Ijtimoiy tarmoqlarga taqiq qachon kuchga kiradi, nimalar kiradi, yoshni tekshirish qanday ishlaydi va boshqa savollarga javoblar.",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796682614,
-   "date": "2026-12-07"
-  },
-  {
    "title": "Buyuk Britaniyada 16 yoshgacha bo'lgan bolalar uchun ijtimoiy tarmoqlardan foydalanish taqiqi 26-maydan kuchga kiradi",
    "summary": "Hukumat YouTube, Facebook, Instagram, Snapchat va TikTok kabi 200 ga yaqin xizmat taqiq mezonlariga javob berishi mumkinligini taxmin qilmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
@@ -169,16 +199,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796682603,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "NASAning Rim kosmik teleskopidan olingan ilk suratlar koinotni avvalgidan ham ko'proq suratga oldi",
-   "summary": "NASA dushanba kuni bo'lib o'tgan Amerika Geofizika Ittifoqining yillik yig'ilishida Nensi Greys Rim kosmik teleskopidan olingan ilk tasvirlarni e'lon qildi.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796680672,
    "date": "2026-12-07"
   },
   {
@@ -196,15 +216,15 @@
    "summary": "Oq uy Prezident Trampning Vashingtondagi arkini bolalarning shaxsiy hayotiga oid buzilishlar bo'yicha TikTok bilan yaqinda tuzilgan kelishuvdan 300 million dollar bilan moliyalashtirishni rejalashtirayotgani haqidagi xabarlarni tasdiqladi.",
    "link": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796679490,
    "date": "2026-12-07"
   },
   {
-   "title": "DSA tomonidan qo'llab-quvvatlangan qonun chiqaruvchilar Aleksandriya Okasio-Kortesning yuksalishidan nimani o'rganishlari mumkin",
+   "title": "AOCning yuksalishi qanday qilib yangi avlod siyosiy autsayderlari uchun yo'l xaritasini taqdim etishi mumkin",
    "summary": "Aleksandriya Okasio-Kortes siyosiy begona shaxs o'zgartirmoqchi bo'lgan tizimda qanday qilib ta'sir o'rnatishi mumkinligi haqida shablon yaratdi - bu DSA qonun chiqaruvchilarining bir qismi uchun yo'l xaritasini taklif qilishi mumkin.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-5946873/what-dsa-backed-lawmakers-might-learn-from-the-rise-of-alexandria-ocasio-cortez",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-5946873/alexandria-ocasio-cortez-congress-dsa",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
@@ -302,21 +322,21 @@
    "date": "2026-12-07"
   },
   {
-   "title": "Kaliforniyalik qonun chiqaruvchi shtat qonunlarini yozishda sun'iy intellektdan foydalanishni to'xtatmoqchi",
-   "summary": "\"Sun'iy intellekt hukumatning to'rtinchi tarmog'i emas\", dedi taklif qilingan tuzatish ortidagi qonun chiqaruvchi. Bu sa'y-harakatlar shtatlar va Kongressdagi qonun chiqaruvchilar qonun loyihalarini tayyorlashda sun'iy intellektdan foydalanishni oshkor qilgan bir paytda amalga oshirildi.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796637600,
-   "date": "2026-12-07"
-  },
-  {
    "title": "Sobiq xodimlarning so'zlariga ko'ra, agressiv terini parvarish qilish do'konlarining o'yin daftarida",
    "summary": "Mijozlarning ishonchsizliklaridan foydalanishdan tortib, keksa xaridorlarni nishonga olishgacha, taktikalar savdoni maksimal darajada oshirishga mo'ljallangan. Ishchilar haftasiga minglab dollar ishlab topishlari mumkin.",
    "link": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
    "ok": true,
    "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1796637600,
+   "date": "2026-12-07"
+  },
+  {
+   "title": "Kaliforniyalik qonun chiqaruvchi shtat qonunlarini yozishda sun'iy intellektdan foydalanishni to'xtatmoqchi",
+   "summary": "\"Sun'iy intellekt hukumatning to'rtinchi tarmog'i emas\", dedi taklif qilingan tuzatish ortidagi qonun chiqaruvchi. Bu sa'y-harakatlar shtatlar va Kongressdagi qonun chiqaruvchilar qonun loyihalarini tayyorlashda sun'iy intellektdan foydalanishni oshkor qilgan bir paytda amalga oshirildi.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+   "ok": true,
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796637600,
    "date": "2026-12-07"
@@ -362,16 +382,6 @@
    "date": "2026-12-06"
   },
   {
-   "title": "Assad rejimi ag'darilganidan ikki yil o'tgach, ba'zi suriyalik ozchiliklar kelajak uchun xavotirda",
-   "summary": "Assad ag'darilganidan ikki yil o'tgach, O'rta yer dengizi sohilidagi Suriyadagi ozchiliklar zo'ravonlikdan halok bo'lgan yaqinlari uchun motam tutmoqdalar va yangi Suriyada ular uchun joy bor-yo'qligini shubha ostiga qo'ymoqdalar.",
-   "link": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796597343,
-   "date": "2026-12-06"
-  },
-  {
    "title": "Shifrlash buzilishi mumkinligi haqidagi xavotirlar kuchaymoqda. Muammo qanchalik dolzarb?",
    "summary": "NPR muxbiri Feliks Kontreras taniqli kriptografiya mutaxassisi Bryus Shnayer bilan standart shifrlash usullari tez orada barbod bo'lishi mumkinligi haqidagi xavotirlar haqida suhbatlashdi.",
    "link": "https://www.npr.org/2026/12/06/nx-s1-6063651/worries-swirl-that-encryption-could-be-compromised-how-urgent-is-the-problem",
@@ -389,16 +399,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796510480,
-   "date": "2026-12-05"
-  },
-  {
-   "title": "Bloomberg News muxbiri Devid Pan Bitcoinning qulashi va kripto xavfsizligiga sun'iy intellekt tahdidlari haqida",
-   "summary": "NPR muxbiri Eyder Peralta Bloomberg News muxbiri Devid Pan bilan Bitcoin narxlarining yaqinda pasayishi va sun'iy intellektdagi yutuqlar virtual valyutaning xavfsizligini xavf ostiga qo'yishi mumkinligidan xavotirlar haqida suhbatlashdi.",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1796474403,
    "date": "2026-12-05"
   },
   {
