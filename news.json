@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08 00:23 UTC",
+ "updated": "2026-12-08 01:54 UTC",
  "items": [
+  {
+   "title": "Nvidia kompaniyasining bosh advokati Huangning ishqiy munosabati haqida bilish \"yaxshi emas\" bo'lganini aytdi",
+   "summary": "Nvidia kompaniyasining yetakchi advokati Tim Teter o'tgan hafta Kongress oldida Jensen Huang ishi bo'yicha so'roq qilindi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796692169,
+   "date": "2026-12-08"
+  },
   {
    "title": "Kubok finalining maxsus repetitsiyasida VAR ustunlik qiladi",
    "summary": "Barcha e'tibor Easter Roaddagi muhim o'yinga qaratildi, chunki Reynjers Shotlandiya Ligasi Kubogi finalida Hibernianni mag'lub etdi.",
@@ -9,26 +19,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796686654,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Nvidia kompaniyasining bosh advokati Huangning ishqiy munosabati haqida bilish \"yaxshi emas\" bo'lganini aytdi",
-   "summary": "Nvidia kompaniyasining yetakchi advokati Tim Teter o'tgan hafta Kongress oldida Jensen Huang ishi bo'yicha so'roq qilindi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796686306,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Falastinlik jurnalist G'azo bolalari bilan onlayn teleko'rsatuv boshladi",
-   "summary": "G'azo xarobalaridagi yerto'ladan bir guruh bolalar onlayn teleko'rsatuv orqali dunyoga o'z hayotlari haqida so'zlab berishmoqda.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6034586/a-palestinian-journalist-started-an-online-tv-show-with-gazas-children",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796684571,
    "date": "2026-12-07"
   },
   {
@@ -104,9 +94,9 @@
   {
    "title": "Tramp oʻz arkini TikTok hisob-kitob pullari bilan moliyalashtirmoqchi. Tanqidchilar buni noqonuniy deb atashadi",
    "summary": "Oq uy Prezident Trampning Vashingtondagi arkini bolalarning shaxsiy hayotiga oid buzilishlar bo'yicha TikTok bilan yaqinda tuzilgan kelishuvdan 300 million dollar bilan moliyalashtirishni rejalashtirayotgani haqidagi xabarlarni tasdiqladi.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-wants-to-fund-his-arch-with-tiktok-settlement-money-critics-call-it-illegal",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "AQSh",
    "source": "NPR",
    "ts": 1796679490,
    "date": "2026-12-07"
@@ -186,7 +176,7 @@
    "summary": "Ikki kompaniyaning qo'shilishi Elon Muskning ikkalasi ustidan ham kuchini mustahkamlagan bo'lar edi.",
    "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796657903,
    "date": "2026-12-07"
@@ -282,21 +272,21 @@
    "date": "2026-12-07"
   },
   {
-   "title": "Sobiq xodimlarning so'zlariga ko'ra, agressiv terini parvarish qilish do'konlarining o'yin daftarida",
-   "summary": "Mijozlarning ishonchsizliklaridan foydalanishdan tortib, keksa xaridorlarni nishonga olishgacha, taktikalar savdoni maksimal darajada oshirishga mo'ljallangan. Ishchilar haftasiga minglab dollar ishlab topishlari mumkin.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
+   "title": "Kaliforniyalik qonun chiqaruvchi shtat qonunlarini yozishda sun'iy intellektdan foydalanishni to'xtatmoqchi",
+   "summary": "\"Sun'iy intellekt hukumatning to'rtinchi tarmog'i emas\", dedi taklif qilingan tuzatish ortidagi qonun chiqaruvchi. Bu sa'y-harakatlar shtatlar va Kongressdagi qonun chiqaruvchilar qonun loyihalarini tayyorlashda sun'iy intellektdan foydalanishni oshkor qilgan bir paytda amalga oshirildi.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796637600,
    "date": "2026-12-07"
   },
   {
-   "title": "Kaliforniyalik qonun chiqaruvchi shtat qonunlarini yozishda sun'iy intellektdan foydalanishni to'xtatmoqchi",
-   "summary": "\"Sun'iy intellekt hukumatning to'rtinchi tarmog'i emas\", dedi taklif qilingan tuzatish ortidagi qonun chiqaruvchi. Bu sa'y-harakatlar shtatlar va Kongressdagi qonun chiqaruvchilar qonun loyihalarini tayyorlashda sun'iy intellektdan foydalanishni oshkor qilgan bir paytda amalga oshirildi.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+   "title": "Sobiq xodimlarning so'zlariga ko'ra, agressiv terini parvarish qilish do'konlarining o'yin daftarida",
+   "summary": "Mijozlarning ishonchsizliklaridan foydalanishdan tortib, keksa xaridorlarni nishonga olishgacha, taktikalar savdoni maksimal darajada oshirishga mo'ljallangan. Ishchilar haftasiga minglab dollar ishlab topishlari mumkin.",
+   "link": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
    "ok": true,
-   "cat": "Texnologiya",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796637600,
    "date": "2026-12-07"
@@ -352,6 +342,16 @@
    "date": "2026-12-06"
   },
   {
+   "title": "Assad rejimi ag'darilganidan ikki yil o'tgach, ba'zi suriyalik ozchiliklar kelajak uchun xavotirda",
+   "summary": "Assad ag'darilganidan ikki yil o'tgach, O'rta yer dengizi sohilidagi Suriyadagi ozchiliklar zo'ravonlikdan halok bo'lgan yaqinlari uchun motam tutmoqdalar va yangi Suriyada ular uchun joy bor-yo'qligini shubha ostiga qo'ymoqdalar.",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1796597343,
+   "date": "2026-12-06"
+  },
+  {
    "title": "Shifrlash buzilishi mumkinligi haqidagi xavotirlar kuchaymoqda. Muammo qanchalik dolzarb?",
    "summary": "NPR muxbiri Feliks Kontreras taniqli kriptografiya mutaxassisi Bryus Shnayer bilan standart shifrlash usullari tez orada barbod bo'lishi mumkinligi haqidagi xavotirlar haqida suhbatlashdi.",
    "link": "https://www.npr.org/2026/12/06/nx-s1-6063651/worries-swirl-that-encryption-could-be-compromised-how-urgent-is-the-problem",
@@ -392,13 +392,13 @@
    "date": "2026-12-05"
   },
   {
-   "title": "Uorren Baffetning boyligi global oilani rejalashtirish sa'y-harakatlarini qanday qilib jimgina rag'batlantirdi",
-   "summary": "Bu hafta 96 yoshida vafot etgan Uorren Baffet deyarli barcha boyligini oilaviy jamg'armalarga vasiyat qildi. Bir kishi jimgina global oilani rejalashtirishning asosiy homiysiga aylandi.",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
+   "title": "Bloomberg News muxbiri Devid Pan Bitcoinning qulashi va kripto xavfsizligiga sun'iy intellekt tahdidlari haqida",
+   "summary": "NPR muxbiri Eyder Peralta Bloomberg News muxbiri Devid Pan bilan Bitcoin narxlarining yaqinda pasayishi va sun'iy intellektdagi yutuqlar virtual valyutaning xavfsizligini xavf ostiga qo'yishi mumkinligidan xavotirlar haqida suhbatlashdi.",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "NPR",
-   "ts": 1796474395,
+   "ts": 1796474403,
    "date": "2026-12-05"
   },
   {
