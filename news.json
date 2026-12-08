@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-08 15:04 UTC",
+ "updated": "2026-12-08 16:14 UTC",
  "items": [
+  {
+   "title": "Aleksandriya Okasio-Kortez 2028-yilda Senatga nomzodini qo'yadi",
+   "summary": "Bu e'lon Senatdagi ozchiliklar yetakchisi Chak Shumer nafaqaga chiqishini e'lon qilganidan keyin e'lon qilindi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796745564,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "27 yoshli erkak Eboladan vafot etdi. Tartibsiz oqibatlarda hech narsa yaxshi ketmayotgandek tuyuldi",
+   "summary": "Dafn marosimi guruhi yetib keldi. Lekin tobut yo'q. Kongo Demokratik Respublikasida Ebola o'limiga munosabat odamlarning sabrini sinovdan o'tkazmoqda.",
+   "link": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796744889,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "10 yil davom etishi mumkinligidan xavotirlanib, izolyatsiyani ta'mirlash ishlarini tezlashtirishga chaqiriq",
+   "summary": "Hukumat o'tgan yili ta'mirlash dasturini boshlaganidan beri atigi 2227 ta mulkda ta'mirlash ishlari bajarildi.",
+   "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796744825,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Fransuz o'ng qanot himoyachisi Lisnard prezidentlik poygasini o'zgartirdi va yetakchi nomzodlarga qarshi chiqdi",
+   "summary": "Kann meri Devid Lisnard bahorda bo'lib o'tadigan saylovlar oldidan o'ng va chap qanotning ikki yetakchisiga qarshi kurash olib bormoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796742992,
+   "date": "2026-12-08"
+  },
   {
    "title": "Germaniya o'ng qanot AfD birinchi marta haqiqiy hokimiyatga yaqinlashayotgani sababli keskin burilish nuqtasiga duch kelmoqda",
    "summary": "Muxoliflar AfDning Saksoniya-Anhaltda o'zining birinchi mintaqaviy hukumatini tuzishiga to'sqinlik qilish uchun kurashmoqda.",
@@ -9,16 +49,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796742006,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Aleksandriya Okasio-Kortez 2028-yilda Senatga nomzodini qo'yadi",
-   "summary": "Bu e'lon Senatdagi ozchiliklar yetakchisi Chak Shumer nafaqaga chiqishini e'lon qilganidan keyin e'lon qilindi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796739015,
    "date": "2026-12-08"
   },
   {
@@ -49,16 +79,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796737036,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Konservativ partiyalar aksariyat kompaniyalar uchun aksiyalarga bojxona to'lovini bekor qilishga va'da berishdi",
-   "summary": "Reja London fond birjasidan qo'llab-quvvatlandi, ammo dastlab eng yirik kompaniyalarni qamrab olmadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796733614,
    "date": "2026-12-08"
   },
   {
@@ -96,7 +116,7 @@
    "summary": "Oliy sud Arizona shtatining ovoz berish to'g'risidagi qonunining ikkita qoidasiga qaratilgan ishni ko'rib chiqadi. Oq uyning ma'lum qilishicha, Trampning arki TikTok kelishuvidan 300 million dollar mablag' bilan moliyalashtirilishi kutilmoqda.",
    "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796731072,
    "date": "2026-12-08"
@@ -112,9 +132,9 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Vakil Don Beyer Tramp ma'muriyatining TikTok kelishuvidan Vashington arxi uchun foydalanish rejasi haqida gapirdi",
-   "summary": "NPR muxbiri Leyla Fadel Virjiniya shtatidan demokrat kongressmen Don Beyer bilan Tramp ma'muriyati prezidentning obodonlashtirish loyihalari uchun TikTok to'lov mablag'larini yo'naltirayotgani haqida suhbatlashdi.",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6068099/rep-don-beyer-on-trump-administrations-plan-to-use-tiktok-settlement-for-d-c-arch",
+   "title": "Vakil Don Beyerning aytishicha, Trampning asosiy mablag'lari \"bir necha yuz yillik pretsedentni\" bekor qiladi",
+   "summary": "Trampning Vashingtonni o'zgartirish uchun 300 million dollar manbai endi sir emas. Vakil Don Beyer demokratlar yanvar oyida moliyalashtirishga qanday qarshi chiqishi mumkinligini tushuntiradi.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
@@ -242,16 +262,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Tramp shahar bo'ylab ko'chirilgan Kennedi markazi mukofotlarini nishonlamoqda",
-   "summary": "Prezident Donald Tramp dushanba kuni Vashingtondagi Capital One Arenada bo'lib o'tgan 49-yillik Kennedi markazi mukofotining besh nafar sohibi bo'lganlarni nishonlash uchun tomoshabinlar orasida edi.",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796717088,
-   "date": "2026-12-08"
-  },
-  {
    "title": "Pochettinoning hujum taktikasi vaqt talab qiladi, ammo dastlabki belgilar ta'sirli",
    "summary": "\"Manchester Yunayted\"ning Premer-ligada \"Koventri\" ustidan qozongan g'alabasi Maurisio Pochettino qo'l ostidagi eng yaxshi o'yini bo'ldi - u nimada boshqacha yo'l tutdi?",
    "link": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
@@ -289,16 +299,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796682603,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "NASA yangi kosmik teleskopdan olingan koinotning ilk suratlarini eʼlon qildi",
-   "summary": "NASAning juda kuchli Nensi Greys Roman teleskopi tomonidan olingan bizning Koinotimizning birinchi fotosuratlariga bir nazar tashlang.",
-   "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796679726,
    "date": "2026-12-07"
   },
   {
