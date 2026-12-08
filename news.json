@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08 12:35 UTC",
+ "updated": "2026-12-08 13:57 UTC",
  "items": [
+  {
+   "title": "Aleksandriya Okasio-Kortez 2028-yilda Senatga nomzodini qo'yadi",
+   "summary": "Bu e'lon Senatdagi ozchiliklar yetakchisi Chak Shumer nafaqaga chiqishini e'lon qilganidan keyin e'lon qilindi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796738100,
+   "date": "2026-12-08"
+  },
   {
    "title": "Germaniya o'ng qanot AfD birinchi marta haqiqiy hokimiyatga yaqinlashayotgani sababli keskin burilish nuqtasiga duch kelmoqda",
    "summary": "Muxoliflar AfDning Saksoniya-Anhaltda o'zining birinchi mintaqaviy hukumatini tuzishiga to'sqinlik qilish uchun kurashmoqda.",
@@ -8,7 +18,7 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796732987,
+   "ts": 1796737452,
    "date": "2026-12-08"
   },
   {
@@ -18,7 +28,37 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796732572,
+   "ts": 1796737036,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Konservativ partiyalar aksariyat kompaniyalar uchun aksiyalarga bojxona to'lovini bekor qilishga va'da berishdi",
+   "summary": "Reja London fond birjasidan qo'llab-quvvatlandi, ammo dastlab eng yirik kompaniyalarni qamrab olmadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796733614,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Natsistlar davridan beri birinchi marta Germaniya davlatini o'ng qanot partiya boshqaradi",
+   "summary": "Ikkinchi Jahon urushidan beri birinchi marta Germaniya davlatini o'ng qanot hukumati boshqaradi. Mintaqaviy qonun chiqaruvchilar Germaniya uchun muqobil partiyaning nomzodini Saksoniya-Anxalt gubernatori etib ovoz berishdi.",
+   "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796732968,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "16 yoshli F1 istiqbolli poygachisi McLarenning diqqat markazida o'zgarishni ko'rsatmoqda",
+   "summary": "McLaren yoshroq haydovchilik iste'dodlariga e'tibor qaratmoqda va 16 yoshli Dris van Langendonkni Formula 1 o'rindig'iga keyingi nomzod sifatida ko'rmoqda.",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796732590,
    "date": "2026-12-08"
   },
   {
@@ -86,7 +126,7 @@
    "summary": "Bu Avstraliya firmasi 14 million mijozning ma'lumotlar bazasi buzib kirilganini aytganidan bir necha kun o'tgach sodir bo'ldi.",
    "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796729744,
    "date": "2026-12-08"
@@ -112,11 +152,21 @@
    "date": "2026-12-08"
   },
   {
+   "title": "Fyuri grippdan ehtiyot bo'ladi, ammo Joshuaga qarshi \"ertalab\" jang bo'lishini bashorat qilmoqda",
+   "summary": "Tayson Fyuri Entoni Joshua bilan jangga qanday yondashishni aniqlash uchun atigi bir raund kerakligini aytdi va britaniyalik og'ir vazn toifasidagi raqibiga qarshi \"ertalab\" jang bo'lishini kutmoqda.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/cjn50pww5qvzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796727125,
+   "date": "2026-12-08"
+  },
+  {
    "title": "Nvidia kompaniyasining bosh advokati Huangning ishqiy munosabati haqida bilish \"yaxshi emas\" bo'lganini aytdi",
    "summary": "Nvidia kompaniyasining yetakchi advokati Tim Teter o'tgan hafta Kongress oldida Jensen Huang ishi bo'yicha so'roq qilindi.",
    "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796725037,
    "date": "2026-12-08"
@@ -146,7 +196,7 @@
    "summary": "Aksariyat iqtisodchilar va demograflar AQSh aholisining kamayishi jiddiy oqibatlarga olib kelishi haqida ogohlantirmoqda. Tramp ma'muriyati buni g'alaba sifatida olqishlamoqda.",
    "link": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796724000,
    "date": "2026-12-08"
@@ -172,16 +222,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Sandpapergate muammosi hech qachon hal qilinmasligi mumkin - Cummins",
-   "summary": "Avstraliya terma jamoasi sardori Pat Kamminsning fikricha, 2018-yilgi to'pni buzish mojarosiga aloqador tomonlar bir oylik qayta ko'rib chiqilgandan so'ng \"hurmat bilan kelishmovchilikka rozi bo'lishlari\" va \"davom etishlari\" kerak bo'lishi mumkin.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796721423,
-   "date": "2026-12-08"
-  },
-  {
    "title": "Tramp shahar bo'ylab ko'chirilgan Kennedi markazi mukofotlarini nishonlamoqda",
    "summary": "Prezident Donald Tramp dushanba kuni Vashingtondagi Capital One Arenada bo'lib o'tgan 49-yillik Kennedi markazi mukofotining besh nafar sohibi bo'lganlarni nishonlash uchun tomoshabinlar orasida edi.",
    "link": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
@@ -199,16 +239,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796712632,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Men mashhurman g'olibi Runining brendi \"osmonga ko'tarilishi\" mumkin",
-   "summary": "\"Manchester Yunayted\" va Angliya terma jamoasining sobiq sardori Ueyn Runi bu yil o'zining uyg'onish davrini boshdan kechirdi - jumladan, \"Men mashhurman... Meni bu yerdan olib chiq!\" filmida g'alaba qozondi!",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796710907,
    "date": "2026-12-08"
   },
   {
@@ -236,7 +266,7 @@
    "summary": "Hukumat YouTube, Facebook, Instagram, Snapchat va TikTok kabi 200 ga yaqin xizmat taqiq mezonlariga javob berishi mumkinligini taxmin qilmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796682603,
    "date": "2026-12-07"
@@ -332,26 +362,6 @@
    "date": "2026-12-07"
   },
   {
-   "title": "OpenAI rahbari AQSh hukumati xavfsizlik xavflari tufayli AI firmalari bilan yaqinroq aloqalarni istashini aytdi",
-   "summary": "Ushbu izohlar OpenAI va Anthropic kompaniyalari tomonidan ularning AI modellari xavfsizlik tizimlarida kamchiliklarni topgani haqidagi bayonotdan keyin paydo bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796640472,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Jamoat radiostansiyasi \"Amerika ko'rfazi\" deb aytishi kerak edi. Uning rahbari iste'foga chiqdi.",
-   "summary": "Uill Dalberg Alabama shtati WBHM jamoat radiostansiyasini boshqargan, shtat esa Prezident Trampning yo'lidan borguncha va janubiy qirg'og'idagi suv havzasini qayta nomlamaguncha.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1796637660,
-   "date": "2026-12-07"
-  },
-  {
    "title": "Kaliforniyalik qonun chiqaruvchi shtat qonunlarini yozishda sun'iy intellektdan foydalanishni to'xtatmoqchi",
    "summary": "\"Sun'iy intellekt hukumatning to'rtinchi tarmog'i emas\", dedi taklif qilingan tuzatish ortidagi qonun chiqaruvchi. Bu sa'y-harakatlar shtatlar va Kongressdagi qonun chiqaruvchilar qonun loyihalarini tayyorlashda sun'iy intellektdan foydalanishni oshkor qilgan bir paytda amalga oshirildi.",
    "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
@@ -359,16 +369,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796637600,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Hindistonning chip ishlab chiqarish ambitsiyalari kuchayib bormoqda, ammo haqiqiy qiyinchilik oldinda",
-   "summary": "Mutaxassislarning fikricha, hukumatning sa'y-harakatlariga qaramay, Tayvan yoki Janubiy Koreyaga yetib olish vaqt talab etadi.",
-   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796603293,
    "date": "2026-12-07"
   },
   {
