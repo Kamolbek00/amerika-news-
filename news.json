@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-08 20:33 UTC",
+ "updated": "2026-12-08 21:33 UTC",
  "items": [
+  {
+   "title": "Suriya Asadning ag'darilganining ikki yilligini nishonlamoqda",
+   "summary": "Assad ag'darilganidan ikki yil o'tgach, suriyaliklar ushbu yubileyni bayram va mulohazalar bilan nishonlamoqda.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6054883/syria-celebrates-two-years-after-assads-fall",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1796765241,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "AOCning Senatdagi nomzodi uning siyosiy kelajagi uchun nimani anglatishi mumkin",
+   "summary": "Demokratik kongressmen Aleksandriya Okasio-Kortes 2028-yilgi Senat saylovlarida ishtirok etishini e'lon qildi va bu uning ikki yildan keyin prezidentlikka nomzodini qo'yishi mumkinligi haqidagi mish-mishlarga chek qo'ydi.",
+   "link": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796765043,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "AOC siyosatda kim bo'lishi mumkinligi haqidagi imkoniyatni qanday qilib \"portlatib yubordi\"",
+   "summary": "NPR muxbiri Sacha Pfayfer Kongressda Aleksandriya Okasio-Kortesni yoritib bergan jurnalist Rebekka Treyster bilan 2028-yilda Senatga nomzodini qo'yishi haqidagi e'lon haqida suhbatlashmoqda.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796763512,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Aleksandriya Okasio-Kortez 2028-yilgi Senat saylovlariga nomzodini qo'yish rejasini e'lon qildi",
+   "summary": "Seshanba kuni Aleksandriya Okasio Kortes o'zining siyosiy kelajagi haqidagi mish-mishlarga chek qo'ydi va 2028-yilda AQSh Senatiga nomzodini qo'yish rejasini e'lon qildi.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796763511,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "McLaren jamoasiga 7,7 million funt sterlingga tushgan Norrisning jarimasini bekor qilishga harakat qilmoqda",
+   "summary": "McLaren yakshanba kuni bo'lib o'tgan Abu-Dabi Gran-prisida Lando Norrisga qo'yilgan jarima jazosini bekor qilish uchun rasmiy urinishni boshladi.",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796763235,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "\"NAZA\" filmi ijodkorlari Isroil harbiylarining G'azoda tinch aholini o'ldirganini fosh qilishdi",
+   "summary": "\"NAZA\" - ibroniycha qo'shimcha zararni anglatuvchi atamaning qisqartmasi. Isroillik kinoijodkorlar Yuval Abraham va Reychel Szorning aytishicha, bu konsepsiya G'azoda tinch aholining o'ldirilishini \"normallashtirishga\" yordam bergan.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796762096,
+   "date": "2026-12-08"
+  },
   {
    "title": "AOC Oq Uyning ambitsiyalarini Senatdagi saylovlarda ishtirok etishga xavfsizroq garov bilan to'xtatib qo'ydi",
    "summary": "Senatga pul tikish baribir qimor bo'lib, kongressmen ayolning siyosiy hisob-kitoblariga deraza ochadi.",
@@ -156,7 +216,7 @@
    "summary": "Ko'pchilik AQShdagi irqiy kamsitish va xavfsizlik borasida xavotirlarini bildirdi. Yeo Instagramda Liangga o'z hamdardligini bildirdi va uni fidoyi ota deb atadi.",
    "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796738369,
    "date": "2026-12-08"
@@ -192,16 +252,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Pentagon AQSh hukumati faoliyatini to'xtatsa, Yevropadan qo'shinlarini olib chiqishga va Ukrainaga yordamni to'xtatishga tayyorlanmoqda",
-   "summary": "Bu harakat demokratlar va respublikachilarni 11-dekabrgacha byudjet bo'yicha kelishuvga erishishga majburlash uchun mo'ljallangan.",
-   "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796732291,
-   "date": "2026-12-08"
-  },
-  {
    "title": "SCOTUS saylovchilarni ro'yxatga olish ishlarini ko'rib chiqmoqda. Va Tramp TikTok kelishuvidan arz uchun foydalanadi",
    "summary": "Oliy sud Arizona shtatining ovoz berish to'g'risidagi qonunining ikkita qoidasiga qaratilgan ishni ko'rib chiqadi. Oq uyning ma'lum qilishicha, Trampning arki TikTok kelishuvidan 300 million dollar mablag' bilan moliyalashtirilishi kutilmoqda.",
    "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
@@ -209,26 +259,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796731072,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Tramp ma'muriyati TikTok to'lov pullaridan Vashington arxini moliyalashtirish uchun foydalanmoqchi",
-   "summary": "Prezident Tramp o'zining TikTok bolalar maxfiyligi bo'yicha kelishuvdan tushgan pul evaziga o'zining g'alaba arki uchun to'lash rejalarini himoya qildi, garchi demokratlar buni noqonuniy deb atashsa ham. Ark hozirda sudlar tomonidan bloklangan.",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796730760,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Vakil Don Beyerning aytishicha, Trampning asosiy mablag'lari \"bir necha yuz yillik pretsedentni\" bekor qiladi",
-   "summary": "Trampning Vashingtonni o'zgartirish uchun 300 million dollar manbai endi sir emas. Vakil Don Beyer demokratlar yanvar oyida moliyalashtirishga qanday qarshi chiqishi mumkinligini tushuntiradi.",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796730755,
    "date": "2026-12-08"
   },
   {
@@ -252,16 +282,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Avstraliyada fuqarolar urushi avj olmoqda - ularni chindan ham haqorat qilishlari mumkinmi?",
-   "summary": "Avstraliya kriketi jamoasi o'z muxlislari tomonidan hushtakbozlikka tayyorlanayotgan bir paytda, Sandpapergate arvohlari bilan kurashishda davom etmoqda, deb yozadi Genri Moeran.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796729125,
-   "date": "2026-12-08"
-  },
-  {
    "title": "Hindiston savdo bojlari bo'yicha mojaroda ushlab turilgan ommaviy viskini sotuvga chiqaradi",
    "summary": "Bu janjal ommaviy viski importiga shishalangan viskiga solinadigan soliqdan yuqori stavka bo'yicha soliq solish kerakmi yoki yo'qmi degan savolga qaratilgan.",
    "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
@@ -282,9 +302,9 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Bir kompaniyaning atom energiyasini ommaviy ishlab chiqarish rejalari ichida",
-   "summary": "Ostinda joylashgan Aalo Atomics bir necha yil ichida atom elektr stansiyalarini ishga tushirishga umid qilmoqda.",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+   "title": "Iqtisodchilarning ta'kidlashicha, AQSh aholisining kamayishi farovonlikka tahdid solmoqda. Nima uchun Oq uy bayram qilmoqda?",
+   "summary": "Aksariyat iqtisodchilar va demograflar AQSh aholisining kamayishi jiddiy oqibatlarga olib kelishi haqida ogohlantirmoqda. Tramp ma'muriyati buni g'alaba sifatida olqishlamoqda.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
    "ok": true,
    "cat": "Iqtisod",
    "source": "NPR",
@@ -292,9 +312,9 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Iqtisodchilarning ta'kidlashicha, AQSh aholisining kamayishi farovonlikka tahdid solmoqda. Nima uchun Oq uy bayram qilmoqda?",
-   "summary": "Aksariyat iqtisodchilar va demograflar AQSh aholisining kamayishi jiddiy oqibatlarga olib kelishi haqida ogohlantirmoqda. Tramp ma'muriyati buni g'alaba sifatida olqishlamoqda.",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
+   "title": "Bir kompaniyaning atom energiyasini ommaviy ishlab chiqarish rejalari ichida",
+   "summary": "Ostinda joylashgan Aalo Atomics bir necha yil ichida atom elektr stansiyalarini ishga tushirishga umid qilmoqda.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
    "ok": true,
    "cat": "Iqtisod",
    "source": "NPR",
@@ -349,26 +369,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796657903,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Germaniyaning o'ng qanot AfD o'zining birinchi shtatini boshqarishga tayyorgarlik ko'rayotgan bir paytda, qarshilik kuchaymoqda.",
-   "summary": "Germaniya uchun o'ng qanotdagi alternativa partiyasidan Ulrix Zigmund bu hafta AfDning birinchi davlat rahbari bo'lishga tayyorlanayotgan bir paytda, immigrantlar, cherkovlar va boshqalar muxolifatga safarbar bo'lishmoqda.",
-   "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796657893,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Malayziya xavfsizlikka oid xavotirlarga qaramay, 1450 Myanma fuqarosini, jumladan, bolalarni deportatsiya qildi",
-   "summary": "Malayziya Ichki ishlar vazirligining ta'kidlashicha, bu harakat hibsxonalardagi haddan tashqari gavjumlikni bartaraf etish va xarajatlarni kamaytirishga qaratilgan. Birlashgan Millatlar Tashkiloti va inson huquqlari guruhlari xavfsizlik bilan bog'liq muammolarni aytib, qarorni tanqid qilishdi.",
-   "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796651502,
    "date": "2026-12-07"
   },
   {
