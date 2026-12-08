@@ -1,14 +1,34 @@
 {
- "updated": "2026-12-08 17:27 UTC",
+ "updated": "2026-12-08 18:23 UTC",
  "items": [
+  {
+   "title": "\"Betmen va Daredevil\" komikslari muallifi Frank Miller 69 yoshida vafot etdi",
+   "summary": "\"Sin City\" va \"300\" kabi asarlari bilan mashhur bo'lgan Miller aterosklerotik yurak-qon tomir kasalliklaridan vafot etdi, deb xabar berdi uning oilasi bayonotida.",
+   "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796753439,
+   "date": "2026-12-08"
+  },
   {
    "title": "Megaspeed bilan bog'liq rahbar Nvidia chiplarini Xitoyga yo'naltirish uchun til biriktirganlikda ayblanmoqda",
    "summary": "Megaspeed - Nvidia atrofidagi davom etayotgan janjalning markazida turgan Singapur firmasi.",
    "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "AQSh",
    "source": "BBC",
-   "ts": 1796750756,
+   "ts": 1796752468,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Microsoft ogohlantirishicha, dunyo sun'iy intellekt xavfsizligi bilan bog'liq vaqtni uzmoqda",
+   "summary": "Microsoft prezidenti Bred Smitning aytishicha, dunyo harakat qilishdan oldin \"chinakam falokatli narsani\" kutmasligi kerak.",
+   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796752025,
    "date": "2026-12-08"
   },
   {
@@ -39,26 +59,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796749010,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "\"Betmen va Daredevil\" komikslari muallifi Frank Miller 69 yoshida vafot etdi",
-   "summary": "\"Sin City\" va \"300\" kabi asarlari bilan mashhur bo'lgan Miller aterosklerotik yurak-qon tomir kasalliklaridan vafot etdi, deb xabar berdi uning oilasi bayonotida.",
-   "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796748913,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Microsoft ogohlantirishicha, dunyo sun'iy intellekt xavfsizligi bilan bog'liq vaqtni uzmoqda",
-   "summary": "Microsoft prezidenti Bred Smitning aytishicha, dunyo harakat qilishdan oldin \"chinakam falokatli narsani\" kutmasligi kerak.",
-   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796748697,
    "date": "2026-12-08"
   },
   {
@@ -212,16 +212,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Karnining liberal partiyasi Kanadadagi maxsus saylovlarda ikkita o'rinni bo'shatib berdi, ammo bittasini boy berdi",
-   "summary": "Liberal partiyaning g'alabalari qatoriga 2008-yildan beri Konservatorlar tomonidan o'tkazib kelinayotgan Ontario shtatining Brantford-Brant South shahridagi saylovlar ham kiradi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckz6q2wg1yg3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796730187,
-   "date": "2026-12-08"
-  },
-  {
    "title": "Chakana savdo giganti Woolworths veb-saytlari yangi kiberhujum gumon qilinganidan keyin ishlamay qoldi",
    "summary": "Bu Avstraliya firmasi 14 million mijozning ma'lumotlar bazasi buzib kirilganini aytganidan bir necha kun o'tgach sodir bo'ldi.",
    "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
@@ -229,6 +219,16 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796729744,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Hindiston savdo bojlari bo'yicha mojaroda ushlab turilgan ommaviy viskini sotuvga chiqaradi",
+   "summary": "Bu janjal ommaviy viski importiga shishalangan viskiga solinadigan soliqdan yuqori stavka bo'yicha soliq solish kerakmi yoki yo'qmi degan savolga qaratilgan.",
+   "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796728402,
    "date": "2026-12-08"
   },
   {
@@ -246,7 +246,7 @@
    "summary": "Nvidia kompaniyasining yetakchi advokati Tim Teter o'tgan hafta Kongress oldida Jensen Huang ishi bo'yicha so'roq qilindi.",
    "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Texnologiya",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796725037,
    "date": "2026-12-08"
@@ -312,6 +312,16 @@
    "date": "2026-12-08"
   },
   {
+   "title": "May oyidan boshlab ijtimoiy tarmoqlar 16 yoshgacha bo'lganlar uchun taqiqlanadi",
+   "summary": "Hukumat YouTube, Facebook, Instagram, Snapchat va TikTok kabi 200 ga yaqin xizmat taqiq mezonlariga javob berishi mumkinligini taxmin qilmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796682603,
+   "date": "2026-12-07"
+  },
+  {
    "title": "23/5 aksiya savdosi bozorlarni qanday o'zgartirishi mumkin",
    "summary": "NPR muxbiri Sacha Pfayffer Ayova shtati universiteti moliya kafedrasi mudiri Bidisha Chakrabarti bilan AQSh fond birjalaridagi yangi uzaytirilgan savdo soatlari haqida suhbatlashmoqda.",
    "link": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
@@ -319,16 +329,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796678030,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "\"Allaqachon qadam tashlamoqda\": Buyuk Britaniya va Kanada AQShning Arktika mudofaasiga oid tanqidiga qarshi chiqmoqda",
-   "summary": "AQShning Arktika strategiyasi loyihasi ittifoqchilarga mintaqada xavfsizlik xarajatlarini oshirishga bosim o'tkazish uchun yanada raqobatbardosh yondashuvni talab qiladi. Buyuk Britaniya va Kanada mablag'lari allaqachon oqib kelmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796677927,
    "date": "2026-12-07"
   },
   {
