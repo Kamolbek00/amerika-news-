@@ -1,14 +1,34 @@
 {
- "updated": "2026-12-08 22:38 UTC",
+ "updated": "2026-12-08 23:42 UTC",
  "items": [
   {
-   "title": "Pentagon hukumat faoliyatining to'xtatilishi yaqinlashib kelayotgan bir paytda Ukrainaga yordamni to'xtatishga tayyorligini bildirdi",
-   "summary": "Tramp ma'muriyati agar hukumat yopilsa, Ukraina kabi davlatlar asosiy zararni o'z zimmasiga olishini aytib kelmoqda.",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms",
+   "title": "Nima uchun Nyu-York metrosida kaltaklashda qotillikda ayblangan ikki o'smir turli taqdirlarga duch kelishi mumkin",
+   "summary": "Jabrlanuvchining bo'ynini oyoq osti qilganlikda ayblangan bola hamkasbidan ancha oldin ozod bo'lishi mumkin edi.",
+   "link": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796772637,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Shifokorlar oilalar ChatGPTni o'g'illarining o'limida ayblashlari sababli sun'iy intellekt haqida ogohlantirish olishdi",
+   "summary": "Ikki o'smirning oilalari, agar yoshlar sun'iy intellektga do'st sifatida munosabatda bo'lsalar, nimalarga duch kelishi mumkinligi haqida ko'proq xabardor bo'lishni xohlashadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796772070,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Rossiyaning yangi taktikalari ukrainaliklarni o'ldirdi, binolarga zarar yetkazdi va Kiyevdagi hayotni o'zgartirdi",
+   "summary": "Bu yilgacha ruslar tunda osonroq ushlanadigan dronlar bilan hujum qilishardi. Endi esa ular tez harakatlanadigan, reaktiv dvigatelli dronlar va raketalardan foydalanib, Kiyevga kechayu kunduz hujum qilmoqda.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
+   "ok": true,
+   "cat": "Dunyo",
    "source": "NPR",
-   "ts": 1796768804,
+   "ts": 1796771744,
    "date": "2026-12-08"
   },
   {
@@ -136,7 +156,7 @@
    "summary": "Microsoft prezidenti Bred Smitning aytishicha, dunyo harakat qilishdan oldin \"chinakam falokatli narsani\" kutmasligi kerak.",
    "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796752025,
    "date": "2026-12-08"
@@ -232,6 +252,16 @@
    "date": "2026-12-08"
   },
   {
+   "title": "Aleksandriya Okasio-Kortes AQSh Senatiga nomzodini qo'yishini aytdi",
+   "summary": "Nyu-Yorklik demokrat va progressiv super yulduz Chak Shumerning Senatdagi vakolat muddati 2028-yil oxirida tugagach, uning o'rnini egallash uchun nomzodini qo'yishini aytdi.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796738323,
+   "date": "2026-12-08"
+  },
+  {
    "title": "\"Balandroq taqillat!\" - Posilka yetkazib berish firmalari qattiqroq qoidalarga duch kelmoqda",
    "summary": "Ofcom regulyatorining aytishicha, juda ko'p mijozlar posilkalarni yetkazib berishda qiyinchiliklarga duch kelmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
@@ -282,16 +312,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Hindiston savdo bojlari bo'yicha mojaroda ushlab turilgan ommaviy viskini sotuvga chiqaradi",
-   "summary": "Bu janjal ommaviy viski importiga shishalangan viskiga solinadigan soliqdan yuqori stavka bo'yicha soliq solish kerakmi yoki yo'qmi degan savolga qaratilgan.",
-   "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796728402,
-   "date": "2026-12-08"
-  },
-  {
    "title": "Nvidia kompaniyasining bosh advokati Huangning ishqiy munosabati haqida bilish \"yaxshi emas\" bo'lganini aytdi",
    "summary": "Nvidia kompaniyasining yetakchi advokati Tim Teter o'tgan hafta Kongress oldida Jensen Huang ishi bo'yicha so'roq qilindi.",
    "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
@@ -330,26 +350,6 @@
    "source": "BBC",
    "ts": 1796723979,
    "date": "2026-12-08"
-  },
-  {
-   "title": "Hisobotda aytilishicha, BAA Sudanning RSF jangarilariga qarshi kurashish uchun kolumbiyalik yollanma askarlarni tayyorlagan.",
-   "summary": "Yangi hisobotda Birlashgan Arab Amirliklari Sudanning RSF jangarilari bilan jang qilish uchun kolumbiyalik yollanma askarlarni qurollantirgan va o'qitgani aniqlandi, bu esa uning BMTdagi yuqori lavozimga da'vosini yana bir bor ko'rib chiqishga majbur qildi.",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796723035,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "May oyidan boshlab ijtimoiy tarmoqlar 16 yoshgacha bo'lganlar uchun taqiqlanadi",
-   "summary": "Hukumat YouTube, Facebook, Instagram, Snapchat va TikTok kabi 200 ga yaqin xizmat taqiq mezonlariga javob berishi mumkinligini taxmin qilmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796682603,
-   "date": "2026-12-07"
   },
   {
    "title": "23/5 aksiya savdosi bozorlarni qanday o'zgartirishi mumkin",
