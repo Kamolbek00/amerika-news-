@@ -1,14 +1,24 @@
 {
- "updated": "2026-12-08 21:33 UTC",
+ "updated": "2026-12-08 22:38 UTC",
  "items": [
   {
-   "title": "Suriya Asadning ag'darilganining ikki yilligini nishonlamoqda",
-   "summary": "Assad ag'darilganidan ikki yil o'tgach, suriyaliklar ushbu yubileyni bayram va mulohazalar bilan nishonlamoqda.",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6054883/syria-celebrates-two-years-after-assads-fall",
+   "title": "Pentagon hukumat faoliyatining to'xtatilishi yaqinlashib kelayotgan bir paytda Ukrainaga yordamni to'xtatishga tayyorligini bildirdi",
+   "summary": "Tramp ma'muriyati agar hukumat yopilsa, Ukraina kabi davlatlar asosiy zararni o'z zimmasiga olishini aytib kelmoqda.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "Siyosat",
    "source": "NPR",
-   "ts": 1796765241,
+   "ts": 1796768804,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "USAIDning sobiq rahbari Tramp ma'muriyatining agentlikning ichki hujjatlarini e'lon qilishiga javob berdi",
+   "summary": "NPR muxbiri Sacha Pfayfer Bayden ma'muriyati davrida USAIDga rahbarlik qilgan Samanta Pauer bilan Tramp ma'muriyatining USAID ichki hujjatlarini almashishi haqida suhbatlashmoqda.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796768729,
    "date": "2026-12-08"
   },
   {
@@ -222,16 +232,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Aleksandriya Okasio-Kortes AQSh Senatiga nomzodini qo'yishini aytdi",
-   "summary": "Nyu-Yorklik demokrat va progressiv super yulduz Chak Shumerning Senatdagi vakolat muddati 2028-yil oxirida tugagach, uning o'rnini egallash uchun nomzodini qo'yishini aytdi.",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796738323,
-   "date": "2026-12-08"
-  },
-  {
    "title": "\"Balandroq taqillat!\" - Posilka yetkazib berish firmalari qattiqroq qoidalarga duch kelmoqda",
    "summary": "Ofcom regulyatorining aytishicha, juda ko'p mijozlar posilkalarni yetkazib berishda qiyinchiliklarga duch kelmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
@@ -256,7 +256,7 @@
    "summary": "Oliy sud Arizona shtatining ovoz berish to'g'risidagi qonunining ikkita qoidasiga qaratilgan ishni ko'rib chiqadi. Oq uyning ma'lum qilishicha, Trampning arki TikTok kelishuvidan 300 million dollar mablag' bilan moliyalashtirilishi kutilmoqda.",
    "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796731072,
    "date": "2026-12-08"
