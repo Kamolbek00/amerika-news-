@@ -1,71 +1,61 @@
 {
- "updated": "2026-12-08 06:22 UTC",
+ "updated": "2026-12-08 07:56 UTC",
  "items": [
   {
-   "title": "Retail giant Woolworths' websites down in Australia after new suspected cyberattack",
-   "summary": "It comes days after the firm said a database with the information of 14 million customers was breached.",
+   "title": "Chakana savdo giganti Woolworths veb-saytlari yangi kiberhujum gumon qilinganidan keyin ishlamay qoldi",
+   "summary": "Bu Avstraliya firmasi 14 million mijozning ma'lumotlar bazasi buzib kirilganini aytganidan bir necha kun o'tgach sodir bo'ldi.",
    "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796710643,
+   "ts": 1796712749,
    "date": "2026-12-08"
   },
   {
-   "title": "Two years after Assad, optimism gives way to realism in Syria",
-   "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+   "title": "Pochettinoning hujum taktikasi vaqt talab qiladi, ammo dastlabki belgilar ta'sirli",
+   "summary": "\"Manchester Yunayted\"ning Premer-ligada \"Koventri\" ustidan qozongan g'alabasi Maurisio Pochettino qo'l ostidagi eng yaxshi o'yini bo'ldi - u nimada boshqacha yo'l tutdi?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796712632,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Men mashhurman g'olibi Runining brendi \"osmonga ko'tarilishi\" mumkin",
+   "summary": "\"Manchester Yunayted\" va Angliya terma jamoasining sobiq sardori Ueyn Runi bu yil o'zining uyg'onish davrini boshdan kechirdi - jumladan, \"Men mashhurman... Meni bu yerdan olib chiq!\" filmida g'alaba qozondi!",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796710907,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Assaddan ikki yil o'tgach, Suriyada nekbinlik realizmga yo'l ochdi",
+   "summary": "Bu barqarorroq va xavfsizroq bo'lishi mumkin, ammo ko'plab suriyaliklarning aytishicha, hozir hayot Assad davridagidan ham qiyinroq.",
    "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796709195,
    "date": "2026-12-08"
   },
   {
-   "title": "Curry returns from 9-game absence, scores 47 as Warriors outlast Pelicans",
-   "summary": "Stephen Curry, back from a nine-game absence because of a torn right oblique muscle, scored 47 points Monday night, and the Golden State Warriors held off a hard-charging Zion Williamson and the New O",
-   "link": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans",
-   "ok": false,
+   "title": "Efiopiyalik sportchi Frehiwot Gesese 20 yoshida o'lik holda topildi",
+   "summary": "Jahon va Efiopiya sport tashkilotlari uning \"fojiali o'limi\" uchun motam tutdilar, uning sababi va holatlari tasdiqlanmagan.",
+   "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
    "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796707987,
+   "source": "BBC",
+   "ts": 1796706020,
    "date": "2026-12-08"
   },
   {
-   "title": "Barnes carries Raptors with 54 in win, tying franchise mark",
-   "summary": "Scottie Barnes tied the Raptors' franchise record with 54 points to help carry Toronto to a win over the Hornets on Monday night.",
-   "link": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796707987,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Sources: Buss family set to sell remaining Lakers stake, with Kushner as governor",
-   "summary": "The Buss family is expected to agree to sell its remaining 17.8% stake in the Lakers to Josh Kushner and Bob Iger, sources told ESPN, with Kushner becoming the team's new governor and controlling owne",
-   "link": "https://www.espn.com/nba/story/_/id/50719313/buss-family-expected-agree-sell-lakers-stake-josh-kushner-bob-iger",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796707987,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Seahawks' offense bounces back and defense comes up big against Cowboys on MNF",
-   "summary": "Seattle's defense stifles Dak Prescott and Dallas' offense, and QB Sam Darnold steps up in a dominant win.",
-   "link": "https://www.espn.com/nfl/story/_/id/50719173/cowboys-seahawks-mnf-week-13-sam-darnold-defense",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796706766,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "North Koreans told to use app to donate for warships",
-   "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+   "title": "Shimoliy Koreyaliklarga harbiy kemalar uchun xayriya qilish uchun ilovadan foydalanish buyurildi",
+   "summary": "Xabarlarga ko'ra, Shimoliy Koreya soliq tizimini rasman 1974-yilda tugatgan, ammo hukumat mablag' yig'ish uchun badallarni joriy qilmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796703573,
@@ -82,13 +72,23 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Fransuz milliarderi sudga kelganida yuziga shapaloq tekkan payt",
-   "summary": "Fransiyalik milliarder Vinsent Bollor Parijdagi sudga korruptsiya va ishonchni suiiste'mol qilish ayblovlari bo'yicha kirish uchun kirganida, yo'lovchining yuziga urdi.",
-   "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+   "title": "Avstraliyada hibsda tubjoy amerikaliklarning o'limi rekord darajaga yetdi",
+   "summary": "Qamoqdagi o'lim holatlari soni 30 foizga o'sib, 147 taga yetdi, bu 1979-80 yillarda qayd etish boshlanganidan beri eng yuqori ko'rsatkichdir.",
+   "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796696925,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Bu yil suv toshqini xavfi yuqori bo'lgan yerlarda 10 mingdan ortiq uy qurildi",
+   "summary": "Ordnance Survey tahlili shuni ko'rsatadiki, bu yil suv toshqini zonalarida minglab yangi uylar qurilgan.",
+   "link": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796695535,
+   "ts": 1796693412,
    "date": "2026-12-08"
   },
   {
@@ -100,16 +100,6 @@
    "source": "BBC",
    "ts": 1796692169,
    "date": "2026-12-08"
-  },
-  {
-   "title": "Kubok finalining maxsus repetitsiyasida VAR ustunlik qiladi",
-   "summary": "Barcha e'tibor Easter Roaddagi muhim o'yinga qaratildi, chunki Reynjers Shotlandiya Ligasi Kubogi finalida Hibernianni mag'lub etdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796686654,
-   "date": "2026-12-07"
   },
   {
    "title": "Nyu-Yorkda Liang Jie Cayni o'ldirishda gumon qilinayotgan o'smirlarga qarshi ayblovlar qotillikka aylantirildi",
@@ -159,16 +149,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796682603,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Angliyaning sobiq sardori Nayt kriketdan nafaqaga chiqdi",
-   "summary": "Angliya terma jamoasining sobiq sardori Xizer Nayt shu yil boshida xalqaro faoliyatini yakunlaganidan so'ng, Ayollar Katta Bash Ligasi yakunida kriketdan ketishini e'lon qildi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796681373,
    "date": "2026-12-07"
   },
   {
@@ -222,16 +202,6 @@
    "date": "2026-12-07"
   },
   {
-   "title": "958 sahifali \"Man Siti\" hujjatidagi kutilmagan va hayratlanarli tafsilotlar",
-   "summary": "Mustaqil komissiyaning \"Manchester Siti\"ning moliyaviy qoidabuzarliklari bo'yicha hisoboti 958 sahifadan iborat bo'lib, unda ba'zi hayratlanarli tafsilotlar yashiringan.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796668630,
-   "date": "2026-12-07"
-  },
-  {
    "title": "Belgiyalik qotil qamoqdan qochish uchun qizi bilan kiyim almashdi",
    "summary": "Jessika Lanchini 2019-yilda sobiq erini o'ldirgani uchun Bryussel yaqinida 30 yillik qamoq jazosini o'tagan edi.",
    "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
@@ -242,13 +212,13 @@
    "date": "2026-12-07"
   },
   {
-   "title": "Pochettino Yoroning jarohati tufayli Premer-ligani tanqid qildi",
-   "summary": "\"Manchester Yunayted\" Leni Yoroning mushaklaridan olgan jarohatiga Premer-liganing \"Koventri\"ga qarshi kechiktirilgan o'yindan oldin isinish uchun ko'proq vaqt berishdan bosh tortgani sabab bo'lgan deb hisoblamoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
+   "title": "\"Norvich\" bosh murabbiyi Klement tibbiy ta'tilga chiqdi",
+   "summary": "\"Chempionship\" klubi \"Norvich Siti\" bosh murabbiyi Filipp Klement bosh murabbiylik lavozimidan \"tibbiy ta'til\"ga chiqishini e'lon qildi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1796659017,
+   "ts": 1796661295,
    "date": "2026-12-07"
   },
   {
@@ -279,16 +249,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796651502,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Eisenkotning rejasi uni Isroilning keyingi bosh vaziriga aylantirishi mumkin - ammo bu qimor",
-   "summary": "Bo'lingan parlament keyingi yetti kun ichida noaniq ishonch ovozi orqali Gadi Eisenkotning yangi hukumatini tasdiqlashi kerak.",
-   "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796649026,
    "date": "2026-12-07"
   },
   {
