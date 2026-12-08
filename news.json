@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-08 16:14 UTC",
+ "updated": "2026-12-08 17:27 UTC",
  "items": [
+  {
+   "title": "Megaspeed bilan bog'liq rahbar Nvidia chiplarini Xitoyga yo'naltirish uchun til biriktirganlikda ayblanmoqda",
+   "summary": "Megaspeed - Nvidia atrofidagi davom etayotgan janjalning markazida turgan Singapur firmasi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796750756,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Estoniya NATO 2030-yilga kelib Rossiya tahdidiga qarshi turishga tayyormi yoki yo'qmi, degan savolga javob berdi",
+   "summary": "Estoniya mudofaa vaziri NATO 2030-yilgacha Rossiya hujumini qaytarishga tayyormi yoki yo'qmi, degan savolga javob berdi.",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796750323,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Hukumatning ta'kidlashicha, ijtimoiy tarmoqlarga taqiq onlayn zararlar uchun \"favqulodda tormoz\" bo'ladi",
+   "summary": "16 yoshgacha bo'lganlar uchun cheklovlar may oyida kuchga kiradi va Instagram, TikTok va YouTube kabi ko'plab mashhur platformalarga ta'sir qiladi.",
+   "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796750068,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Germaniya o'ng qanot AfD birinchi marta haqiqiy hokimiyatga yaqinlashayotgani sababli keskin burilish nuqtasiga duch kelmoqda",
+   "summary": "Muxoliflar AfDning Saksoniya-Anhaltda o'zining birinchi mintaqaviy hukumatini tuzishiga to'sqinlik qilish uchun kurashmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796749010,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "\"Betmen va Daredevil\" komikslari muallifi Frank Miller 69 yoshida vafot etdi",
+   "summary": "\"Sin City\" va \"300\" kabi asarlari bilan mashhur bo'lgan Miller aterosklerotik yurak-qon tomir kasalliklaridan vafot etdi, deb xabar berdi uning oilasi bayonotida.",
+   "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796748913,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Microsoft ogohlantirishicha, dunyo sun'iy intellekt xavfsizligi bilan bog'liq vaqtni uzmoqda",
+   "summary": "Microsoft prezidenti Bred Smitning aytishicha, dunyo harakat qilishdan oldin \"chinakam falokatli narsani\" kutmasligi kerak.",
+   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796748697,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Efiopiyalik sportchi Frehiwot Gesese 20 yoshida o'lik holda topildi",
+   "summary": "Jahon va Efiopiya sport tashkilotlari uning \"fojiali o'limi\" uchun motam tutdilar, uning sababi va holatlari tasdiqlanmagan.",
+   "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796748153,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "\"Manchester Siti\" himoyasi rad etib bo'lmaydigan darajada kuchli ekanligini aytdi - bu ularning argumenti",
+   "summary": "BBC Sport \"Manchester Siti\" klubi Premer-liganing 100 dan ortiq moliyaviy qoidalarni buzganlikda ayblash qaroriga qarshi apellyatsiya berishga tayyorlanayotgan bir paytda, klubning argumentlarini ko'rib chiqmoqda.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796746265,
+   "date": "2026-12-08"
+  },
   {
    "title": "Aleksandriya Okasio-Kortez 2028-yilda Senatga nomzodini qo'yadi",
    "summary": "Bu e'lon Senatdagi ozchiliklar yetakchisi Chak Shumer nafaqaga chiqishini e'lon qilganidan keyin e'lon qilindi.",
@@ -42,16 +122,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Germaniya o'ng qanot AfD birinchi marta haqiqiy hokimiyatga yaqinlashayotgani sababli keskin burilish nuqtasiga duch kelmoqda",
-   "summary": "Muxoliflar AfDning Saksoniya-Anhaltda o'zining birinchi mintaqaviy hukumatini tuzishiga to'sqinlik qilish uchun kurashmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796742006,
-   "date": "2026-12-08"
-  },
-  {
    "title": "Xitoylik oshpazning AQShdagi o'limi Xitoyda g'azabga sabab bo'ldi, Osiyo yulduzlari esa xotirlash marosimini o'tkazmoqda",
    "summary": "Ko'pchilik AQShdagi irqiy kamsitish va xavfsizlik borasida xavotirlarini bildirdi. Yeo Instagramda Liangga o'z hamdardligini bildirdi va uni fidoyi ota deb atadi.",
    "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
@@ -89,16 +159,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796732968,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "16 yoshli F1 istiqbolli poygachisi McLarenning diqqat markazida o'zgarishni ko'rsatmoqda",
-   "summary": "McLaren yoshroq haydovchilik iste'dodlariga e'tibor qaratmoqda va 16 yoshli Dris van Langendonkni Formula 1 o'rindig'iga keyingi nomzod sifatida ko'rmoqda.",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796732590,
    "date": "2026-12-08"
   },
   {
@@ -172,26 +232,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Efiopiyalik sportchi Frehiwot Gesese 20 yoshida o'lik holda topildi",
-   "summary": "Jahon va Efiopiya sport tashkilotlari uning \"fojiali o'limi\" uchun motam tutdilar, uning sababi va holatlari tasdiqlanmagan.",
-   "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796728545,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Hindiston savdo bojlari bo'yicha mojaroda ushlab turilgan ommaviy viskini sotuvga chiqaradi",
-   "summary": "Bu janjal ommaviy viski importiga shishalangan viskiga solinadigan soliqdan yuqori stavka bo'yicha soliq solish kerakmi yoki yo'qmi degan savolga qaratilgan.",
-   "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796728402,
-   "date": "2026-12-08"
-  },
-  {
    "title": "Fyuri grippdan ehtiyot bo'ladi, ammo Joshuaga qarshi \"ertalab\" jang bo'lishini bashorat qilmoqda",
    "summary": "Tayson Fyuri Entoni Joshua bilan jangga qanday yondashishni aniqlash uchun atigi bir raund kerakligini aytdi va britaniyalik og'ir vazn toifasidagi raqibiga qarshi \"ertalab\" jang bo'lishini kutmoqda.",
    "link": "https://www.bbc.co.uk/sport/boxing/articles/cjn50pww5qvzo?at_medium=RSS&at_campaign=rss",
@@ -206,7 +246,7 @@
    "summary": "Nvidia kompaniyasining yetakchi advokati Tim Teter o'tgan hafta Kongress oldida Jensen Huang ishi bo'yicha so'roq qilindi.",
    "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796725037,
    "date": "2026-12-08"
@@ -270,46 +310,6 @@
    "source": "BBC",
    "ts": 1796712632,
    "date": "2026-12-08"
-  },
-  {
-   "title": "Assaddan ikki yil o'tgach, Suriyada nekbinlik realizmga yo'l ochdi",
-   "summary": "Bu barqarorroq va xavfsizroq bo'lishi mumkin, ammo ko'plab suriyaliklarning aytishicha, hozir hayot Assad davridagidan ham qiyinroq.",
-   "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796709195,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Shimoliy Koreyaliklarga harbiy kemalar uchun xayriya qilish uchun ilovadan foydalanish buyurildi",
-   "summary": "Xabarlarga ko'ra, Shimoliy Koreya soliq tizimini rasman 1974-yilda tugatgan, ammo hukumat mablag' yig'ish uchun badallarni joriy qilmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796703573,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Buyuk Britaniyada 16 yoshgacha bo'lgan bolalar uchun ijtimoiy tarmoqlardan foydalanish taqiqi 26-maydan kuchga kiradi",
-   "summary": "Hukumat YouTube, Facebook, Instagram, Snapchat va TikTok kabi 200 ga yaqin xizmat taqiq mezonlariga javob berishi mumkinligini taxmin qilmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796682603,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Huangning ishi moliyaviy hujjatlarni topshirishni kechiktirgani sababli Nvidia aksiyalari yanada pasaydi",
-   "summary": "Chip ishlab chiqaruvchisi bu kamchiliklar Huangning ishi va boshqa siyosat buzilishlari bilan bog'liqligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796678190,
-   "date": "2026-12-07"
   },
   {
    "title": "23/5 aksiya savdosi bozorlarni qanday o'zgartirishi mumkin",
