@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-08 13:57 UTC",
+ "updated": "2026-12-08 15:04 UTC",
  "items": [
-  {
-   "title": "Aleksandriya Okasio-Kortez 2028-yilda Senatga nomzodini qo'yadi",
-   "summary": "Bu e'lon Senatdagi ozchiliklar yetakchisi Chak Shumer nafaqaga chiqishini e'lon qilganidan keyin e'lon qilindi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796738100,
-   "date": "2026-12-08"
-  },
   {
    "title": "Germaniya o'ng qanot AfD birinchi marta haqiqiy hokimiyatga yaqinlashayotgani sababli keskin burilish nuqtasiga duch kelmoqda",
    "summary": "Muxoliflar AfDning Saksoniya-Anhaltda o'zining birinchi mintaqaviy hukumatini tuzishiga to'sqinlik qilish uchun kurashmoqda.",
@@ -18,7 +8,37 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796737452,
+   "ts": 1796742006,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Aleksandriya Okasio-Kortez 2028-yilda Senatga nomzodini qo'yadi",
+   "summary": "Bu e'lon Senatdagi ozchiliklar yetakchisi Chak Shumer nafaqaga chiqishini e'lon qilganidan keyin e'lon qilindi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796739015,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Xitoylik oshpazning AQShdagi o'limi Xitoyda g'azabga sabab bo'ldi, Osiyo yulduzlari esa xotirlash marosimini o'tkazmoqda",
+   "summary": "Ko'pchilik AQShdagi irqiy kamsitish va xavfsizlik borasida xavotirlarini bildirdi. Yeo Instagramda Liangga o'z hamdardligini bildirdi va uni fidoyi ota deb atadi.",
+   "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796738369,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Aleksandriya Okasio-Kortes AQSh Senatiga nomzodini qo'yishini aytdi",
+   "summary": "Nyu-Yorklik demokrat va progressiv super yulduz Chak Shumerning Senatdagi vakolat muddati 2028-yil oxirida tugagach, uning o'rnini egallash uchun nomzodini qo'yishini aytdi.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796738323,
    "date": "2026-12-08"
   },
   {
@@ -176,7 +196,7 @@
    "summary": "Arizona shtatidagi Oliy sud ishi shtatlarning saylovchilar ro'yxatini ommaviy ravishda tozalash va federal saylovlarda saylovchilarni ro'yxatga olishda AQSh fuqaroligi hujjatlarini talab qilish vakolatlari chegaralarini sinovdan o'tkazmoqda.",
    "link": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796724000,
    "date": "2026-12-08"
@@ -186,7 +206,7 @@
    "summary": "Ostinda joylashgan Aalo Atomics bir necha yil ichida atom elektr stansiyalarini ishga tushirishga umid qilmoqda.",
    "link": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796724000,
    "date": "2026-12-08"
@@ -282,16 +302,6 @@
    "date": "2026-12-07"
   },
   {
-   "title": "Tramp oʻz arkini TikTok hisob-kitob pullari bilan moliyalashtirmoqchi. Tanqidchilar buni noqonuniy deb atashadi",
-   "summary": "Oq uy Prezident Trampning Vashingtondagi arkini bolalarning shaxsiy hayotiga oid buzilishlar bo'yicha TikTok bilan yaqinda tuzilgan kelishuvdan 300 million dollar bilan moliyalashtirishni rejalashtirayotgani haqidagi xabarlarni tasdiqladi.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796679490,
-   "date": "2026-12-07"
-  },
-  {
    "title": "Huangning ishi moliyaviy hujjatlarni topshirishni kechiktirgani sababli Nvidia aksiyalari yanada pasaydi",
    "summary": "Chip ishlab chiqaruvchisi bu kamchiliklar Huangning ishi va boshqa siyosat buzilishlari bilan bog'liqligini aytdi.",
    "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
@@ -326,7 +336,7 @@
    "summary": "Ikki kompaniyaning qo'shilishi Elon Muskning ikkalasi ustidan ham kuchini mustahkamlagan bo'lar edi.",
    "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796657903,
    "date": "2026-12-07"
@@ -390,16 +400,6 @@
    "source": "NPR",
    "ts": 1796597342,
    "date": "2026-12-06"
-  },
-  {
-   "title": "Jensen Huangning Kongress oldidagi qizg'in chiqishining xavflarini tushunish",
-   "summary": "NPR muxbiri Feliks Kontreras Texnologiya va davlat boshqaruvi markazining asoschi direktori Saif Xon bilan bu hafta Kapitoliy tepaligida bo'lib o'tadigan Nvidia tinglovlari haqida suhbatlashdi.",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1796510480,
-   "date": "2026-12-05"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
