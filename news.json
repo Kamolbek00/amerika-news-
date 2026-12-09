@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-09 07:02 UTC",
+ "updated": "2026-12-09 09:12 UTC",
  "items": [
+  {
+   "title": "Eron tomonidan qo'llab-quvvatlangan husiy isyonchilari Saudiya Arabistoni poytaxtida osmono'par binoga hujum qilishdi",
+   "summary": "Chorshanba kuni ertalab Saudiya Arabistoni poytaxtining eng ko'zga ko'ringan osmono'par binolaridan biriga havo hujumi uyushtirildi va natijada kamida 13 kishi jarohat oldi, deya xabar beradi rasmiylar va bino egasi.",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796805612,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Buyuk Britaniyaning kiberjinoyatchilikka qarshi kurash rejasida xakerlik gumondorlari onlayn cheklovlarga duch kelmoqdalar",
+   "summary": "Kiberxavf buyruqlari ijtimoiy xulq-atvorga qarshi buyruqlar kabi ishlashi mumkin, ammo hukumat hali Kiber harakatlar rejasining bir qismi sifatida tafsilotlarni oshkor qilmadi.",
+   "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796805096,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Saudiya Arabistoni rasmiylarining ta'kidlashicha, husiylar Ar-Riyod osmono'par binosiga snaryad urib, kamida 13 kishini jarohatlagan",
+   "summary": "Yamanning Eron tomonidan qo'llab-quvvatlanadigan husiy isyonchilari seshanba kuni kechqurun hujumdan oldin Qirollik minorasiga hujum qilishga tayyorgarlik ko'rayotganliklari haqida ogohlantirishdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796804614,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Joshua Fyurini hurmat qiladi, lekin ular hech qachon do'st bo'lmaydi - Xirn",
+   "summary": "BBC Sport ruknida promouter Eddi Xirn Entoni Joshuaning hissiy mashg'ulotlari, Tayson Fyuri bilan raqobati va nafaqaga chiqish rejalari haqida gapirdi.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796804248,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Eronda gripp epidemiyasi va gaz taqchilligi sababli jamoat joylari yopildi",
+   "summary": "Bu Eronning gaz infratuzilmasiga qilingan hujumlar tufayli vaziyat yomonlashishini aytayotgan qishdan oldin sodir bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796802955,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "JCB rahbari ekskavatorlari Rossiyaga sotilgani haqidagi da'volar bo'yicha deputatlar oldida so'roq qilindi",
+   "summary": "Kompaniya Rossiyaning Ukrainadagi urushiga qarshi ekanligini va \"qonun harfi va ruhi\" doirasida harakat qilganini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796801678,
+   "date": "2026-12-09"
+  },
   {
    "title": "Vakillar palatasi Markaziy razvedka boshqarmasi \"Gavana sindromi\" haqidagi xulosalarga aralashganini aytdi",
    "summary": "Seshanba kuni Vakillar palatasi razvedka qo'mitasi AQSh razvedka rasmiylari tibbiyot mutaxassislarining miya jarohatlari bo'yicha xulosalarini rad etganini va sirli kasallik qurbonlarini masxara qilganini ma'lum qildi.",
@@ -26,7 +86,7 @@
    "summary": "Texnologiya gigantlari tashkilotlarni sun'iy intellekt hujumlaridan xavotirda bo'lgan holda kiberxavfsizlik choralarini kuchaytirishga chaqirdi.",
    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "AQSh",
    "source": "BBC",
    "ts": 1796798218,
    "date": "2026-12-09"
@@ -52,13 +112,13 @@
    "date": "2026-12-09"
   },
   {
-   "title": "Ferrari rahbari bahsli elektromobil noto'g'ri rangda chiqarilganini aytdi",
-   "summary": "May oyida Luce taqdimoti bo'lib o'tganida, hashamatli avtomobil brendi muxlislarning qattiq noroziligiga duch keldi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+   "title": "Hamshiralar, qutqaruvchilar va kutubxonachi: Ukrainadagi Rossiya hujumida o'nlab odamlar halok bo'lganini aniqlash",
+   "summary": "Komyshuvaxadagi ish tashlashlardan bir oy o'tgach, BBC halok bo'lganlarning do'stlari va qarindoshlari bilan suhbatlashdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796790228,
+   "ts": 1796795698,
    "date": "2026-12-09"
   },
   {
@@ -106,7 +166,7 @@
    "summary": "Asrlar davomida tozalash vositasi sifatida ishlatilgandan so'ng, startaplar soapnutlardan tijorat miqyosida foydalanishni xohlashadi.",
    "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Texnologiya",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796774408,
    "date": "2026-12-09"
@@ -146,7 +206,7 @@
    "summary": "Oliy sud shtatlarga odamlarning ovoz berish uchun ro'yxatdan o'tishini qiyinlashtirishi va saylov kuni yaqinida saylovchilar ro'yxatini tozalashni osonlashtirishi mumkin bo'lgan ishni ko'rib chiqdi.",
    "link": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796770609,
    "date": "2026-12-08"
@@ -212,21 +272,11 @@
    "date": "2026-12-08"
   },
   {
-   "title": "\"Betmen va Daredevil\" komikslari muallifi Frank Miller 69 yoshida vafot etdi",
-   "summary": "\"Sin City\" va \"300\" kabi asarlari bilan mashhur bo'lgan Miller aterosklerotik yurak-qon tomir kasalliklaridan vafot etdi, deb xabar berdi uning oilasi bayonotida.",
-   "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796757356,
-   "date": "2026-12-08"
-  },
-  {
    "title": "Megaspeed bilan bog'liq rahbar Nvidia chiplarini Xitoyga yo'naltirish uchun til biriktirganlikda ayblanmoqda",
    "summary": "Megaspeed - Nvidia atrofidagi davom etayotgan janjalning markazida turgan Singapur firmasi.",
    "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796756295,
    "date": "2026-12-08"
@@ -236,19 +286,9 @@
    "summary": "Oltmish yil davomida Teng Bandlik Imkoniyatlari Komissiyasi ish beruvchilarning demografik ma'lumotlaridan ishdagi kamsitish belgilarini izlash uchun foydalangan. Endi komissiya ma'lumotlar to'plashni to'xtatish uchun 2-1 ovoz berdi.",
    "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796754660,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Klichko \"kuchli\" Joshuaning g'alabasini bashorat qilmoqda",
-   "summary": "Vladimir Klichko juma kuni Kardiffda bo'lib o'tadigan uzoq kutilgan jangda Entoni Joshuaning Tayson Fyurini mag'lub etishini qo'llab-quvvatladi.",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/cm5y1r66725no?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796754050,
    "date": "2026-12-08"
   },
   {
@@ -262,16 +302,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Estoniya NATO 2030-yilga kelib Rossiya tahdidiga qarshi turishga tayyormi yoki yo'qmi, degan savolga javob berdi",
-   "summary": "Estoniya mudofaa vaziri NATO 2030-yilgacha Rossiya hujumini qaytarishga tayyormi yoki yo'qmi, degan savolga javob berdi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796750323,
-   "date": "2026-12-08"
-  },
-  {
    "title": "Germaniya o'ng qanot AfD birinchi marta haqiqiy hokimiyatga yaqinlashayotgani sababli keskin burilish nuqtasiga duch kelmoqda",
    "summary": "Muxoliflar AfDning Saksoniya-Anhaltda o'zining birinchi mintaqaviy hukumatini tuzishiga to'sqinlik qilish uchun kurashmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
@@ -282,16 +312,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Fransuz o'ng qanot himoyachisi Lisnard prezidentlik poygasini o'zgartirdi va yetakchi nomzodlarga qarshi chiqdi",
-   "summary": "Kann meri Devid Lisnard bahorda bo'lib o'tadigan saylovlar oldidan o'ng va chap qanotning ikki yetakchisiga qarshi kurash olib bormoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796742992,
-   "date": "2026-12-08"
-  },
-  {
    "title": "Xitoylik oshpazning AQShdagi o'limi Xitoyda g'azabga sabab bo'ldi, Osiyo yulduzlari esa xotirlash marosimini o'tkazmoqda",
    "summary": "Ko'pchilik AQShdagi irqiy kamsitish va xavfsizlik borasida xavotirlarini bildirdi. Yeo Instagramda Liangga o'z hamdardligini bildirdi va uni fidoyi ota deb atadi.",
    "link": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
@@ -299,16 +319,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796738369,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "\"Balandroq taqillat!\" - Posilka yetkazib berish firmalari qattiqroq qoidalarga duch kelmoqda",
-   "summary": "Ofcom regulyatorining aytishicha, juda ko'p mijozlar posilkalarni yetkazib berishda qiyinchiliklarga duch kelmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796737036,
    "date": "2026-12-08"
   },
   {
@@ -350,16 +360,6 @@
    "source": "NPR",
    "ts": 1796724000,
    "date": "2026-12-08"
-  },
-  {
-   "title": "23/5 aksiya savdosi bozorlarni qanday o'zgartirishi mumkin",
-   "summary": "NPR muxbiri Sacha Pfayffer Ayova shtati universiteti moliya kafedrasi mudiri Bidisha Chakrabarti bilan AQSh fond birjalaridagi yangi uzaytirilgan savdo soatlari haqida suhbatlashmoqda.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1796678030,
-   "date": "2026-12-07"
   },
   {
    "title": "Tesla va SpaceX qo'shilishni bekor qilishdi — hech bo'lmaganda hozircha",
