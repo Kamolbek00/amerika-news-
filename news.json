@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-09 12:48 UTC",
+ "updated": "2026-12-09 14:41 UTC",
  "items": [
+  {
+   "title": "JCB rahbari ekskavatorlari Rossiyaga sotilgani haqidagi da'volar bo'yicha deputatlar oldida so'roq qilindi",
+   "summary": "Kompaniya Rossiyaning Ukrainadagi urushiga qarshi ekanligini va \"qonun harfi va ruhi\" doirasida harakat qilganini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796826690,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Amadeus sayyohlik dasturiy ta'minot kompaniyasining ishdan chiqishi tufayli Yaponiya bo'ylab aviareyslar bekor qilindi",
+   "summary": "Yaponiya aeroportlaridagi 14 000 ga yaqin yo'lovchi aviatsiya xizmatlari provayderi bilan bog'liq uzilishlardan zarar ko'rdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796825669,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Isroilning Eisenkot partiyasi ultra-pravoslav partiyasi bilan kelishuvga erishilgani sababli ovoz berishdan oldin koalitsiyani kengaytirmoqda",
+   "summary": "Muxolifat yetakchisi payshanba kuni Bosh vazir Benyamin Netanyaxuning o'rnini egallash uchun bo'lib o'tadigan ishonch ovoz berish jarayonida oddiy ko'pchilik ovozga ega bo'lishi kerak.",
+   "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796825092,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Xavotirmi yoki qarshilikmi? \"Man Siti\" muxlislarining o'zlari sevgan klub haqidagi fikri",
+   "summary": "Moliyaviy qoidabuzarliklar bo'yicha 114 ta ayblov bo'yicha to'liq hisobot e'lon qilinganidan keyin \"Manchester Siti\" muxlislari o'z klublariga qanday qarashmoqda.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796823371,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Avstraliyalik yulduz Kaslik \"Red Roses\"ga o'tishga \"100% tayyor\"",
+   "summary": "Olimpiada oltin medali sovrindori va ikki karra \"Yettilik\"ning eng yaxshi o'yinchisi Sharlotta Kaslik Avstraliyadan sadoqatini o'zgartirishga qiziqishini aytdi.",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c60qj22k0980o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796822332,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Shifokorlar oilalar ChatGPTni o'g'illarining o'limida ayblashlari sababli sun'iy intellekt haqida ogohlantirish olishdi",
+   "summary": "Ikki o'smirning oilalari, agar yoshlar sun'iy intellektga do'st sifatida munosabatda bo'lsalar, nimalarga duch kelishi mumkinligi haqida ko'proq xabardor bo'lishni xohlashadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796821785,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Kiberxavfsizlik haqidagi ogohlantirishlar kuchaygani sayin, Anthropic yangi AI modellarini xakerlik qo'rquvi tufayli cheklaydi",
+   "summary": "Texnologiya gigantlari tashkilotlarni sun'iy intellekt hujumlaridan xavotirda bo'lgan holda kiberxavfsizlik choralarini kuchaytirishga chaqirdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796821684,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Yangi tadqiqotlar shuni ko'rsatdiki, suv inshootlariga xakerlik hujumlari ilgari o'ylanganidan ham keng tarqalgan",
+   "summary": "Kiberxavfsizlik bo'yicha mutaxassislarning ta'kidlashicha, yoz davomida AQSh bo'ylab yuzlab suv tozalash inshootlarini buzib kirgan xakerlar yigirmadan ortiq mamlakatlardagi minglab sanoat qurilmalariga hujum qilishgan.",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796821200,
+   "date": "2026-12-09"
+  },
   {
    "title": "Eronda gripp epidemiyasi va gaz taqchilligi sababli jamoat joylari yopildi",
    "summary": "Bu Eronning gaz infratuzilmasiga qilingan hujumlar tufayli vaziyat yomonlashishini aytayotgan qishdan oldin sodir bo'ldi.",
@@ -8,7 +88,7 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796819673,
+   "ts": 1796820583,
    "date": "2026-12-09"
   },
   {
@@ -72,39 +152,9 @@
    "date": "2026-12-09"
   },
   {
-   "title": "Amadeus sayyohlik dasturiy ta'minot kompaniyasining ishdan chiqishi tufayli Yaponiya bo'ylab aviareyslar bekor qilindi",
-   "summary": "Yaponiya aeroportlaridagi 14 000 ga yaqin yo'lovchi aviatsiya xizmatlari provayderi bilan bog'liq uzilishlardan zarar ko'rdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796811838,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "VAR xatolari orasida \"Arsenal\" va \"Man Siti\" o'rtasidagi tenglashtirilgan gol - Premer-liga hay'ati",
-   "summary": "KMI hay'ati \"Arsenal\"ning \"Manchester Siti\"ga qarshi uy uchrashuvida so'nggi daqiqalarda hisobni tenglashtirgan goli Janluiji Donnarummaga nisbatan qo'pollik tufayli hisobdan chiqarilishi kerak edi, deb qaror qildi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796811774,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Yangi dorilar narxi oshgani sayin, bemorlar qiyin tanlovlarga duch kelishmoqda",
-   "summary": "Bemorlarning umrini uzaytiradigan oshqozon osti bezi saratoniga qarshi tabletka yiliga qariyb yarim million dollarga tushadi. Va bu shunchaki eng so'nggi misol. Bu ko'zni qamashtiruvchi narxlar bemorlarni qayerga olib boradi?",
-   "link": "https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796810400,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "NPR xodimlari tomonidan tanlangan 2026-yilning eng yaxshi o'yinlari",
-   "summary": "NPR xodimlari Grand Theft Auto 6 ning gigant versiyasi bilan belgilangan yilning eng sevimli o'yinlarini sarhisob qilishdi.",
-   "link": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+   "title": "ACA tibbiy sug'urtasini sotib olmoqchimisiz? Tajribangiz haqida bizga xabar bering",
+   "summary": "Agar siz o'zingizning tibbiy sug'urtangizni ACA yoki Obamacare bozorlari orqali sotib olsangiz, bu yil xarajatlaringiz va imkoniyatlaringizni qanday boshqarayotganingizni bizga ayting.",
+   "link": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
    "ok": true,
    "cat": "AQSh",
    "source": "NPR",
@@ -142,6 +192,16 @@
    "date": "2026-12-09"
   },
   {
+   "title": "NPR xodimlari tomonidan tanlangan 2026-yilning eng yaxshi o'yinlari",
+   "summary": "NPR xodimlari Grand Theft Auto 6 ning gigant versiyasi bilan belgilangan yilning eng sevimli o'yinlarini sarhisob qilishdi.",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1796810400,
+   "date": "2026-12-09"
+  },
+  {
    "title": "Suriyaliklar diktatorning ag'darilgan yilligini nishonlamoqda",
    "summary": "Ikki yil oldin, Suriya diktatori Bashar al-Assad butun mamlakat bo'ylab yoritish kampaniyasidan so'ng, isyonchilar poytaxt Damashqqa bostirib kirishgan paytda samolyotda Moskvaga uchib ketdi. Bugun suriyaliklar yubileyni nishonladilar.",
    "link": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
@@ -149,16 +209,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796810400,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Kiberxavfsizlik haqidagi ogohlantirishlar kuchaygani sayin, Anthropic yangi AI modellarini xakerlik qo'rquvi tufayli cheklaydi",
-   "summary": "Texnologiya gigantlari tashkilotlarni sun'iy intellekt hujumlaridan xavotirda bo'lgan holda kiberxavfsizlik choralarini kuchaytirishga chaqirdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796809777,
    "date": "2026-12-09"
   },
   {
@@ -172,26 +222,6 @@
    "date": "2026-12-09"
   },
   {
-   "title": "Joshua Fyurini hurmat qiladi, lekin ular hech qachon do'st bo'lmaydi - Xirn",
-   "summary": "BBC Sport ruknida promouter Eddi Xirn Entoni Joshuaning hissiy mashg'ulotlari, Tayson Fyuri bilan raqobati va nafaqaga chiqish rejalari haqida gapirdi.",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796804248,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "JCB rahbari ekskavatorlari Rossiyaga sotilgani haqidagi da'volar bo'yicha deputatlar oldida so'roq qilindi",
-   "summary": "Kompaniya Rossiyaning Ukrainadagi urushiga qarshi ekanligini va \"qonun harfi va ruhi\" doirasida harakat qilganini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796801678,
-   "date": "2026-12-09"
-  },
-  {
    "title": "Vakillar palatasi Markaziy razvedka boshqarmasi \"Gavana sindromi\" haqidagi xulosalarga aralashganini aytdi",
    "summary": "Seshanba kuni Vakillar palatasi razvedka qo'mitasi AQSh razvedka rasmiylari tibbiyot mutaxassislarining miya jarohatlari bo'yicha xulosalarini rad etganini va sirli kasallik qurbonlarini masxara qilganini ma'lum qildi.",
    "link": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
@@ -202,16 +232,6 @@
    "date": "2026-12-09"
   },
   {
-   "title": "Shifokorlar oilalar ChatGPTni o'g'illarining o'limida ayblashlari sababli sun'iy intellekt haqida ogohlantirish olishdi",
-   "summary": "Ikki o'smirning oilalari, agar yoshlar sun'iy intellektga do'st sifatida munosabatda bo'lsalar, nimalarga duch kelishi mumkinligi haqida ko'proq xabardor bo'lishni xohlashadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796798737,
-   "date": "2026-12-09"
-  },
-  {
    "title": "Avstraliyaning eng yirik supermarketining onlayn faoliyati kiberhujumlar bilan to'xtatildi",
    "summary": "Woolworths xaridorlari chakana sotuvchi \"jinoiy kiberhujum\" deb atagan voqeadan keyin ikkinchi kun tartibsizliklardan aziyat chekmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
@@ -219,16 +239,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796797530,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Hamshiralar, qutqaruvchilar va kutubxonachi: Ukrainadagi Rossiya hujumida o'nlab odamlar halok bo'lganini aniqlash",
-   "summary": "Komyshuvaxadagi ish tashlashlardan bir oy o'tgach, BBC halok bo'lganlarning do'stlari va qarindoshlari bilan suhbatlashdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796795698,
    "date": "2026-12-09"
   },
   {
@@ -390,16 +400,6 @@
    "source": "NPR",
    "ts": 1796637600,
    "date": "2026-12-07"
-  },
-  {
-   "title": "Texnik reabilitatsiya markazi ichida",
-   "summary": "NPR muxbiri Feliks Kontreras The Economist nashridan Keytlin Talbot bilan yaqinda qurilmalariga qaram bo'lgan odamlar elektrdan uzilishi mumkin bo'lgan texnologik reabilitatsiya markaziga qilgan safari haqida suhbatlashdi.",
-   "link": "https://www.npr.org/2026/12/06/nx-s1-6065228/inside-a-tech-rehab-center",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1796597344,
-   "date": "2026-12-06"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
