@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-09 14:41 UTC",
+ "updated": "2026-12-09 16:25 UTC",
  "items": [
+  {
+   "title": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
+   "summary": "Before the Nvidia CEO traded his signature outerwear for blue cotton, he helped turn the black leather jacket into a Silicon Valley staple. Shoppers and menswear experts say its counterculture cool tr",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796833213,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+   "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+   "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796832513,
+   "date": "2026-12-09"
+  },
   {
    "title": "JCB rahbari ekskavatorlari Rossiyaga sotilgani haqidagi da'volar bo'yicha deputatlar oldida so'roq qilindi",
    "summary": "Kompaniya Rossiyaning Ukrainadagi urushiga qarshi ekanligini va \"qonun harfi va ruhi\" doirasida harakat qilganini aytdi.",
@@ -8,17 +28,47 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796826690,
+   "ts": 1796832496,
    "date": "2026-12-09"
   },
   {
-   "title": "Amadeus sayyohlik dasturiy ta'minot kompaniyasining ishdan chiqishi tufayli Yaponiya bo'ylab aviareyslar bekor qilindi",
-   "summary": "Yaponiya aeroportlaridagi 14 000 ga yaqin yo'lovchi aviatsiya xizmatlari provayderi bilan bog'liq uzilishlardan zarar ko'rdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
+   "title": "Sources: Michigan speaks with Wake's Dickert; Stein, Dillingham not interested",
+   "summary": "Wake Forest coach Jake Dickert has had an initial conversation with Michigan regarding its open head coaching position, sources told ESPN's Pete Thamel.",
+   "link": "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796831726,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Former Denmark star Eriksen, 34, retires: 'My own decision, no doctor' said to stop",
+   "summary": "Christian Eriksen has announced his retirement from professional football at the age of 34, saying the decision is \"entirely\" his own and that \"no doctor\" told him to stop.",
+   "link": "https://www.espn.com/soccer/story/_/id/50731010/christian-eriksen-retires-man-united-tottenham-denmark",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796831726,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+   "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+   "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796825669,
+   "ts": 1796831158,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Bowlers shine but familiar errors hurt England in warm-up",
+   "summary": "England dismiss a Cricket South Africa XI for 52 but familiar batting errors prevent further time in the middle on day one of their warm-up in Durban.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796830980,
    "date": "2026-12-09"
   },
   {
@@ -28,7 +78,37 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796825092,
+   "ts": 1796830762,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Ranking NFL head coaching jobs that might come open this offseason: Our countdown from 9 to 1",
+   "summary": "Could coaching candidates get excited about the Eagles? Cowboys? Texans? Would the Jets be an attractive job? Let's sort out nine possible openings.",
+   "link": "https://www.espn.com/nfl/story/_/id/50722962/ranking-nfl-head-coach-best-worst-potential-openings-2027",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796829603,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Is the Bill Belichick buzz real? What we're hearing around the NFL going into Week 14",
+   "summary": "Could we see retread coaching hires? Is there concern in Buffalo? Are things back to normal in Pittsburgh?",
+   "link": "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796829603,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+   "summary": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
+   "link": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796827450,
    "date": "2026-12-09"
   },
   {
@@ -39,16 +119,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796823371,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Avstraliyalik yulduz Kaslik \"Red Roses\"ga o'tishga \"100% tayyor\"",
-   "summary": "Olimpiada oltin medali sovrindori va ikki karra \"Yettilik\"ning eng yaxshi o'yinchisi Sharlotta Kaslik Avstraliyadan sadoqatini o'zgartirishga qiziqishini aytdi.",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c60qj22k0980o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796822332,
    "date": "2026-12-09"
   },
   {
@@ -152,31 +222,11 @@
    "date": "2026-12-09"
   },
   {
-   "title": "ACA tibbiy sug'urtasini sotib olmoqchimisiz? Tajribangiz haqida bizga xabar bering",
-   "summary": "Agar siz o'zingizning tibbiy sug'urtangizni ACA yoki Obamacare bozorlari orqali sotib olsangiz, bu yil xarajatlaringiz va imkoniyatlaringizni qanday boshqarayotganingizni bizga ayting.",
-   "link": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
+   "title": "NPR xodimlari tomonidan tanlangan 2026-yilning eng yaxshi o'yinlari",
+   "summary": "NPR xodimlari Grand Theft Auto 6 ning gigant versiyasi bilan belgilangan yilning eng sevimli o'yinlarini sarhisob qilishdi.",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
    "ok": true,
    "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796810400,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Bu yil minglab odamlar uysizlar bilan birdamlikda \"uyquda\"",
-   "summary": "Bu yil odamlar uysizlikni kamaytirishga qaratilgan sa'y-harakatlar uchun pul yig'ish va xabardorlikni oshirish maqsadida tashqarida uxlaydigan 15-yil. Ammo bu yil uysizlikni jinoyat deb hisoblashga qaratilgan sa'y-harakatlar ham ko'paydi.",
-   "link": "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796810400,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Huquqiy va ommaviy axborot vositalari koalitsiyasi sudlarni fuqarolikdan mahrum qilish to'g'risidagi yozuvlarga kirish huquqini berishga chaqirmoqda",
-   "summary": "Koalitsiya shu hafta federal bosh sudyalarga xat yozib, uzoqdagi sud binolariga borish muxbirlar va advokatlar uchun bepul yordam ko'rsatishni istaganlar uchun qimmatga tushishini ta'kidladi.",
-   "link": "https://www.npr.org/2026/12/09/g-s1-158162/access-denaturalization-records-doj",
-   "ok": true,
-   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796810400,
    "date": "2026-12-09"
@@ -192,11 +242,21 @@
    "date": "2026-12-09"
   },
   {
-   "title": "NPR xodimlari tomonidan tanlangan 2026-yilning eng yaxshi o'yinlari",
-   "summary": "NPR xodimlari Grand Theft Auto 6 ning gigant versiyasi bilan belgilangan yilning eng sevimli o'yinlarini sarhisob qilishdi.",
-   "link": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+   "title": "Huquqiy va ommaviy axborot vositalari koalitsiyasi sudlarni fuqarolikdan mahrum qilish to'g'risidagi yozuvlarga kirish huquqini berishga chaqirmoqda",
+   "summary": "Koalitsiya shu hafta federal bosh sudyalarga xat yozib, uzoqdagi sud binolariga borish muxbirlar va advokatlar uchun bepul yordam ko'rsatishni istaganlar uchun qimmatga tushishini ta'kidladi.",
+   "link": "https://www.npr.org/2026/12/09/g-s1-158162/access-denaturalization-records-doj",
    "ok": true,
-   "cat": "Texnologiya",
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796810400,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Bu yil minglab odamlar uysizlar bilan birdamlikda \"uyquda\"",
+   "summary": "Bu yil odamlar uysizlikni kamaytirishga qaratilgan sa'y-harakatlar uchun pul yig'ish va xabardorlikni oshirish maqsadida tashqarida uxlaydigan 15-yil. Ammo bu yil uysizlikni jinoyat deb hisoblashga qaratilgan sa'y-harakatlar ham ko'paydi.",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year",
+   "ok": true,
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796810400,
    "date": "2026-12-09"
@@ -282,16 +342,6 @@
    "date": "2026-12-09"
   },
   {
-   "title": "Daraxtlarda o'sadigan sovunning qayta tiklanishi",
-   "summary": "Asrlar davomida tozalash vositasi sifatida ishlatilgandan so'ng, startaplar soapnutlardan tijorat miqyosida foydalanishni xohlashadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796774408,
-   "date": "2026-12-09"
-  },
-  {
    "title": "Nima uchun Nyu-York metrosida kaltaklashda qotillikda ayblangan ikki o'smir turli taqdirlarga duch kelishi mumkin",
    "summary": "Jabrlanuvchining bo'ynini oyoq osti qilganlikda ayblangan bola hamkasbidan ancha oldin ozod bo'lishi mumkin edi.",
    "link": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo?at_medium=RSS&at_campaign=rss",
@@ -332,16 +382,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Megaspeed bilan bog'liq rahbar Nvidia chiplarini Xitoyga yo'naltirish uchun til biriktirganlikda ayblanmoqda",
-   "summary": "Megaspeed - Nvidia atrofidagi davom etayotgan janjalning markazida turgan Singapur firmasi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796756295,
-   "date": "2026-12-08"
-  },
-  {
    "title": "Trampning EEOC kompaniyalarni ishchilarning irqi va jinsi haqida xabar berishga majburlovchi 1966-yilgi qoidani bekor qildi",
    "summary": "Oltmish yil davomida Teng Bandlik Imkoniyatlari Komissiyasi ish beruvchilarning demografik ma'lumotlaridan ishdagi kamsitish belgilarini izlash uchun foydalangan. Endi komissiya ma'lumotlar to'plashni to'xtatish uchun 2-1 ovoz berdi.",
    "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
@@ -376,7 +416,7 @@
    "summary": "Ostinda joylashgan Aalo Atomics bir necha yil ichida atom elektr stansiyalarini ishga tushirishga umid qilmoqda.",
    "link": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796724000,
    "date": "2026-12-08"
