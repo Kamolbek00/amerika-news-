@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-09 05:13 UTC",
+ "updated": "2026-12-09 07:02 UTC",
  "items": [
   {
-   "title": "Ferrari rahbari bahsli elektromobil noto'g'ri rangda chiqarilganini aytdi",
-   "summary": "May oyida Luce taqdimoti bo'lib o'tganida, hashamatli avtomobil brendi muxlislarning qattiq noroziligiga duch keldi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+   "title": "Vakillar palatasi Markaziy razvedka boshqarmasi \"Gavana sindromi\" haqidagi xulosalarga aralashganini aytdi",
+   "summary": "Seshanba kuni Vakillar palatasi razvedka qo'mitasi AQSh razvedka rasmiylari tibbiyot mutaxassislarining miya jarohatlari bo'yicha xulosalarini rad etganini va sirli kasallik qurbonlarini masxara qilganini ma'lum qildi.",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
    "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796790228,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796798956,
    "date": "2026-12-09"
   },
   {
-   "title": "Avstraliyaning eng yirik supermarketining onlayn faoliyati kiberhujumlar bilan to'xtatildi",
-   "summary": "Woolworths xaridorlari chakana sotuvchi \"jinoiy kiberhujum\" deb atagan voqeadan keyin ikkinchi kun tartibsizliklardan aziyat chekmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+   "title": "Shifokorlar oilalar ChatGPTni o'g'illarining o'limida ayblashlari sababli sun'iy intellekt haqida ogohlantirish olishdi",
+   "summary": "Ikki o'smirning oilalari, agar yoshlar sun'iy intellektga do'st sifatida munosabatda bo'lsalar, nimalarga duch kelishi mumkinligi haqida ko'proq xabardor bo'lishni xohlashadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Texnologiya",
    "source": "BBC",
-   "ts": 1796784321,
+   "ts": 1796798737,
    "date": "2026-12-09"
   },
   {
@@ -28,7 +28,37 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796781169,
+   "ts": 1796798218,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Sandpapergate’dan keyin do‘stlar radio huquqlari uchun uy garovi qo‘yish xavfini qanday qo‘yishdi",
+   "summary": "\"Sandpapergate\" voqeasidan keyin uch avstraliyalik hech kim xohlamagan kriket seriyasiga uy garovi va qizib ketgan mobil telefonga qanday qilib pul tikishmoqda.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796798059,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Avstraliyaning eng yirik supermarketining onlayn faoliyati kiberhujumlar bilan to'xtatildi",
+   "summary": "Woolworths xaridorlari chakana sotuvchi \"jinoiy kiberhujum\" deb atagan voqeadan keyin ikkinchi kun tartibsizliklardan aziyat chekmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796797530,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Ferrari rahbari bahsli elektromobil noto'g'ri rangda chiqarilganini aytdi",
+   "summary": "May oyida Luce taqdimoti bo'lib o'tganida, hashamatli avtomobil brendi muxlislarning qattiq noroziligiga duch keldi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796790228,
    "date": "2026-12-09"
   },
   {
@@ -102,16 +132,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Shifokorlar oilalar ChatGPTni o'g'illarining o'limida ayblashlari sababli sun'iy intellekt haqida ogohlantirish olishdi",
-   "summary": "Ikki o'smirning oilalari, agar yoshlar sun'iy intellektga do'st sifatida munosabatda bo'lsalar, nimalarga duch kelishi mumkinligi haqida ko'proq xabardor bo'lishni xohlashadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796772070,
-   "date": "2026-12-08"
-  },
-  {
    "title": "Rossiyaning yangi taktikalari ukrainaliklarni o'ldirdi, binolarga zarar yetkazdi va Kiyevdagi hayotni o'zgartirdi",
    "summary": "Bu yilgacha ruslar tunda osonroq ushlanadigan dronlar bilan hujum qilishardi. Endi esa ular tez harakatlanadigan, reaktiv dvigatelli dronlar va raketalardan foydalanib, Kiyevga kechayu kunduz hujum qilmoqda.",
    "link": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
@@ -176,7 +196,7 @@
    "summary": "\"NAZA\" - ibroniycha qo'shimcha zararni anglatuvchi atamaning qisqartmasi. Isroillik kinoijodkorlar Yuval Abraham va Reychel Szorning aytishicha, bu konsepsiya G'azoda tinch aholining o'ldirilishini \"normallashtirishga\" yordam bergan.",
    "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796762096,
    "date": "2026-12-08"
@@ -262,16 +282,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "\"Manchester Siti\" himoyasi rad etib bo'lmaydigan darajada kuchli ekanligini aytdi - bu ularning argumenti",
-   "summary": "BBC Sport \"Manchester Siti\" klubi Premer-liganing 100 dan ortiq moliyaviy qoidalarni buzganlikda ayblash qaroriga qarshi apellyatsiya berishga tayyorlanayotgan bir paytda, klubning argumentlarini ko'rib chiqmoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796746265,
-   "date": "2026-12-08"
-  },
-  {
    "title": "Fransuz o'ng qanot himoyachisi Lisnard prezidentlik poygasini o'zgartirdi va yetakchi nomzodlarga qarshi chiqdi",
    "summary": "Kann meri Devid Lisnard bahorda bo'lib o'tadigan saylovlar oldidan o'ng va chap qanotning ikki yetakchisiga qarshi kurash olib bormoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
@@ -309,16 +319,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796732968,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "SCOTUS saylovchilarni ro'yxatga olish ishlarini ko'rib chiqmoqda. Va Tramp TikTok kelishuvidan arz uchun foydalanadi",
-   "summary": "Oliy sud Arizona shtatining ovoz berish to'g'risidagi qonunining ikkita qoidasiga qaratilgan ishni ko'rib chiqadi. Oq uyning ma'lum qilishicha, Trampning arki TikTok kelishuvidan 300 million dollar mablag' bilan moliyalashtirilishi kutilmoqda.",
-   "link": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796731072,
    "date": "2026-12-08"
   },
   {
