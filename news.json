@@ -1,34 +1,54 @@
 {
- "updated": "2026-12-09 00:48 UTC",
+ "updated": "2026-12-09 02:13 UTC",
  "items": [
   {
-   "title": "Ex-UNC staffer files lawsuit alleging racial discrimination by ex-GM Lombardi",
-   "summary": "A former North Carolina football staffer has filed a lawsuit alleging racial discrimination and mistreatment by former general manager Michael Lombardi.",
-   "link": "https://www.espn.com/college-football/story/_/id/50723743/ex-unc-staffer-files-lawsuit-claiming-racial-discrimination",
+   "title": "Follow live: Tatum, Celtics battling with Hawks in NBA Cup semifinal",
+   "summary": "null",
+   "link": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights",
    "ok": false,
    "cat": "Sport",
    "source": "ESPN",
-   "ts": 1796776648,
+   "ts": 1796781825,
    "date": "2026-12-08"
   },
   {
-   "title": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
-   "summary": "Days earlier, Woolworths' database containing customer details had also been breached.",
+   "title": "Anthropic restricts new Claude AI models over hacking fears",
+   "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796781169,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
+   "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
    "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
    "ok": false,
    "cat": "Texnologiya",
    "source": "BBC",
-   "ts": 1796776391,
+   "ts": 1796781021,
    "date": "2026-12-09"
   },
   {
-   "title": "Sources: Michigan speaks with Wake's Dickert about job; Kentucky's Stein not interested",
+   "title": "Sources: Michigan speaks with Wake's Dickert; UK's Stein, ASU's Dillingham not interested",
    "summary": "Wake Forest coach Jake Dickert has had an initial conversation with Michigan regarding its open head coaching position, sources told ESPN's Pete Thamel on Tuesday.",
    "link": "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert",
    "ok": false,
    "cat": "Sport",
    "source": "ESPN",
-   "ts": 1796776069,
+   "ts": 1796780023,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Source: Seahawks adding RB Mixon to practice squad with Price lost for season",
+   "summary": "With Jadarian Price out for the season, the Seahawks moved to reinforce their running back depth by signing veteran Joe Mixon to their practice squad, a source told ESPN on Tuesday.",
+   "link": "https://www.espn.com/nfl/story/_/id/50727080/seahawks-signing-veteran-joe-mixon-practice-squad",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796780023,
    "date": "2026-12-08"
   },
   {
@@ -38,17 +58,17 @@
    "ok": false,
    "cat": "Sport",
    "source": "ESPN",
-   "ts": 1796776069,
+   "ts": 1796780023,
    "date": "2026-12-08"
   },
   {
-   "title": "Sources: Walmart heiress favorite to win bid for NBA's Vegas team at $10.5B",
-   "summary": "Nancy Walton Laurie and Bill Laurie have emerged as the leaders to win the bid for ownership of the NBA's Las Vegas expansion franchise, sources told ESPN on Tuesday.",
-   "link": "https://www.espn.com/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team",
+   "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+   "summary": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
    "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796776069,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796778327,
    "date": "2026-12-08"
   },
   {
@@ -212,16 +232,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Tramp Arktika iqlimi haqidagi hisobotni moliyalashtirishni qisqartirdi. Olimlar baribir uni ishlab chiqdilar",
-   "summary": "Bu yilgi Arktika hisobot kartasida iqlim o'zgarishi mintaqani sayyoramizning qolgan qismiga qaraganda tezroq isishda davom etayotgani aniqlangan. Ilmiy hamjamiyat federal mablag'ni yo'qotganidan so'ng hisobotni yakunlash uchun birlashdi.",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796756400,
-   "date": "2026-12-08"
-  },
-  {
    "title": "Megaspeed bilan bog'liq rahbar Nvidia chiplarini Xitoyga yo'naltirish uchun til biriktirganlikda ayblanmoqda",
    "summary": "Megaspeed - Nvidia atrofidagi davom etayotgan janjalning markazida turgan Singapur firmasi.",
    "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
@@ -256,7 +266,7 @@
    "summary": "Microsoft prezidenti Bred Smitning aytishicha, dunyo harakat qilishdan oldin \"chinakam falokatli narsani\" kutmasligi kerak.",
    "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796752025,
    "date": "2026-12-08"
@@ -269,16 +279,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796750323,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Hukumatning ta'kidlashicha, ijtimoiy tarmoqlarga taqiq onlayn zararlar uchun \"favqulodda tormoz\" bo'ladi",
-   "summary": "16 yoshgacha bo'lganlar uchun cheklovlar may oyida kuchga kiradi va Instagram, TikTok va YouTube kabi ko'plab mashhur platformalarga ta'sir qiladi.",
-   "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796750068,
    "date": "2026-12-08"
   },
   {
