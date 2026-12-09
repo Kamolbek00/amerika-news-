@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-08 23:42 UTC",
+ "updated": "2026-12-09 00:48 UTC",
  "items": [
+  {
+   "title": "Ex-UNC staffer files lawsuit alleging racial discrimination by ex-GM Lombardi",
+   "summary": "A former North Carolina football staffer has filed a lawsuit alleging racial discrimination and mistreatment by former general manager Michael Lombardi.",
+   "link": "https://www.espn.com/college-football/story/_/id/50723743/ex-unc-staffer-files-lawsuit-claiming-racial-discrimination",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796776648,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
+   "summary": "Days earlier, Woolworths' database containing customer details had also been breached.",
+   "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796776391,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Sources: Michigan speaks with Wake's Dickert about job; Kentucky's Stein not interested",
+   "summary": "Wake Forest coach Jake Dickert has had an initial conversation with Michigan regarding its open head coaching position, sources told ESPN's Pete Thamel on Tuesday.",
+   "link": "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796776069,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Bears cut former starting CB Stevenson after recent decrease in playing time",
+   "summary": "The Bears waived veteran cornerback Tyrique Stevenson on Tuesday.",
+   "link": "https://www.espn.com/nfl/story/_/id/50725312/sources-bears-cutting-former-starting-cb-tyrique-stevenson",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796776069,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Sources: Walmart heiress favorite to win bid for NBA's Vegas team at $10.5B",
+   "summary": "Nancy Walton Laurie and Bill Laurie have emerged as the leaders to win the bid for ownership of the NBA's Las Vegas expansion franchise, sources told ESPN on Tuesday.",
+   "link": "https://www.espn.com/nba/story/_/id/50721156/sources-walmart-heiress-favorite-win-bid-nba-vegas-team",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796776069,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+   "summary": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796774854,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+   "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
+   "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796774454,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+   "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
+   "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796774411,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "A resurgence for the soap that grows on trees",
+   "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796774408,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "No protests, but no win - Man Utd continue with baby steps",
+   "summary": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796773899,
+   "date": "2026-12-08"
+  },
   {
    "title": "Nima uchun Nyu-York metrosida kaltaklashda qotillikda ayblangan ikki o'smir turli taqdirlarga duch kelishi mumkin",
    "summary": "Jabrlanuvchining bo'ynini oyoq osti qilganlikda ayblangan bola hamkasbidan ancha oldin ozod bo'lishi mumkin edi.",
@@ -29,6 +129,16 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796771744,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Supreme Court heads toward possibly dismantling another federal voting law",
+   "summary": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796770609,
    "date": "2026-12-08"
   },
   {
@@ -69,16 +179,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796763511,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "McLaren jamoasiga 7,7 million funt sterlingga tushgan Norrisning jarimasini bekor qilishga harakat qilmoqda",
-   "summary": "McLaren yakshanba kuni bo'lib o'tgan Abu-Dabi Gran-prisida Lando Norrisga qo'yilgan jarima jazosini bekor qilish uchun rasmiy urinishni boshladi.",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796763235,
    "date": "2026-12-08"
   },
   {
@@ -136,7 +236,7 @@
    "summary": "Oltmish yil davomida Teng Bandlik Imkoniyatlari Komissiyasi ish beruvchilarning demografik ma'lumotlaridan ishdagi kamsitish belgilarini izlash uchun foydalangan. Endi komissiya ma'lumotlar to'plashni to'xtatish uchun 2-1 ovoz berdi.",
    "link": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796754660,
    "date": "2026-12-08"
@@ -192,16 +292,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Efiopiyalik sportchi Frehiwot Gesese 20 yoshida o'lik holda topildi",
-   "summary": "Jahon va Efiopiya sport tashkilotlari uning \"fojiali o'limi\" uchun motam tutdilar, uning sababi va holatlari tasdiqlanmagan.",
-   "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796748153,
-   "date": "2026-12-08"
-  },
-  {
    "title": "\"Manchester Siti\" himoyasi rad etib bo'lmaydigan darajada kuchli ekanligini aytdi - bu ularning argumenti",
    "summary": "BBC Sport \"Manchester Siti\" klubi Premer-liganing 100 dan ortiq moliyaviy qoidalarni buzganlikda ayblash qaroriga qarshi apellyatsiya berishga tayyorlanayotgan bir paytda, klubning argumentlarini ko'rib chiqmoqda.",
    "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
@@ -209,16 +299,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796746265,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "27 yoshli erkak Eboladan vafot etdi. Tartibsiz oqibatlarda hech narsa yaxshi ketmayotgandek tuyuldi",
-   "summary": "Dafn marosimi guruhi yetib keldi. Lekin tobut yo'q. Kongo Demokratik Respublikasida Ebola o'limiga munosabat odamlarning sabrini sinovdan o'tkazmoqda.",
-   "link": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796744889,
    "date": "2026-12-08"
   },
   {
@@ -249,16 +329,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796738369,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Aleksandriya Okasio-Kortes AQSh Senatiga nomzodini qo'yishini aytdi",
-   "summary": "Nyu-Yorklik demokrat va progressiv super yulduz Chak Shumerning Senatdagi vakolat muddati 2028-yil oxirida tugagach, uning o'rnini egallash uchun nomzodini qo'yishini aytdi.",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796738323,
    "date": "2026-12-08"
   },
   {
@@ -302,26 +372,6 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Chakana savdo giganti Woolworths veb-saytlari yangi kiberhujum gumon qilinganidan keyin ishlamay qoldi",
-   "summary": "Bu Avstraliya firmasi 14 million mijozning ma'lumotlar bazasi buzib kirilganini aytganidan bir necha kun o'tgach sodir bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796729744,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Nvidia kompaniyasining bosh advokati Huangning ishqiy munosabati haqida bilish \"yaxshi emas\" bo'lganini aytdi",
-   "summary": "Nvidia kompaniyasining yetakchi advokati Tim Teter o'tgan hafta Kongress oldida Jensen Huang ishi bo'yicha so'roq qilindi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796725037,
-   "date": "2026-12-08"
-  },
-  {
    "title": "Iqtisodchilarning ta'kidlashicha, AQSh aholisining kamayishi farovonlikka tahdid solmoqda. Nima uchun Oq uy bayram qilmoqda?",
    "summary": "Aksariyat iqtisodchilar va demograflar AQSh aholisining kamayishi jiddiy oqibatlarga olib kelishi haqida ogohlantirmoqda. Tramp ma'muriyati buni g'alaba sifatida olqishlamoqda.",
    "link": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
@@ -339,16 +389,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796724000,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Buyuk Britaniyaning 16 yoshgacha bo'lgan bolalar uchun ijtimoiy tarmoqlarni taqiqlashi haqida yettita asosiy savol",
-   "summary": "Ijtimoiy tarmoqlarga taqiq qachon kuchga kiradi, nimalar kiradi, yoshni tekshirish qanday ishlaydi va boshqa savollarga javoblar.",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796723979,
    "date": "2026-12-08"
   },
   {
