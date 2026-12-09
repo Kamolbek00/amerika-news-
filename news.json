@@ -1,22 +1,82 @@
 {
- "updated": "2026-12-09 16:25 UTC",
+ "updated": "2026-12-09 17:58 UTC",
  "items": [
   {
-   "title": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
-   "summary": "Before the Nvidia CEO traded his signature outerwear for blue cotton, he helped turn the black leather jacket into a Silicon Valley staple. Shoppers and menswear experts say its counterculture cool tr",
+   "title": "Bizneslarga Microsoft dasturiy ta'minotidagi zaifliklarni bartaraf etish uchun tizimlarni tuzatish buyurildi",
+   "summary": "NCSCning ta'kidlashicha, bu zaiflik zararli shaxslarga kompyuterda kodni masofadan turib bajarishga imkon berishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796839037,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Hargreaves Lansdown kiberhujumida Milliy xavfsizlik raqamlari va hisob ma'lumotlari o'g'irlandi",
+   "summary": "Hodisa natijasida ismlar va tug'ilgan sanalar kabi boshqa shaxsiy ma'lumotlar ham oshkor qilingan.",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796839014,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "ChatGPT Tumbler Ridgedagi ommaviy otishmaga \"Men seni topshirmayman\", dedi sudda",
+   "summary": "Sud da'vosida aytilishicha, chatbot Van Rutselaarga hujumni qanday amalga oshirishni o'rgatgan va shu bilan birga \"hiyla-nayranglar\" qilmaslikka va'da bergan.",
+   "link": "https://www.bbc.co.uk/news/articles/c623j25ed7zpo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796838655,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Fyuri-Joshua matbuot anjumani tartibsizlikka aylandi",
+   "summary": "Shanba kuni Kardiffda ringdagi kelishmovchiliklarni hal qilishga tayyorgarlik ko'rayotgan Tayson Fyuri va Entoni Joshuaning so'nggi matbuot anjumani g'ayrioddiy tartibsizliklarga aylandi.",
+   "link": "https://www.bbc.co.uk/sport/boxing/videos/cme87px6d86xo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796838111,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "O'n yillik davom etgan keskinlik Fury-AJ matbuot anjumanida tartibsiz ravishda o'z aksini topdi",
+   "summary": "Tayson Fyuri va Entoni Joshuaning so'nggi matbuot anjumani tartibsizlikka aylanib borar ekan, tanga uloqtirish, 20 daqiqalik tinimsiz bahs va o'n yillik shikoyatlar avj oldi.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796838016,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "\"Norvich Siti\" bosh murabbiyi Klementga saraton tashxisi qo'yildi",
+   "summary": "Norvich Siti bosh murabbiyi Filipp Klement oshqozon osti bezi saratoniga chalinganini va Chempionship klubidan \"uzoq muddatli tibbiy ta'til\" olishini e'lon qildi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796837843,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Jensen Huang charm kurtkalar trendini boshlamagan va u uni tugatmaydi ham.",
+   "summary": "Nvidia bosh direktori o'zining imzosi bo'lgan tashqi kiyimlarini ko'k paxtaga almashtirishdan oldin, u qora charm kurtkani Silikon vodiysining asosiy buyumiga aylantirishga yordam berdi. Xaridorlar va erkaklar kiyimlari bo'yicha mutaxassislar uning aksilmadaniyat uchun ajoyib ekanligini aytishmoqda.",
    "link": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796833213,
    "date": "2026-12-09"
   },
   {
-   "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-   "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+   "title": "Tramp pasaytirishni talab qilgani sababli Fed stavkalarni oshirishi kutilmoqda - bu nimani anglatadi",
+   "summary": "Federal Rezervning foiz stavkalari bo'yicha qarorlari ipoteka kreditlaridan tortib avtomobil kreditlarigacha bo'lgan hamma narsaga ta'sir qiladi",
    "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Iqtisod",
+   "ok": true,
+   "cat": "AQSh",
    "source": "BBC",
    "ts": 1796832513,
    "date": "2026-12-09"
@@ -32,40 +92,20 @@
    "date": "2026-12-09"
   },
   {
-   "title": "Sources: Michigan speaks with Wake's Dickert; Stein, Dillingham not interested",
-   "summary": "Wake Forest coach Jake Dickert has had an initial conversation with Michigan regarding its open head coaching position, sources told ESPN's Pete Thamel.",
-   "link": "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796831726,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Former Denmark star Eriksen, 34, retires: 'My own decision, no doctor' said to stop",
-   "summary": "Christian Eriksen has announced his retirement from professional football at the age of 34, saying the decision is \"entirely\" his own and that \"no doctor\" told him to stop.",
-   "link": "https://www.espn.com/soccer/story/_/id/50731010/christian-eriksen-retires-man-united-tottenham-denmark",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796831726,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-   "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+   "title": "Germaniyaning Merz shtati sharqiy shtatda o'ng qanot AfD hokimiyat tepasiga kelgani sababli qattiq tanqid qilindi",
+   "summary": "AfD Saksoniya-Anhalt ustidan nazoratni qo'lga kiritish uchun ovoz berishda g'alaba qozonganidan so'ng, raqiblar Merzni yetakchilikdagi muvaffaqiyatsizlikda ayblashdi.",
    "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796831158,
    "date": "2026-12-09"
   },
   {
-   "title": "Bowlers shine but familiar errors hurt England in warm-up",
-   "summary": "England dismiss a Cricket South Africa XI for 52 but familiar batting errors prevent further time in the middle on day one of their warm-up in Durban.",
+   "title": "Bowlerlar porlashdi, ammo tanish xatolar Angliyaga mashg'ulotlarda zarar yetkazdi",
+   "summary": "Angliya Kriket Janubiy Afrika XI tarkibini 52 kishilik tarkib bilan tark etdi, ammo tanish zarba berishdagi xatolar Durban shahridagi mashg'ulotlarning birinchi kunining o'rtalarida qo'shimcha vaqt o'tkazishga imkon bermayapti.",
    "link": "https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796830980,
@@ -79,46 +119,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796830762,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Ranking NFL head coaching jobs that might come open this offseason: Our countdown from 9 to 1",
-   "summary": "Could coaching candidates get excited about the Eagles? Cowboys? Texans? Would the Jets be an attractive job? Let's sort out nine possible openings.",
-   "link": "https://www.espn.com/nfl/story/_/id/50722962/ranking-nfl-head-coach-best-worst-potential-openings-2027",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796829603,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Is the Bill Belichick buzz real? What we're hearing around the NFL going into Week 14",
-   "summary": "Could we see retread coaching hires? Is there concern in Buffalo? Are things back to normal in Pittsburgh?",
-   "link": "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796829603,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
-   "summary": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
-   "link": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796827450,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Xavotirmi yoki qarshilikmi? \"Man Siti\" muxlislarining o'zlari sevgan klub haqidagi fikri",
-   "summary": "Moliyaviy qoidabuzarliklar bo'yicha 114 ta ayblov bo'yicha to'liq hisobot e'lon qilinganidan keyin \"Manchester Siti\" muxlislari o'z klublariga qanday qarashmoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796823371,
    "date": "2026-12-09"
   },
   {
@@ -136,7 +136,7 @@
    "summary": "Texnologiya gigantlari tashkilotlarni sun'iy intellekt hujumlaridan xavotirda bo'lgan holda kiberxavfsizlik choralarini kuchaytirishga chaqirdi.",
    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796821684,
    "date": "2026-12-09"
@@ -159,16 +159,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796820583,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Daniya terma jamoasi yarim himoyachisi Eriksen 34 yoshida nafaqaga chiqdi",
-   "summary": "\"Tottenxem\", \"Brentford\" va \"Manchester Yunayted\"ning sobiq yarim himoyachisi Kristian Eriksen 34 yoshida professional futbolchilik faoliyatini yakunladi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796819478,
    "date": "2026-12-09"
   },
   {
@@ -202,16 +192,6 @@
    "date": "2026-12-09"
   },
   {
-   "title": "Avstraliya sardori Kammins Kleytonning debyuti yuzinchi o'rinni egallashi bilan tabassum qildi",
-   "summary": "Kapitan Pat Kammins \"Sandpapergate\" mojarosi qayta avj olganidan beri birinchi marta maydonga tushganida, Yangi Zelandiyaga qarshi birinchi test o'yinida avstraliyalik muxlislarning bir qismi tomonidan hushtak chalmoqda.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796812704,
-   "date": "2026-12-09"
-  },
-  {
    "title": "Saudiya Arabistoni rasmiylarining ta'kidlashicha, husiylar Ar-Riyod osmono'par binosiga snaryad urib, kamida 13 kishini jarohatlagan",
    "summary": "Yamanning Eron tomonidan qo'llab-quvvatlanadigan husiy isyonchilari seshanba kuni kechqurun hujumdan oldin Qirollik minorasiga hujum qilishga tayyorgarlik ko'rayotganliklari haqida ogohlantirishdi.",
    "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
@@ -222,9 +202,9 @@
    "date": "2026-12-09"
   },
   {
-   "title": "NPR xodimlari tomonidan tanlangan 2026-yilning eng yaxshi o'yinlari",
-   "summary": "NPR xodimlari Grand Theft Auto 6 ning gigant versiyasi bilan belgilangan yilning eng sevimli o'yinlarini sarhisob qilishdi.",
-   "link": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+   "title": "ACA tibbiy sug'urtasini sotib olmoqchimisiz? Tajribangiz haqida bizga xabar bering",
+   "summary": "Agar siz o'zingizning tibbiy sug'urtangizni ACA yoki Obamacare bozorlari orqali sotib olsangiz, bu yil xarajatlaringiz va imkoniyatlaringizni qanday boshqarayotganingizni bizga ayting.",
+   "link": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
    "ok": true,
    "cat": "AQSh",
    "source": "NPR",
@@ -262,6 +242,16 @@
    "date": "2026-12-09"
   },
   {
+   "title": "NPR xodimlari tomonidan tanlangan 2026-yilning eng yaxshi o'yinlari",
+   "summary": "NPR xodimlari Grand Theft Auto 6 ning gigant versiyasi bilan belgilangan yilning eng sevimli o'yinlarini sarhisob qilishdi.",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1796810400,
+   "date": "2026-12-09"
+  },
+  {
    "title": "Suriyaliklar diktatorning ag'darilgan yilligini nishonlamoqda",
    "summary": "Ikki yil oldin, Suriya diktatori Bashar al-Assad butun mamlakat bo'ylab yoritish kampaniyasidan so'ng, isyonchilar poytaxt Damashqqa bostirib kirishgan paytda samolyotda Moskvaga uchib ketdi. Bugun suriyaliklar yubileyni nishonladilar.",
    "link": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
@@ -289,16 +279,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796798956,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Avstraliyaning eng yirik supermarketining onlayn faoliyati kiberhujumlar bilan to'xtatildi",
-   "summary": "Woolworths xaridorlari chakana sotuvchi \"jinoiy kiberhujum\" deb atagan voqeadan keyin ikkinchi kun tartibsizliklardan aziyat chekmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796797530,
    "date": "2026-12-09"
   },
   {
@@ -332,24 +312,14 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Millionlab odamlar 10 funt sterling miqdoridagi Rojdestvo bonusini olishadi - uni kim va qachon oladi?",
-   "summary": "Rojdestvo arafasida qariyb 19 million kishi hukumatdan oz miqdorda bepul pul oladi.",
-   "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+   "title": "Daraxtlarda o'sadigan sovunning qayta tiklanishi",
+   "summary": "Asrlar davomida tozalash vositasi sifatida ishlatilgandan so'ng, startaplar soapnutlardan tijorat miqyosida foydalanishni xohlashadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796774411,
+   "ts": 1796774408,
    "date": "2026-12-09"
-  },
-  {
-   "title": "Nima uchun Nyu-York metrosida kaltaklashda qotillikda ayblangan ikki o'smir turli taqdirlarga duch kelishi mumkin",
-   "summary": "Jabrlanuvchining bo'ynini oyoq osti qilganlikda ayblangan bola hamkasbidan ancha oldin ozod bo'lishi mumkin edi.",
-   "link": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796772637,
-   "date": "2026-12-08"
   },
   {
    "title": "Rossiyaning yangi taktikalari ukrainaliklarni o'ldirdi, binolarga zarar yetkazdi va Kiyevdagi hayotni o'zgartirdi",
@@ -422,24 +392,14 @@
    "date": "2026-12-08"
   },
   {
-   "title": "Tesla va SpaceX qo'shilishni bekor qilishdi — hech bo'lmaganda hozircha",
-   "summary": "Ikki kompaniyaning qo'shilishi Elon Muskning ikkalasi ustidan ham kuchini mustahkamlagan bo'lar edi.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+   "title": "Nima uchun The New York Times kino ixlosmandlariga 330 million dollar tikmoqda",
+   "summary": "The New York Times gazetasi ularning barchasini boshqarish uchun bitta to'plam tayyorlamoqda. Uning Letterboxdga qo'ygan 330 million dollarlik garovi yangiliklardan tashqari yangi auditoriyaga yetib borish bo'yicha kengroq strategiyaning bir qismidir.",
+   "link": "https://www.npr.org/2026/12/08/nx-s1-6068121/new-york-times-letterboxd-movie-platform-deal",
    "ok": true,
    "cat": "Texnologiya",
    "source": "NPR",
-   "ts": 1796657903,
-   "date": "2026-12-07"
-  },
-  {
-   "title": "Kaliforniyalik qonun chiqaruvchi shtat qonunlarini yozishda sun'iy intellektdan foydalanishni to'xtatmoqchi",
-   "summary": "\"Sun'iy intellekt hukumatning to'rtinchi tarmog'i emas\", dedi taklif qilingan tuzatish ortidagi qonun chiqaruvchi. Bu sa'y-harakatlar shtatlar va Kongressdagi qonun chiqaruvchilar qonun loyihalarini tayyorlashda sun'iy intellektdan foydalanishni oshkor qilgan bir paytda amalga oshirildi.",
-   "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1796637600,
-   "date": "2026-12-07"
+   "ts": 1796722971,
+   "date": "2026-12-08"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
