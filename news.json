@@ -1,36 +1,6 @@
 {
- "updated": "2026-12-09 02:13 UTC",
+ "updated": "2026-12-09 03:46 UTC",
  "items": [
-  {
-   "title": "Follow live: Tatum, Celtics battling with Hawks in NBA Cup semifinal",
-   "summary": "null",
-   "link": "https://www.espn.com/nba/story/_/id/50717440/nba-cup-semifinals-live-updates-highlights",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796781825,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Anthropic restricts new Claude AI models over hacking fears",
-   "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796781169,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
-   "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
-   "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796781021,
-   "date": "2026-12-09"
-  },
   {
    "title": "Sources: Michigan speaks with Wake's Dickert; UK's Stein, ASU's Dillingham not interested",
    "summary": "Wake Forest coach Jake Dickert has had an initial conversation with Michigan regarding its open head coaching position, sources told ESPN's Pete Thamel on Tuesday.",
@@ -38,7 +8,17 @@
    "ok": false,
    "cat": "Sport",
    "source": "ESPN",
-   "ts": 1796780023,
+   "ts": 1796785956,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Celtics beat Hawks to reach NBA Cup final behind Tatum's season-high 7 3s",
+   "summary": "Jayson Tatum scored 33 points, making a season-high seven 3-pointers, and the Boston Celtics beat the Atlanta Hawks 111-97 on Tuesday night to advance to the NBA Cup final.",
+   "link": "https://www.espn.com/nba/story/_/id/50727809/boston-celtics-beat-atlanta-hawks-reach-nba-cup-final",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796785956,
    "date": "2026-12-08"
   },
   {
@@ -48,7 +28,7 @@
    "ok": false,
    "cat": "Sport",
    "source": "ESPN",
-   "ts": 1796780023,
+   "ts": 1796785956,
    "date": "2026-12-08"
   },
   {
@@ -58,8 +38,28 @@
    "ok": false,
    "cat": "Sport",
    "source": "ESPN",
-   "ts": 1796780023,
+   "ts": 1796785956,
    "date": "2026-12-08"
+  },
+  {
+   "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
+   "summary": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+   "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796784321,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+   "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796781169,
+   "date": "2026-12-09"
   },
   {
    "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
