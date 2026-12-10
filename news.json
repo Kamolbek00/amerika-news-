@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-10 05:25 UTC",
+ "updated": "2026-12-10 07:17 UTC",
  "items": [
+  {
+   "title": "Napoleonning qilichi uning imperiyasidan ham uzoq umr ko'rdi. Endi u millionlab odamlarni olib ketishi mumkin edi",
+   "summary": "Oltin bilan bezatilgan qilich qo'rqinchli fransuz generaliga Marengo jangiga hamrohlik qildi. Xaridor afsonaning bir qismini bitta shart bilan oladi: u mamlakatni butunlay tark eta olmaydi.",
+   "link": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1796886794,
+   "date": "2026-12-10"
+  },
+  {
+   "title": "\"Yevropa qiroli\" - Mbappe \"klassik Mourino\" qo'l ostida o'ynaydi",
+   "summary": "\"Arsenal\" o'zining eng yuqori cho'qqisida Kilian Mbappega qarshi o'ynay olmadi, chunki hujumchi ham, Joze Mourino ham bu mavsumdagi Chempionlar Ligasida \"Real\"ni oxirigacha mag'lub eta olishlarini ko'rsatib berishdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796886065,
+   "date": "2026-12-10"
+  },
   {
    "title": "Nvidia Jensen Huangning maoshini 1 dollargacha qisqartirdi va Xitoy josuslik mojarosi tufayli jarima solinishi mumkinligi haqida ogohlantirdi",
    "summary": "Huangning xatti-harakati Nvidia faoliyati bo'yicha bir nechta tergovlarga olib keldi.",
@@ -42,6 +62,16 @@
    "date": "2026-12-10"
   },
   {
+   "title": "Nima uchun bu super El Niño o'zgaruvchan iqlimimiz haqida yangi savollar tug'dirmoqda",
+   "summary": "Ajoyib, dahshatli va steroidlar. Lekin inson tomonidan keltirib chiqarilgan iqlim o'zgarishi El-Ninyoni kuchliroq qilyaptimi?",
+   "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796862443,
+   "date": "2026-12-10"
+  },
+  {
    "title": "\"Arsenal\" g'alabasiz seriyasini davom ettirib, 63 yillik rekordni yangiladi",
    "summary": "\"Arsenal\" 63 yildan beri birinchi marta o'z uyida birinchi bo'limda to'rtta gol o'tkazib yubordi va endi barcha musobaqalarda oltita o'yinda g'alaba qozona olmayapti - xo'sh, nima noto'g'ri ketyapti?",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
@@ -60,6 +90,16 @@
    "source": "BBC",
    "ts": 1796861894,
    "date": "2026-12-10"
+  },
+  {
+   "title": "Hill NFL tomonidan mavsumning qolgan qismi uchun diskvalifikatsiya qilindi",
+   "summary": "Erkin agent Tyreek Hill liganing shaxsiy xulq-atvor qoidalarini buzgani uchun NFL tomonidan 2026-yilgi mavsumning qolgan qismiga, shu jumladan pley-off bosqichiga ham diskvalifikatsiya qilindi.",
+   "link": "https://www.bbc.co.uk/sport/american-football/articles/c9rkgpk1ky15o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796860651,
+   "date": "2026-12-09"
   },
   {
    "title": "Nvidia Jensen Huangning ishqiy munosabatlaridan keyin maoshini 1 dollargacha qisqartirdi va sun'iy intellekt chip ishlab chiqaruvchisiga qaytdi",
@@ -82,23 +122,23 @@
    "date": "2026-12-09"
   },
   {
-   "title": "\"Yevropa qiroli\" - Mbappe \"klassik Mourino\" qo'l ostida o'ynaydi",
-   "summary": "\"Arsenal\" o'zining eng yuqori cho'qqisida Kilian Mbappega qarshi o'ynay olmadi, chunki hujumchi ham, Joze Mourino ham bu mavsumdagi Chempionlar Ligasida \"Real\"ni oxirigacha mag'lub eta olishlarini ko'rsatib berishdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+   "title": "Avstraliyada 16 yoshgacha bo'lgan bolalar uchun ijtimoiy tarmoqlarga qo'yilgan taqiq bir yildan keyin ish berdimi?",
+   "summary": "Ijtimoiy tarmoqlarda 16 yoshgacha bo'lganlar orasida dunyoda birinchi o'rinni egallaganidan bir yil o'tgach, BBC muxbiri Keti Uotson bu qanchalik samarali bo'lganiga nazar tashladi.",
+   "link": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Sport",
+   "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796858693,
+   "ts": 1796857753,
    "date": "2026-12-09"
   },
   {
-   "title": "\"Real Madrid\" Chempionlar Ligasida oltita gol urilgan o'yinda \"Arsenal\"ni mag'lub etdi",
-   "summary": "\"Real Madrid\" \"Emirates\" stadionida bo'lib o'tgan Chempionlar Ligasi trillerida g'alaba qozondi va \"Arsenal\"ning g'alabasiz seriyasi oltita o'yinga cho'zildi.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
+   "title": "Xitoyda 34 ming dollarga munosib ish sotib olish mumkinmi? Bu oila shunday deb o'ylaganmi?",
+   "summary": "BBC tergovi shuni ko'rsatdiki, xitoylik bitiruvchilar yollash firibgarliklari tufayli o'n millionlab dollar yo'qotishgan.",
+   "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Sport",
+   "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796854642,
+   "ts": 1796857522,
    "date": "2026-12-09"
   },
   {
@@ -212,26 +252,6 @@
    "date": "2026-12-09"
   },
   {
-   "title": "Fil qabri ilk insonlar hayotiga noyob nazar tashlaydi",
-   "summary": "Gigant filning qoldiqlari eng qadimgi odamlarning hayotiga noyob bir nazar tashladi.",
-   "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796832916,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Germaniyaning Merz shtati sharqiy shtatda o'ng qanot AfD hokimiyat tepasiga kelgani sababli qattiq tanqid qilindi",
-   "summary": "AfD Saksoniya-Anhalt ustidan nazoratni qo'lga kiritish uchun ovoz berishda g'alaba qozonganidan so'ng, raqiblar Merzni yetakchilikdagi muvaffaqiyatsizlikda ayblashdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796831158,
-   "date": "2026-12-09"
-  },
-  {
    "title": "Shifokorlar oilalar ChatGPTni o'g'illarining o'limida ayblashlari sababli sun'iy intellekt haqida ogohlantirish olishdi",
    "summary": "Ikki o'smirning oilalari, agar yoshlar sun'iy intellektga do'st sifatida munosabatda bo'lsalar, nimalarga duch kelishi mumkinligi haqida ko'proq xabardor bo'lishni xohlashadi.",
    "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
@@ -259,16 +279,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796821200,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Eronda gripp epidemiyasi va gaz taqchilligi sababli jamoat joylari yopildi",
-   "summary": "Bu Eronning gaz infratuzilmasiga qilingan hujumlar tufayli vaziyat yomonlashishini aytayotgan qishdan oldin sodir bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796820583,
    "date": "2026-12-09"
   },
   {
@@ -359,16 +369,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796778327,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Bu USAID xarajatlarni qisqartirgandan keyin OIVdan o'lim bilan bog'liq o'limlar bilan aslida nima bo'lganini o'lchaydigan birinchi tadqiqotdir",
-   "summary": "Yordamni qisqartirishning mumkin bo'lgan ta'sirini bashorat qilgan ko'plab tadqiqotlardan so'ng, ushbu tadqiqotchilar haqiqiy raqamlarni to'plashdi. Mana ular nimani topdilar.",
-   "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796774454,
    "date": "2026-12-08"
   },
   {
