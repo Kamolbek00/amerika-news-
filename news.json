@@ -1,14 +1,74 @@
 {
- "updated": "2026-12-09 22:53 UTC",
+ "updated": "2026-12-10 00:00 UTC",
  "items": [
   {
-   "title": "\"Liverpul\" \"Portu\"ni \"Enfild\"da mag'lub etdi va durang o'ynadi",
-   "summary": "\"Portu\" so'nggi daqiqalarda ikkita gol urib, ajoyib qaytishni amalga oshirdi va Chempionlar Ligasida \"Liverpul\"ga qarshi uch ochkoni qo'lga kiritdi.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
+   "title": "Sources: Dickert meets with players, acknowledges U-M talks as decision looms",
+   "summary": "Jake Dickert acknowledged to his Wake Forest players his interest in the vacant Michigan job, but no final decision has been made, sources said",
+   "link": "https://www.espn.com/college-football/story/_/id/50736108/jake-dickert-acknowledges-michigan-interest-wake",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796860558,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Free agent WR Tyreek Hill suspended by NFL for remainder of 2026 season",
+   "summary": "Tyreek Hill is suspended for the remainder of the season, including all regular-season and postseason games, for violating the league's personal conduct policy.",
+   "link": "https://www.espn.com/nfl/story/_/id/50734700/tyreek-hill-suspended-nfl-remainder-2026-season",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796860558,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
+   "summary": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up.",
+   "link": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796860131,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+   "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796860083,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+   "summary": "In a regulatory filing, the company said Huang also forfeited $189 million in shares and that multiple federal and state investigations are underway as a national security scandal grows.",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796860059,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "82 attorneys' law licenses are suspended over tampered bar exam scores in Arkansas",
+   "summary": "In Arkansas, an official has been accused of changing scores on the state bar exam. Aas a result, 82 attorneys will be unlicensed. NPR's Sacha Pfeiffer speaks with Tess Vrbin of the Arkansas Advocate.",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6069818/82-attorneys-law-licenses-are-suspended-over-tampered-bar-exam-scores-in-arkansas",
+   "ok": false,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796859357,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
+   "summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1796855169,
+   "ts": 1796858693,
    "date": "2026-12-09"
   },
   {
@@ -19,6 +79,26 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796854642,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "The most important date in MLB lockout? Why TV deadline could make or break 2027 season",
+   "summary": "If the lockout lingers too long, MLB could lose billions. Here's what that means for baseball's labor war.",
+   "link": "https://www.espn.com/mlb/story/_/id/50722858/lockout-tv-rights-deal-2027-season",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796853735,
+   "date": "2026-12-09"
+  },
+  {
+   "title": "Best fits and sleeper teams for the biggest remaining free agents",
+   "summary": "These six players are still on the board. Here's the case for -- and against -- each of them.",
+   "link": "https://www.espn.com/mlb/story/_/id/50715816/best-fits-remaining-free-agents-offseason",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1796853735,
    "date": "2026-12-09"
   },
   {
@@ -52,21 +132,11 @@
    "date": "2026-12-09"
   },
   {
-   "title": "Buyuk Britaniya hukumati Rossiyaga ekskavatorlar sotgani haqidagi da'volardan so'ng JCBni tadbirdan chiqarib tashladi",
-   "summary": "Kompaniya Rossiyaning Ukrainadagi urushiga qarshi ekanligini va \"qonun harfi va ruhi\" doirasida harakat qilganini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796848214,
-   "date": "2026-12-09"
-  },
-  {
    "title": "Diananing afsonaviy \"qasos ko'ylagi\" Nyu-Yorkdagi auktsionda 5,8 million dollarga sotildi",
    "summary": "Marhum malika o'sha paytdagi shahzoda Charlz nikoh paytida ishqiy munosabatda bo'lganini ommaga tan olganidan bir necha soat o'tgach, kechki ovqatga belbog'siz kechki libos kiygan edi.",
    "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "AQSh",
    "source": "BBC",
    "ts": 1796844550,
    "date": "2026-12-09"
@@ -89,16 +159,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796843994,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Trampning qisqartirish chaqirig'iga qaramay, AQSh markaziy banki nima uchun foiz stavkalarini oshirdi?",
-   "summary": "Prezident Tramp shu hafta boshida Feddan g'azablanib, stavkalar hozirda \"juda yuqori\" ekanligini ta'kidlab, \"ulkan\" pasayishni talab qildi.",
-   "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796843562,
    "date": "2026-12-09"
   },
   {
@@ -162,6 +222,16 @@
    "date": "2026-12-09"
   },
   {
+   "title": "Elephant grave offers rare glimpse into life of early humans",
+   "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+   "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796832916,
+   "date": "2026-12-09"
+  },
+  {
    "title": "Germaniyaning Merz shtati sharqiy shtatda o'ng qanot AfD hokimiyat tepasiga kelgani sababli qattiq tanqid qilindi",
    "summary": "AfD Saksoniya-Anhalt ustidan nazoratni qo'lga kiritish uchun ovoz berishda g'alaba qozonganidan so'ng, raqiblar Merzni yetakchilikdagi muvaffaqiyatsizlikda ayblashdi.",
    "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
@@ -206,7 +276,7 @@
    "summary": "Kiberxavfsizlik bo'yicha mutaxassislarning ta'kidlashicha, yoz davomida AQSh bo'ylab yuzlab suv tozalash inshootlarini buzib kirgan xakerlar yigirmadan ortiq mamlakatlardagi minglab sanoat qurilmalariga hujum qilishgan.",
    "link": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796821200,
    "date": "2026-12-09"
@@ -262,16 +332,6 @@
    "date": "2026-12-09"
   },
   {
-   "title": "AQSh Oliy sudi Tramp siyosatini baholayotgan bir paytda, deportatsiya qilingan shaxs: \"Biz jamiyatdan tashqaridamiz\", dedi",
-   "summary": "Oliy sud Tramp ma'muriyatining migrantlarni ular bilan oldindan aloqalari bo'lmagan mamlakatlarga deportatsiya qilish siyosatining qonuniyligini ko'rib chiqadi; immigratsiya himoyachilari qiynoq va zo'ravonlik haqida ogohlantirmoqda.",
-   "link": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796810400,
-   "date": "2026-12-09"
-  },
-  {
    "title": "Bu yil minglab odamlar uysizlar bilan birdamlikda \"uyquda\"",
    "summary": "Bu yil odamlar uysizlikni kamaytirishga qaratilgan sa'y-harakatlar uchun pul yig'ish va xabardorlikni oshirish maqsadida tashqarida uxlaydigan 15-yil. Ammo bu yil uysizlikni jinoyat deb hisoblashga qaratilgan sa'y-harakatlar ham ko'paydi.",
    "link": "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year",
@@ -316,19 +376,9 @@
    "summary": "Seshanba kuni Vakillar palatasi razvedka qo'mitasi AQSh razvedka rasmiylari tibbiyot mutaxassislarining miya jarohatlari bo'yicha xulosalarini rad etganini va sirli kasallik qurbonlarini masxara qilganini ma'lum qildi.",
    "link": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796798956,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "\"Biz hayotimiz uchun qo'rqamiz\" - AQSh tomonidan Afrikaga deportatsiya qilingan kubalik muhojirlar noaniqlikda qoldi",
-   "summary": "Markaziy Afrika Respublikasiga yuborilgan migrantlar BBCga hech qanday shaxsni tasdiqlovchi hujjatlarsiz qolib ketganliklarini aytishdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6gm3pwewng9o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796787182,
    "date": "2026-12-09"
   },
   {
@@ -349,16 +399,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796774454,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Rossiyaning yangi taktikalari ukrainaliklarni o'ldirdi, binolarga zarar yetkazdi va Kiyevdagi hayotni o'zgartirdi",
-   "summary": "Bu yilgacha ruslar tunda osonroq ushlanadigan dronlar bilan hujum qilishardi. Endi esa ular tez harakatlanadigan, reaktiv dvigatelli dronlar va raketalardan foydalanib, Kiyevga kechayu kunduz hujum qilmoqda.",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796771744,
    "date": "2026-12-08"
   },
   {
