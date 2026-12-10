@@ -1,12 +1,52 @@
 {
- "updated": "2026-12-10 07:17 UTC",
+ "updated": "2026-12-10 09:32 UTC",
  "items": [
+  {
+   "title": "Ofcom 16 yoshgacha bo'lgan bolalarning ijtimoiy tarmoqlarga kirishiga taqiq qo'yish bo'yicha texnologik firmalar bilan \"jang qilishdan qochmayapti\"",
+   "summary": "Regulyator 26-maydan boshlab 16 yoshgacha bo'lganlarning saytlarga kirishini to'xtatish bo'yicha saytlar uchun ko'rsatmalar loyihasini tayyorlamoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796890687,
+   "date": "2026-12-10"
+  },
+  {
+   "title": "BBCning regbi ittifoqining sobiq muxbiri Robertson vafot etdi",
+   "summary": "BBC Sport uchun regbi ittifoqining eng muhim lahzalarini mikrofon ortida 40 yildan ortiq vaqt davomida aytib kelgan Ian Robertson vafot etdi.",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796890527,
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Teylor \"Umrbod yutuqlar\" mukofoti bilan taqdirlandi",
+   "summary": "Sobiq bokschi Keti Teylor BBCning 2026-yilgi \"Yil sport shaxsi\" mukofotiga sazovor bo'ladi.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796887849,
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Nigeriya maktabiga qilingan bosqinda qurolli shaxslar o'qituvchini o'ldirib, 25 o'quvchini o'g'irlab ketishdi",
+   "summary": "Nigeriyada maktab o'quvchilarining xavfsizligi borasidagi xavotirlar kuchayib bormoqda, bu yerda qurolli guruhlar bir necha bor maktablarni nishonga olgan.",
+   "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796887666,
+   "date": "2026-12-10"
+  },
   {
    "title": "Napoleonning qilichi uning imperiyasidan ham uzoq umr ko'rdi. Endi u millionlab odamlarni olib ketishi mumkin edi",
    "summary": "Oltin bilan bezatilgan qilich qo'rqinchli fransuz generaliga Marengo jangiga hamrohlik qildi. Xaridor afsonaning bir qismini bitta shart bilan oladi: u mamlakatni butunlay tark eta olmaydi.",
    "link": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "AQSh",
    "source": "NPR",
    "ts": 1796886794,
    "date": "2026-12-10"
@@ -19,6 +59,16 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796886065,
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Isroil parlamenti Netanyaxuning o'rniga Eysenkot bosh vazir bo'ladigan yangi hukumatni tasdiqlashi kutilmoqda",
+   "summary": "Gadi Eisenkot payshanba kuni bo'lib o'tadigan ishonch ovoz berish jarayonida Isroilning eng uzoq vaqt xizmat qilgan bosh vazirini lavozimidan chetlatish uchun oddiy ko'pchilik ovozga ega bo'lishi kerak.",
+   "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796881760,
    "date": "2026-12-10"
   },
   {
@@ -82,26 +132,6 @@
    "date": "2026-12-10"
   },
   {
-   "title": "Liverpulning qaytish qirollari qanday qilib taxtdan ag'darildi",
-   "summary": "\"Liverpul\" bir vaqtlar Yevropaning qaytish qirollari sifatida tanilgan edi, ammo endi besh hafta ichida Chempionlar Ligasida ikkita mag'lubiyatga uchradi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796861894,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Hill NFL tomonidan mavsumning qolgan qismi uchun diskvalifikatsiya qilindi",
-   "summary": "Erkin agent Tyreek Hill liganing shaxsiy xulq-atvor qoidalarini buzgani uchun NFL tomonidan 2026-yilgi mavsumning qolgan qismiga, shu jumladan pley-off bosqichiga ham diskvalifikatsiya qilindi.",
-   "link": "https://www.bbc.co.uk/sport/american-football/articles/c9rkgpk1ky15o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796860651,
-   "date": "2026-12-09"
-  },
-  {
    "title": "Nvidia Jensen Huangning ishqiy munosabatlaridan keyin maoshini 1 dollargacha qisqartirdi va sun'iy intellekt chip ishlab chiqaruvchisiga qaytdi",
    "summary": "Kompaniya tartibga solish to'g'risidagi hujjatda Huang shuningdek, 189 million dollarlik aksiyalarni musodara qilganini va milliy xavfsizlik mojarosi kuchayib borayotgan bir paytda ko'plab federal va shtat tekshiruvlari olib borilayotganini aytdi.",
    "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
@@ -122,16 +152,6 @@
    "date": "2026-12-09"
   },
   {
-   "title": "Avstraliyada 16 yoshgacha bo'lgan bolalar uchun ijtimoiy tarmoqlarga qo'yilgan taqiq bir yildan keyin ish berdimi?",
-   "summary": "Ijtimoiy tarmoqlarda 16 yoshgacha bo'lganlar orasida dunyoda birinchi o'rinni egallaganidan bir yil o'tgach, BBC muxbiri Keti Uotson bu qanchalik samarali bo'lganiga nazar tashladi.",
-   "link": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796857753,
-   "date": "2026-12-09"
-  },
-  {
    "title": "Xitoyda 34 ming dollarga munosib ish sotib olish mumkinmi? Bu oila shunday deb o'ylaganmi?",
    "summary": "BBC tergovi shuni ko'rsatdiki, xitoylik bitiruvchilar yollash firibgarliklari tufayli o'n millionlab dollar yo'qotishgan.",
    "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
@@ -139,16 +159,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796857522,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Isroilning Eisenkot partiyasi ultra-pravoslav partiyasi bilan kelishuvga erishilgani sababli ovoz berishdan oldin koalitsiyani kengaytirmoqda",
-   "summary": "Muxolifat yetakchisi payshanba kuni Bosh vazir Benyamin Netanyaxuning o'rnini egallash uchun bo'lib o'tadigan ishonch ovoz berish jarayonida oddiy ko'pchilik ovozga ega bo'lishi kerak.",
-   "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796852494,
    "date": "2026-12-09"
   },
   {
@@ -226,7 +236,7 @@
    "summary": "Kongress yana bir bor yopilish muddatini uzaytirmoqda, ikkala palatadagi respublikachi rahbarlar hukumatni moliyalashtirish bo'yicha turli rejalarni ishlab chiqmoqdalar.",
    "link": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796840436,
    "date": "2026-12-09"
@@ -236,7 +246,7 @@
    "summary": "Megaspeed rahbari kompaniya nomidan ish olib borayotganini da'vo qilgan odamga \"hech qachon bunday qilishga vakolat berilmagan\"ligini aytdi.",
    "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796838348,
    "date": "2026-12-09"
@@ -289,26 +299,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796818233,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Buyuk Britaniyaning kiberjinoyatchilikka qarshi kurash rejasida xakerlik gumondorlari onlayn cheklovlarga duch kelmoqdalar",
-   "summary": "Kiberxavf buyruqlari ijtimoiy xulq-atvorga qarshi buyruqlar kabi ishlashi mumkin, ammo hukumat hali Kiber harakatlar rejasining bir qismi sifatida tafsilotlarni oshkor qilmadi.",
-   "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796813081,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Huquqiy va ommaviy axborot vositalari koalitsiyasi sudlarni fuqarolikdan mahrum qilish to'g'risidagi yozuvlarga kirish huquqini berishga chaqirmoqda",
-   "summary": "Koalitsiya shu hafta federal bosh sudyalarga xat yozib, uzoqdagi sud binolariga borish muxbirlar va advokatlar uchun bepul yordam ko'rsatishni istaganlar uchun qimmatga tushishini ta'kidladi.",
-   "link": "https://www.npr.org/2026/12/09/g-s1-158162/access-denaturalization-records-doj",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796810400,
    "date": "2026-12-09"
   },
   {
@@ -369,6 +359,16 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796778327,
+   "date": "2026-12-08"
+  },
+  {
+   "title": "Bu USAID xarajatlarni qisqartirgandan keyin OIVdan o'lim bilan bog'liq o'limlar bilan aslida nima bo'lganini o'lchaydigan birinchi tadqiqotdir",
+   "summary": "Yordamni qisqartirishning mumkin bo'lgan ta'sirini bashorat qilgan ko'plab tadqiqotlardan so'ng, ushbu tadqiqotchilar haqiqiy raqamlarni to'plashdi. Mana ular nimani topdilar.",
+   "link": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1796774454,
    "date": "2026-12-08"
   },
   {
