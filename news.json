@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-10 01:49 UTC",
+ "updated": "2026-12-10 03:30 UTC",
  "items": [
+  {
+   "title": "Avstraliyaning ijtimoiy tarmoqlarga taqiqi tufayli jarimaga tortilgan birinchi kompaniya TikTok bo'ldi",
+   "summary": "Hukumat kompaniyani 16 yoshgacha bo'lgan bolalar uchun cheklovlarni buzganlikda ayblaganidan so'ng, kompaniya 184 000 funt sterling jarimaga tortildi.",
+   "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796871864,
+   "date": "2026-12-10"
+  },
   {
    "title": "Nvidia Jensen Huangning maoshini 1 dollargacha qisqartirdi va Xitoy josuslik mojarosi tufayli jarima solinishi mumkinligi haqida ogohlantirdi",
    "summary": "Huangning xatti-harakati Nvidia faoliyati bo'yicha bir nechta tergovlarga olib keldi.",
@@ -8,8 +18,18 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796866034,
+   "ts": 1796871481,
    "date": "2026-12-10"
+  },
+  {
+   "title": "Vakillar palatasi qonun chiqaruvchilarga aksiyalar sotib olishni taqiqlovchi qonun loyihasini qabul qildi",
+   "summary": "Qonun loyihasi qonun chiqaruvchilarga aksiyalar sotib olishni taqiqlaydi, ammo prezident, vitse-prezident va Oliy sud a'zolariga ham tegishli bo'ladi.",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796868427,
+   "date": "2026-12-09"
   },
   {
    "title": "\"Menimcha, Vens bunga qodir emas\" - ba'zi respublikachilar vitse-prezidentning 2028-yilgi imkoniyatlariga shubha bilan qarashmoqda",
@@ -186,7 +206,7 @@
    "summary": "Nvidia bosh direktori o'zining imzosi bo'lgan tashqi kiyimlarini ko'k paxtaga almashtirishdan oldin, u qora charm kurtkani Silikon vodiysining asosiy buyumiga aylantirishga yordam berdi. Xaridorlar va erkaklar kiyimlari bo'yicha mutaxassislar uning aksilmadaniyat uchun ajoyib ekanligini aytishmoqda.",
    "link": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796833213,
    "date": "2026-12-09"
@@ -259,16 +279,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796818233,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "Avstraliyaning ijtimoiy tarmoqlarga taqiqi tufayli jarimaga tortilgan birinchi kompaniya TikTok bo'ldi",
-   "summary": "Hukumat kompaniyani 16 yoshgacha bo'lgan bolalar uchun cheklovlarni buzganlikda ayblaganidan so'ng, kompaniya 184 000 funt sterling jarimaga tortildi.",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796814096,
    "date": "2026-12-09"
   },
   {
@@ -379,16 +389,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796730748,
-   "date": "2026-12-08"
-  },
-  {
-   "title": "Iqtisodchilarning ta'kidlashicha, AQSh aholisining kamayishi farovonlikka tahdid solmoqda. Nima uchun Oq uy bayram qilmoqda?",
-   "summary": "Aksariyat iqtisodchilar va demograflar AQSh aholisining kamayishi jiddiy oqibatlarga olib kelishi haqida ogohlantirmoqda. Tramp ma'muriyati buni g'alaba sifatida olqishlamoqda.",
-   "link": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1796724000,
    "date": "2026-12-08"
   },
   {
