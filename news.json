@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-10 19:55 UTC",
+ "updated": "2026-12-10 21:12 UTC",
  "items": [
+  {
+   "title": "Huangning aytishicha, Nvidia kontrabanda bilan bog'liq xavotirlar tufayli chip savdo modelini qayta ko'rib chiqadi",
+   "summary": "Huangning AQSh qonun chiqaruvchilariga bergan bayonoti, firmaning sun'iy intellekt chiplari Xitoyga noqonuniy ravishda olib kirilganini tan olganidan bir necha kun o'tib, milliy xavfsizlikka oid xavotirlarni kuchaytirganidan so'ng yangradi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796934894,
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Jensen Huang qonun chiqaruvchilarga Nvidia AQShdan tashqarida chiplar savdosini qayta ko'rib chiqishini aytdi",
+   "summary": "Chip ishlab chiqaruvchi gigant oʻzining xavfsizligi va AQSh eksport qonunlariga rioya qilinishi ustidan nazorat kuchayib borayotgan bir paytda, xorijda biznes yuritishda \"sezilarli oʻzgarish\" qilayotganini aytdi.",
+   "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796933940,
+   "date": "2026-12-10"
+  },
   {
    "title": "Sun'iy intellekt firmalari Avstraliyadan mualliflik huquqi qonunlarini o'zgartirishni talab qilmoqda - rassomlar nolimoqda",
    "summary": "Rassomlar bu o'zgarishlar mualliflik huquqi qonunlarini zaiflashtirishi va okrugni \"o'ziga xos pariah\"ga aylantirishi mumkinligidan xavotirda.",
@@ -112,13 +132,13 @@
    "date": "2026-12-10"
   },
   {
-   "title": "Tramp ma'muriyati ABAning yuridik maktablarni akkreditatsiya qilish vakolatini bekor qildi",
-   "summary": "AQSh Ta'lim vazirligi Amerika Advokatlar Assotsiatsiyasi mustaqil emasligini va federal qonunga rioya qilmaganligini da'vo qilmoqda.",
-   "link": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
+   "title": "Sherrokning \"oddiy\" hisobida 36 funt sterling, boshqasida esa 501 000 funt sterling bor edi",
+   "summary": "Fallon Sherrockning aytishicha, uning \"normal hisobida\" 36 funt sterling va yana bir hisobida 501 000 funt sterling bor edi, chunki u Lyuk Littlerni bir oyoqli musobaqada mag'lub etgan.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/crgqxjn2xg0lo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796919846,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796920086,
    "date": "2026-12-10"
   },
   {
@@ -132,13 +152,13 @@
    "date": "2026-12-10"
   },
   {
-   "title": "Fury va Joshua - og'ir vazn toifasidagi chempionlik jangi bashoratlari",
-   "summary": "Boks yulduzlari va ekspertlar uzoq kutilgan og'ir vazn toifasidagi jangda Tayson Fyuri va Entoni Joshua nihoyat to'qnash kelganda kim ustun kelishini taxmin qilishmoqda.",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss",
+   "title": "McLaren 7,7 million funt sterlinglik apellyatsiyada yangi videolavhalardan foydalanadi",
+   "summary": "BBC Sport McLaren Lando Norrisning besh soniyalik diskvalifikatsiyasiga qarshi apellyatsiya shikoyatida foydalanadigan dalillarni ichki ko'rib chiqishni taqdim etadi.",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1796917299,
+   "ts": 1796917556,
    "date": "2026-12-10"
   },
   {
@@ -179,16 +199,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796912026,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "\"Biz ularning DNKsidan qanday foydalanishni bilardik\" - Mourino \"Arsenal\" matbuotini qanday yo'q qildi",
-   "summary": "Joze Mourinoning taktikasi o'z samarasini berdi, chunki \"Real Madrid\" Chempionlar Ligasida \"Arsenal\"ni mag'lub etdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796910431,
    "date": "2026-12-10"
   },
   {
@@ -330,16 +340,6 @@
    "source": "NPR",
    "ts": 1796868427,
    "date": "2026-12-09"
-  },
-  {
-   "title": "\"Menimcha, Vens bunga qodir emas\" - ba'zi respublikachilar vitse-prezidentning 2028-yilgi imkoniyatlariga shubha bilan qarashmoqda",
-   "summary": "Partiyaning oraliq saylovlardagi mag'lubiyatidan keyingi Vance bayonotlari ba'zilarni xavotirga soldi, boshqalar esa poyga qanday shakllanishini kutishmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796862651,
-   "date": "2026-12-10"
   },
   {
    "title": "Nvidia Jensen Huangning ishqiy munosabatlaridan keyin maoshini 1 dollargacha qisqartirdi va sun'iy intellekt chip ishlab chiqaruvchisiga qaytdi",
