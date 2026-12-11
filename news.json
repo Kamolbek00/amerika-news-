@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-11 01:33 UTC",
+ "updated": "2026-12-11 03:19 UTC",
  "items": [
+  {
+   "title": "Hukumat qirollik oilasi va sobiq bosh vazirlarning pasportlarini fosh qilish bilan bog'liq maxfiylikni tekshirmoqda",
+   "summary": "Maxfiy ma'lumotlarning buzilishi markazida bo'lgan xavfsizlik bo'yicha tadqiqotchi, uning so'zlariga ko'ra, Sasseks gersogi va gertsoginyasiga tegishli bo'lgan tahrirlangan hujjatlarni baham ko'rdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796958179,
+   "date": "2026-12-11"
+  },
   {
    "title": "Huangning aytishicha, Nvidia kontrabanda bilan bog'liq xavotirlar tufayli chip savdo modelini qayta ko'rib chiqadi",
    "summary": "Huangning AQSh qonun chiqaruvchilariga bergan bayonoti, firmaning sun'iy intellekt chiplari Xitoyga noqonuniy ravishda olib kirilganini tan olganidan bir necha kun o'tib, milliy xavfsizlikka oid xavotirlarni kuchaytirganidan so'ng yangradi.",
@@ -8,7 +18,7 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796951827,
+   "ts": 1796956940,
    "date": "2026-12-11"
   },
   {
@@ -22,13 +32,13 @@
    "date": "2026-12-11"
   },
   {
-   "title": "AQShning mashhur kenevir mahsulotlariga qo'yilgan yangi taqiqi haqida nimalarni bilishingiz kerak",
-   "summary": "Yangi kenevir taqiqi kuchga kirishi bilan butun mamlakat bo'ylab sigaretalar, ichimliklar va veyplar do'konlardan olib tashlanadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+   "title": "Gadi Eisenkot Isroilning yangi bosh vaziri – bu mamlakatni qanday o'zgartirishi mumkin?",
+   "summary": "Sobiq harbiy boshliq Benyamin Netanyaxuni hokimiyatdan ag'darish uchun Isroil tarixidagi eng xilma-xil koalitsiyaga rahbarlik qilgan.",
+   "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796950227,
+   "ts": 1796947942,
    "date": "2026-12-11"
   },
   {
@@ -92,6 +102,16 @@
    "date": "2026-12-10"
   },
   {
+   "title": "Tomas Markl Los-Anjelesda bolalarga nisbatan jinsiy zo'ravonlik tasvirlarini saqlash ayblovlari bo'yicha aybini tan olmadi",
+   "summary": "Sasseks gertsoginyasi Meganning ajrashgan otasi Markl o'tgan oy bolalarga nisbatan jinsiy zo'ravonlik materiallarini saqlashda ikkita ayblov bilan hibsga olingan edi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6lymen0034zo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796944988,
+   "date": "2026-12-10"
+  },
+  {
    "title": "Qonun chiqaruvchilardan 6 nafar amerikalik askarning o'limiga sabab bo'lgan Eronning dastlabki hujumi bo'yicha keskin savollar",
    "summary": "Senatda general-leytenant Patrik Frankning tasdiqlov eshituvi paytida, unga Quvaytda Eron hujumida olti nafar amerikalik harbiy xizmatchi halok bo'lganida oldingi nazorat roli haqida savollar berildi.",
    "link": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers",
@@ -99,6 +119,16 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796943798,
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Birmingemdagi ko'rgazma muzeylardan tashqarida ham mavjud bo'lgan \"muqaddas\" AQSh tarixini yoritadi",
+   "summary": "Alabama shtatining Birmingem shahrida ochiq havoda o'tkaziladigan san'at ko'rgazmasining yaratuvchisi jamoatchilikni qaysi tarixiy joylar, hatto oddiy ko'rinadigan joylar ham, saqlab qolishga arziydiganligi haqida o'ylashga undaydi.",
+   "link": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1796942457,
    "date": "2026-12-10"
   },
   {
@@ -182,21 +212,11 @@
    "date": "2026-12-10"
   },
   {
-   "title": "Karnining so'zlariga ko'ra, Kanada o'zining birinchi xorijiy josuslik xizmatini jimgina qurmoqda",
-   "summary": "Kanada Markaziy razvedka boshqarmasi yoki MI6 kabi o'zining maxsus xorijiy josuslik xizmatiga ega bo'lmagan yagona G7 davlati bo'lib, ittifoqchilaridan to'plangan razvedka ma'lumotlariga tayangan.",
-   "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796925661,
-   "date": "2026-12-10"
-  },
-  {
    "title": "Aholini ro'yxatga olish byurosi hisoboti Trampning LGBTQ+ huquqlarini himoya qilish uchun ma'lumotlarni cheklash urinishini rad etdi",
    "summary": "Tramp rasmiylari aholini ro'yxatga olishda jinsiy orientatsiya haqidagi savolni uning \"nozik tabiati\" tufayli taqiqlashni taklif qilishdi. Yangi e'lon qilingan tadqiqotlar shuni ko'rsatadiki, unga javob berish odatiy so'rovnoma savollariga qaraganda qiyinroq bo'lmasligi mumkin.",
    "link": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796925611,
    "date": "2026-12-10"
@@ -272,16 +292,6 @@
    "date": "2026-12-10"
   },
   {
-   "title": "Hargreaves Lansdown mijozlari kiberhujumdan keyin tekshirish xizmatiga kirishda qiynalmoqdalar",
-   "summary": "Mijozlar BBCga firma ularni yo'naltirgan kredit va shaxsni kuzatish xizmatiga kirishda qiynalayotganliklarini aytishdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796909182,
-   "date": "2026-12-10"
-  },
-  {
    "title": "Putin yil yakunidagi matbuot anjumanida Rossiyaning Ukrainadagi mavqei va yadroviy arsenali bilan maqtandi",
    "summary": "Putin Rossiyaning NATOga qaraganda ancha ko'p jang maydonidagi yadroviy qurollari borligi bilan maqtandi va mojaro Rossiya iqtisodiyotiga tobora ko'proq zarar yetkazayotgan bir paytda, uning kuchlari Ukrainada yutuqlarga erishayotganini da'vo qildi.",
    "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
@@ -299,16 +309,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796905155,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Yangi BAAJA qonuni o'zining birinchi sinovidan o'tdi — Trampning Vashingtondagi golf maydoni ustidan olib borilgan kurashda",
-   "summary": "Prezident Tramp BAAJAni imzolaganidan bir necha kun o'tgach, Adliya vazirligi sud endi uning golf maydonini qayta loyihalashtirishni to'xtatish vakolatiga ega emasligini ta'kidladi. Huquqshunoslar buni yangi ma'muriyat strategiyasining dastlabki sinovi deb bilishadi.",
-   "link": "https://www.npr.org/2026/12/10/nx-s1-6069629/baaja-east-potomac-golf-course-doj",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796895996,
    "date": "2026-12-10"
   },
   {
