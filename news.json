@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-11 06:48 UTC",
+ "updated": "2026-12-11 08:48 UTC",
  "items": [
+  {
+   "title": "Haydovchilar \"qora nuqtalar\"da benzin uchun litriga 12 pensgacha qo'shimcha haq olishdi",
+   "summary": "Raqobatni tartibga soluvchi organning ta'kidlashicha, raqobatdosh chakana sotuvchilar kam bo'lgan hududlarda garajlar uchun to'lovlar ko'proq bo'ladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796978753,
+   "date": "2026-12-11"
+  },
   {
    "title": "Hukumat qirollik oilasi va sobiq bosh vazirlarning pasportlarini fosh qilish bilan bog'liq maxfiylikni tekshirmoqda",
    "summary": "Maxfiy ma'lumotlarning buzilishi markazida bo'lgan xavfsizlik bo'yicha tadqiqotchi, uning so'zlariga ko'ra, Sasseks gersogi va gertsoginyasiga tegishli bo'lgan tahrirlangan hujjatlarni baham ko'rdi.",
@@ -8,17 +18,37 @@
    "ok": true,
    "cat": "Texnologiya",
    "source": "BBC",
-   "ts": 1796971588,
+   "ts": 1796977524,
    "date": "2026-12-11"
   },
   {
-   "title": "GWRni qayta milliylashtirish yo'lovchilar uchun nimani anglatadi",
-   "summary": "GWR davlat mulkiga qaytmoqda, ammo yo'l haqi, kechikishlar va gavjumlik yaxshilanadimi?",
-   "link": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
+   "title": "Buyuk Britaniya iqtisodiyoti oktyabr oyida pasayib ketdi, ammo umumiy o'sish barqaror",
+   "summary": "Iqtisodiyot oktyabr oyida o'sishda muvaffaqiyatsizlikka uchradi, bu tahlilchilar kutganidan zaifroq bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796970005,
+   "ts": 1796976770,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "\"Nyukasl\" Woltemadeni qo'yib yuborishda xato qildimi?",
+   "summary": "Nyukasl imkoniyatlarni g'alabaga aylantirishga qiynalayotgan bir paytda, Nik Voltemade \"Magpies\"dan ijaraga olgan \"Yuventus\" klubida taassurot qoldirmoqda.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796975143,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Nima uchun bu yilgi dart bo'yicha jahon chempionati keng miqyosda ochiq bo'lishi mumkin",
+   "summary": "Lyuk Littler va Lyuk Xamfris so'nggi yillarda yetakchi kuchlar bo'lib kelishgan, ammo ularning formasi so'nggi oylarda pasayib ketdi, shuning uchun bu keng ochiq jahon chempionatiga olib keladimi?",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/cjx2r1v53994o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796970859,
    "date": "2026-12-11"
   },
   {
@@ -62,16 +92,6 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Huangning aytishicha, Nvidia kontrabanda bilan bog'liq xavotirlar tufayli chip savdo modelini qayta ko'rib chiqadi",
-   "summary": "Huangning AQSh qonun chiqaruvchilariga bergan bayonoti, firmaning sun'iy intellekt chiplari Xitoyga noqonuniy ravishda olib kirilganini tan olganidan bir necha kun o'tib, milliy xavfsizlikka oid xavotirlarni kuchaytirganidan so'ng yangradi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796956940,
-   "date": "2026-12-11"
-  },
-  {
    "title": "\"American Pie\" guruhining qo'shiqchisi Don Maklin 81 yoshida vafot etdi",
    "summary": "Qo'shiqlari orasida 1971-yilda chiqqan \"American Pie\" qo'shig'i ham bor bo'lgan amerikalik xalq qo'shiqchisi Don Maklin 81 yoshida vafot etdi.",
    "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
@@ -109,16 +129,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796947296,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Haydovchilar \"qora nuqtalar\"da benzin uchun litriga 12 pensgacha qo'shimcha haq olishdi",
-   "summary": "Raqobatni tartibga soluvchi organning ta'kidlashicha, raqobatdosh chakana sotuvchilar kam bo'lgan hududlarda garajlar uchun to'lovlar ko'proq bo'ladi.",
-   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796947221,
    "date": "2026-12-11"
   },
   {
@@ -172,16 +182,6 @@
    "date": "2026-12-10"
   },
   {
-   "title": "\"Seltik\" yana bir kechikkan g'alabadan so'ng Yevropa Ligasi imkoniyatidan foydalanadimi?",
-   "summary": "Yevropa Ligasidagi yana bir safardagi dramatik g'alabadan so'ng, \"Seltik\" o'ziga rivojlanish imkoniyatini berdi - lekin ular bundan foydalana oladimi?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796940710,
-   "date": "2026-12-10"
-  },
-  {
    "title": "\"Menimcha, men qancha tayyor ekanligimni aniq bilib olaman\": Dayan Rem shifokor yordami bilan o'limni tanlash haqida",
    "summary": "Afsonaviy jurnalist Dayan Rem yillar davomida shifokor yordami bilan o'limni himoya qilib kelgan. Endi u buni o'zi uchun tanlamoqda.",
    "link": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
@@ -202,6 +202,16 @@
    "date": "2026-12-10"
   },
   {
+   "title": "Viza qoidalari yanada kuchaytirilgani sababli qurilish ishlari himoyalangan",
+   "summary": "32 ta lavozimda ishchilarni yollash qiyinlashadi, ammo qurilish bilan bog'liq ish o'rinlari katta o'zgarishlardan xoli qolmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796932151,
+   "date": "2026-12-10"
+  },
+  {
    "title": "Sun'iy intellekt firmalari Avstraliyadan mualliflik huquqi qonunlarini o'zgartirishni talab qilmoqda - rassomlar nolimoqda",
    "summary": "Rassomlar bu o'zgarishlar mualliflik huquqi qonunlarini zaiflashtirishi va okrugni \"o'ziga xos pariah\"ga aylantirishi mumkinligidan xavotirda.",
    "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
@@ -219,16 +229,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796929310,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "G'azablangan Fyuri vazn o'lchash marosimida Joshuaning qo'lini siqishdan bosh tortdi",
-   "summary": "Og'ir vazn toifasidagi jangda britaniyalik hamkasbidan 17 funt og'irroq bo'lgan Entoni Joshuaning qo'lini siqishdan bosh tortgan Tayson Fyuri qo'pol so'zlar ishlatdi va uzoq kutilgan og'ir vazn toifasidagi jang uchun hamyurti Entoni Joshuaning qo'lini siqishdan bosh tortdi.",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796929221,
    "date": "2026-12-10"
   },
   {
