@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-11 20:05 UTC",
+ "updated": "2026-12-11 21:19 UTC",
  "items": [
+  {
+   "title": "Kiyev markazida sodir bo'lgan avtomobil portlashi oqibatida uch nafar ukrainalik harbiy xizmatchi halok bo'ldi",
+   "summary": "Manbalarning BBCga aytishicha, brigada generali Sergey Sirchenko o'ldirilgan va portlash \"terrorchilik harakati\" deb baholanmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797023379,
+   "date": "2026-12-11"
+  },
   {
    "title": "Burnham \"Manchester Siti\" bilan bo'lib o'tadigan 54 ta voqea ro'yxatini e'lon qildi",
    "summary": "Burnham klub bilan bo'lgan munosabatlarining tafsilotlari uning \"to'g'ri yo'l tutganini\" ko'rsatishini ta'kidladi.",
@@ -8,7 +18,57 @@
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1797019318,
+   "ts": 1797023298,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Hukumat qirollik oilasi va sobiq bosh vazirlarning pasportlarini fosh qilish bilan bog'liq maxfiylikni tekshirmoqda",
+   "summary": "Maxfiy ma'lumotlarning buzilishi markazida bo'lgan xavfsizlik bo'yicha tadqiqotchi, uning so'zlariga ko'ra, Sasseks gersogi va gertsoginyasiga tegishli bo'lgan tahrirlangan hujjatlarni baham ko'rdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797022561,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Tramp bu yil to'rtinchi marta Si Szinpin bilan G20 sammitida uchrashishga tayyorlanmoqda",
+   "summary": "Dunyoning eng yirik iqtisodiyotlari yetakchilari kelasi hafta Floridada yig'ilishadi. Prezident Tramp va Xitoy rahbari Si Tszinpin o'rtasidagi to'rtinchi shaxsan uchrashuv kutilgan eng muhim voqealardan biridir.",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1797022461,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Jensen Huang Nvidia bosh direktori sifatida omon qola oladimi?",
+   "summary": "Qiyinchiliklarga duch kelgan bosh direktor Jensen Huang tobora ko'proq chip ishlab chiqaruvchi Nvidia uchun majburiyatga aylanib bormoqda va siyosiy e'tiborni kompaniyaga qaratmoqda.",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6070727/can-jensen-huang-survive-as-nvidia-ceo",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1797022298,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Miluoki shahridagi otishmaga politsiya munosabat bildirdi, shahar hokimiyati \"bir nechta qurbonlar\" bo'lishi mumkinligini aytdi",
+   "summary": "Politsiya juma kuni Miluokidagi Islomiy Dawa markazida sodir bo'lgan otishmaga javoban choralar ko'rmoqda, shahar hokimligi ma'lumotlariga ko'ra, u yerda \"bir nechta qurbonlar\" bo'lishi mumkin.",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797022270,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Senat AQSh hukumati faoliyatining to'xtatilishining oldini olishga yaqinlashmoqda",
+   "summary": "Senat Vakillar palatasi tomonidan allaqachon qabul qilingan xarajatlar to'g'risidagi qonun loyihasini ilgari surdi va juma kuni kechqurun yakuniy ovoz berish uchun yo'l ochdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797018496,
    "date": "2026-12-11"
   },
   {
@@ -29,16 +89,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797015378,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Kiyev markazida sodir bo'lgan avtomobil portlashi oqibatida uch nafar ukrainalik harbiy xizmatchi halok bo'ldi",
-   "summary": "Manbalarning BBCga aytishicha, brigada generali Sergey Sirchenko o'ldirilgan va portlash \"terrorchilik harakati\" deb baholanmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797014844,
    "date": "2026-12-11"
   },
   {
@@ -72,16 +122,6 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Hukumat qirollik oilasi va sobiq bosh vazirlarning pasportlarini fosh qilish bilan bog'liq maxfiylikni tekshirmoqda",
-   "summary": "Maxfiy ma'lumotlarning buzilishi markazida bo'lgan xavfsizlik bo'yicha tadqiqotchi, uning so'zlariga ko'ra, Sasseks gersogi va gertsoginyasiga tegishli bo'lgan tahrirlangan hujjatlarni baham ko'rdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797009565,
-   "date": "2026-12-11"
-  },
-  {
    "title": "Kanadalik Karni va Hindistonlik Modi uzilgan aloqalarni qanday tiklamoqda",
    "summary": "Modi o'n yildan ortiq vaqt ichida Kanadaga birinchi rasmiy tashrifini boshlar ekan, ikki yetakchi savdo aloqalarini ikki tomonlama murakkab masalalardan ustun qo'ydi.",
    "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
@@ -102,26 +142,6 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Rosenior, Parij derbisi va Liga 1 chempionlik poygasi",
-   "summary": "Liam Rosenior shanba kuni Parij klubi safidagi raqibi PSJga qarshi o'yinda maydonga tushadi va ikkala jamoa ham Liga 1 chempionligiga ko'z tikmoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797008235,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "AQShning mashhur kenevir mahsulotlariga qo'yilgan yangi taqiqi haqida nimalarni bilishingiz kerak",
-   "summary": "Yangi kenevir taqiqi kuchga kirishi bilan butun mamlakat bo'ylab sigaretalar, ichimliklar va veyplar do'konlardan olib tashlanadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797008057,
-   "date": "2026-12-11"
-  },
-  {
    "title": "“Axloqiy xaker” tomonidan fosh qilingan kamchiliklar tobora zaiflashib borayotgan kibertizimlarni taʼkidlamoqda",
    "summary": "Eaton Zveare - jinoyatchilardan oldin zaif tomonlarini topishga harakat qiladigan xaker - ammo sun'iy intellekt o'yinni o'zgartirmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
@@ -139,6 +159,16 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797004955,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Koventri \"Manchester Yunayted\"ning kechikishi bo'yicha hisobot taqdim etadi",
+   "summary": "\"Koventri\" o'tgan shanba kuni \"Manchester Yunayted\"ga qarshi o'yinning kechiktirilgan starti bo'yicha Premer-ligaga hisobot taqdim etish niyatida.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797004798,
    "date": "2026-12-11"
   },
   {
@@ -166,7 +196,7 @@
    "summary": "Bu harakat Prabovo hokimiyatni mustahkamlashga intilayotgan bir paytda kengroq qayta tashkil etishning bir qismidir. Widodoning bir nechta yuqori lavozimli ittifoqchilari Prabovoning qo'ng'iroqlarini josuslik qilganlikda gumon qilinmoqda.",
    "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796997339,
    "date": "2026-12-11"
@@ -282,16 +312,6 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Investorlar sun'iy intellektdan voz kechishi bilan aksiyalar pasayib bormoqda",
-   "summary": "Payshanba kuni Dow Jones va texnologiyaga boy NASDAQ 3% dan ko'proqqa pasaydi. Investorlar o'z pullarini sun'iy intellekt hujumlaridan sun'iy intellekt himoyasiga - kiberxavfsizlik vositalarini ishlab chiqaradigan kompaniyalarga yo'naltirmoqdalar.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6072184/stocks-tumble-as-investors-shift-away-from-ai",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1796982063,
-   "date": "2026-12-11"
-  },
-  {
    "title": "Avstraliyadagi ijtimoiy tarmoqlarga taqiq ozgina ta'sir ko'rsatmoqda",
    "summary": "Avstraliya bir yil oldin 16 yoshgacha bo'lgan barcha bolalar uchun ijtimoiy tarmoqlarni taqiqlagan edi. Hukumat tomonidan e'lon qilingan ma'lumotlar o'rtacha ta'sir ko'rsatayotganini ko'rsatmoqda.",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6068028/australias-social-media-ban-shows-modest-effects",
@@ -359,26 +379,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796908739,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Respublikachilar partiyasi yetakchilari hukumatni qanday moliyalashtirish borasida kelishmovchiliklarga duch kelishmoqda. Va Isroil yangi hukumatni qasamyodga keltiradi",
-   "summary": "Juma kuni tugaydigan muddat yaqinlashib kelayotgan bir paytda, Senat va Vakillar palatasi respublikachilari hukumatni qanday moliyalashtirish borasida juda xilma-xil strategiyalarga ega. Va Isroil parlamenti yangi hukumatni tasdiqlashi kutilmoqda.",
-   "link": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796905155,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Isroilning yangi hukumati haqida nimalarni bilishingiz kerak",
-   "summary": "Isroil parlamenti payshanba kuni Gadi Eisenkot boshchiligidagi yangi hukumatni tasdiqlash uchun ovoz berishi kutilmoqda. Isroilning 38-hukumati tarixdan so'ng, payshanba kuni mahalliy vaqt bilan tushdan keyin qasamyod qilishi kutilmoqda.",
-   "link": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796895884,
    "date": "2026-12-10"
   },
   {
