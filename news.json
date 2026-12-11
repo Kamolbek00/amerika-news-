@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-11 22:34 UTC",
+ "updated": "2026-12-11 23:41 UTC",
  "items": [
+  {
+   "title": "Ringda yurish soat nechada? Fury va Joshua o'rtasidagi jang haqida bilishingiz kerak bo'lgan barcha narsalar",
+   "summary": "Kardiffda Tayson Fyuri va Entoni Joshua o'rtasidagi WBA \"super\" og'ir vazn toifasidagi jahon chempioni unvoni uchun jang haqida bilishingiz kerak bo'lgan barcha narsalar.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797032332,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Kanadalik Karni va Hindistonlik Modi uzilgan aloqalarni qanday tiklamoqda",
+   "summary": "Modi o'n yildan ortiq vaqt ichida Kanadaga birinchi rasmiy tashrifini boshlar ekan, ikki yetakchi savdo aloqalarini ikki tomonlama murakkab masalalardan ustun qo'ydi.",
+   "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797032234,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Two people dead, including suspect, in shooting at a Milwaukee mosque",
+   "summary": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement.",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+   "ok": false,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797029903,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+   "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797029894,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Littler sweeps past Kist to start Worlds title defence",
+   "summary": "Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797029534,
+   "date": "2026-12-11"
+  },
   {
    "title": "Kiyev markazida sodir bo'lgan avtomobil portlashi oqibatida uch nafar ukrainalik harbiy xizmatchi halok bo'ldi",
    "summary": "Manbalarning BBCga aytishicha, brigada generali Sergey Sirchenko o'ldirilgan va portlash \"terrorchilik harakati\" deb baholanmoqda.",
@@ -156,29 +206,9 @@
    "summary": "Guggenxaym Abu Dabi muzeyi tashkil etilganidan 20 yil o'tgach, jamoatchilik uchun ochiladi va zamonaviy san'at gigantlari bilan bir qatorda mintaqaviy asarlar bilan me'moriy mo''jizani ochib beradi.",
    "link": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797013612,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Angliya 2027-yilgi ayollar o'rtasidagi jahon chempionati uchun Kolumbiya bilan birga maydonga tushdi",
-   "summary": "Angliya terma jamoasi 2027-yilgi ayollar o'rtasidagi jahon chempionatida Daniya, Kolumbiya va Marokash bilan bir guruhda maydonga tushadi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797011085,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Kanadalik Karni va Hindistonlik Modi uzilgan aloqalarni qanday tiklamoqda",
-   "summary": "Modi o'n yildan ortiq vaqt ichida Kanadaga birinchi rasmiy tashrifini boshlar ekan, ikki yetakchi savdo aloqalarini ikki tomonlama murakkab masalalardan ustun qo'ydi.",
-   "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797009515,
    "date": "2026-12-11"
   },
   {
@@ -312,16 +342,6 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Ringda yurish soat nechada? Fury va Joshua o'rtasidagi jang haqida bilishingiz kerak bo'lgan barcha narsalar",
-   "summary": "Kardiffda Tayson Fyuri va Entoni Joshua o'rtasidagi WBA \"super\" og'ir vazn toifasidagi jahon chempioni unvoni uchun jang haqida bilishingiz kerak bo'lgan barcha narsalar.",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796971347,
-   "date": "2026-12-11"
-  },
-  {
    "title": "Rojdestvo bayramlaridan tortib, ishdan ketishgacha: Siz har doim ish joyidagi ijtimoiy tarmoqlarga borishingiz kerakmi?",
    "summary": "Norasmiy ichimlik yoki taom bo'ladimi, yoki uyushgan ishchi ijtimoiy tadbir yoki Rojdestvo bayrami bo'ladimi, ishdan tashqari hamkasblaringiz bilan vaqt o'tkazish fikrlarni ikkiga bo'lishi mumkin.",
    "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
@@ -330,16 +350,6 @@
    "source": "BBC",
    "ts": 1796947296,
    "date": "2026-12-11"
-  },
-  {
-   "title": "Qonun chiqaruvchilardan 6 nafar amerikalik askarning o'limiga sabab bo'lgan Eronning dastlabki hujumi bo'yicha keskin savollar",
-   "summary": "Senatda general-leytenant Patrik Frankning tasdiqlov eshituvi paytida, unga Quvaytda Eron hujumida olti nafar amerikalik harbiy xizmatchi halok bo'lganida oldingi nazorat roli haqida savollar berildi.",
-   "link": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796943798,
-   "date": "2026-12-10"
   },
   {
    "title": "Jensen Huang qonun chiqaruvchilarga Nvidia AQShdan tashqarida chiplar savdosini qayta ko'rib chiqishini aytdi",
@@ -369,16 +379,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796908739,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Respublikachilar partiyasi yetakchilari hukumatni qanday moliyalashtirish borasida kelishmovchiliklarga duch kelishmoqda. Va Isroil yangi hukumatni qasamyodga keltiradi",
-   "summary": "Juma kuni tugaydigan muddat yaqinlashib kelayotgan bir paytda, Senat va Vakillar palatasi respublikachilari hukumatni qanday moliyalashtirish borasida juda xilma-xil strategiyalarga ega. Va Isroil parlamenti yangi hukumatni tasdiqlashi kutilmoqda.",
-   "link": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796905155,
    "date": "2026-12-10"
   },
   {
