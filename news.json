@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-11 17:00 UTC",
+ "updated": "2026-12-11 18:31 UTC",
  "items": [
+  {
+   "title": "Jamoat maydoni: Saylov haqidagi hikoya qanday qilib jamiyat haqidagi turkumga aylandi",
+   "summary": "Prezidentlik saylovlari butun mamlakat e'tiborini Viskonsinga qaratgan bir paytda, fotojurnalist Jo Timmerman boshqa bir voqeaning paydo bo'lishiga guvoh bo'ldi, bu voqea mansublik va jamiyat qurishning jimgina ishi haqida edi.",
+   "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797011720,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Angliya 2027-yilgi ayollar o'rtasidagi jahon chempionati uchun Kolumbiya bilan birga maydonga tushdi",
+   "summary": "Angliya terma jamoasi 2027-yilgi ayollar o'rtasidagi jahon chempionatida Daniya, Kolumbiya va Marokash bilan bir guruhda maydonga tushadi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797011085,
+   "date": "2026-12-11"
+  },
   {
    "title": "Hukumat qirollik oilasi va sobiq bosh vazirlarning pasportlarini fosh qilish bilan bog'liq maxfiylikni tekshirmoqda",
    "summary": "Maxfiy ma'lumotlarning buzilishi markazida bo'lgan xavfsizlik bo'yicha tadqiqotchi, uning so'zlariga ko'ra, Sasseks gersogi va gertsoginyasiga tegishli bo'lgan tahrirlangan hujjatlarni baham ko'rdi.",
@@ -8,7 +28,47 @@
    "ok": true,
    "cat": "Texnologiya",
    "source": "BBC",
-   "ts": 1797006511,
+   "ts": 1797009565,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Kanadalik Karni va Hindistonlik Modi uzilgan aloqalarni qanday tiklamoqda",
+   "summary": "Modi o'n yildan ortiq vaqt ichida Kanadaga birinchi rasmiy tashrifini boshlar ekan, ikki yetakchi savdo aloqalarini ikki tomonlama murakkab masalalardan ustun qo'ydi.",
+   "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797009515,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Shri-Lankada suv toshqinlari Maldiv orollariga siklon ta'sir ko'rsatdi",
+   "summary": "Maldiv orollari Kaani sikloni oldidan milliy falokat holatini e'lon qildi.",
+   "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797008606,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Rosenior, Parij derbisi va Liga 1 chempionlik poygasi",
+   "summary": "Liam Rosenior shanba kuni Parij klubi safidagi raqibi PSJga qarshi o'yinda maydonga tushadi va ikkala jamoa ham Liga 1 chempionligiga ko'z tikmoqda.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797008235,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "AQShning mashhur kenevir mahsulotlariga qo'yilgan yangi taqiqi haqida nimalarni bilishingiz kerak",
+   "summary": "Yangi kenevir taqiqi kuchga kirishi bilan butun mamlakat bo'ylab sigaretalar, ichimliklar va veyplar do'konlardan olib tashlanadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797008057,
    "date": "2026-12-11"
   },
   {
@@ -39,6 +99,26 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797004798,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Germaniya o'rmonlaridan topilgan 28 ming yevrolik oltin taqinchoqlarni bolalarga saqlashga ruxsat berildi",
+   "summary": "Bolalar may oyida ikkita plastik paketga o'ralgan shisha banka ichida yashiringan zargarlik buyumlarini topishdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797001881,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Xudo, giyohvand moddalar va rok-n-roll - Don Maklinning \"Amerika pirogi\" filmining asl ma'nosi",
+   "summary": "Qo'shiqning so'zlari qizg'in mish-mishlarga sabab bo'ldi, ammo Maklin bir necha yil oldin ularning sirlarini oshkor qildi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797000906,
    "date": "2026-12-11"
   },
   {
@@ -82,16 +162,6 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Yuzlab bosh jarohati bo'yicha da'volar regbi bo'yicha muhim sud ishidan chetlashtirildi",
-   "summary": "Regbi rasmiylariga qarshi bosh jarohatlari uchun kompensatsiya to'lash bo'yicha 500 dan ortiq da'volar muhim ish bo'yicha bekor qilindi.",
-   "link": "https://www.bbc.co.uk/sport/articles/c699e2zm99ryo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796993922,
-   "date": "2026-12-11"
-  },
-  {
    "title": "Eisenkot Isroilning yangi bosh vaziri bo'ldi. Va nima uchun Dayan Rem shifokor yordami bilan o'limni xohlaydi",
    "summary": "Isroil yangi hukumatni ma'qulladi, ammo Netanyaxu uni ag'darishga va'da berdi. Dayan Rem esa saraton kasalligi tashxisi qo'yilganidan keyin o'z qarorini tushuntirib, qolgan vaqtini qanday qadrlashni xohlayotgani bilan o'rtoqlashdi.",
    "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
@@ -116,19 +186,9 @@
    "summary": "Sobiq harbiy boshliq Isroilning eng uzoq vaqt xizmat qilgan bosh vazirini almashtirgandan so'ng, mamlakatning \"yo'nalishini o'zgartirishga\" va'da berdi.",
    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "AQSh",
    "source": "BBC",
    "ts": 1796989239,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "\"American Pie\" qo'shig'i muallifi va qo'shiq muallifi Don Maklin 81 yoshida vafot etdi",
-   "summary": "Maklinning karyerasi besh o'n yillikni qamrab oldi va 20 ta yakkaxon albomni o'z ichiga oldi. Ammo uning merosi har doim 1971-yilda chiqarilgan Amerika begunohligiga bag'ishlangan \"American Pie\" qo'shig'i bilan belgilanadi.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1796989180,
    "date": "2026-12-11"
   },
   {
@@ -179,16 +239,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1796983200,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "207? 77? 42? \"Man Siti\"dan qancha ochko olib tashlanishi mumkinligini hisoblash",
-   "summary": "Agar \"Man Siti\" foyda va barqarorlik qoidalarini buzganlik uchun apellyatsiya shikoyati bermasa, qanday jazoga duch kelishi mumkin?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796982516,
    "date": "2026-12-11"
   },
   {
@@ -252,36 +302,6 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Shri-Lankada suv toshqinlari Maldiv orollariga siklon ta'sir ko'rsatdi",
-   "summary": "Maldiv orollari Kaani sikloni oldidan milliy falokat holatini e'lon qildi.",
-   "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796962658,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "\"American Pie\" guruhining qo'shiqchisi Don Maklin 81 yoshida vafot etdi",
-   "summary": "Qo'shiqlari orasida 1971-yilda chiqqan \"American Pie\" qo'shig'i ham bor bo'lgan amerikalik xalq qo'shiqchisi Don Maklin 81 yoshida vafot etdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796951191,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Tomas Markl Los-Anjelesda bolalarga nisbatan jinsiy zo'ravonlik tasvirlarini saqlash ayblovlari bo'yicha aybini tan olmadi",
-   "summary": "Sasseks gertsoginyasi Meganning ajrashgan otasi Markl o'tgan oy bolalarga nisbatan jinsiy zo'ravonlik materiallarini saqlashda ikkita ayblov bilan hibsga olingan edi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6lymen0034zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796944988,
-   "date": "2026-12-10"
-  },
-  {
    "title": "Qonun chiqaruvchilardan 6 nafar amerikalik askarning o'limiga sabab bo'lgan Eronning dastlabki hujumi bo'yicha keskin savollar",
    "summary": "Senatda general-leytenant Patrik Frankning tasdiqlov eshituvi paytida, unga Quvaytda Eron hujumida olti nafar amerikalik harbiy xizmatchi halok bo'lganida oldingi nazorat roli haqida savollar berildi.",
    "link": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers",
@@ -299,26 +319,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796933940,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Luigi Mangionening so'nggi sud majlisi paytida sud zalida",
-   "summary": "Nyu-Yorklik sudya Luigi Mangionening ikki tomonlama xavf haqidagi argumentini rad etgan paytda BBC muxbiri Nada Tavfik sudda edi.",
-   "link": "https://www.bbc.co.uk/news/videos/c3wy0l1verw7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796924050,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Nyu-York sudi Luiji Mangione shtatdagi qotillik bo'yicha sud jarayonida ishtirok etishi kerakligini aytdi",
-   "summary": "Mangione federal sudda tibbiy sug'urta rahbarini o'ldirganini tan oldi, ammo uning advokatlari uning xuddi shu qotillik uchun ikkinchi sudga tortilmasligi kerakligini ta'kidlamoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796923899,
    "date": "2026-12-10"
   },
   {
