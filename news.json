@@ -1,15 +1,35 @@
 {
- "updated": "2026-12-10 23:55 UTC",
+ "updated": "2026-12-11 01:33 UTC",
  "items": [
   {
-   "title": "Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images",
-   "summary": "Markle, the estranged father of Meghan, Duchess of Sussex, was arrested last month on two counts of possessing child sexual abuse material.",
-   "link": "https://www.bbc.co.uk/news/articles/c6lymen0034zo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "title": "Huangning aytishicha, Nvidia kontrabanda bilan bog'liq xavotirlar tufayli chip savdo modelini qayta ko'rib chiqadi",
+   "summary": "Huangning AQSh qonun chiqaruvchilariga bergan bayonoti, firmaning sun'iy intellekt chiplari Xitoyga noqonuniy ravishda olib kirilganini tan olganidan bir necha kun o'tib, milliy xavfsizlikka oid xavotirlarni kuchaytirganidan so'ng yangradi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796951827,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "\"American Pie\" guruhining qo'shiqchisi Don Maklin 81 yoshida vafot etdi",
+   "summary": "Qo'shiqlari orasida 1971-yilda chiqqan \"American Pie\" qo'shig'i ham bor bo'lgan amerikalik xalq qo'shiqchisi Don Maklin 81 yoshida vafot etdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1796944988,
-   "date": "2026-12-10"
+   "ts": 1796951191,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "AQShning mashhur kenevir mahsulotlariga qo'yilgan yangi taqiqi haqida nimalarni bilishingiz kerak",
+   "summary": "Yangi kenevir taqiqi kuchga kirishi bilan butun mamlakat bo'ylab sigaretalar, ichimliklar va veyplar do'konlardan olib tashlanadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1796950227,
+   "date": "2026-12-11"
   },
   {
    "title": "Netanyaxu Gadi Eisenkot ishonch ovozini qo'lga kiritganidan keyin Isroil bosh vaziri lavozimidan chetlashtirildi",
@@ -18,74 +38,74 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1796944980,
-   "date": "2026-12-10"
+   "ts": 1796947885,
+   "date": "2026-12-11"
   },
   {
-   "title": "Could Fury-AJ superfight signal new era for boxing?",
-   "summary": "The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the forces at play.",
+   "title": "Nima uchun qadoqlash yig'ish mumkin bo'lib bormoqda",
+   "summary": "Xaridorlar internetda o'zlarini saqlab qolish yoki namoyish qilish uchun biror narsa qidirayotganlari sababli, qadoqlash yanada murakkablashib bormoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796947351,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Siz har doim ishchi ijtimoiy tarmoqlariga borishingiz kerakmi?",
+   "summary": "Norasmiy ichimlik yoki taom bo'ladimi, yoki uyushgan ishchi ijtimoiy tadbir yoki Rojdestvo bayrami bo'ladimi, ishdan tashqari hamkasblaringiz bilan vaqt o'tkazish fikrlarni ikkiga bo'lishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796947296,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Haydovchilar \"qora nuqtalar\"da benzin uchun litriga 12 pensgacha qo'shimcha haq olishdi",
+   "summary": "Raqobatni tartibga soluvchi organning ta'kidlashicha, raqobatdosh chakana sotuvchilar kam bo'lgan hududlarda garajlar uchun to'lovlar ko'proq bo'ladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796947221,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Fury va AJ super jangi boks uchun yangi davrni boshlab berishi mumkinmi?",
+   "summary": "Tayson Fyuri va Entoni Joshua o'rtasidagi jang Britaniya boks tarixidagi bir avloddagi eng yirik jang sifatida e'lon qilinmoqda. BBC sport muharriri Den Roan ishtirok etgan asosiy shaxslar bilan suhbatlashdi va o'yindagi kuchlarni ko'rib chiqdi.",
    "link": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1796944960,
+   "ts": 1796947215,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "\"San-Siro\"dagi o'yinlar dahshatli tushga aylanadi, ammo \"Sanderlend\" \"o'sishda davom etmoqda\"",
+   "summary": "Regis Le Brisning aytishicha, \"Sanderlend\" futbolchilari payshanba kuni \"Milan\"ga qarshi o'yinda minglab \"Qora mushuklar\" muxlislari Italiya shahriga to'planib kelganidan keyin umidsizlikka uchragan mag'lubiyatdan saboq olishadi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796946941,
    "date": "2026-12-10"
   },
   {
-   "title": "Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers",
-   "summary": "During a Senate confirmation hearing for Lt. Gen. Patrick Frank, he was peppered with questions about his previous oversight role when six U.S. service members died in an Iranian attack in Kuwait.",
+   "title": "Qonun chiqaruvchilardan 6 nafar amerikalik askarning o'limiga sabab bo'lgan Eronning dastlabki hujumi bo'yicha keskin savollar",
+   "summary": "Senatda general-leytenant Patrik Frankning tasdiqlov eshituvi paytida, unga Quvaytda Eron hujumida olti nafar amerikalik harbiy xizmatchi halok bo'lganida oldingi nazorat roli haqida savollar berildi.",
    "link": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers",
-   "ok": false,
+   "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796943798,
    "date": "2026-12-10"
   },
   {
-   "title": "Ex-UFC fighters charged with match-fixing",
-   "summary": "Former UFC fighter and coach James Krause as well as competitors Darrick Minner and Jeff Molina are facing charges of fixing fights in an American federal court.",
-   "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796941736,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Sources: Dickert finalizing deal with Michigan; expected to remain with Wake through CFP",
-   "summary": "Michigan is finalizing a deal to hire Wake Forest's Jake Dickert as the school's next head coach, sources told ESPN's Pete Thamel and Adam Schefter.",
-   "link": "https://www.espn.com/college-football/story/_/id/50744343/sources-michigan-finalizing-deal-wake-forest-dickert",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796941302,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "U.S. House votes against moving forward with PCSA, likely dooming bill",
-   "summary": "The U.S. House of Representatives voted against moving forward with the Protect College Sports Act on Thursday, likely putting an end to the bill.",
-   "link": "https://www.espn.com/college-sports/story/_/id/50744368/us-house-votes-moving-forward-pcsa",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796941302,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Frozen tundra: BYU's Sitake downplays field conditions for first-round CFP game",
-   "summary": "BYU coach Kalani Sitake downplayed the idea the Cougars' natural-grass field would be a significant factor in their College Football Playoff first-round game against Indiana.",
-   "link": "https://www.espn.com/college-football/story/_/id/50743726/byu-sitake-downplays-field-conditions-cfp-game-vs-indiana",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796941301,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Will Celtic take Europa League chance after another late winner?",
-   "summary": "After another dramatic Europa League away win, Celtic give themselves a chance to progress - but will they take it?",
+   "title": "\"Seltik\" yana bir kechikkan g'alabadan so'ng Yevropa Ligasi imkoniyatidan foydalanadimi?",
+   "summary": "Yevropa Ligasidagi yana bir safardagi dramatik g'alabadan so'ng, \"Seltik\" o'ziga rivojlanish imkoniyatini berdi - lekin ular bundan foydalana oladimi?",
    "link": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1796940710,
@@ -99,36 +119,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1796940000,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "The history of Heisman hype, from billboards and bandages to popcorn and pancakes",
-   "summary": "Twenty-five years ago, it was a Joey Harrington billboard in New York. But campaigns have taken many forms over the years.",
-   "link": "https://www.espn.com/college-football/story/_/id/50736107/heisman-trophy-hype-campaigns",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1796939191,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "\"American Pie\" guruhining qo'shiqchisi Don Maklin 81 yoshida vafot etdi",
-   "summary": "Qo'shiqlari orasida 1971-yilda chiqqan \"American Pie\" qo'shig'i ham bor bo'lgan amerikalik xalq qo'shiqchisi Don Maklin 81 yoshida vafot etdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1796939027,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Huangning aytishicha, Nvidia kontrabanda bilan bog'liq xavotirlar tufayli chip savdo modelini qayta ko'rib chiqadi",
-   "summary": "Huangning AQSh qonun chiqaruvchilariga bergan bayonoti, firmaning sun'iy intellekt chiplari Xitoyga noqonuniy ravishda olib kirilganini tan olganidan bir necha kun o'tib, milliy xavfsizlikka oid xavotirlarni kuchaytirganidan so'ng yangradi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796937439,
    "date": "2026-12-10"
   },
   {
@@ -192,10 +182,10 @@
    "date": "2026-12-10"
   },
   {
-   "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-   "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+   "title": "Karnining so'zlariga ko'ra, Kanada o'zining birinchi xorijiy josuslik xizmatini jimgina qurmoqda",
+   "summary": "Kanada Markaziy razvedka boshqarmasi yoki MI6 kabi o'zining maxsus xorijiy josuslik xizmatiga ega bo'lmagan yagona G7 davlati bo'lib, ittifoqchilaridan to'plangan razvedka ma'lumotlariga tayangan.",
    "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796925661,
@@ -302,16 +292,6 @@
    "date": "2026-12-10"
   },
   {
-   "title": "Regulyatorning ta'kidlashicha, Royal Mail olti kunlik yetkazib berish bojini o'zgartirish kerak bo'lishi mumkin",
-   "summary": "Royal Mail hozirda Universal xizmat ko'rsatish majburiyatiga muvofiq Buyuk Britaniya manzillariga haftasiga olti kun xatlarni yetkazib berishi kerak.",
-   "link": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796906894,
-   "date": "2026-12-10"
-  },
-  {
    "title": "Respublikachilar partiyasi yetakchilari hukumatni qanday moliyalashtirish borasida kelishmovchiliklarga duch kelishmoqda. Va Isroil yangi hukumatni qasamyodga keltiradi",
    "summary": "Juma kuni tugaydigan muddat yaqinlashib kelayotgan bir paytda, Senat va Vakillar palatasi respublikachilari hukumatni qanday moliyalashtirish borasida juda xilma-xil strategiyalarga ega. Va Isroil parlamenti yangi hukumatni tasdiqlashi kutilmoqda.",
    "link": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
@@ -319,26 +299,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1796905155,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Singapurning Changi aeroportiga xakerlik hujumi natijasida 1,7 million yo'lovchining ma'lumotlari o'g'irlandi",
-   "summary": "Aeroport endi yo'lovchilarni firibgarlik qo'ng'iroqlari yoki elektron pochta xabarlaridan ehtiyot bo'lishga chaqirmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796901953,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Nvidia Jensen Huangning maoshini 1 dollargacha qisqartirdi va Xitoy josuslik mojarosi tufayli jarima solinishi mumkinligi haqida ogohlantirdi",
-   "summary": "Huangning xatti-harakati Nvidia faoliyati bo'yicha bir nechta tergovlarga olib keldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796897425,
    "date": "2026-12-10"
   },
   {
