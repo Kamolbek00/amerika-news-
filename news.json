@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 21:19 UTC",
+ "updated": "2026-12-11 22:34 UTC",
  "items": [
   {
    "title": "Kiyev markazida sodir bo'lgan avtomobil portlashi oqibatida uch nafar ukrainalik harbiy xizmatchi halok bo'ldi",
@@ -8,17 +8,87 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1797023379,
+   "ts": 1797027716,
    "date": "2026-12-11"
   },
   {
-   "title": "Burnham \"Manchester Siti\" bilan bo'lib o'tadigan 54 ta voqea ro'yxatini e'lon qildi",
-   "summary": "Burnham klub bilan bo'lgan munosabatlarining tafsilotlari uning \"to'g'ri yo'l tutganini\" ko'rsatishini ta'kidladi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+   "title": "Ukraina va Rossiya Tramp tomonidan qo'llab-quvvatlangan Rojdestvo va Yangi yil sulhini qo'llab-quvvatlamoqda",
+   "summary": "Putin va Zelenskiy Tramp bilan mahbuslar almashinuvi va sulh tuzish takliflarini muhokama qilish uchun alohida qo'ng'iroq qilishdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797026896,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "AQSh terma jamoasi 2027-yilgi ayollar o'rtasidagi Jahon chempionatida Shvetsiya terma jamoasiga qarshi o'yin o'tkazdi",
+   "summary": "AQSh kelasi yil iyun oyida Braziliyada bo'lib o'tadigan 2027-yilgi FIFA ayollar o'rtasidagi jahon chempionati start olganida, H guruhida tanish raqibi Shvetsiya va yana ikkita raqib bilan to'qnash keladi. Qur'a tashlash marosimi va oldinda turgan yo'l haqida nimalarni bilishingiz kerak.",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797026731,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Sug'urta qanday qilib uylarimizni jimgina o'zgartiradi",
+   "summary": "Sug'urta kompaniyalari tobora katta moliyaviy ofatlar xavfiga duch kelayotgan bir paytda, ular innovatsiyalarni ilgari surish orqali xavfni kamaytirishga harakat qilmoqdalar. Aynan shu yo'l bilan sug'urta yanada arzonroq dunyo uchun kuchga aylanadi.",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6069535/how-insurance-quietly-reshapes-our-homes",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1797026706,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "\"Nortgempton\" Chempionlar Kubogida \"Stade\"da g'alaba qozondi",
+   "summary": "\"Nortgempton\" Chempionlar Kubogining pley-off bosqichiga yaqinlashmoqda, yosh hujumchilar Archie McParland va James Pater Parijdagi \"Stad Francais\"ga qarshi safarda qiyin g'alabani qo'lga kiritdilar.",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cry495gz4ldgo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1797023298,
+   "ts": 1797026505,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Millionlab amerikaliklar pensiya hisoblaridan pullarini o'chirib qo'yishdi",
+   "summary": "Millionlab amerikaliklar to'qqiz kundan beri pensiya hisoblaridan pul ololmagan. Principal kompaniyasi shaffoflikning yo'qligi uchun tanqid qilinmoqda.",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1797026166,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Isroilning yangi rahbari AQSh va Tramp uchun nimani anglatadi?",
+   "summary": "Benyamin Netanyaxu hokimiyatdan ketishi bilan AQSh prezidenti Donald Tramp Isroilning yangi rahbari bilan munosabatlarni o'rnatishga majbur bo'ldi. BBC muxbiri Tom Bateman keyingi voqealarni ko'rib chiqadi.",
+   "link": "https://www.bbc.co.uk/news/videos/cmy86enw85g2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797025938,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Jensen Huang xavfsizlik ruxsatnomasi bor-yo'qligiga amin emas edi. Bu qanday mumkin?",
+   "summary": "Nvidia rahbarining AQSh qonun chiqaruvchilariga bergan ko'rsatmasi uning milliy xavfsizlik masalalariga yondashuvi borasida ko'proq savollarni tug'dirdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797025755,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Ryanair yarim million yo'lovchiga ta'sir ko'rsatgan ma'lumotlarning o'g'irlanishi haqida xabar berdi",
+   "summary": "Buyuk Britaniyaning Gumtree savdo platformasi ham shaxsiy mijozlar ma'lumotlariga ta'sir qiluvchi \"kiberxavfsizlik hodisasi\" haqida xabar berdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797024147,
    "date": "2026-12-11"
   },
   {
@@ -29,16 +99,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797022561,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Tramp bu yil to'rtinchi marta Si Szinpin bilan G20 sammitida uchrashishga tayyorlanmoqda",
-   "summary": "Dunyoning eng yirik iqtisodiyotlari yetakchilari kelasi hafta Floridada yig'ilishadi. Prezident Tramp va Xitoy rahbari Si Tszinpin o'rtasidagi to'rtinchi shaxsan uchrashuv kutilgan eng muhim voqealardan biridir.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6069882/trump-set-to-meet-xi-for-the-fourth-time-this-year-at-g20-summit",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797022461,
    "date": "2026-12-11"
   },
   {
@@ -102,16 +162,6 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Jamoat maydoni: Saylov haqidagi hikoya qanday qilib jamiyat haqidagi turkumga aylandi",
-   "summary": "Prezidentlik saylovlari butun mamlakat e'tiborini Viskonsinga qaratgan bir paytda, fotojurnalist Jo Timmerman boshqa bir voqeaning paydo bo'lishiga guvoh bo'ldi, bu voqea mansublik va jamiyat qurishning jimgina ishi haqida edi.",
-   "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797011720,
-   "date": "2026-12-11"
-  },
-  {
    "title": "Angliya 2027-yilgi ayollar o'rtasidagi jahon chempionati uchun Kolumbiya bilan birga maydonga tushdi",
    "summary": "Angliya terma jamoasi 2027-yilgi ayollar o'rtasidagi jahon chempionatida Daniya, Kolumbiya va Marokash bilan bir guruhda maydonga tushadi.",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
@@ -132,13 +182,13 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Shri-Lankada suv toshqinlari Maldiv orollariga siklon ta'sir ko'rsatdi",
-   "summary": "Maldiv orollari Kaani sikloni oldidan milliy falokat holatini e'lon qildi.",
-   "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+   "title": "Rosenior, Parij derbisi va Liga 1 chempionlik poygasi",
+   "summary": "Liam Rosenior shanba kuni Parij klubi safidagi raqibi PSJga qarshi o'yinda maydonga tushadi va ikkala jamoa ham Liga 1 chempionligiga ko'z tikmoqda.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "Sport",
    "source": "BBC",
-   "ts": 1797008606,
+   "ts": 1797008235,
    "date": "2026-12-11"
   },
   {
@@ -162,36 +212,6 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Koventri \"Manchester Yunayted\"ning kechikishi bo'yicha hisobot taqdim etadi",
-   "summary": "\"Koventri\" o'tgan shanba kuni \"Manchester Yunayted\"ga qarshi o'yinning kechiktirilgan starti bo'yicha Premer-ligaga hisobot taqdim etish niyatida.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797004798,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Germaniya o'rmonlaridan topilgan 28 ming yevrolik oltin taqinchoqlarni bolalarga saqlashga ruxsat berildi",
-   "summary": "Bolalar may oyida ikkita plastik paketga o'ralgan shisha banka ichida yashiringan zargarlik buyumlarini topishdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797001881,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Xudo, giyohvand moddalar va rok-n-roll - Don Maklinning \"Amerika pirogi\" filmining asl ma'nosi",
-   "summary": "Qo'shiqning so'zlari qizg'in mish-mishlarga sabab bo'ldi, ammo Maklin bir necha yil oldin ularning sirlarini oshkor qildi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797000906,
-   "date": "2026-12-11"
-  },
-  {
    "title": "Indoneziya hukumati fitna haqidagi taxminlarni tekshirayotgan bir paytda yangi vitse-prezidentni sayladi",
    "summary": "Bu harakat Prabovo hokimiyatni mustahkamlashga intilayotgan bir paytda kengroq qayta tashkil etishning bir qismidir. Widodoning bir nechta yuqori lavozimli ittifoqchilari Prabovoning qo'ng'iroqlarini josuslik qilganlikda gumon qilinmoqda.",
    "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
@@ -206,7 +226,7 @@
    "summary": "AQSh va Isroildagi voqealar Yaqin Sharqdagi harbiy harakatlarning yumshatilishiga umid uyg'otganidan so'ng, neftning asosiy narxlari pasayib ketdi.",
    "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796997216,
    "date": "2026-12-11"
@@ -246,19 +266,9 @@
    "summary": "Sobiq harbiy boshliq Isroilning eng uzoq vaqt xizmat qilgan bosh vazirini almashtirgandan so'ng, mamlakatning \"yo'nalishini o'zgartirishga\" va'da berdi.",
    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796989239,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Huangning ko'rsatmasi Nvidia chip savdosini qayta ko'rib chiqishga va'da berganiga qaramay, AQSh qonunchilarini g'azablantirdi",
-   "summary": "Huangning AQSh qonun chiqaruvchilariga bergan bayonoti, firmaning sun'iy intellekt chiplari Xitoyga noqonuniy ravishda olib kirilganini tan olganidan bir necha kun o'tib, milliy xavfsizlikka oid xavotirlarni kuchaytirganidan so'ng yangradi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796987753,
    "date": "2026-12-11"
   },
   {
@@ -292,26 +302,6 @@
    "date": "2026-12-11"
   },
   {
-   "title": "1929-yilgi saboqlar bizga yana bir iqtisodiy inqirozning oldini olishga yordam bera oladimi?",
-   "summary": "The New York Times moliyaviy sharhlovchisi Endryu Ross Sorkin 1929-yildagi fond bozori qulashi va bugungi iqtisodiy noaniqlik o'rtasidagi o'xshashliklarni keltiradi. Dastlab 2025-yil 10-dekabrda efirga uzatilgan.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1796983200,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Katta iqtisodchi fond bozoridagi so'nggi pasayish haqida gapirdi",
-   "summary": "NPR muxbiri Stiv Inskip payshanba kuni inflyatsiya hisobotidan keyin fond bozorining pasayishi haqida Moody's Analytics bosh iqtisodchisi Mark Zandi bilan suhbatlashdi.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6072191/senior-economist-discusses-latest-stock-market-downturn",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1796982082,
-   "date": "2026-12-11"
-  },
-  {
    "title": "Avstraliyadagi ijtimoiy tarmoqlarga taqiq ozgina ta'sir ko'rsatmoqda",
    "summary": "Avstraliya bir yil oldin 16 yoshgacha bo'lgan barcha bolalar uchun ijtimoiy tarmoqlarni taqiqlagan edi. Hukumat tomonidan e'lon qilingan ma'lumotlar o'rtacha ta'sir ko'rsatayotganini ko'rsatmoqda.",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6068028/australias-social-media-ban-shows-modest-effects",
@@ -332,13 +322,13 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Dario Amodei Time jurnalining \"Yil odami\" kim?",
-   "summary": "Bu sun'iy intellekt tomonidan erishilgan yutuqlar texnologiyaga oid xavotirlarni kuchaytirayotgan bir paytda yuz bermoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+   "title": "Rojdestvo bayramlaridan tortib, ishdan ketishgacha: Siz har doim ish joyidagi ijtimoiy tarmoqlarga borishingiz kerakmi?",
+   "summary": "Norasmiy ichimlik yoki taom bo'ladimi, yoki uyushgan ishchi ijtimoiy tadbir yoki Rojdestvo bayrami bo'ladimi, ishdan tashqari hamkasblaringiz bilan vaqt o'tkazish fikrlarni ikkiga bo'lishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Texnologiya",
+   "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1796964255,
+   "ts": 1796947296,
    "date": "2026-12-11"
   },
   {
@@ -379,6 +369,16 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1796908739,
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Respublikachilar partiyasi yetakchilari hukumatni qanday moliyalashtirish borasida kelishmovchiliklarga duch kelishmoqda. Va Isroil yangi hukumatni qasamyodga keltiradi",
+   "summary": "Juma kuni tugaydigan muddat yaqinlashib kelayotgan bir paytda, Senat va Vakillar palatasi respublikachilari hukumatni qanday moliyalashtirish borasida juda xilma-xil strategiyalarga ega. Va Isroil parlamenti yangi hukumatni tasdiqlashi kutilmoqda.",
+   "link": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1796905155,
    "date": "2026-12-10"
   },
   {
