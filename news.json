@@ -1,12 +1,42 @@
 {
- "updated": "2026-12-11 05:07 UTC",
+ "updated": "2026-12-11 06:48 UTC",
  "items": [
+  {
+   "title": "Hukumat qirollik oilasi va sobiq bosh vazirlarning pasportlarini fosh qilish bilan bog'liq maxfiylikni tekshirmoqda",
+   "summary": "Maxfiy ma'lumotlarning buzilishi markazida bo'lgan xavfsizlik bo'yicha tadqiqotchi, uning so'zlariga ko'ra, Sasseks gersogi va gertsoginyasiga tegishli bo'lgan tahrirlangan hujjatlarni baham ko'rdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1796971588,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "GWRni qayta milliylashtirish yo'lovchilar uchun nimani anglatadi",
+   "summary": "GWR davlat mulkiga qaytmoqda, ammo yo'l haqi, kechikishlar va gavjumlik yaxshilanadimi?",
+   "link": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1796970005,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "AQSh blokadasi kuchaygan sari kubaliklarning ruhiy salomatligi keskin yomonlashmoqda",
+   "summary": "Tramp ma'muriyatining Kubaga nisbatan \"maksimal bosim\" siyosati allaqachon og'ir bo'lgan energetika inqirozini yanada kuchaytirdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1796968986,
+   "date": "2026-12-11"
+  },
   {
    "title": "Dario Amodei Time jurnalining \"Yil odami\" kim?",
    "summary": "Bu sun'iy intellekt tomonidan erishilgan yutuqlar texnologiyaga oid xavotirlarni kuchaytirayotgan bir paytda yuz bermoqda.",
    "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1796964255,
    "date": "2026-12-11"
@@ -29,16 +59,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1796958664,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Hukumat qirollik oilasi va sobiq bosh vazirlarning pasportlarini fosh qilish bilan bog'liq maxfiylikni tekshirmoqda",
-   "summary": "Maxfiy ma'lumotlarning buzilishi markazida bo'lgan xavfsizlik bo'yicha tadqiqotchi, uning so'zlariga ko'ra, Sasseks gersogi va gertsoginyasiga tegishli bo'lgan tahrirlangan hujjatlarni baham ko'rdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796958179,
    "date": "2026-12-11"
   },
   {
@@ -172,16 +192,6 @@
    "date": "2026-12-10"
   },
   {
-   "title": "Malika Diananing 5,8 million dollarlik \"qasos ko'ylagi\"ni sotib olgan shaxs ma'lum bo'ldi",
-   "summary": "Xaridor kelasi yozda Parijda bo'lib o'tadigan ko'rgazma doirasida malika Diana 1994-yilda kiygan mashhur libosni namoyish etishni rejalashtirmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796936753,
-   "date": "2026-12-10"
-  },
-  {
    "title": "Jensen Huang qonun chiqaruvchilarga Nvidia AQShdan tashqarida chiplar savdosini qayta ko'rib chiqishini aytdi",
    "summary": "Chip ishlab chiqaruvchi gigant oʻzining xavfsizligi va AQSh eksport qonunlariga rioya qilinishi ustidan nazorat kuchayib borayotgan bir paytda, xorijda biznes yuritishda \"sezilarli oʻzgarish\" qilayotganini aytdi.",
    "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
@@ -249,16 +259,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1796923899,
-   "date": "2026-12-10"
-  },
-  {
-   "title": "ChatGPT texnik qo'llab-quvvatlash haqidagi suhbatda erkak insult o'tkazganini ko'rsatmoqda",
-   "summary": "ChatGPT uning xabarlaridagi chalkash so'zlarni payqadi va uni tibbiy yordamga murojaat qilishga undadi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796918942,
    "date": "2026-12-10"
   },
   {
