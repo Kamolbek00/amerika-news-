@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-12 08:04 UTC",
+ "updated": "2026-12-12 09:31 UTC",
  "items": [
+  {
+   "title": "Serbiyadagi portlovchi moddalar zavodida sodir bo'lgan kuchli portlash qurbonlar va yuzlab odamlarning jarohatlanishiga sabab bo'ldi",
+   "summary": "Serbiya poytaxti yaqinidagi portlovchi moddalar zavodida sodir bo'lgan kuchli portlash qurbonlar, yuzlab odamlarning jarohatlanishi, uylarning vayron bo'lishiga va majburiy evakuatsiyaga sabab bo'ldi.",
+   "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797067081,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Gotye Doechini \"Someon That I Used To Know\" filmidan namunalar uchun sudga berdi",
+   "summary": "Xonandaning ta'kidlashicha, uning qo'shig'i hech qachon reperning \"Anxiety\" xit qo'shig'ida foydalanish uchun tegishli litsenziyaga ega bo'lmagan.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797061328,
+   "date": "2026-12-12"
+  },
   {
    "title": "Ryanair yarim million yo'lovchiga ta'sir ko'rsatgan ma'lumotlarning o'g'irlanishi haqida xabar berdi",
    "summary": "Buyuk Britaniyaning Gumtree savdo platformasi ham shaxsiy mijozlar ma'lumotlariga ta'sir qiluvchi \"kiberxavfsizlik hodisasi\" haqida xabar berdi.",
@@ -112,16 +132,6 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Kiyev markazida sodir bo'lgan avtomobil portlashi oqibatida uch nafar ukrainalik harbiy xizmatchi halok bo'ldi",
-   "summary": "Manbalarning BBCga aytishicha, brigada generali Sergey Sirchenko o'ldirilgan va portlash \"terrorchilik harakati\" deb baholanmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797027716,
-   "date": "2026-12-11"
-  },
-  {
    "title": "AQSh terma jamoasi 2027-yilgi ayollar o'rtasidagi Jahon chempionatida Shvetsiya terma jamoasiga qarshi o'yin o'tkazdi",
    "summary": "AQSh kelasi yil iyun oyida Braziliyada bo'lib o'tadigan 2027-yilgi FIFA ayollar o'rtasidagi jahon chempionati start olganida, H guruhida tanish raqibi Shvetsiya va yana ikkita raqib bilan to'qnash keladi. Qur'a tashlash marosimi va oldinda turgan yo'l haqida nimalarni bilishingiz kerak.",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
@@ -196,9 +206,19 @@
    "summary": "Politsiya juma kuni Miluokidagi Islomiy Dawa markazida sodir bo'lgan otishmaga javoban choralar ko'rmoqda, shahar hokimligi ma'lumotlariga ko'ra, u yerda \"bir nechta qurbonlar\" bo'lishi mumkin.",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797022270,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Eritreya Buyuk Britaniyani vizalarni taqiqlash bo'yicha \"o'zaro choralar\" bilan tahdid qilmoqda",
+   "summary": "Eritreya hukumati Ichki ishlar vazirini migrantlarning qaytishi bo'yicha o'z pozitsiyasini noto'g'ri talqin qilishda aybladi.",
+   "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797017530,
    "date": "2026-12-11"
   },
   {
@@ -212,13 +232,13 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Shri-Lankada suv toshqinlari Maldiv orollariga siklon ta'sir ko'rsatdi",
-   "summary": "Maldiv orollari Kaani sikloni oldidan milliy falokat holatini e'lon qildi.",
-   "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+   "title": "Napoleon qilichi 3,16 million yevroga sotildi, ammo Fransiyada doimiy ravishda qolishi kerak",
+   "summary": "Qilichni Napoleon Bonapart Marengo jangida ko'tarib yurgani aytiladi, bu uning imperatorlikka ko'tarilishida muhim rol o'ynagan.",
+   "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1797008606,
+   "ts": 1797011321,
    "date": "2026-12-11"
   },
   {
@@ -292,16 +312,6 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Netanyaxu Gadi Eisenkot ishonch ovozini qo'lga kiritganidan keyin Isroil bosh vaziri lavozimidan chetlashtirildi",
-   "summary": "Sobiq harbiy boshliq Isroilning eng uzoq vaqt xizmat qilgan bosh vazirini almashtirgandan so'ng, mamlakatning \"yo'nalishini o'zgartirishga\" va'da berdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1796989239,
-   "date": "2026-12-11"
-  },
-  {
    "title": "Buyuk Britaniya iqtisodiyoti oktyabr oyida pasayib ketdi, ammo umumiy o'sish barqaror",
    "summary": "Iqtisodiyot oktyabr oyida o'sishda muvaffaqiyatsizlikka uchradi, bu tahlilchilar kutganidan zaifroq bo'ldi.",
    "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
@@ -340,16 +350,6 @@
    "source": "NPR",
    "ts": 1796981955,
    "date": "2026-12-11"
-  },
-  {
-   "title": "Qonun chiqaruvchilardan 6 nafar amerikalik askarning o'limiga sabab bo'lgan Eronning dastlabki hujumi bo'yicha keskin savollar",
-   "summary": "Senatda general-leytenant Patrik Frankning tasdiqlov eshituvi paytida, unga Quvaytda Eron hujumida olti nafar amerikalik harbiy xizmatchi halok bo'lganida oldingi nazorat roli haqida savollar berildi.",
-   "link": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796943798,
-   "date": "2026-12-10"
   },
   {
    "title": "Jensen Huang qonun chiqaruvchilarga Nvidia AQShdan tashqarida chiplar savdosini qayta ko'rib chiqishini aytdi",
