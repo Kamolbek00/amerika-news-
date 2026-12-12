@@ -1,14 +1,34 @@
 {
- "updated": "2026-12-12 22:46 UTC",
+ "updated": "2026-12-12 23:48 UTC",
  "items": [
   {
-   "title": "Kunning eng yaxshi o'yini",
-   "summary": "Premer-liganing to'rtta o'yinidan olingan eng yaxshi lavhalar, jumladan, \"Chelsi\"ning \"Manchester Siti\"ga qarshi safari.",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m0035m4p?at_medium=RSS&at_campaign=rss",
+   "title": "Greaves Ueyd ustidan qozonilgan yirik g'alaba bilan yanada shon-sharafga erishdi",
+   "summary": "Bo Grivz Jeyms Ueydni 3:0 hisobida mag'lub etib, darts bo'yicha jahon chempionatida ilk g'alabasini qo'lga kiritdi, shu bilan birga, skretch-golfchi Jek Dreyton orzusidagi debyutini o'tkazmoqda.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1797118245,
+   "ts": 1797117919,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "AQSh bo'ylab marhum oshpaz Liang Jie Cayning oilasi uni xotirlash uchun mitinglar o'tkazmoqda, birdamlikka chaqirmoqda",
+   "summary": "Shanba kuni kamida 84 ta shaharda 100 dan ortiq miting bo'lib o'tdi, namoyishchilar \"Jeki\"ning o'ldirilishi uchun javobgarlikni o'z zimmalariga olishni va jamoat xavfsizligini yaxshilashni talab qilishdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797117420,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Shanba kuni erta tongda Serbiya osmonida kuchli portlash sodir bo'ldi",
+   "summary": "NPR muxbiri Feliks Kontreras faxriy jurnalist Gay De Launey bilan Serbiya poytaxti Belgrad yaqinidagi qurol ishlab chiqarish zavodida sodir bo'lgan ulkan portlash haqida suhbatlashdi.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1797117310,
    "date": "2026-12-12"
   },
   {
@@ -22,11 +42,21 @@
    "date": "2026-12-12"
   },
   {
+   "title": "Go'zallik favqulodda vaziyatida she'riyat sizga qanday yordam berishi mumkin",
+   "summary": "NPR muxbiri Feliks Kontreras hayotni she'riyat orqali yanada go'zal qilish haqidagi WBUR podkastidan \"You Could Make This Beautiful\" ko'rsatuvining hamraisi Maggie Smith bilan suhbatlashdi.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797114943,
+   "date": "2026-12-12"
+  },
+  {
    "title": "Nima uchun AOCning Senatga nomzodligi kuzatuvchilar uchun kutilmagan bo'lmadi?",
    "summary": "NPR muxbiri Feliks Kontreras siyosiy muxbirlar, jumladan, Wall Street Journal muxbiri Sabrina Rodriges va Axios muxbiri Xolli Otterbeyn bilan Aleksandriya Okasio-Kortesning Senatga nomzodligining ta'siri haqida suhbatlashmoqda.",
    "link": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "AQSh",
    "source": "NPR",
    "ts": 1797114825,
    "date": "2026-12-12"
@@ -52,6 +82,16 @@
    "date": "2026-12-12"
   },
   {
+   "title": "Drama, betartiblik va noaniqlik - \"Man Siti\" mavsumini yakunlash uchun o'yin",
+   "summary": "\"Manchester Siti\"ning \"Chelsi\"ga qarshi dramatik 3:3 hisobidagi durang o'yini Enzo Mareska jamoasining tartibsiz mavsumini yakunlaydi va 101 daqiqalik o'yin maydonda ham, undan tashqarida ham o'z nazoratining yo'qligini aks ettiradi.",
+   "link": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797110341,
+   "date": "2026-12-12"
+  },
+  {
    "title": "Serbiyadagi portlovchi moddalar zavodidagi portlash oqibatida 11 kishi halok bo'ldi va 1700 dan ortiq kishi jarohat oldi",
    "summary": "Belgrad yaqinidagi Barich shahrida tunda sodir bo'lgan portlashdan so'ng uch kunlik milliy motam e'lon qilindi.",
    "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
@@ -59,16 +99,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797109708,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "\"Man Siti\" so'nggi daqiqalardagi avtogol tufayli \"Chelsi\" bilan oltita golli trillerda durang o'ynadi",
-   "summary": "O'yin tugashiga olti daqiqa qolganida Levi Kolvilning avtogoli \"Manchester Siti\"ga Premer-ligada \"Chelsi\"ga qarshi 3:3 hisobidagi durangni ta'minladi. Ushbu o'yin \"Etihad\" stadionida bo'lib o'tdi va qiziqarli va voqealarga boy bo'ldi.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797109308,
    "date": "2026-12-12"
   },
   {
@@ -82,26 +112,6 @@
    "date": "2026-12-12"
   },
   {
-   "title": "\"Nyukasl\" g'alaba qozondi va \"Ipsvich\" quyi ligaga tushib ketdi",
-   "summary": "Matias Fernandes-Pardo \"Nyukasl\" safida Premer-ligadagi ilk gollarini urdi, mehmon jamoa Portman Roudda \"Ipsvich Taun\"ni 3:0 hisobida mag'lub etdi - bu mag'lubiyat \"Ipsvich\"ni Premer-ligadan tushib ketishga olib keldi.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797105572,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "\"Liverpul\" \"Enfild\"da golsiz durang o'ynadi va \"Lids\"ni mag'lub etdi",
-   "summary": "\"Liverpul\"ning befarq o'yini davom etmoqda, ular Premer-ligada \"Enfild\"da \"Lids Yunayted\" bilan durang o'ynadi.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797105565,
-   "date": "2026-12-12"
-  },
-  {
    "title": "Serbiyadagi portlashdan omon qolganlar uylarni larzaga keltirayotgan qichqiriqlar va portlashlardan uyg'onganliklarini aytishdi",
    "summary": "Mahalliy rasmiyning so'zlariga ko'ra, portlovchi moddalar fabrikasida sodir bo'lgan portlashlar oqibatida kamida 11 kishi halok bo'lgan va 1600 dan ortiq kishi jarohatlangan.",
    "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
@@ -112,13 +122,23 @@
    "date": "2026-12-12"
   },
   {
-   "title": "Belgiya bosh vaziri byudjet muzokaralari muvaffaqiyatsiz tugaganidan keyin iste'foga chiqdi",
-   "summary": "Bart De Vever mamlakat byudjeti bo'yicha bir necha oylik muvaffaqiyatsiz muzokaralardan so'ng iste'foga chiqdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+   "title": "Superb Seyl Dublinda Chempionlar Kubogi trillerida Leinsterni mag'lub etdi",
+   "summary": "\"Sale Sharks\" jamoasi ajoyib o'yin ko'rsatib, Leinsterni hayratda qoldirdi va Irlandiya provinsiyasiga Dublinda bo'lib o'tgan hayajonli birinchi guruh bahsida Chempionlar kubogi guruh bosqichida kamdan-kam uchraydigan mag'lubiyatni taqdim etdi.",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cr9304v4vqzjo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "Sport",
    "source": "BBC",
-   "ts": 1797102184,
+   "ts": 1797103509,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "\"Liverpul\"ning gol urishdagi muammolari Iraola uchun qimmatga tushdi",
+   "summary": "\"Liverpul\" Premer-ligada bu mavsumda to'rtinchi marta \"Enfild\"da \"Lids\" bilan durang o'ynadi va gol ura olmadi. Ularda gol muammosi bormi?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797102204,
    "date": "2026-12-12"
   },
   {
@@ -156,19 +176,9 @@
    "summary": "63 yoshli Puigdemon yaqin vaqtgacha Ispaniya sud tizimidan qochib yurgan edi. U 2017-yilda Kataloniyaning mustaqillik referendumi konstitutsiyaga zid deb topilganidan so'ng Belgiyaning Vaterloo shahriga qochib ketgan.",
    "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797084315,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Perspektiv: Ayolga omar salatini yedirib qo'ying!",
-   "summary": "Moda dizayneri va sotsiolog Nikki Xilton Rotshild qizining sobiq enagasi bir marta restorandan qimmatbaho omar salatini so'raganidan shikoyat qildi va ijtimoiy tarmoqlar bunga qarshi chiqdi.",
-   "link": "https://www.npr.org/2026/12/12/nx-s1-6067192/perspective-let-the-woman-have-her-lobster-salad",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797080400,
    "date": "2026-12-12"
   },
   {
@@ -242,26 +252,6 @@
    "date": "2026-12-12"
   },
   {
-   "title": "Ayollar haydovchilari bu avtorikshalarni yaxshi ko'rishadi. Shahzoda Uilyamning Yer shari mukofoti ham shunday",
-   "summary": "Ushbu elektr riksha ishlab chiqaruvchilari 2026-yilgi Earthshot mukofoti sovrindorlaridan biri edi. U benzinli versiyasi kabi ifloslantirmaydi. Haydovchilar yoqilg'iga pul tejashni yaxshi ko'radilar. Erkaklar ustunlik qiladigan kasbda, w",
-   "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797069600,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Serbiyadagi portlovchi moddalar zavodida sodir bo'lgan kuchli portlash qurbonlar va yuzlab odamlarning jarohatlanishiga sabab bo'ldi",
-   "summary": "Serbiya poytaxti yaqinidagi portlovchi moddalar zavodida sodir bo'lgan kuchli portlash qurbonlar, yuzlab odamlarning jarohatlanishi, uylarning vayron bo'lishiga va majburiy evakuatsiyaga sabab bo'ldi.",
-   "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797067081,
-   "date": "2026-12-12"
-  },
-  {
    "title": "Lego egasi Buyuk Britaniyadagi tematik park gigantini sotib olishga tayyorlanmoqda",
    "summary": "Lego bosh kompaniyasi Kirkbi o'ziga tegishli bo'lmagan Merlin aksiyalarining 52,5 foizini sotib olishga tayyorlanmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
@@ -270,6 +260,16 @@
    "source": "BBC",
    "ts": 1797060338,
    "date": "2026-12-12"
+  },
+  {
+   "title": "Miluoki Islom markazidagi otishma haqida nimalarni bilamiz",
+   "summary": "Mahalliy huquqni muhofaza qilish organlarining ma'lumotlariga ko'ra, Viskonsin shtatining Miluoki shahridagi Islom da'vo markazida sodir bo'lgan otishma oqibatida kamida ikki kishi, jumladan, otishmada gumon qilingan shaxs ham halok bo'lgan.",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797029903,
+   "date": "2026-12-11"
   },
   {
    "title": "To'qqiz kun davomida millionlab amerikaliklar pensiya hisoblaridan mahrum bo'lishdi",
