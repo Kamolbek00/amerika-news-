@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-11 23:41 UTC",
+ "updated": "2026-12-12 00:50 UTC",
  "items": [
+  {
+   "title": "Ryanair yarim million yo'lovchiga ta'sir ko'rsatgan ma'lumotlarning o'g'irlanishi haqida xabar berdi",
+   "summary": "Buyuk Britaniyaning Gumtree savdo platformasi ham shaxsiy mijozlar ma'lumotlariga ta'sir qiluvchi \"kiberxavfsizlik hodisasi\" haqida xabar berdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797035284,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Miluoki masjidida \"musulmon jamoasiga qaratilgan hujum\" oqibatida bir kishi halok bo'ldi",
+   "summary": "Qurolli shaxs tomonidan otib o'ldirilgan 19 yoshli gumondor svastika tasvirlangan zirhli kiyim kiygan edi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797033189,
+   "date": "2026-12-11"
+  },
   {
    "title": "Ringda yurish soat nechada? Fury va Joshua o'rtasidagi jang haqida bilishingiz kerak bo'lgan barcha narsalar",
    "summary": "Kardiffda Tayson Fyuri va Entoni Joshua o'rtasidagi WBA \"super\" og'ir vazn toifasidagi jahon chempioni unvoni uchun jang haqida bilishingiz kerak bo'lgan barcha narsalar.",
@@ -12,40 +32,30 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Kanadalik Karni va Hindistonlik Modi uzilgan aloqalarni qanday tiklamoqda",
-   "summary": "Modi o'n yildan ortiq vaqt ichida Kanadaga birinchi rasmiy tashrifini boshlar ekan, ikki yetakchi savdo aloqalarini ikki tomonlama murakkab masalalardan ustun qo'ydi.",
-   "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797032234,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Two people dead, including suspect, in shooting at a Milwaukee mosque",
-   "summary": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement.",
+   "title": "Miluoki masjidida sodir bo'lgan otishmada ikki kishi, jumladan, gumondor halok bo'ldi",
+   "summary": "Mahalliy huquqni muhofaza qilish organlarining ma'lumotlariga ko'ra, Viskonsin shtatining Miluoki shahridagi Islom da'vo markazida sodir bo'lgan otishma oqibatida kamida ikki kishi, jumladan, otishmada gumon qilingan shaxs ham halok bo'lgan.",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
-   "ok": false,
+   "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797029903,
    "date": "2026-12-11"
   },
   {
-   "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
-   "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
+   "title": "To'qqiz kun davomida millionlab amerikaliklar pensiya hisoblaridan mahrum bo'lishdi",
+   "summary": "Principal Financial Group elektr uzilishi tafsilotlarini oshkor qilmadi va bu ba'zi tanqidlarga sabab bo'ldi.",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797029894,
    "date": "2026-12-11"
   },
   {
-   "title": "Littler sweeps past Kist to start Worlds title defence",
-   "summary": "Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.",
+   "title": "Littler Kistni mag'lub etib, jahon chempionligini himoya qilishni boshladi",
+   "summary": "Lyuk Littler PDC Jahon chempionati chempionligi himoyasini Kristian Kist ustidan 3:0 hisobidagi ishonchli g'alaba bilan boshladi.",
    "link": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797029534,
@@ -92,16 +102,6 @@
    "date": "2026-12-11"
   },
   {
-   "title": "\"Nortgempton\" Chempionlar Kubogida \"Stade\"da g'alaba qozondi",
-   "summary": "\"Nortgempton\" Chempionlar Kubogining pley-off bosqichiga yaqinlashmoqda, yosh hujumchilar Archie McParland va James Pater Parijdagi \"Stad Francais\"ga qarshi safarda qiyin g'alabani qo'lga kiritdilar.",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cry495gz4ldgo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797026505,
-   "date": "2026-12-11"
-  },
-  {
    "title": "Millionlab amerikaliklar pensiya hisoblaridan pullarini o'chirib qo'yishdi",
    "summary": "Millionlab amerikaliklar to'qqiz kundan beri pensiya hisoblaridan pul ololmagan. Principal kompaniyasi shaffoflikning yo'qligi uchun tanqid qilinmoqda.",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts",
@@ -129,16 +129,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797025755,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Ryanair yarim million yo'lovchiga ta'sir ko'rsatgan ma'lumotlarning o'g'irlanishi haqida xabar berdi",
-   "summary": "Buyuk Britaniyaning Gumtree savdo platformasi ham shaxsiy mijozlar ma'lumotlariga ta'sir qiluvchi \"kiberxavfsizlik hodisasi\" haqida xabar berdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797024147,
    "date": "2026-12-11"
   },
   {
@@ -339,6 +329,16 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796981955,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Dunyo Kardiffning birinchi Britaniya jangi uchun to'xtaganida",
+   "summary": "Tayson Fyuri va Entoni Joshua o'rtasidagi jangdan oldin, Kardiff 1993-yilda Frank Bruno va Lennoks Lyuis o'rtasidagi jahon chempioni unvoniga sazovor bo'lgan jangning ajoyib hikoyasi uchun sahna bo'lgan.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1796978859,
    "date": "2026-12-11"
   },
   {
