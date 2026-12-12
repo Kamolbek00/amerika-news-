@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-12 00:50 UTC",
+ "updated": "2026-12-12 02:51 UTC",
  "items": [
   {
-   "title": "Ryanair yarim million yo'lovchiga ta'sir ko'rsatgan ma'lumotlarning o'g'irlanishi haqida xabar berdi",
-   "summary": "Buyuk Britaniyaning Gumtree savdo platformasi ham shaxsiy mijozlar ma'lumotlariga ta'sir qiluvchi \"kiberxavfsizlik hodisasi\" haqida xabar berdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "title": "Senat AQSh hukumati faoliyatining to'xtatilishining oldini olishga yaqinlashmoqda",
+   "summary": "Senat Vakillar palatasi tomonidan allaqachon qabul qilingan xarajatlar to'g'risidagi qonun loyihasini ilgari surdi va juma kuni kechqurun yakuniy ovoz berish uchun yo'l ochdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "AQSh",
    "source": "BBC",
-   "ts": 1797035284,
+   "ts": 1797041816,
    "date": "2026-12-12"
   },
   {
@@ -18,8 +18,28 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1797033189,
-   "date": "2026-12-11"
+   "ts": 1797038730,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Jeyms Bond, keting: Kanada nihoyat o'zining haqiqiy josuslariga ega bo'ldi",
+   "summary": "Kanada shu paytgacha G7 mamlakatlari orasida xorijiy inson razvedkasi agentligiga ega bo'lmagan yagona davlat bo'lib kelgan.",
+   "link": "https://www.bbc.co.uk/news/articles/ckx28v2x3vzvo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797036633,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Ryanair yarim million yo'lovchiga ta'sir ko'rsatgan ma'lumotlarning o'g'irlanishi haqida xabar berdi",
+   "summary": "Buyuk Britaniyaning Gumtree savdo platformasi ham shaxsiy mijozlar ma'lumotlariga ta'sir qiluvchi \"kiberxavfsizlik hodisasi\" haqida xabar berdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797035284,
+   "date": "2026-12-12"
   },
   {
    "title": "Ringda yurish soat nechada? Fury va Joshua o'rtasidagi jang haqida bilishingiz kerak bo'lgan barcha narsalar",
@@ -36,7 +56,7 @@
    "summary": "Mahalliy huquqni muhofaza qilish organlarining ma'lumotlariga ko'ra, Viskonsin shtatining Miluoki shahridagi Islom da'vo markazida sodir bo'lgan otishma oqibatida kamida ikki kishi, jumladan, otishmada gumon qilingan shaxs ham halok bo'lgan.",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "AQSh",
    "source": "NPR",
    "ts": 1797029903,
    "date": "2026-12-11"
@@ -126,7 +146,7 @@
    "summary": "Nvidia rahbarining AQSh qonun chiqaruvchilariga bergan ko'rsatmasi uning milliy xavfsizlik masalalariga yondashuvi borasida ko'proq savollarni tug'dirdi.",
    "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797025755,
    "date": "2026-12-11"
@@ -159,26 +179,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797022270,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Senat AQSh hukumati faoliyatining to'xtatilishining oldini olishga yaqinlashmoqda",
-   "summary": "Senat Vakillar palatasi tomonidan allaqachon qabul qilingan xarajatlar to'g'risidagi qonun loyihasini ilgari surdi va juma kuni kechqurun yakuniy ovoz berish uchun yo'l ochdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797018496,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Sport romantikasi hozirda katta yutuqlarga erishmoqda — va real hayotdagi jamoalar bundan pul ishlashga harakat qilmoqdalar",
-   "summary": "Bepul boshli futbolkalar va futbolkalarni almashtiring! Erkaklar sporti jamoalari yangi muxlislar va daromad olish umidida badiiy adabiyotga - asosan romantika va fantastikaga - murojaat qilmoqdalar.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797015745,
    "date": "2026-12-11"
   },
   {
@@ -302,9 +302,9 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Potentsial yopilish xavfi mavjud bo'lganligi sababli, Senat hukumatni moliyalashtirish to'g'risidagi qonun loyihasi bo'yicha ovoz beradi",
-   "summary": "Agar Senat shu hafta boshida Vakillar palatasi tomonidan tasdiqlangan moliyalashtirish chorasini qabul qilmasa, juma kuni kun oxirida hukumatning mablag'lari tugaydi.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+   "title": "Federal THC taqiqi mijozlar va biznes uchun shov-shuvga sabab bo'lmoqda",
+   "summary": "Kannabisdan olingan THC ni o'z ichiga olgan mahsulotlarga yangi federal taqiq kuchga kirmoqda va kannabis ichimliklari va iste'mol qilinadigan mahsulotlar uchun ko'p avlodli gullab-yashnayotgan bozorni yaratgan bo'shliqni yopmoqda.",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
@@ -312,9 +312,9 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Federal THC taqiqi mijozlar va biznes uchun shov-shuvga sabab bo'lmoqda",
-   "summary": "Kannabisdan olingan THC ni o'z ichiga olgan mahsulotlarga yangi federal taqiq kuchga kirmoqda va kannabis ichimliklari va iste'mol qilinadigan mahsulotlar uchun ko'p avlodli gullab-yashnayotgan bozorni yaratgan bo'shliqni yopmoqda.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+   "title": "Potentsial yopilish xavfi mavjud bo'lganligi sababli, Senat hukumatni moliyalashtirish to'g'risidagi qonun loyihasi bo'yicha ovoz beradi",
+   "summary": "Agar Senat shu hafta boshida Vakillar palatasi tomonidan tasdiqlangan moliyalashtirish chorasini qabul qilmasa, juma kuni kun oxirida hukumatning mablag'lari tugaydi.",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
@@ -342,14 +342,14 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Rojdestvo bayramlaridan tortib, ishdan ketishgacha: Siz har doim ish joyidagi ijtimoiy tarmoqlarga borishingiz kerakmi?",
-   "summary": "Norasmiy ichimlik yoki taom bo'ladimi, yoki uyushgan ishchi ijtimoiy tadbir yoki Rojdestvo bayrami bo'ladimi, ishdan tashqari hamkasblaringiz bilan vaqt o'tkazish fikrlarni ikkiga bo'lishi mumkin.",
-   "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+   "title": "Qonun chiqaruvchilardan 6 nafar amerikalik askarning o'limiga sabab bo'lgan Eronning dastlabki hujumi bo'yicha keskin savollar",
+   "summary": "Senatda general-leytenant Patrik Frankning tasdiqlov eshituvi paytida, unga Quvaytda Eron hujumida olti nafar amerikalik harbiy xizmatchi halok bo'lganida oldingi nazorat roli haqida savollar berildi.",
+   "link": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers",
    "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796947296,
-   "date": "2026-12-11"
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1796943798,
+   "date": "2026-12-10"
   },
   {
    "title": "Jensen Huang qonun chiqaruvchilarga Nvidia AQShdan tashqarida chiplar savdosini qayta ko'rib chiqishini aytdi",
