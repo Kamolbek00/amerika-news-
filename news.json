@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-12 15:45 UTC",
+ "updated": "2026-12-12 16:50 UTC",
  "items": [
+  {
+   "title": "Serbiyadagi portlashdan omon qolganlar uylarni larzaga keltirayotgan qichqiriqlar va portlashlardan uyg'onganliklarini aytishdi",
+   "summary": "Mahalliy rasmiyning so'zlariga ko'ra, portlovchi moddalar fabrikasida sodir bo'lgan portlashlar oqibatida kamida 11 kishi halok bo'lgan va 1600 dan ortiq kishi jarohatlangan.",
+   "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797094000,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Belgiya bosh vaziri byudjet muzokaralari muvaffaqiyatsiz tugaganidan keyin iste'foga chiqdi",
+   "summary": "Bart De Vever mamlakat byudjeti bo'yicha bir necha oylik muvaffaqiyatsiz muzokaralardan so'ng iste'foga chiqdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797093665,
+   "date": "2026-12-12"
+  },
   {
    "title": "Miluoki masjidida \"musulmon jamoasiga qaratilgan hujum\" oqibatida bir kishi halok bo'ldi",
    "summary": "Qurolli shaxs tomonidan otib o'ldirilgan 19 yoshli gumondor svastika tasvirlangan zirhli kiyim kiygan edi.",
@@ -19,16 +39,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797084315,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Kataloniyaning sobiq separatist yetakchisi o'z joniga qasd qilishdan Ispaniyaga qaytdi",
-   "summary": "Karles Puchdemont 2017-yilda mintaqaviy hukumat mustaqillik referendumini tashkil qilganidan keyin hibsga olinmaslik uchun Belgiyaga qochib ketgan edi.",
-   "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797083791,
    "date": "2026-12-12"
   },
   {
@@ -162,6 +172,16 @@
    "date": "2026-12-12"
   },
   {
+   "title": "\"Bu juda og'riqli\" - ta'sirchan Joshua Fyurini mag'lub etgani haqida mulohaza yuritadi",
+   "summary": "Entoni Joshua Tayson Fyurini mag'lub etgani haqida eslaydi, avtohalokatda yo'qotgan do'stlarini xotirlaydi va nafaqaga chiqishga tayyor emasligini aytadi.",
+   "link": "https://www.bbc.co.uk/sport/boxing/videos/ck0jxl914w7go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797066739,
+   "date": "2026-12-12"
+  },
+  {
    "title": "O'smir super yulduz Lamine Yamal charchoq xavfi ostidami?",
    "summary": "\"Barselona\" va Ispaniya terma jamoasida Lamine Yamal kabi avlodlar iste'dodi bor, ammo jismoniy holati bilan bog'liq muammolarning tobora ortib borayotgani va katta ish yuki uning faoliyati qanchalik ehtiyotkorlik bilan boshqarilayotgani haqida savollar tug'dirmoqda.",
    "link": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss",
@@ -172,16 +192,6 @@
    "date": "2026-12-12"
   },
   {
-   "title": "Gotye Doechini \"Someon That I Used To Know\" filmidan namunalar uchun sudga berdi",
-   "summary": "Xonandaning ta'kidlashicha, uning qo'shig'i hech qachon reperning \"Anxiety\" xit qo'shig'ida foydalanish uchun tegishli litsenziyaga ega bo'lmagan.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797061328,
-   "date": "2026-12-12"
-  },
-  {
    "title": "Fury va Joshua - bir davrning oxiri, lekin vidolashuv boksi istagan narsa emas",
    "summary": "Kal Sajadning yozishicha, Entoni Joshua va Tayson Fyuri Britaniya og'ir vazn toifasidagi boksning oltin davrini boshlab berishdi, ammo bu xayrlashuv boksi istalganidek emas edi.",
    "link": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
@@ -189,16 +199,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797056490,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Joshua Fyurini mag'lub etdi, Kardiff superjangi esa kutilmaganda yakunlandi",
-   "summary": "Kardiffda bo'lib o'tgan kutilmagan kechada Entoni Joshua bokschi Tayson Fyurini mag'lub etib, uch karra og'ir vazn toifasidagi jahon chempioni bo'ldi. Britaniya boksning zamonaviy raqobati xor bilan yakunlandi.",
-   "link": "https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797049810,
    "date": "2026-12-12"
   },
   {
