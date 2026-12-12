@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-12 19:12 UTC",
+ "updated": "2026-12-12 20:38 UTC",
  "items": [
+  {
+   "title": "Yilning eng katta meteor yomg'irlaridan biri yakshanba kuni eng yuqori cho'qqisiga chiqadi. Uni qanday ko'rish mumkin",
+   "summary": "NASA ma'lumotlariga ko'ra, yulduz kuzatuvchilari eng yaxshi sharoitlarda soatiga 50 dan 150 gacha Geminid meteoritlarini ko'rishlari mumkin.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797106828,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Lyuis-Potter Tuxel oldida e'tiborni tortadi",
+   "summary": "\"Brentford\" himoyachisi Kin Lyuis-Potter \"Fulxem\"ga qarshi o'yinda Angliya terma jamoasi bosh murabbiyi Tomas Tuxel darvozasiga gol urib, diqqatga sazovor o'yin ko'rsatdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c3qj5x9r1w2yo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797105298,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Serbiyadagi portlashdan omon qolganlar uylarni larzaga keltirayotgan qichqiriqlar va portlashlardan uyg'onganliklarini aytishdi",
+   "summary": "Mahalliy rasmiyning so'zlariga ko'ra, portlovchi moddalar fabrikasida sodir bo'lgan portlashlar oqibatida kamida 11 kishi halok bo'lgan va 1600 dan ortiq kishi jarohatlangan.",
+   "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797104203,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Rojers va Palmer sobiq klubiga qarshi ajoyib o'ynaydi - \"Man Siti\" va \"Chelsi\" o'yinchilarining reytingi",
+   "summary": "\"Manchester Siti\" va \"Chelsi\" futbolchilari Premer-liganing 3:3 hisobidagi hayajonli o'yiniga qanday baho berishdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797104089,
+   "date": "2026-12-12"
+  },
   {
    "title": "\"Liverpul\"ning gol urishdagi muammolari Iraola uchun qimmatga tushdi",
    "summary": "\"Liverpul\" Premer-ligada bu mavsumda to'rtinchi marta \"Enfild\"da \"Lids\" bilan durang o'ynadi va gol ura olmadi. Ularda gol muammosi bormi?",
@@ -19,16 +59,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797102184,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "\"Achinarli\" va \"xo'rlovchi\" - mag'lubiyatdan keyin O'Nilga bosim kuchayadi",
-   "summary": "\"Ipsvich\"ning \"Nyukasl\"ga qarshi himoyasi \"achinarli\" va \"xo'rlovchi\" deb ta'riflanmoqda, chunki bosh murabbiy Gari O'Nilning so'nggi mag'lubiyatidan keyin unga bosim kuchaymoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797101490,
    "date": "2026-12-12"
   },
   {
@@ -52,13 +82,13 @@
    "date": "2026-12-12"
   },
   {
-   "title": "Serbiyadagi portlashdan omon qolganlar uylarni larzaga keltirayotgan qichqiriqlar va portlashlardan uyg'onganliklarini aytishdi",
-   "summary": "Mahalliy rasmiyning so'zlariga ko'ra, portlovchi moddalar fabrikasida sodir bo'lgan portlashlar oqibatida kamida 11 kishi halok bo'lgan va 1600 dan ortiq kishi jarohatlangan.",
-   "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+   "title": "Serbiyadagi portlovchi moddalar zavodidagi portlash oqibatida 11 kishi halok bo'ldi va 1700 dan ortiq kishi jarohat oldi",
+   "summary": "Belgrad yaqinidagi Barich shahrida tunda sodir bo'lgan portlashdan so'ng uch kunlik milliy motam e'lon qilindi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1797098670,
+   "ts": 1797099340,
    "date": "2026-12-12"
   },
   {
@@ -99,26 +129,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797080400,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "G'azolik shifokorlar Isroil havo hujumida halok bo'lgan onadan tug'ilgan chaqaloqni qutqarib qolishdi",
-   "summary": "So'nggi hujumlar Isroilning yangi bosh vaziri Gadi Eisenkotning kelishiga nisbatan ehtiyotkorlik bilan optimizm tuyg'usini barbod qildi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797079479,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Miluoki masjididagi otishma nishonga olingan hujum bo'lgan; politsiya gumondor voqea joyida o'ldirilganini aytdi",
-   "summary": "Politsiya ma'lumotlariga ko'ra, juma kuni Viskonsin shtatining Miluoki shahridagi masjidda sodir bo'lgan otishma aniq maqsadli hujum bo'lgan. Politsiyaning ta'kidlashicha, otishma uyushtirgan shaxs voqea joyida kimdir tomonidan o'ldirilgan.",
-   "link": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797079244,
    "date": "2026-12-12"
   },
   {
@@ -219,16 +229,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797060338,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Fury va Joshua - bir davrning oxiri, lekin vidolashuv boksi istagan narsa emas",
-   "summary": "Kal Sajadning yozishicha, Entoni Joshua va Tayson Fyuri Britaniya og'ir vazn toifasidagi boksning oltin davrini boshlab berishdi, ammo bu xayrlashuv boksi istalganidek emas edi.",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797056490,
    "date": "2026-12-12"
   },
   {
