@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-12 11:52 UTC",
+ "updated": "2026-12-12 13:13 UTC",
  "items": [
   {
-   "title": "\"Bu falokat\": Serbiyadagi portlovchi moddalar zavodida portlash sodir bo'ldi",
-   "summary": "Mahalliy rasmiylarning so'zlariga ko'ra, bir qancha odamlar halok bo'lgan va yuzlab odamlar jarohatlangan.",
-   "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+   "title": "Perspektiv: Ayolga omar salatini yedirib qo'ying!",
+   "summary": "Moda dizayneri va sotsiolog Nikki Xilton Rotshild qizining sobiq enagasi bir marta restorandan qimmatbaho omar salatini so'raganidan shikoyat qildi va ijtimoiy tarmoqlar bunga qarshi chiqdi.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6067192/perspective-let-the-woman-have-her-lobster-salad",
    "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797075193,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797080400,
    "date": "2026-12-12"
   },
   {
@@ -18,7 +18,77 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1797074739,
+   "ts": 1797079479,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Senat vaqtinchalik qonun loyihasini qabul qildi, bu hukumatning yopilishiga to'sqinlik qildi",
+   "summary": "Senat mart oyining o'rtalarigacha hukumatni moliyalashtirishga ovoz berganidan so'ng, federal hukumat juma kuni moliyalashtirishni tugatib qo'yishdan ozgina qochdi.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797079242,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "BMT yangi yilga bosh kotibsiz kiradimi?",
+   "summary": "Xavfsizlik Kengashi nihoyat keyingi Bosh kotib kim bo'lishi kerakligi borasida kelishuvga erishadimi yoki yangi yilda jahon tashkiloti yetakchisiz qoladimi? Bu savolni ko'plab BMT kuzatuvchilari shu kunlarda bermoqda.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1797079241,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Xakerlar ish haqi va ishsizlik kabi davlat xizmatlarini nishonga olishmoqda, chunki sun'iy intellekt kamchiliklarni aniqlamoqda",
+   "summary": "Xakerlar sun'iy intellekt raqamli zaifliklarni fosh qilayotgan bir paytda, ishsizlik sug'urtasidan tortib ish haqi to'lovlarigacha bo'lgan davlat xizmatlarini nishonga olishmoqda.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1797079239,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Siyosat haftasi: Hukumat xarajatlari to'g'risidagi qonun loyihasi qabul qilindi; Nvidia bosh direktori Vakillar palatasida ko'rsatma berdi",
+   "summary": "Biz hukumat xarajatlari to'g'risidagi qonun loyihasini, shuningdek, Nvidia bosh direktori Jensen Huangning shu hafta Vakillar palatasi razvedka qo'mitasi oldida bo'lib o'tgan yopiq eshiklar ortidagi eshituvi haqida bilganlarimizni ko'rib chiqamiz.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6070616/week-in-politics-government-spending-bill-passes-nvidia-ceo-testifies-to-house",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797079231,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Kataloniyaning sobiq separatist yetakchisi o'z joniga qasd qilishdan Ispaniyaga qaytdi",
+   "summary": "Karles Puchdemont 2017-yilda mintaqaviy hukumat mustaqillik referendumini tashkil qilganidan keyin hibsga olinmaslik uchun Belgiyaga qochib ketgan edi.",
+   "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797078830,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Ma'lumotlar markazlari ko'zni qamashtiradi. Yaxshiroq dizayn nafaqat tashqi ko'rinishiga yordam berishi mumkin",
+   "summary": "Virjiniyadagi yorqin moviy devorlardan tortib, Ogayo shtatidagi omborxonadan ilhomlangan sidinggacha, ishlab chiquvchilar ulkan ma'lumotlar markazlarini yanada jozibador qilishga harakat qilmoqdalar. Ammo mutaxassislar va qo'shnilar yaxshi dizayn kosmetikadan tashqariga chiqishi kerakligini aytishmoqda.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797076800,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "\"Bu falokat\": Serbiyadagi portlovchi moddalar zavodida portlash sodir bo'ldi",
+   "summary": "Mahalliy rasmiylarning so'zlariga ko'ra, bir qancha odamlar halok bo'lgan va yuzlab odamlar jarohatlangan.",
+   "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797075193,
    "date": "2026-12-12"
   },
   {
@@ -42,9 +112,9 @@
    "date": "2026-12-12"
   },
   {
-   "title": "Ayollar haydovchilari bu avtorikshalarni yaxshi ko'rishadi. Shahzoda Uilyamning Yer shari mukofoti ham shunday",
-   "summary": "Ushbu elektr riksha ishlab chiqaruvchilari 2026-yilgi Earthshot mukofoti sovrindorlaridan biri edi. U benzinli versiyasi kabi ifloslantirmaydi. Haydovchilar yoqilg'iga pul tejashni yaxshi ko'radilar. Erkaklar ustunlik qiladigan kasbda, w",
-   "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+   "title": "Ovqatlanish buzilishi bo'lgan odamlar sun'iy intellekt chatbotlariga murojaat qilganda, \"kasal tanlovlar\" yuz berishi mumkin",
+   "summary": "Ovqatlanish buzilishlari bo'yicha milliy alyans ishonch telefoniga chatbotlar ularning ovqatlanish tartibsizligini kuchaytirganini aytib, tobora ko'proq odamlar qo'ng'iroq qilmoqda.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
    "ok": true,
    "cat": "AQSh",
    "source": "NPR",
@@ -52,9 +122,9 @@
    "date": "2026-12-12"
   },
   {
-   "title": "Ovqatlanish buzilishi bo'lgan odamlar sun'iy intellekt chatbotlariga murojaat qilganda, \"kasal tanlovlar\" yuz berishi mumkin",
-   "summary": "Ovqatlanish buzilishlari bo'yicha milliy alyans ishonch telefoniga chatbotlar ularning ovqatlanish tartibsizligini kuchaytirganini aytib, tobora ko'proq odamlar qo'ng'iroq qilmoqda.",
-   "link": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
+   "title": "Ayollar haydovchilari bu avtorikshalarni yaxshi ko'rishadi. Shahzoda Uilyamning Yer shari mukofoti ham shunday",
+   "summary": "Ushbu elektr riksha ishlab chiqaruvchilari 2026-yilgi Earthshot mukofoti sovrindorlaridan biri edi. U benzinli versiyasi kabi ifloslantirmaydi. Haydovchilar yoqilg'iga pul tejashni yaxshi ko'radilar. Erkaklar ustunlik qiladigan kasbda, w",
+   "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
    "ok": true,
    "cat": "AQSh",
    "source": "NPR",
@@ -66,7 +136,7 @@
    "summary": "Serbiya poytaxti yaqinidagi portlovchi moddalar zavodida sodir bo'lgan kuchli portlash qurbonlar, yuzlab odamlarning jarohatlanishi, uylarning vayron bo'lishiga va majburiy evakuatsiyaga sabab bo'ldi.",
    "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797067081,
    "date": "2026-12-12"
@@ -146,7 +216,7 @@
    "summary": "Mahalliy huquqni muhofaza qilish organlarining ma'lumotlariga ko'ra, Viskonsin shtatining Miluoki shahridagi Islom da'vo markazida sodir bo'lgan otishma oqibatida kamida ikki kishi, jumladan, otishmada gumon qilingan shaxs ham halok bo'lgan.",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797029903,
    "date": "2026-12-11"
@@ -252,16 +322,6 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Napoleon qilichi 3,16 million yevroga sotildi, ammo Fransiyada doimiy ravishda qolishi kerak",
-   "summary": "Qilichni Napoleon Bonapart Marengo jangida ko'tarib yurgani aytiladi, bu uning imperatorlikka ko'tarilishida muhim rol o'ynagan.",
-   "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797011321,
-   "date": "2026-12-11"
-  },
-  {
    "title": "“Axloqiy xaker” tomonidan fosh qilingan kamchiliklar tobora zaiflashib borayotgan kibertizimlarni taʼkidlamoqda",
    "summary": "Eaton Zveare - jinoyatchilardan oldin zaif tomonlarini topishga harakat qiladigan xaker - ammo sun'iy intellekt o'yinni o'zgartirmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
@@ -279,16 +339,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797004955,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Indoneziya hukumati fitna haqidagi taxminlarni tekshirayotgan bir paytda yangi vitse-prezidentni sayladi",
-   "summary": "Bu harakat Prabovo hokimiyatni mustahkamlashga intilayotgan bir paytda kengroq qayta tashkil etishning bir qismidir. Widodoning bir nechta yuqori lavozimli ittifoqchilari Prabovoning qo'ng'iroqlarini josuslik qilganlikda gumon qilinmoqda.",
-   "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796997339,
    "date": "2026-12-11"
   },
   {
@@ -312,16 +362,6 @@
    "date": "2026-12-11"
   },
   {
-   "title": "Eisenkot Isroilning yangi bosh vaziri bo'ldi. Va nima uchun Dayan Rem shifokor yordami bilan o'limni xohlaydi",
-   "summary": "Isroil yangi hukumatni ma'qulladi, ammo Netanyaxu uni ag'darishga va'da berdi. Dayan Rem esa saraton kasalligi tashxisi qo'yilganidan keyin o'z qarorini tushuntirib, qolgan vaqtini qanday qadrlashni xohlayotgani bilan o'rtoqlashdi.",
-   "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796991270,
-   "date": "2026-12-11"
-  },
-  {
    "title": "Buyuk Britaniya iqtisodiyoti oktyabr oyida pasayib ketdi, ammo umumiy o'sish barqaror",
    "summary": "Iqtisodiyot oktyabr oyida o'sishda muvaffaqiyatsizlikka uchradi, bu tahlilchilar kutganidan zaifroq bo'ldi.",
    "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
@@ -329,26 +369,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1796983671,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Potentsial yopilish xavfi mavjud bo'lganligi sababli, Senat hukumatni moliyalashtirish to'g'risidagi qonun loyihasi bo'yicha ovoz beradi",
-   "summary": "Agar Senat shu hafta boshida Vakillar palatasi tomonidan tasdiqlangan moliyalashtirish chorasini qabul qilmasa, juma kuni kun oxirida hukumatning mablag'lari tugaydi.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796983200,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Federal THC taqiqi mijozlar va biznes uchun shov-shuvga sabab bo'lmoqda",
-   "summary": "Kannabisdan olingan THC ni o'z ichiga olgan mahsulotlarga yangi federal taqiq kuchga kirmoqda va kannabis ichimliklari va iste'mol qilinadigan mahsulotlar uchun ko'p avlodli gullab-yashnayotgan bozorni yaratgan bo'shliqni yopmoqda.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1796983200,
    "date": "2026-12-11"
   },
   {
@@ -372,16 +392,6 @@
    "date": "2026-12-10"
   },
   {
-   "title": "G'arbning keraksiz kiyimlari ikkinchi hayotni boshlaydigan Nayrobi bozoridan salomlar",
-   "summary": "Xayriya qutisiga tashlagan kiyimlaringiz qayerga ketishi haqida o'ylab ko'rganmisiz? Ulardan ba'zilari - jinsi shimlar, kapshonli shimlar, to'y liboslari, hatto qishki qo'lqoplar - Nayrobidagi Gikomba bozoriga keladi va \"yangi ikkinchi darajali\" sifatida sotiladi.",
-   "link": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1796914739,
-   "date": "2026-12-10"
-  },
-  {
    "title": "Nvidia Jensen Huangning ishqiy munosabatlaridan keyin maoshini 1 dollargacha qisqartirdi va sun'iy intellekt chip ishlab chiqaruvchisiga qaytdi",
    "summary": "Kompaniya tartibga solish to'g'risidagi hujjatda Huang shuningdek, 189 million dollarlik aksiyalarni musodara qilganini va milliy xavfsizlik mojarosi kuchayib borayotgan bir paytda ko'plab federal va shtat tekshiruvlari olib borilayotganini aytdi.",
    "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
@@ -389,16 +399,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1796860059,
-   "date": "2026-12-09"
-  },
-  {
-   "title": "NSA va AI kompaniyalari internet shifrlash haqida ogohlantirgandan so'ng, texnologiya sohasida bir haftalik noaniqlik",
-   "summary": "\"Machine Gods\" boshlovchilari Kevin Roose va Casey Newton NSA va yetakchi AI kompaniyalari an'anaviy internet shifrlash tez orada zaif bo'lishi mumkinligi haqida ogohlantirishlar berganidan so'ng, texnologiya sohasidagi bir haftalik noaniqlikni umumlashtirdilar.",
-   "link": "https://www.npr.org/2026/12/09/nx-s1-6069845/a-week-of-uncertainty-in-tech-after-nsa-and-ai-companies-warn-about-internet-encryption",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1796852311,
    "date": "2026-12-09"
   },
   {
