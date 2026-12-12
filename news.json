@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-12 21:46 UTC",
+ "updated": "2026-12-12 22:46 UTC",
  "items": [
+  {
+   "title": "Kunning eng yaxshi o'yini",
+   "summary": "Premer-liganing to'rtta o'yinidan olingan eng yaxshi lavhalar, jumladan, \"Chelsi\"ning \"Manchester Siti\"ga qarshi safari.",
+   "link": "https://www.bbc.co.uk/iplayer/episode/m0035m4p?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797118245,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Kiyevga hujumlar kuchayib borayotgan bir paytda, Rossiya diplomatlar o'zlarini xavf ostida qolayotganini aytmoqda",
+   "summary": "Rossiyaning Kiyev markaziga raketa va reaktiv dvigatelli dron hujumlarining kuchayishi Ukraina poytaxti aholisi, jumladan, elchixonalari shikastlangan diplomatlar hayotini xavfli darajada oldindan aytib bo'lmaydigan holga keltirdi.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1797114946,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Nima uchun AOCning Senatga nomzodligi kuzatuvchilar uchun kutilmagan bo'lmadi?",
+   "summary": "NPR muxbiri Feliks Kontreras siyosiy muxbirlar, jumladan, Wall Street Journal muxbiri Sabrina Rodriges va Axios muxbiri Xolli Otterbeyn bilan Aleksandriya Okasio-Kortesning Senatga nomzodligining ta'siri haqida suhbatlashmoqda.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797114825,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Merilend shtati ish haqi va imtiyozlar tufayli kiberxavfsizlik muammosi tufayli favqulodda holat e'lon qildi",
+   "summary": "O'ndan ortiq shtatlar ishsizlik nafaqalari yoki ish haqi tizimlariga raqamli tahdidlarga duch kelayotgan bir paytda, Merilend gubernatori muammoga javoban favqulodda holat e'lon qildi.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1797114824,
+   "date": "2026-12-12"
+  },
+  {
+   "title": "Yaqinda shtatlarning aksariyatini demokrat gubernatorlar boshqaradi",
+   "summary": "Yanvar oyida oraliq saylovlarda yirik g'alabalarga erishganidan so'ng, shtatlarda respublikachilarga qaraganda demokratlar ko'proq bo'ladi, bu esa bo'lingan hukumat sharoitida ustuvorliklar haqida savollar tug'diradi.",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6068103/a-majority-of-states-will-soon-be-led-by-democratic-governors",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797114822,
+   "date": "2026-12-12"
+  },
   {
    "title": "Serbiyadagi portlovchi moddalar zavodidagi portlash oqibatida 11 kishi halok bo'ldi va 1700 dan ortiq kishi jarohat oldi",
    "summary": "Belgrad yaqinidagi Barich shahrida tunda sodir bo'lgan portlashdan so'ng uch kunlik milliy motam e'lon qilindi.",
@@ -39,16 +89,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797105572,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Brentford Fulxem ustidan qozonilgan ishonchli g'alabadan so'ng kuchli to'rtlikka kirdi",
-   "summary": "Jaydon Entoni va Kin Lyuis-Potter dastlabki gollarini urib, Brentfordga mahalliy raqibi Fulxem ustidan 2:0 hisobida ishonchli g'alaba keltirdi - bu g'alaba mehmon jamoani Premer-liganing kuchli to'rtligiga olib chiqdi.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797105568,
    "date": "2026-12-12"
   },
   {
@@ -232,16 +272,6 @@
    "date": "2026-12-12"
   },
   {
-   "title": "Miluoki masjidida sodir bo'lgan otishmada ikki kishi, jumladan, gumondor halok bo'ldi",
-   "summary": "Mahalliy huquqni muhofaza qilish organlarining ma'lumotlariga ko'ra, Viskonsin shtatining Miluoki shahridagi Islom da'vo markazida sodir bo'lgan otishma oqibatida kamida ikki kishi, jumladan, otishmada gumon qilingan shaxs ham halok bo'lgan.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797029903,
-   "date": "2026-12-11"
-  },
-  {
    "title": "To'qqiz kun davomida millionlab amerikaliklar pensiya hisoblaridan mahrum bo'lishdi",
    "summary": "Principal Financial Group elektr uzilishi tafsilotlarini oshkor qilmadi va bu ba'zi tanqidlarga sabab bo'ldi.",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
@@ -249,16 +279,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797029894,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "AQSh terma jamoasi 2027-yilgi ayollar o'rtasidagi Jahon chempionatida Shvetsiya terma jamoasiga qarshi o'yin o'tkazdi",
-   "summary": "AQSh kelasi yil iyun oyida Braziliyada bo'lib o'tadigan 2027-yilgi FIFA ayollar o'rtasidagi jahon chempionati start olganida, H guruhida tanish raqibi Shvetsiya va yana ikkita raqib bilan to'qnash keladi. Qur'a tashlash marosimi va oldinda turgan yo'l haqida nimalarni bilishingiz kerak.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797026731,
    "date": "2026-12-11"
   },
   {
@@ -309,16 +329,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797022561,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Miluoki shahridagi otishmaga politsiya munosabat bildirdi, shahar hokimiyati \"bir nechta qurbonlar\" bo'lishi mumkinligini aytdi",
-   "summary": "Politsiya juma kuni Miluokidagi Islomiy Dawa markazida sodir bo'lgan otishmaga javoban choralar ko'rmoqda, shahar hokimligi ma'lumotlariga ko'ra, u yerda \"bir nechta qurbonlar\" bo'lishi mumkin.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797022270,
    "date": "2026-12-11"
   },
   {
@@ -390,16 +400,6 @@
    "source": "NPR",
    "ts": 1796933940,
    "date": "2026-12-10"
-  },
-  {
-   "title": "Nvidia Jensen Huangning ishqiy munosabatlaridan keyin maoshini 1 dollargacha qisqartirdi va sun'iy intellekt chip ishlab chiqaruvchisiga qaytdi",
-   "summary": "Kompaniya tartibga solish to'g'risidagi hujjatda Huang shuningdek, 189 million dollarlik aksiyalarni musodara qilganini va milliy xavfsizlik mojarosi kuchayib borayotgan bir paytda ko'plab federal va shtat tekshiruvlari olib borilayotganini aytdi.",
-   "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1796860059,
-   "date": "2026-12-09"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
