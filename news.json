@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-13 10:36 UTC",
+ "updated": "2026-12-13 11:53 UTC",
  "items": [
+  {
+   "title": "Isroilning yangi hukumatiga qarshi norozilik namoyishlari hibsga olishlarga olib keldi",
+   "summary": "Isroil politsiyasi Gadi Eisenkotning yangi hukumatiga qarshi norozilik namoyishi paytida Tel-Avivning asosiy magistralini to'sib qo'ygan odamlarni hibsga oldi, hukumat tarafdorlari esa Benyamin Netanyaxuning ketishidan mamnunlik bildirdilar.",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1797162747,
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Luiziana shtatida oraliq saylovlardan so'ng respublikachilar Vakillar palatasining so'nggi ikkita o'rnini egallashdi",
+   "summary": "Shanba kungi ovoz berish noyabr oyida bo'lib o'tgan oraliq saylovlarda hech bir nomzod ko'pchilik ovozni qo'lga kirita olmaganidan keyin boshlandi.",
+   "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797161620,
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Serbiyada portlash joyidan tutun ko'tarilmoqda, sababi noma'lumligicha qolmoqda",
+   "summary": "Portlash oqibatida 13 kishi halok bo'ldi va qariyb 1800 kishi jarohat oldi, aholiga hali ham uylariga qaytishga ruxsat berilmagan.",
+   "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797158288,
+   "date": "2026-12-13"
+  },
   {
    "title": "Rohiba yepiskopni zo'rlashda aybladi, uning e'tiqodiga shubha qildi va keyin uni yana topdi",
    "summary": "Sud yepiskopni aybsiz deb topdi. Uning buyrug'i uni chetlab o'tdi. Rohiba o'z hikoyasida sodiq qoldi. Va u uni qo'llab-quvvatlaydigan odamlarni topdi, ular unga kiyim-kechak brendini ishga tushirishda omon qolishga yordam berishdi. Nomini taxmin qilishingiz mumkin.",
@@ -72,6 +102,16 @@
    "date": "2026-12-13"
   },
   {
+   "title": "Serbiyadagi halokatli zavod portlashi haqida nimalarni bilamiz",
+   "summary": "Rasmiylar 13 kishining hayotiga zomin bo'lgan va yuzlab odamlarning jarohat olgan bir nechta portlashlarni keltirib chiqarishi mumkin bo'lgan sabotaj ehtimolini istisno qilmadi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797143645,
+   "date": "2026-12-13"
+  },
+  {
    "title": "Saroy Endryu bankirlarining Shimoliy Koreya bilan aloqalari haqida ogohlantirmoqda",
    "summary": "Saroy sobiq shahzoda Endryu biznes sheriklari haqidagi ma'lumotlarni xorijiy hukumatga yetkazdi.",
    "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
@@ -89,6 +129,16 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797135201,
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Karnining so'zlariga ko'ra, Kanada va Hindiston ko'pgina ikki tomonlama tariflarni kamaytiradi yoki bekor qiladi",
+   "summary": "Ikki mamlakat rahbarlari savdo bitimi bo'yicha muzokaralarni muvaffaqiyatli yakunlaganliklarini aytishdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797132990,
    "date": "2026-12-13"
   },
   {
@@ -132,16 +182,6 @@
    "date": "2026-12-13"
   },
   {
-   "title": "Ko'ngillilar Serbiyadagi portlash oqibatida ko'chirilganlarga matras va oziq-ovqat yetkazib berishmoqda",
-   "summary": "Shanba kuni kechqurun Barich atrofidagi hududdan minglab odamlar evakuatsiya qilindi va keyingi portlashlar xavfi tufayli uylaridan uzoqroq turish so'raldi.",
-   "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797120147,
-   "date": "2026-12-13"
-  },
-  {
    "title": "Greaves Ueyd ustidan qozonilgan yirik g'alaba bilan yanada shon-sharafga erishdi",
    "summary": "Bo Grivz Jeyms Ueydni 3:0 hisobida mag'lub etib, darts bo'yicha jahon chempionatida ilk g'alabasini qo'lga kiritdi, shu bilan birga, skretch-golfchi Jek Dreyton orzusidagi debyutini o'tkazmoqda.",
    "link": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss",
@@ -159,16 +199,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797117310,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "500 ta ariza va omadsizlik: Xitoyda ish topish uchun eng yaxshi talabalarning kurashi",
-   "summary": "Xitoylik bitiruvchilar uchun diplomlar yaxshiroq hayotga olib keladi degan ishonch sekinlashayotgan iqtisodiyot sharoitida yo'qolib bormoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797116395,
    "date": "2026-12-12"
   },
   {
@@ -222,16 +252,6 @@
    "date": "2026-12-12"
   },
   {
-   "title": "Serbiyadagi portlashdan omon qolganlar uylarni larzaga keltirayotgan qichqiriqlar va portlashlardan uyg'onganliklarini aytishdi",
-   "summary": "Mahalliy rasmiyning so'zlariga ko'ra, portlovchi moddalar fabrikasida sodir bo'lgan portlashlar oqibatida kamida 11 kishi halok bo'lgan va 1600 dan ortiq kishi jarohatlangan.",
-   "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797104203,
-   "date": "2026-12-12"
-  },
-  {
    "title": "Miluoki masjidida \"musulmon jamoasiga qaratilgan hujum\" oqibatida bir kishi halok bo'ldi",
    "summary": "Qurolli shaxs tomonidan otib o'ldirilgan 19 yoshli gumondor svastika tasvirlangan zirhli kiyim kiygan edi.",
    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
@@ -259,16 +279,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797079242,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "BMT yangi yilga bosh kotibsiz kiradimi?",
-   "summary": "Xavfsizlik Kengashi nihoyat keyingi Bosh kotib kim bo'lishi kerakligi borasida kelishuvga erishadimi yoki yangi yilda jahon tashkiloti yetakchisiz qoladimi? Bu savolni ko'plab BMT kuzatuvchilari shu kunlarda bermoqda.",
-   "link": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797079241,
    "date": "2026-12-12"
   },
   {
@@ -329,16 +339,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797026706,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Isroilning yangi rahbari AQSh va Tramp uchun nimani anglatadi?",
-   "summary": "Benyamin Netanyaxu hokimiyatdan ketishi bilan AQSh prezidenti Donald Tramp Isroilning yangi rahbari bilan munosabatlarni o'rnatishga majbur bo'ldi. BBC muxbiri Tom Bateman keyingi voqealarni ko'rib chiqadi.",
-   "link": "https://www.bbc.co.uk/news/videos/cmy86enw85g2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797025938,
    "date": "2026-12-11"
   },
   {
