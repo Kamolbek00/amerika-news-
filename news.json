@@ -1,74 +1,54 @@
 {
- "updated": "2026-12-13 16:53 UTC",
+ "updated": "2026-12-13 18:02 UTC",
  "items": [
   {
-   "title": "TV actor Lee Majors dies aged 87",
-   "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+   "title": "2026-yilgi sport shaxsi va yil jamoasi uchun hozir ovoz bering",
+   "summary": "BBCning \"Yilning eng yaxshi sport shaxsi\" va \"Yil jamoasi\" mukofotlari uchun olti kishidan iborat qisqa ro'yxatdagi nomzodlardan ovoz bering.",
+   "link": "https://www.bbc.co.uk/sport/articles/cjn50l4e106xo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797183543,
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Ko'z yoshli Meyson Glazgoda 15 000 tomoshabin oldida Jahon kubogi bronza medalini qo'lga kiritdi",
+   "summary": "Kameron Meyson Glazgodagi siklo-kross musobaqasida bronza medali bilan uy qahramoniga aylandi.",
+   "link": "https://www.bbc.co.uk/sport/cycling/articles/c9p8302m3y27o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797182697,
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Xotinning maslahati Skuttning qarshilik ko'rsatishiga sabab bo'ldi va Dekker Dobeyni mag'lub etdi",
+   "summary": "Konnor Skatt g'alabasida ajoyib burilish yasagan murabbiylik maslahati uchun rafiqasiga minnatdorchilik bildirmoqda, 16-raqamli tennischi Kris Dobi esa to'satdan Kor Dekkerga yutqazib qo'ydi.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/c6grevyvjjn4o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797182660,
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Televideniye aktyori Li Meyjors 87 yoshida vafot etdi",
+   "summary": "1960-1980-yillarda \"The Fall Guy\" va \"The Six Million Dollar Man\" filmlarida rol o'ynab, yirik aktyorlar shuhrat qozonishdi.",
    "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797180192,
    "date": "2026-12-13"
   },
   {
-   "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
-   "summary": "In The Six Million Dollar Man, Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength. At first, he wasn't sure he wanted the role.",
+   "title": "\"The Fall Guy\" va \"The Six Million Dollar Man\" filmlarida rol o'ynagan Li Meyjors vafot etdi",
+   "summary": "\"Olti million dollarlik odam\" filmida Meyjors unga g'ayritabiiy kuch beradigan bionik implantlar o'rnatilgan kosmonavt Stiv Ostin rolini o'ynadi. Avvaliga u bu rolni xohlayotganiga amin emas edi.",
    "link": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797178509,
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth",
-   "summary": "How Arsenal and Bournemouth's players rated in their Premier League match.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797177387,
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Sources: Lions RB Gibbs unlikely to play vs. Titans due to ankle injury",
-   "summary": "Lions running back Jahmyr Gibbs, the NFL's leading rusher, is inactive for Sunday's game against the Titans.",
-   "link": "https://www.espn.com/nfl/story/_/id/50768632/lions-rb-jahmyr-gibbs-ankle-unlikely-play-sources-say",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797176766,
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Sources: NFL teams eyeing Tomlin face wait due to Steelers contract",
-   "summary": "Mike Tomlin has expressed no interest in returning to coaching, but should an NFL team want to pursue him this offseason, it may have to wait out the expiration of his Steelers contract, sources told ",
-   "link": "https://www.espn.com/nfl/story/_/id/50768834/sources-mike-tomlin-contract-sought-nfl-teams",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797176766,
-   "date": "2026-12-13"
-  },
-  {
-   "title": "NFL Week 14: Picks, predictions, schedule, betting odds, fantasy tips",
-   "summary": "From Mahomes vs. Burrow and an NFC West showdown to Shedeur Sanders starting again and Bills-Packers, we have everything you need to know as the postseason race heats up.",
-   "link": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797175630,
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Predictions: What to expect from Anthony Richardson, Omarion Hampton, Josh Downs",
-   "summary": "After the Vikings edged the Patriots, what will happen in the remaining 14 games?",
-   "link": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797175630,
    "date": "2026-12-13"
   },
   {
@@ -219,16 +199,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797152845,
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Australia grind out draw in first Test with New Zealand",
-   "summary": "Australia captain Pat Cummins and wicketkeeper Alex Carey dig in against New Zealand, ensuring the home side come out of the first Test in Perth with a draw.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797152488,
    "date": "2026-12-13"
   },
   {
@@ -419,16 +389,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797004955,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "2026-yilning eng yaxshi sportchi shaxsi haqida bilishingiz kerak bo'lgan barcha narsalar",
-   "summary": "\"Mendan istalgan narsani so'rang\" jamoamiz sizga ushbu hafta oxiri bo'lib o'tadigan \"Yilning eng yaxshi sportchi shaxsi\" marosimi haqida bilishingiz kerak bo'lgan barcha narsalarni aytib beradi.",
-   "link": "https://www.bbc.co.uk/sport/articles/cwq6ejvl7dpdo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1796994882,
    "date": "2026-12-11"
   },
   {
