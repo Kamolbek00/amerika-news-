@@ -1,24 +1,44 @@
 {
- "updated": "2026-12-13 18:02 UTC",
+ "updated": "2026-12-13 19:19 UTC",
  "items": [
   {
-   "title": "2026-yilgi sport shaxsi va yil jamoasi uchun hozir ovoz bering",
-   "summary": "BBCning \"Yilning eng yaxshi sport shaxsi\" va \"Yil jamoasi\" mukofotlari uchun olti kishidan iborat qisqa ro'yxatdagi nomzodlardan ovoz bering.",
-   "link": "https://www.bbc.co.uk/sport/articles/cjn50l4e106xo?at_medium=RSS&at_campaign=rss",
+   "title": "Keyn BBCning 2026-yilgi \"Yil sport shaxsi\" mukofotiga sazovor bo'ldi",
+   "summary": "Harri Keyn BBC tomonidan \"Yilning sport arbobi\" va 2026-yilning eng yaxshi erkak futbolchisi deb topildi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1797183543,
+   "ts": 1797189290,
    "date": "2026-12-13"
   },
   {
-   "title": "Ko'z yoshli Meyson Glazgoda 15 000 tomoshabin oldida Jahon kubogi bronza medalini qo'lga kiritdi",
-   "summary": "Kameron Meyson Glazgodagi siklo-kross musobaqasida bronza medali bilan uy qahramoniga aylandi.",
-   "link": "https://www.bbc.co.uk/sport/cycling/articles/c9p8302m3y27o?at_medium=RSS&at_campaign=rss",
+   "title": "Bosh vazirni hayajonga solgan iltimos - suzuvchi Goodburn Helen Rollason mukofotiga sazovor bo'ldi",
+   "summary": "Archie Goodburnga bosh vazirdan miya saratoni tadqiqotlariga ko'proq mablag' sarflashni iltimos qilgani uchun Helen Rollason mukofoti topshirildi.",
+   "link": "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1797182697,
+   "ts": 1797188305,
+   "date": "2026-12-13"
+  },
+  {
+   "title": "\"Arsenal\" hali yuqori cho'qqilarga chiqmagan jamoa uchun chempionlik rasmiyatchilikka o'xshaydi",
+   "summary": "\"Arsenal\" hozirgacha eng yaxshi natijaga erisha olmaganiga qaramay, nega \"Arsenal\"ning Premer-liga chempionligini himoya qilish tobora rasmiyatchilikka o'xshab qolmoqda?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797186289,
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Nyu-York arxiyepiskopi Papa Leoning birinchi yangi kardinallari qatoriga kiritildi",
+   "summary": "Papa Leo XIV yakshanba kuni fevral oyida yetti kishi, jumladan, Nyu-York arxiyepiskopi Ronald Xiks kardinal bo'lishini aytdi.",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797184709,
    "date": "2026-12-13"
   },
   {
@@ -49,16 +69,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797178509,
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Hansen Konnaxtning Ekseter ustidan jang qilishini tasvirlaydi",
-   "summary": "Konnaxt ketma-ket ikki marta Chempionlar Kubogi g'alabasini qo'lga kiritdi va Exeterni ikkinchi guruhda g'alabasiz qoldirdi.",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crwy4z92gdj5o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797174490,
    "date": "2026-12-13"
   },
   {
@@ -136,7 +146,7 @@
    "summary": "Isroil politsiyasi Gadi Eisenkotning yangi hukumatiga qarshi norozilik namoyishi paytida Tel-Avivning asosiy magistralini to'sib qo'ygan odamlarni hibsga oldi, hukumat tarafdorlari esa Benyamin Netanyaxuning ketishidan mamnunlik bildirdilar.",
    "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797162747,
    "date": "2026-12-13"
@@ -226,7 +236,7 @@
    "summary": "Ikki mamlakat rahbarlari savdo bitimi bo'yicha muzokaralarni muvaffaqiyatli yakunlaganliklarini aytishdi.",
    "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "AQSh",
    "source": "BBC",
    "ts": 1797132990,
    "date": "2026-12-13"
@@ -266,20 +276,10 @@
    "summary": "Shanba kuni kamida 84 ta shaharda 100 dan ortiq miting bo'lib o'tdi, namoyishchilar \"Jeki\"ning o'ldirilishi uchun javobgarlikni o'z zimmalariga olishni va jamoat xavfsizligini yaxshilashni talab qilishdi.",
    "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797120803,
    "date": "2026-12-13"
-  },
-  {
-   "title": "Shanba kuni erta tongda Serbiya osmonida kuchli portlash sodir bo'ldi",
-   "summary": "NPR muxbiri Feliks Kontreras faxriy jurnalist Gay De Launey bilan Serbiya poytaxti Belgrad yaqinidagi qurol ishlab chiqarish zavodida sodir bo'lgan ulkan portlash haqida suhbatlashdi.",
-   "link": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797117310,
-   "date": "2026-12-12"
   },
   {
    "title": "Go'zallik favqulodda vaziyatida she'riyat sizga qanday yordam berishi mumkin",
@@ -299,16 +299,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797114824,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Miluoki masjidida \"musulmon jamoasiga qaratilgan hujum\" oqibatida bir kishi halok bo'ldi",
-   "summary": "Qurolli shaxs tomonidan otib o'ldirilgan 19 yoshli gumondor svastika tasvirlangan zirhli kiyim kiygan edi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797085298,
    "date": "2026-12-12"
   },
   {
@@ -369,6 +359,16 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797022561,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "AQShning mashhur kenevir mahsulotlariga qo'yilgan yangi taqiqi haqida nimalarni bilishingiz kerak",
+   "summary": "Yangi kenevir taqiqi kuchga kirishi bilan butun mamlakat bo'ylab sigaretalar, ichimliklar va veyplar do'konlardan olib tashlanadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797008057,
    "date": "2026-12-11"
   },
   {
