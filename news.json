@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-13 07:04 UTC",
+ "updated": "2026-12-13 09:02 UTC",
  "items": [
+  {
+   "title": "Muxlislar va xo'jayinlar o'rtasidagi kurash Pochettinoga \"Manchester Yunayted\"da imkoniyat yaratmoqda",
+   "summary": "BBC Sport sharhlovchisi Toni Pulis Maurisio Pochettinoning \"Manchester Yunayted\"dagi holati menejerlar shunchaki taktik va psixolog emasligini, ba'zan ular siyosatchi va no'xat bo'lishlari kerakligini ko'rsatayotganini tushuntiradi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797147541,
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Saroy Endryu bankirlarining Shimoliy Koreya bilan aloqalari haqida ogohlantirmoqda",
+   "summary": "Saroy sobiq shahzoda Endryu biznes sheriklari haqidagi ma'lumotlarni xorijiy hukumatga yetkazdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797141685,
+   "date": "2026-12-13"
+  },
   {
    "title": "\"Mening dunyom parchalanib ketdi\" - AQSh tomonidan Markaziy Afrika Respublikasiga deportatsiya qilingan kubalik migrant",
    "summary": "BBC muxbiri Tom Bateman Tramp ma'muriyatining \"uchinchi mamlakat deportatsiya dasturi\"ning ta'sirini ko'rib chiqadi, bu dastur migrantlarni ular bilan hech qanday aloqasi bo'lmagan mamlakatlarga deportatsiya qiladi.",
@@ -29,6 +49,26 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797128450,
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Rojdestvo oldidan posilkalaringizni o'g'rilardan qanday himoya qilish kerak",
+   "summary": "Mutaxassislar uyingiz oldidagi posilka o'g'irlanishining oldini olish va agar posilkangiz o'g'irlangan bo'lsa, nima qilish kerakligi bo'yicha maslahatlar bilan o'rtoqlashadilar.",
+   "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797125435,
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Yo'qolgan MH370 reysini qidirish yana boshlandi - ammo uni topish sirni hal qiladimi?",
+   "summary": "Malayziya aviakompaniyasining samolyoti 2014-yilda g'oyib bo'lgan. Agar bugun vayronalar topilsa ham, bu bizga nima bo'lganligi haqida biror narsa aytib beradimi?",
+   "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797121677,
    "date": "2026-12-13"
   },
   {
@@ -172,16 +212,6 @@
    "date": "2026-12-12"
   },
   {
-   "title": "\"Achinarli\" va \"xo'rlovchi\" - mag'lubiyatdan keyin O'Nilga bosim kuchayadi",
-   "summary": "\"Ipsvich\"ning \"Nyukasl\"ga qarshi himoyasi \"achinarli\" va \"xo'rlovchi\" deb ta'riflanmoqda, chunki bosh murabbiy Gari O'Nilning so'nggi mag'lubiyatidan keyin unga bosim kuchaymoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797101490,
-   "date": "2026-12-12"
-  },
-  {
    "title": "Miluoki masjidida \"musulmon jamoasiga qaratilgan hujum\" oqibatida bir kishi halok bo'ldi",
    "summary": "Qurolli shaxs tomonidan otib o'ldirilgan 19 yoshli gumondor svastika tasvirlangan zirhli kiyim kiygan edi.",
    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
@@ -262,16 +292,6 @@
    "date": "2026-12-12"
   },
   {
-   "title": "Lego egasi Buyuk Britaniyadagi tematik park gigantini sotib olishga tayyorlanmoqda",
-   "summary": "Lego bosh kompaniyasi Kirkbi o'ziga tegishli bo'lmagan Merlin aksiyalarining 52,5 foizini sotib olishga tayyorlanmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797060338,
-   "date": "2026-12-12"
-  },
-  {
    "title": "Miluoki Islom markazidagi otishma haqida nimalarni bilamiz",
    "summary": "Mahalliy huquqni muhofaza qilish organlarining ma'lumotlariga ko'ra, Viskonsin shtatining Miluoki shahridagi Islom da'vo markazida sodir bo'lgan otishma oqibatida kamida ikki kishi, jumladan, otishmada gumon qilingan shaxs ham halok bo'lgan.",
    "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
@@ -326,7 +346,7 @@
    "summary": "Nvidia rahbarining AQSh qonun chiqaruvchilariga bergan ko'rsatmasi uning milliy xavfsizlik masalalariga yondashuvi borasida ko'proq savollarni tug'dirdi.",
    "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797025755,
    "date": "2026-12-11"
@@ -359,26 +379,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797004955,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "AQSh-Eron urushidagi tinchlik umidlari tufayli neft narxi avgust oyidan beri eng past darajaga tushdi",
-   "summary": "AQSh va Isroildagi voqealar Yaqin Sharqdagi harbiy harakatlarning yumshatilishiga umid uyg'otganidan so'ng, neftning asosiy narxlari pasayib ketdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1796997216,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Buyuk Britaniya iqtisodiyoti oktyabr oyida pasayib ketdi, ammo umumiy o'sish barqaror",
-   "summary": "Iqtisodiyot oktyabr oyida o'sishda muvaffaqiyatsizlikka uchradi, bu tahlilchilar kutganidan zaifroq bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1796983671,
    "date": "2026-12-11"
   },
   {
