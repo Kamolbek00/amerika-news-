@@ -1,51 +1,21 @@
 {
- "updated": "2026-12-13 04:58 UTC",
+ "updated": "2026-12-13 07:04 UTC",
  "items": [
   {
-   "title": "Ohio State WR Smith adds Heisman Trophy to distinguished résumé",
-   "summary": "Record-setting Ohio State receiver Jeremiah Smith added another accolade to his résumé by winning the Heisman Trophy on Saturday.",
-   "link": "https://www.espn.com/college-football/story/_/id/50765428/ohio-state-wr-jeremiah-smith-adds-heisman-trophy-resume",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797135341,
-   "date": "2026-12-12"
+   "title": "\"Mening dunyom parchalanib ketdi\" - AQSh tomonidan Markaziy Afrika Respublikasiga deportatsiya qilingan kubalik migrant",
+   "summary": "BBC muxbiri Tom Bateman Tramp ma'muriyatining \"uchinchi mamlakat deportatsiya dasturi\"ning ta'sirini ko'rib chiqadi, bu dastur migrantlarni ular bilan hech qanday aloqasi bo'lmagan mamlakatlarga deportatsiya qiladi.",
+   "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797135201,
+   "date": "2026-12-13"
   },
   {
-   "title": "Reports: Michigan's Dickert fires Whittingham's remaining staff",
-   "summary": "Newly hired Michigan coach Jake Dickert fired all of the remaining assistant coaches and strength staff from Kyle Whittingham's one-year tenure.",
-   "link": "https://www.espn.com/college-football/story/_/id/50764105/reports-michigan-dickert-fires-whittingham-assistants",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797135341,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Western Michigan names Brian Kelly next head coach on 5-year deal, sources say",
-   "summary": "Western Michigan hired former Notre Dame and LSU coach Brian Kelly on Saturday, bringing him back to a region where he spent most of his career.",
-   "link": "https://www.espn.com/college-football/story/_/id/50762876/brian-kelly-agrees-deal-coach-western-michigan",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797135341,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Hellums, Army beat Navy in rare offensive showcase",
-   "summary": "QB Cale Hellums threw two TD passes in a game that featured five total for the first time since at least 1994 as Army beat Navy 27-24 on Saturday.",
-   "link": "https://www.espn.com/college-football/story/_/id/50764776/army-beats-navy-teams-combine-5-tds-showcase",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797135341,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
-   "summary": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself.",
+   "title": "Miluoki masjidi rahbarlari qurolli shaxs tomonidan o'ldirilgan odamning qurbonligini olqishlamoqda",
+   "summary": "Juma kuni qurolli shaxs tomonidan sodir etilgan \"nishonga olingan hujum\" dan so'ng, Miluoki masjidi rahbarlari o'zini qurbon qilib, odamlarning hayotini saqlab qolgan 21 yoshli ko'ngilli qo'riqchini maqtashdi.",
    "link": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797130966,
@@ -62,16 +32,6 @@
    "date": "2026-12-13"
   },
   {
-   "title": "Serbiyadagi portlovchi moddalar zavodidagi portlash oqibatida 11 kishi halok bo'ldi va 1700 dan ortiq kishi jarohat oldi",
-   "summary": "Belgrad yaqinidagi Barich shahrida tunda sodir bo'lgan portlashdan so'ng uch kunlik milliy motam e'lon qilindi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797127778,
-   "date": "2026-12-13"
-  },
-  {
    "title": "AQSh bo'ylab marhum oshpaz Liang Jie Cayning oilasi uni xotirlash uchun mitinglar o'tkazmoqda, birdamlikka chaqirmoqda",
    "summary": "Shanba kuni kamida 84 ta shaharda 100 dan ortiq miting bo'lib o'tdi, namoyishchilar \"Jeki\"ning o'ldirilishi uchun javobgarlikni o'z zimmalariga olishni va jamoat xavfsizligini yaxshilashni talab qilishdi.",
    "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
@@ -79,6 +39,16 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797120803,
+   "date": "2026-12-13"
+  },
+  {
+   "title": "Ko'ngillilar Serbiyadagi portlash oqibatida ko'chirilganlarga matras va oziq-ovqat yetkazib berishmoqda",
+   "summary": "Shanba kuni kechqurun Barich atrofidagi hududdan minglab odamlar evakuatsiya qilindi va keyingi portlashlar xavfi tufayli uylaridan uzoqroq turish so'raldi.",
+   "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797120147,
    "date": "2026-12-13"
   },
   {
@@ -279,16 +249,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797076800,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "\"Bu falokat\": Serbiyadagi portlovchi moddalar zavodida portlash sodir bo'ldi",
-   "summary": "Mahalliy rasmiylarning so'zlariga ko'ra, bir qancha odamlar halok bo'lgan va yuzlab odamlar jarohatlangan.",
-   "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797075193,
    "date": "2026-12-12"
   },
   {
