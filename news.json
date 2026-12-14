@@ -1,12 +1,42 @@
 {
- "updated": "2026-12-14 04:51 UTC",
+ "updated": "2026-12-14 07:05 UTC",
  "items": [
+  {
+   "title": "Xitoyda zilzila oqibatida kamida 61 kishi halok bo'ldi, qutqaruvchilar esa sovuq havoda qidiruv ishlarini olib borishmoqda",
+   "summary": "Davlat ommaviy axborot vositalarining xabar berishicha, dushanba kuni ertalab Xitoyning shimoli-g'arbiy qismida kuchli zilzila sodir bo'ldi, natijada kamida 61 kishi halok bo'ldi. Qutqaruvchilar muzlab qolgan haroratda vayronalar ostida qolib ketgan odamlarni qidirdilar.",
+   "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797230784,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Xitoyda zilzila: qutqaruvchilar sovuq havoda omon qolganlarni qidirmoqda, 61 kishi halok bo'ldi",
+   "summary": "Gansudagi zilzila binolar va uylarni vayron qilgani sababli o'nlab odamlar qamalib qolgan deb taxmin qilinmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797226416,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Tramp kelasi hafta Floridada Isroilning yangi bosh vazirini kutib oladi",
+   "summary": "Bu Tramp bilan sobiq harbiy boshliq payshanba kuni hukumat tuzish uchun Isroil parlamenti a'zolaridan yetarli darajada qo'llab-quvvatlaganidan beri birinchi uchrashuv bo'ladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797225478,
+   "date": "2026-12-14"
+  },
   {
    "title": "Antropik boshliq \"biz sun'iy intellekt modellari qanday ishlashini bilmaymiz\" deydi",
    "summary": "\"Bu ko'prik loyihalashdan ko'ra o'simlik yetishtirishga o'xshaydi\", dedi Amodei BBCning AQShdagi hamkori CBS telekanaliga.",
    "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Texnologiya",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797223519,
    "date": "2026-12-14"
@@ -152,16 +182,6 @@
    "date": "2026-12-13"
   },
   {
-   "title": "Isroilning yangi tashqi ishlar vaziri G'azo aholisining azob-uqubatlarini \"insoniy fojia\" deb atadi",
-   "summary": "Yair Lapid o'zining birinchi muhim nutqida, Iroqdagi falastinliklarning ahvoli \"Isroil xavfsizligiga hech qanday hissa qo'shmaganini\" aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797187513,
-   "date": "2026-12-13"
-  },
-  {
    "title": "Nyu-York arxiyepiskopi Papa Leoning birinchi yangi kardinallari qatoriga kiritildi",
    "summary": "Papa Leo XIV yakshanba kuni fevral oyida yetti kishi, jumladan, Nyu-York arxiyepiskopi Ronald Xiks kardinal bo'lishini aytdi.",
    "link": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
@@ -186,7 +206,7 @@
    "summary": "Naomi Uaytxed o'n yildan ortiq vaqt ichida dunyodagi eng keksa odam deb topilgan birinchi amerikalik bo'ldi.",
    "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797165912,
    "date": "2026-12-13"
@@ -222,16 +242,6 @@
    "date": "2026-12-13"
   },
   {
-   "title": "UNRWAning vaqtinchalik rahbari agentlikni saqlab qolish uchun kurashmoqda",
-   "summary": "UNRWAning yangi rahbari NPRga falastinlik qochqinlar agentligi ichkaridan tanqid va tashqaridan qiyinchiliklarga duch kelayotgan bir paytda omon qolish uchun moslashishi kerakligini aytdi.",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797164146,
-   "date": "2026-12-13"
-  },
-  {
    "title": "Mayamidagi G20 sammitida barcha e'tibor Tramp va Si Szinpinga qaratilgan",
    "summary": "Prezident Tramp bu hafta yana Xitoy Prezidenti Si Tszinpin bilan uchrashadi. Ular dushanba kuni Mayamida boshlanadigan jahon yetakchilari sammitida ishtirok etadilar.",
    "link": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
@@ -262,33 +272,13 @@
    "date": "2026-12-13"
   },
   {
-   "title": "Serbiyada portlash joyidan tutun ko'tarilmoqda, sababi noma'lumligicha qolmoqda",
-   "summary": "Portlash oqibatida 13 kishi halok bo'ldi va qariyb 1800 kishi jarohat oldi, aholiga hali ham uylariga qaytishga ruxsat berilmagan.",
-   "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797158288,
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Bu paralimpiyachi 2021-yilda Afg'onistondan qochib ketgan. Endi u AQShga qochqinlarni qabul qilmoqda",
-   "summary": "Muhammad Bilol AQShdagi odamlarni qayta joylashtirishga yordam beradi. U o'z mamlakatining taqiqlanganligi yangi kelganlarni kutib olish uslubiga ta'sir qilishiga yo'l qo'ymaydi. U ularga: \"Sizda ko'p imkoniyatlar bo'ladi\", deydi.",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
+   "title": "U divan sotib olishga ketdi; o'shanda uni yana qamoqqa yuborishlari mumkinligini bildi",
+   "summary": "Rodni Teylor Oliy sud tomonidan rahm-shafqat bilan ozodlikka chiqish huquqiga ega bo'lganlarni cheklaganidan keyin qamoqqa qaytishga duch kelayotgan 13 kishidan biridir. Oq uyning afv etishi ularning qaytishini oldini olishning yagona haqiqiy yo'li.",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797156000,
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Saroy Endryu bankirlarining Shimoliy Koreya bilan aloqalari haqida ogohlantirmoqda",
-   "summary": "Saroy sobiq shahzoda Endryu biznes sheriklari haqidagi ma'lumotlarni xorijiy hukumatga yetkazdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797141685,
    "date": "2026-12-13"
   },
   {
@@ -389,6 +379,16 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797025755,
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Garri, Megan va sobiq bosh vazirlarning pasportlari oshkor bo'lgan ko'rinadi",
+   "summary": "Xavfsizlik bo'yicha tadqiqotchining aytishicha, u oltita mamlakatning immigratsiya tizimlaridagi kamchiliklarni fosh qilgan va bu unga millionlab pasport va vizalarga kirish imkonini bergan.",
+   "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797022561,
    "date": "2026-12-11"
   },
   {
