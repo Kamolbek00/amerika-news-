@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-14 15:32 UTC",
+ "updated": "2026-12-14 17:16 UTC",
  "items": [
+  {
+   "title": "Sources: NFL investigating leaguewide coaches' headset outage from early slate",
+   "summary": "The NFL is investigating a leaguewide outage of coaches' headsets during Sunday's games, sources told NFL Network.",
+   "link": "https://www.espn.com/nfl/story/_/id/50780719/sources-nfl-investigating-leaguewide-coach-headset-outage",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797266192,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "With Bills in 'eerily similar' spot to last week, Allen delivers to cap comeback",
+   "summary": "Josh Allen threw for 256 yards and four touchdowns, adding a game-winning 1-yard rushing score with 21 seconds left to bring the Bills all the way back from a 17-point second-half deficit against the ",
+   "link": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797266192,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+   "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+   "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797265399,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Isroilning yangi kabineti 2023-yil 7-oktabrdagi hujum bo'yicha tergovni tasdiqladi",
+   "summary": "Isroil Hamas boshchiligidagi halokatli hujumga sabab bo'lgan rasmiylarning xatolarini birinchi marta tekshiradi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797264182,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "UK must build more data centres to support AI, says ex-PM Blair",
+   "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+   "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797263876,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "AJ Bell kompaniyasining so'nggi kompaniyasi kiberhujumga uchragan deb taxmin qilinmoqda",
+   "summary": "Investitsiya firmasi \"xavfsizlik hodisasini aniqlaganini\" va ta'sirlangan mijozlar bilan bog'lanayotganini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797263853,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "The main things to know from Sunday's Week 14 games: What we learned from 49ers, Bills and Browns wins",
+   "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game.",
+   "link": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797263550,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Are AFC playoff teams set? Sorting Week 14 NFL overreactions",
+   "summary": "Are the Commanders playoff-bound after all? We're overreacting to Week 14.",
+   "link": "https://www.espn.com/nfl/story/_/id/50770748/week-14-overreactions-2026-graziano-bengals-chiefs-rematch",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797263550,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Trade wars, real wars and the economics of the G20",
+   "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+   "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797263095,
+   "date": "2026-12-14"
+  },
   {
    "title": "Xitoyda zilzila: qutqaruvchilar sovuq havoda omon qolganlarni qidirmoqda, 61 kishi halok bo'ldi",
    "summary": "Gansudagi zilzila binolar va uylarni vayron qilgani sababli o'nlab odamlar qamalib qolgan deb taxmin qilinmoqda.",
@@ -19,26 +109,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797258786,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Isroilning yangi kabineti 2023-yil 7-oktabrdagi hujum bo'yicha tergovni tasdiqladi",
-   "summary": "Isroil Hamas boshchiligidagi halokatli hujumga sabab bo'lgan rasmiylarning xatolarini birinchi marta tekshiradi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797257649,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "AJ Bell kompaniyasining so'nggi kompaniyasi kiberhujumga uchragan deb taxmin qilinmoqda",
-   "summary": "Investitsiya firmasi \"xavfsizlik hodisasini aniqlaganini\" va ta'sirlangan mijozlar bilan bog'lanayotganini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797255090,
    "date": "2026-12-14"
   },
   {
@@ -172,16 +242,6 @@
    "date": "2026-12-14"
   },
   {
-   "title": "Hindistondagi ko'mir konida o'nlab odamlar qolib ketganidan xavotirda bo'lgan omon qolganlarni topish uchun poyga",
-   "summary": "G'arbiy Bengaldagi ko'mir konida sodir bo'lgan portlash oqibatida kamida 40 ishchi yer ostida qolib ketganidan xavotirda.",
-   "link": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797231465,
-   "date": "2026-12-14"
-  },
-  {
    "title": "Xitoyda zilzila oqibatida kamida 61 kishi halok bo'ldi, qutqaruvchilar esa sovuq havoda qidiruv ishlarini olib borishmoqda",
    "summary": "Davlat ommaviy axborot vositalarining xabar berishicha, dushanba kuni ertalab Xitoyning shimoli-g'arbiy qismida kuchli zilzila sodir bo'ldi, natijada kamida 61 kishi halok bo'ldi. Qutqaruvchilar muzlab qolgan haroratda vayronalar ostida qolib ketgan odamlarni qidirdilar.",
    "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
@@ -199,16 +259,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797223519,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "\"So'rashda hech qanday kamsitish yo'q\": Rojdestvo kechki ovqatining narxini janjallashmasdan qanday taqsimlash mumkin",
-   "summary": "Xarajatlarni birgalikda taqsimlash moliyaviy yukni yengillashtirishi mumkin, ammo mehmonlardan o'z hissalarini qo'shishni so'rash noqulay tuyulishi mumkin.",
-   "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797206505,
    "date": "2026-12-14"
   },
   {
@@ -302,10 +352,10 @@
    "date": "2026-12-13"
   },
   {
-   "title": "U divan sotib olishga ketdi; o'shanda uni yana qamoqqa yuborishlari mumkinligini bildi",
-   "summary": "Rodni Teylor Oliy sud tomonidan rahm-shafqat bilan ozodlikka chiqish huquqiga ega bo'lganlarni cheklaganidan keyin qamoqqa qaytishga duch kelayotgan 13 kishidan biridir. Oq uyning afv etishi ularning qaytishini oldini olishning yagona haqiqiy yo'li.",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
-   "ok": true,
+   "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+   "summary": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you will have lots of opportunity.\"",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
+   "ok": false,
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797156000,
@@ -389,16 +439,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797025755,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Garri, Megan va sobiq bosh vazirlarning pasportlari oshkor bo'lgan ko'rinadi",
-   "summary": "Xavfsizlik bo'yicha tadqiqotchining aytishicha, u oltita mamlakatning immigratsiya tizimlaridagi kamchiliklarni fosh qilgan va bu unga millionlab pasport va vizalarga kirish imkonini bergan.",
-   "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797022561,
    "date": "2026-12-11"
   },
   {
