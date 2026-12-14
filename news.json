@@ -1,31 +1,61 @@
 {
- "updated": "2026-12-14 17:16 UTC",
+ "updated": "2026-12-14 18:48 UTC",
  "items": [
   {
-   "title": "Sources: NFL investigating leaguewide coaches' headset outage from early slate",
-   "summary": "The NFL is investigating a leaguewide outage of coaches' headsets during Sunday's games, sources told NFL Network.",
-   "link": "https://www.espn.com/nfl/story/_/id/50780719/sources-nfl-investigating-leaguewide-coach-headset-outage",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797266192,
+   "title": "Javoblar bo'lmagani sababli, Serbiyada halokatli portlash haqida mish-mishlar tarqaldi",
+   "summary": "Inson xatosi, mexanik nosozlik yoki davlat tomonidan homiylik qilingan sabotaj – “Prva Iskra” hikoyasi qanday boʻlishidan qatʼi nazar, bu hal qiluvchi ahamiyatga ega.",
+   "link": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797270928,
    "date": "2026-12-14"
   },
   {
-   "title": "With Bills in 'eerily similar' spot to last week, Allen delivers to cap comeback",
-   "summary": "Josh Allen threw for 256 yards and four touchdowns, adding a game-winning 1-yard rushing score with 21 seconds left to bring the Bills all the way back from a 17-point second-half deficit against the ",
-   "link": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797266192,
+   "title": "Nyu-York metrosidagi hujumda o'smir Liang Jie Cayning o'ldirilishiga aloqador emasligini tan oldi",
+   "summary": "Sudya shuningdek, Naizaya Gaddistning ishi jazoni yengilroq qo'llaydigan oilaviy sudda emas, balki jinoiy sudda qoldirilishi haqida qaror chiqardi.",
+   "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797270790,
    "date": "2026-12-14"
   },
   {
-   "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-   "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+   "title": "AJ Bell kompaniyasining so'nggi kompaniyasi kiberhujumga uchragan deb taxmin qilinmoqda",
+   "summary": "Investitsiya firmasi \"xavfsizlik hodisasini aniqlaganini\" va ta'sirlangan mijozlar bilan bog'lanayotganini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797270729,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Nima uchun hatto AI yaratuvchilari ham buni to'liq tushunishmaydi",
+   "summary": "Anthropic bosh direktori Dario Amodei sun'iy intellekt modellari qanday ishlashini to'liq tushunmasligini aytdi. BBC muxbiri Kris Vallans nima uchun hatto ularning yaratuvchilari ham har doim ham sun'iy intellekt qanday qaror qabul qilishini bilmasligini tushuntiradi.",
+   "link": "https://www.bbc.co.uk/news/videos/cjn50d9k45z2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797267989,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Olti o'yinlik diskvalifikatsiya achinarli va g'alati - Springboksning Erasmusi",
+   "summary": "Janubiy Afrika terma jamoasi bosh murabbiyi Rassi Erasmusning aytishicha, oltita o'yinga diskvalifikatsiya qilinishi, ya'ni u kelasi yozgacha Springboksning o'yin kunlarida qatnashmasligi \"achinarli\".",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797265543,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Rossiya Ukrainada Rojdestvo va Yangi yil sulhini tasdiqladi",
+   "summary": "Agar dekabr va yanvar oylaridagi sulh bitimlariga rioya qilinsa, Ukraina jami olti kunlik tanaffusga ega bo'ladi.",
    "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797265399,
@@ -42,50 +72,20 @@
    "date": "2026-12-14"
   },
   {
-   "title": "UK must build more data centres to support AI, says ex-PM Blair",
-   "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+   "title": "Buyuk Britaniya sun'iy intellektni qo'llab-quvvatlash uchun ko'proq ma'lumotlar markazlarini qurishi kerak, deydi sobiq bosh vazir Bler",
+   "summary": "Sobiq bosh vazir Toni Blerning aytishicha, ma'lumotlar markazlarisiz sun'iy intellekt ko'mirsiz sanoat inqilobiga o'xshaydi.",
    "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797263876,
    "date": "2026-12-14"
   },
   {
-   "title": "AJ Bell kompaniyasining so'nggi kompaniyasi kiberhujumga uchragan deb taxmin qilinmoqda",
-   "summary": "Investitsiya firmasi \"xavfsizlik hodisasini aniqlaganini\" va ta'sirlangan mijozlar bilan bog'lanayotganini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797263853,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "The main things to know from Sunday's Week 14 games: What we learned from 49ers, Bills and Browns wins",
-   "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game.",
-   "link": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797263550,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Are AFC playoff teams set? Sorting Week 14 NFL overreactions",
-   "summary": "Are the Commanders playoff-bound after all? We're overreacting to Week 14.",
-   "link": "https://www.espn.com/nfl/story/_/id/50770748/week-14-overreactions-2026-graziano-bengals-chiefs-rematch",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797263550,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Trade wars, real wars and the economics of the G20",
-   "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+   "title": "Savdo urushlari, haqiqiy urushlar va G20 iqtisodiyoti",
+   "summary": "Savdo urushlaridan tortib, haqiqiy urushlar va sun'iy intellekt keltirib chiqaradigan xavflargacha, BBC muxbiri Faysal Islom G20 sammitida muhokama qilinayotgan asosiy masalalarni ochib beradi.",
    "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797263095,
@@ -112,16 +112,6 @@
    "date": "2026-12-14"
   },
   {
-   "title": "Kubok egalari kubogi finalining qahramoni, \"Reynjers\"ning buyuk futbolchisi Jonston 79 yoshida vafot etdi",
-   "summary": "Shotlandiya terma jamoasi, \"Reynjers\", \"Vest Bromvich Albion\" va sobiq hujumchi Villi Jonston 79 yoshida vafot etdi.",
-   "link": "https://www.bbc.co.uk/sport/articles/ckgj3qzzz47wo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797253667,
-   "date": "2026-12-14"
-  },
-  {
    "title": "\"Manchester Yunayted\" himoyasi qanday yomonlashdi - va yanvar oyi uchun dilemma",
    "summary": "\"Manchester Yunayted\" gol o'tkazib yuborishdan to'xtay olmayapti va bu ularning Premer-ligadagi o'rnini yo'qotishi mumkin.",
    "link": "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&at_campaign=rss",
@@ -136,7 +126,7 @@
    "summary": "Meta vakili muammolarni \"iloji boricha tezroq\" hal qilganini va foydalanuvchilardan uzr so'raganini aytdi.",
    "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797252787,
    "date": "2026-12-14"
@@ -222,16 +212,6 @@
    "date": "2026-12-14"
   },
   {
-   "title": "Agar Putin G20 ga qo'shilsa, Burnham uni video orqali tanqid qiladi",
-   "summary": "Bosh vazir Rossiya prezidenti bilan har qanday uchrashuvda Ukrainada zudlik bilan sulh tuzishni talab qilishini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797239749,
-   "date": "2026-12-14"
-  },
-  {
    "title": "Trampning Floridadagi G20 sammiti dushanba kuni bir nechta sezilarli ishtirokchilarning yo'qligi bilan boshlanadi",
    "summary": "Saudiya Arabistoni valiahd shahzodasi bu yilgi sammitda qatnashmayapti. Rossiya prezidenti Vladimir Putin faqat virtual ravishda ishtirok etadi, Tramp esa Janubiy Afrika prezidenti Siril Ramafosani taqiqladi.",
    "link": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
@@ -292,16 +272,6 @@
    "date": "2026-12-13"
   },
   {
-   "title": "Nyu-York metrosidagi hujumda halok bo'lgan oshpazning oilasi birdamlikka chaqirdi",
-   "summary": "Shanba kuni 100 dan ortiq mitinglar bo'lib o'tdi, namoyishchilar Liang Jie Cai o'ldirilishi uchun javobgarlikni talab qilishdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797189738,
-   "date": "2026-12-13"
-  },
-  {
    "title": "O'rta muddatli mag'lubiyatlar respublikachilarni Trampga qarshi chiqishga qanday undamoqda",
    "summary": "Xitoy hozirda Tramp ma'muriyati duch kelayotgan ko'plab muammolarning manbai hisoblanadi.",
    "link": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump",
@@ -352,23 +322,13 @@
    "date": "2026-12-13"
   },
   {
-   "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
-   "summary": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you will have lots of opportunity.\"",
+   "title": "Bu paralimpiyachi 2021-yilda Afg'onistondan qochib ketgan. Endi u AQShga qochqinlarni qabul qilmoqda",
+   "summary": "Muhammad Bilol AQShdagi odamlarni qayta joylashtirishga yordam beradi. U o'z mamlakatining taqiqlanganligi yangi kelganlarni kutib olish uslubiga ta'sir qilishiga yo'l qo'ymaydi. U ularga: \"Sizda ko'p imkoniyatlar bo'ladi\", deydi.",
    "link": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
-   "ok": false,
+   "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797156000,
-   "date": "2026-12-13"
-  },
-  {
-   "title": "22 funt sterlinglik kaptar qalpoqchasi Britaniya muzeylari qanday o'zgarayotganini va \"kayfiyat\"ni qabul qilayotganini ko'rsatadi",
-   "summary": "So'nggi 20 yil ichida muzeylar o'zgardi, ehtimol, ziyofatlar, do'konlar va tajribalarga ko'proq e'tibor qaratilmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797120210,
    "date": "2026-12-13"
   },
   {
