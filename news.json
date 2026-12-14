@@ -1,14 +1,24 @@
 {
- "updated": "2026-12-14 02:56 UTC",
+ "updated": "2026-12-14 04:51 UTC",
  "items": [
   {
-   "title": "Xitoyning shimoli-g'arbiy qismida sodir bo'lgan zilzila oqibatida 39 kishi halok bo'ldi - davlat ommaviy axborot vositalari",
-   "summary": "Xitoyning shimoli-g'arbidagi Gansu provinsiyasida 5,8 magnitudali zilzila oqibatida yana o'nlab odamlar jarohat oldi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+   "title": "Antropik boshliq \"biz sun'iy intellekt modellari qanday ishlashini bilmaymiz\" deydi",
+   "summary": "\"Bu ko'prik loyihalashdan ko'ra o'simlik yetishtirishga o'xshaydi\", dedi Amodei BBCning AQShdagi hamkori CBS telekanaliga.",
+   "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "Texnologiya",
    "source": "BBC",
-   "ts": 1797215983,
+   "ts": 1797223519,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "BP 60 yildan so'ng Shimoliy dengizdan chiqish bo'yicha 3,6 milliard dollarlik kelishuvga erishdi",
+   "summary": "Bu harakat Buyuk Britaniyaning energetika strategiyasi va neft-gaz sanoatining kelajagi haqida yangi munozaralarni keltirib chiqarishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797219765,
    "date": "2026-12-14"
   },
   {
@@ -46,7 +56,7 @@
    "summary": "Kreditorlar himoya choralarini kuchaytirayotgan bir paytda, global hujumlar mijozlarning qo'rquvini kuchaytirmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797204851,
    "date": "2026-12-13"
@@ -252,6 +262,16 @@
    "date": "2026-12-13"
   },
   {
+   "title": "Serbiyada portlash joyidan tutun ko'tarilmoqda, sababi noma'lumligicha qolmoqda",
+   "summary": "Portlash oqibatida 13 kishi halok bo'ldi va qariyb 1800 kishi jarohat oldi, aholiga hali ham uylariga qaytishga ruxsat berilmagan.",
+   "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797158288,
+   "date": "2026-12-13"
+  },
+  {
    "title": "Bu paralimpiyachi 2021-yilda Afg'onistondan qochib ketgan. Endi u AQShga qochqinlarni qabul qilmoqda",
    "summary": "Muhammad Bilol AQShdagi odamlarni qayta joylashtirishga yordam beradi. U o'z mamlakatining taqiqlanganligi yangi kelganlarni kutib olish uslubiga ta'sir qilishiga yo'l qo'ymaydi. U ularga: \"Sizda ko'p imkoniyatlar bo'ladi\", deydi.",
    "link": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
@@ -369,26 +389,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797025755,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Hukumat qirollik oilasi va sobiq bosh vazirlarning pasportlarini fosh qilish bilan bog'liq maxfiylikni tekshirmoqda",
-   "summary": "Maxfiy ma'lumotlarning buzilishi markazida bo'lgan xavfsizlik bo'yicha tadqiqotchi, uning so'zlariga ko'ra, Sasseks gersogi va gertsoginyasiga tegishli bo'lgan tahrirlangan hujjatlarni baham ko'rdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797022561,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "“Axloqiy xaker” tomonidan fosh qilingan kamchiliklar tobora zaiflashib borayotgan kibertizimlarni taʼkidlamoqda",
-   "summary": "Eaton Zveare - jinoyatchilardan oldin zaif tomonlarini topishga harakat qiladigan xaker - ammo sun'iy intellekt o'yinni o'zgartirmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797006104,
    "date": "2026-12-11"
   },
   {
