@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-14 00:53 UTC",
+ "updated": "2026-12-14 02:56 UTC",
  "items": [
+  {
+   "title": "Xitoyning shimoli-g'arbiy qismida sodir bo'lgan zilzila oqibatida 39 kishi halok bo'ldi - davlat ommaviy axborot vositalari",
+   "summary": "Xitoyning shimoli-g'arbidagi Gansu provinsiyasida 5,8 magnitudali zilzila oqibatida yana o'nlab odamlar jarohat oldi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797215983,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Agar Putin G20 ga qo'shilsa, Burnham uni video orqali tanqid qiladi",
+   "summary": "Bosh vazir Rossiya prezidenti bilan har qanday uchrashuvda Ukrainada zudlik bilan sulh tuzishni talab qilishini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797211118,
+   "date": "2026-12-14"
+  },
   {
    "title": "Kanadaning sobiq bosh vaziri Pol Martin 88 yoshida vafot etdi",
    "summary": "Bosh vazir Mark Karnining aytishicha, Martin \"o'z mamlakatiga sodiq edi va davlat xizmatida ajoyib merosini qoldirdi\".",
@@ -8,7 +28,7 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1797208648,
+   "ts": 1797210482,
    "date": "2026-12-14"
   },
   {
@@ -122,13 +142,13 @@
    "date": "2026-12-13"
   },
   {
-   "title": "Bondi otishmasidan bir yil o'tgach, bo'lingan Avstraliya umid izlamoqda",
-   "summary": "Avstraliyaning o'ziga xos - uyg'un va xavfsiz millat - qiyofasi fojia tufayli barbod bo'lmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+   "title": "Isroilning yangi tashqi ishlar vaziri G'azo aholisining azob-uqubatlarini \"insoniy fojia\" deb atadi",
+   "summary": "Yair Lapid o'zining birinchi muhim nutqida, Iroqdagi falastinliklarning ahvoli \"Isroil xavfsizligiga hech qanday hissa qo'shmaganini\" aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1797188562,
+   "ts": 1797187513,
    "date": "2026-12-13"
   },
   {
@@ -139,16 +159,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797184709,
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Televideniye aktyori Li Meyjors 87 yoshida vafot etdi",
-   "summary": "1960-1980-yillarda \"The Fall Guy\" va \"The Six Million Dollar Man\" filmlarida rol o'ynab, yirik aktyorlar shuhrat qozonishdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797180192,
    "date": "2026-12-13"
   },
   {
@@ -242,19 +252,9 @@
    "date": "2026-12-13"
   },
   {
-   "title": "Serbiyada portlash joyidan tutun ko'tarilmoqda, sababi noma'lumligicha qolmoqda",
-   "summary": "Portlash oqibatida 13 kishi halok bo'ldi va qariyb 1800 kishi jarohat oldi, aholiga hali ham uylariga qaytishga ruxsat berilmagan.",
-   "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797158288,
-   "date": "2026-12-13"
-  },
-  {
-   "title": "U divan sotib olishga ketdi; o'shanda uni yana qamoqqa yuborishlari mumkinligini bildi",
-   "summary": "Rodni Teylor Oliy sud tomonidan rahm-shafqat bilan ozodlikka chiqish huquqiga ega bo'lganlarni cheklaganidan keyin qamoqqa qaytishga duch kelayotgan 13 kishidan biridir. Oq uyning afv etishi ularning qaytishini oldini olishning yagona haqiqiy yo'li.",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
+   "title": "Bu paralimpiyachi 2021-yilda Afg'onistondan qochib ketgan. Endi u AQShga qochqinlarni qabul qilmoqda",
+   "summary": "Muhammad Bilol AQShdagi odamlarni qayta joylashtirishga yordam beradi. U o'z mamlakatining taqiqlanganligi yangi kelganlarni kutib olish uslubiga ta'sir qilishiga yo'l qo'ymaydi. U ularga: \"Sizda ko'p imkoniyatlar bo'ladi\", deydi.",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
