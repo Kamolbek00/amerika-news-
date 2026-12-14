@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-14 22:43 UTC",
+ "updated": "2026-12-14 23:56 UTC",
  "items": [
+  {
+   "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
+   "summary": "The White House held an extraordinary \"hearing\" to weigh mortgage fraud allegations against Fed Governor Lisa Cook. She didn't participate in the hearing, which critics have dubbed a \"kangaroo court.\"",
+   "link": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
+   "ok": false,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797292029,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
+   "summary": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797291826,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "NFL suspends Lions' Clark one game for altercation, post-ejection actions",
+   "summary": "The NFL is suspending Lions safety Chuck Clark for one game without pay for unsportsmanlike conduct during Sunday's victory over the Titans.",
+   "link": "https://www.espn.com/nfl/story/_/id/50782913/nfl-suspends-lions-safety-clark-one-game",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797291273,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Source: Eagles' chief medical officer takes leave amid Hurts investigation",
+   "summary": "The Eagles' chief medical officer and head team physician, Dr. Arsh Dhanota, has taken a personal leave from the team, a source confirmed to ESPN.",
+   "link": "https://www.espn.com/nfl/story/_/id/50783029/source-eagles-chief-medical-officer-takes-personal-leave",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797291273,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+   "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+   "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797290878,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "How a company with ties to Donald Trump Jr received millions in federal money",
+   "summary": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
+   "link": "https://www.npr.org/2026/12/14/nx-s1-6071908/how-a-company-with-ties-to-donald-trump-jr-received-millions-in-federal-money",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1797290708,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Trump's Truth Social venture is merging with a nuclear fusion company",
+   "summary": "Trump Media is on the verge of merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – whether in Wall Street or in nuclear fusion – seem to understand.",
+   "link": "https://www.npr.org/2026/12/14/nx-s1-6071901/trumps-truth-social-venture-is-merging-with-a-nuclear-fusion-company",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1797290324,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
+   "summary": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797289823,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Is Trevor Lawrence living up to the hype under Liam Coen? What the Jaguars QB still needs to prove",
+   "summary": "Lawrence has arguably played the best football of his NFL career over the past 29 games. Is he finally considered an elite QB?",
+   "link": "https://www.espn.com/nfl/story/_/id/50771422/jacksonville-jaguars-trevor-lawrence-hype-liam-coen",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797289314,
+   "date": "2026-12-14"
+  },
+  {
+   "title": "Quiet by nature, loud in impact: How Patrick Graham is energizing the Steelers' defense",
+   "summary": "Entering Monday's showdown with the Jaguars (8:15 p.m. ET, ESPN), Pittsburgh's D-coordinator is \"a really good leader of men.\"",
+   "link": "https://www.espn.com/nfl/story/_/id/50776574/pittsburgh-steelers-patrick-graham-energizing-defense",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797289314,
+   "date": "2026-12-14"
+  },
   {
    "title": "Hull \"Tottenxem\"ning dastlabki xatolarini jazolab, mag'lubiyatsiz seriyasini uzaytirdi",
    "summary": "\"Hall\" birinchi bo'limdagi ikkita xatosidan foydalanib, \"Tottenxem\"ni 2:0 hisobida mag'lub etib, Premer-ligada oltinchi o'ringa ko'tarildi va mag'lubiyatsiz seriyasini beshta o'yinga yetkazdi. Darvozabon Antonin Kinskining 10-daqiqadagi o'z goli",
@@ -39,16 +139,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797284298,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Tarlingning o'limiga munosabat bildirmaslik chidab bo'lmas darajada, deydi ota",
-   "summary": "Musobaqa paytida mikroavtobus bilan to'qnashuvda halok bo'lgan velosipedchi Fin Tarlingning otasi, sportning jahon boshqaruv organi tomonidan keyinchalik \"chidab bo'lmas\" choralar ko'rilmaganini aytdi.",
-   "link": "https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797282735,
    "date": "2026-12-14"
   },
   {
@@ -112,16 +202,6 @@
    "date": "2026-12-14"
   },
   {
-   "title": "Olti o'yinlik diskvalifikatsiya achinarli va g'alati - Springboksning Erasmusi",
-   "summary": "Janubiy Afrika terma jamoasi bosh murabbiyi Rassi Erasmusning aytishicha, oltita o'yinga diskvalifikatsiya qilinishi, ya'ni u kelasi yozgacha Springboksning o'yin kunlarida qatnashmasligi \"achinarli\".",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797265543,
-   "date": "2026-12-14"
-  },
-  {
    "title": "Isroilning yangi kabineti 2023-yil 7-oktabrdagi hujum bo'yicha tergovni tasdiqladi",
    "summary": "Isroil Hamas boshchiligidagi halokatli hujumga sabab bo'lgan rasmiylarning xatolarini birinchi marta tekshiradi.",
    "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
@@ -176,7 +256,7 @@
    "summary": "Meta vakili muammolarni \"iloji boricha tezroq\" hal qilganini va foydalanuvchilardan uzr so'raganini aytdi.",
    "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797252787,
    "date": "2026-12-14"
@@ -322,16 +402,6 @@
    "date": "2026-12-13"
   },
   {
-   "title": "Sudya Trampning Vashingtondagi golf maydonini qayta qurishini to'xtatdi, bu prezidentning Vashingtonni qayta qurish loyihasiga qarshi so'nggi chora bo'ldi",
-   "summary": "Federal sudya Tramp ma'muriyati Vashingtonning tarixiy Sharqiy Potomak Park golf maydonida rejalashtirgan potentsial ishlarni to'xtatish uchun dastlabki buyruq chiqardi, bunga ma'muriyatning so'nggi harakatlari sabab bo'ldi.",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797163463,
-   "date": "2026-12-13"
-  },
-  {
    "title": "Go'zallik favqulodda vaziyatida she'riyat sizga qanday yordam berishi mumkin",
    "summary": "NPR muxbiri Feliks Kontreras hayotni she'riyat orqali yanada go'zal qilish haqidagi WBUR podkastidan \"You Could Make This Beautiful\" ko'rsatuvining hamraisi Maggie Smith bilan suhbatlashdi.",
    "link": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
@@ -362,16 +432,6 @@
    "date": "2026-12-12"
   },
   {
-   "title": "Ma'lumotlar markazlari ko'zni qamashtiradi. Yaxshiroq dizayn nafaqat tashqi ko'rinishiga yordam berishi mumkin",
-   "summary": "Virjiniyadagi yorqin moviy devorlardan tortib, Ogayo shtatidagi omborxonadan ilhomlangan sidinggacha, ishlab chiquvchilar ulkan ma'lumotlar markazlarini yanada jozibador qilishga harakat qilmoqdalar. Ammo mutaxassislar va qo'shnilar yaxshi dizayn kosmetikadan tashqariga chiqishi kerakligini aytishmoqda.",
-   "link": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1797076800,
-   "date": "2026-12-12"
-  },
-  {
    "title": "Ryanair yarim million yo'lovchiga ta'sir ko'rsatgan ma'lumotlarning o'g'irlanishi haqida xabar berdi",
    "summary": "Buyuk Britaniyaning Gumtree savdo platformasi ham shaxsiy mijozlar ma'lumotlariga ta'sir qiluvchi \"kiberxavfsizlik hodisasi\" haqida xabar berdi.",
    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
@@ -380,26 +440,6 @@
    "source": "BBC",
    "ts": 1797074095,
    "date": "2026-12-12"
-  },
-  {
-   "title": "To'qqiz kun davomida millionlab amerikaliklar pensiya hisoblaridan mahrum bo'lishdi",
-   "summary": "Principal Financial Group elektr uzilishi tafsilotlarini oshkor qilmadi va bu ba'zi tanqidlarga sabab bo'ldi.",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1797029894,
-   "date": "2026-12-11"
-  },
-  {
-   "title": "Jensen Huang xavfsizlik ruxsatnomasi bor-yo'qligiga amin emas edi. Bu qanday mumkin?",
-   "summary": "Nvidia rahbarining AQSh qonun chiqaruvchilariga bergan ko'rsatmasi uning milliy xavfsizlik masalalariga yondashuvi borasida ko'proq savollarni tug'dirdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797025755,
-   "date": "2026-12-11"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
