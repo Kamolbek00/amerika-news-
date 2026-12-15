@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-15 14:10 UTC",
+ "updated": "2026-12-15 15:53 UTC",
  "items": [
+  {
+   "title": "Rossiya va Ukraina eng yirik harbiy almashinuvda 3000 asir almashadi",
+   "summary": "O'tgan oy Abu-Dabida bo'lib o'tgan muzokaralar chog'ida almashinuvga kelishib olinganidan so'ng, almashinuv seshanba va chorshanba kunlari Belarusda bo'lib o'tadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797348482,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Jaguars place QB Lawrence in concussion protocol after win over Steelers",
+   "summary": "Jaguars QB Trevor Lawrence suffered a concussion in Monday night's win over the Steelers, and he has been placed in the concussion protocol.",
+   "link": "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797348087,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Run it back: U.S. vs. World format returning for 2027 NBA All-Star Game",
+   "summary": "After a successful debut last season, the NBA is bringing back its U.S. vs. The World format for the 2027 All Star Game in Phoenix, the league announced Tuesday.",
+   "link": "https://www.espn.com/nba/story/_/id/50789313/us-vs-world-format-returning-2027-nba-all-star-game",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797348087,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Power Rankings: Best, worst teams through 14 weeks, plus shocking statistical rankings",
+   "summary": "How does every NFL team stack up? We made our 1-32 list.",
+   "link": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797346987,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Seven things Solak thinks entering Week 15: Packers will be the best team to not make the playoffs?",
+   "summary": "Let's kick off Week 15 with takes on the Packers' postseason chances, two coaches and a GM on the hot seat, and Chuba Hubbard's breakout.",
+   "link": "https://www.espn.com/nfl/story/_/id/50783365/week-15-seven-things-solak-thinks-packers-jets-chiefs",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797346176,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
+   "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797346117,
+   "date": "2026-12-15"
+  },
   {
    "title": "Tesla’ning o‘zini o‘zi boshqaradigan tizimi butun Yevropa Ittifoqi uchun tasdiqlandi",
    "summary": "Tesla kompaniyasining ta'kidlashicha, bu texnologiyaning Buyuk Britaniyada chiqarilishiga qaratilgan \"ijobiy qadam\", ammo faollar xavfsizlik bilan bog'liq xavotirlarni bildirishdi.",
@@ -49,16 +109,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797340781,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Rossiya va Ukraina eng yirik harbiy almashinuvda 3000 asir almashadi",
-   "summary": "O'tgan oy Abu-Dabida bo'lib o'tgan muzokaralar chog'ida almashinuvga kelishib olinganidan so'ng, almashinuv seshanba va chorshanba kunlari Belarusda bo'lib o'tadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797340712,
    "date": "2026-12-15"
   },
   {
@@ -269,16 +319,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797321221,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Noodatiy uslubi internetda tarqalib ketgan o'smir sprinter",
-   "summary": "O'smir Bronson Xirn-Smitning g'ayrioddiy yugurish uslubi internetda tarqaldi, ammo bu unga medallarni olib keldi va sportning eng mashhur nomlarining e'tiborini tortmoqda.",
-   "link": "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797316348,
    "date": "2026-12-15"
   },
   {
