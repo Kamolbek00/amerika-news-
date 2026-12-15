@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-15 12:14 UTC",
+ "updated": "2026-12-15 14:10 UTC",
  "items": [
+  {
+   "title": "Tesla’ning o‘zini o‘zi boshqaradigan tizimi butun Yevropa Ittifoqi uchun tasdiqlandi",
+   "summary": "Tesla kompaniyasining ta'kidlashicha, bu texnologiyaning Buyuk Britaniyada chiqarilishiga qaratilgan \"ijobiy qadam\", ammo faollar xavfsizlik bilan bog'liq xavotirlarni bildirishdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797343598,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Hindistondagi qutqaruvchilar kon portlashidan keyin yer ostida qolib ketgan o'nlab odamlarga yordam berishga shoshilmoqdalar",
+   "summary": "Yakshanba kuni kechqurun Asansol shahri yaqinidagi shtatning Kulti hududidagi konda portlash sodir bo'ldi.",
+   "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797343096,
+   "date": "2026-12-15"
+  },
   {
    "title": "Kuzatuv organlarining xatolaridan so'ng avtomobillarni moliyalashtirish bo'yicha kompensatsiya sxemasi bekor qilindi",
    "summary": "Endi haydovchilar kompensatsiya olish uchun markaziy sxema o'rniga alohida kreditorlarga murojaat qilishlari kerak bo'ladi.",
@@ -8,7 +28,87 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1797335521,
+   "ts": 1797343094,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Bosh vazir ogohlantirishicha, xavfli sun'iy intellekt hodisasi bir necha haftadan keyin sodir bo'lishi mumkin",
+   "summary": "Endi Bernxem bu haqda Mayamida bo'lib o'tgan G20 sammiti doirasida sun'iy intellekt rahbarlari bilan uchrashuvdan so'ng aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797340906,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Fyuri-Joshua jangini 21 million tomoshabin tomosha qildi - bu Pol-Joshua jangidan kamroq",
+   "summary": "Netflix ma'lumotlariga ko'ra, Entoni Joshuaning Tayson Fyuri ustidan qozongan g'alabasi butun dunyo bo'ylab qariyb 21 million, Buyuk Britaniyada esa 7,6 million auditoriyani jalb qildi.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797340781,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Rossiya va Ukraina eng yirik harbiy almashinuvda 3000 asir almashadi",
+   "summary": "O'tgan oy Abu-Dabida bo'lib o'tgan muzokaralar chog'ida almashinuvga kelishib olinganidan so'ng, almashinuv seshanba va chorshanba kunlari Belarusda bo'lib o'tadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797340712,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Kiberhujumlar ko'payib borayotgan bir paytda, Sainsbury ma'lumotlar o'g'irlanishidan aziyat chekmoqda",
+   "summary": "Ismlar, telefon raqamlari, elektron pochta va uy manzillari uning \"Food to Order\" veb-saytini nishonga olgan jinoyatchilar tomonidan buzib kirilgan deb taxmin qilinmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797340043,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Runi: \"Javobgarlik\" Fernandes \"Manchester Yunayted\"da o'ynamasligi kerak bo'lganlar qatorida",
+   "summary": "\"Manchester Yunayted\"ning sobiq hujumchisi Ueyn Runi sardor Bruno Fernandes, Markus Reshford, Lyuk Shou va Garri Maguayr hali ham klubda bo'lmasligi kerakligini aytdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797339352,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Nyu-Yorkdagi JFK aeroportida samolyotlar qulashi oqibatida uch kishi jarohat oldi",
+   "summary": "Rasmiylarning aytishicha, uch kishi yengil jarohat olgan va aeroport odatdagidek ishlamoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797339078,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "G20 sezilarli darajada yo'qlik bilan boshlanadi. Va o'smir Liangni o'ldirishda voyaga yetgan deb ayblanadi",
+   "summary": "Tramp irqchilik siyosati bo'yicha nizo tufayli Janubiy Afrika prezidenti Siril Ramafosani sammitga kiritmadi. 17 yoshli o'smir Liang Szecayning halokatli hujumi uchun ikkinchi darajali qotillik ayblovlari bilan yuzlashmoqda.",
+   "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797337861,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Pokiston Superligasining katta pullik takliflari poydevorni larzaga keltirdi - Fleming",
+   "summary": "Angliya terma jamoasi bosh murabbiyi Stiven Flemingning aytishicha, Pokiston Superligasi (PSL) o'yinchilariga, jumladan, Harri Brukga ham katta miqdordagi pul takliflari \"poydevorni silkitgan\".",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797336406,
    "date": "2026-12-15"
   },
   {
@@ -62,16 +162,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Bosh vazir ogohlantirishicha, xavfli sun'iy intellekt hodisasi bir necha haftadan keyin sodir bo'lishi mumkin",
-   "summary": "Endi Bernxem bu haqda Mayamida bo'lib o'tgan G20 sammiti doirasida sun'iy intellekt rahbarlari bilan uchrashuvdan so'ng aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797331798,
-   "date": "2026-12-15"
-  },
-  {
    "title": "Tramp Putinning G20 dagi nutqidan so'ng Ukrainadagi urushni tugatish uchun \"tango uchun ikki kishi kerak\" dedi",
    "summary": "Seshanba kuni Mayamida kelgusi yilgi tadbir uchun G20 raisligi Buyuk Britaniyaga topshirilishidan oldingi muzokaralarning so'nggi kuni.",
    "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
@@ -86,7 +176,7 @@
    "summary": "Putinning \"20-guruh\" sammitidagi noyob videomurojaati va Yevropa yetakchilarining noroziligi Rossiya rahbarining Ukrainadagi jangovar harakatlarni to'xtatish bo'yicha xalqaro bosimga bo'ysunmasligini ta'kidladi.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797329780,
    "date": "2026-12-15"
@@ -102,16 +192,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Indiana bizneslari qanday qilib respublikachilar va demokratlarni kasalxona narxlari bilan kurashishga undadi",
-   "summary": "Sog'liqni saqlash xarajatlari bilan kurashayotgan biznes yetakchilari tomonidan Indiana shtati shtat tomonidan belgilangan narx chegaralariga javob bermaydigan yirik kasalxona tizimlarining soliqdan ozod qilinishiga tahdid soluvchi qonunni qabul qildi.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797328800,
-   "date": "2026-12-15"
-  },
-  {
    "title": "\"Juda tasodifiy\": Trampning Truth Social loyihasi yadroviy sintez kompaniyasi bilan birlashmoqda",
    "summary": "Truth Social kompaniyasini boshqaradigan Trump Media, TAE Technologies deb nomlangan yadroviy sintez kompaniyasi bilan birlashmoqda. Bu kelishuvni ko'pchilik - Uoll-stritda ham, yadroviy sintez sohasida ham tushunmaydiganga o'xshaydi.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
@@ -119,26 +199,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797328800,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Futbolchilar LIV Golfdan 182 million funt sterling daromad yo'qotganini da'vo qilishmoqda",
-   "summary": "Brayson DeChambeau va Dastin Jonson kabi ko'plab golfchilar, shuningdek, bir qator kompaniyalar LIV Golfning bankrotlik jarayoni doirasida taxminan 345 million dollar (269 million funt sterling) miqdorida yo'qotilgan daromadni da'vo qilmoqdalar.",
-   "link": "https://www.bbc.co.uk/sport/golf/articles/ckvg26d6eplgo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797327331,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Buyuk Britaniya hukumati elektr avtomobillari savdosi maqsadini qisqartiradi",
-   "summary": "Yangi benzinli yoki dizel avtomobillari 2030-yilga kelib bosqichma-bosqich chiqarib tashlanishi va 2035-yilga kelib barcha yangi avtomobillar nol chiqindilar chiqarishi kerak.",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797327062,
    "date": "2026-12-15"
   },
   {
@@ -212,16 +272,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "\"Pozitsiyasiz\" o'yinchilarning g'alati va ajoyib hodisasi",
-   "summary": "BBC Sport \"pozitsiyasiz\" o'yinchilarning g'alati va ajoyib hodisasini va bu yondashuv ortidagi fikrlashni ta'kidlashga qaratilgan.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797318201,
-   "date": "2026-12-15"
-  },
-  {
    "title": "Noodatiy uslubi internetda tarqalib ketgan o'smir sprinter",
    "summary": "O'smir Bronson Xirn-Smitning g'ayrioddiy yugurish uslubi internetda tarqaldi, ammo bu unga medallarni olib keldi va sportning eng mashhur nomlarining e'tiborini tortmoqda.",
    "link": "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss",
@@ -229,26 +279,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797316348,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "AQSh G20 sammitida Vetnam va Hindiston bilan savdo bitimlarini imzoladi",
-   "summary": "Trampning aytishicha, kelishuvlar AQSh eksportiga tariflarni pasaytiradi va Amerika qishloq xo'jaligi, mudofaa va aerokosmik sanoatini rivojlantiradi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797307557,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "\"Men 25 funt sterlinglik shirinlikni 2,87 funt sterlingga oldim\" - sariq stikerli buyumlar bilan Rojdestvo kechki ovqatida qanday tejash mumkin",
-   "summary": "Xaridorlar Rojdestvo kechki ovqatining narxini pasaytirishga harakat qilar ekan, ba'zilar chegirmali sariq stikerli mahsulotlarga murojaat qilmoqdalar.",
-   "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797296135,
    "date": "2026-12-15"
   },
   {
@@ -292,26 +322,6 @@
    "date": "2026-12-14"
   },
   {
-   "title": "\"G'alati\" va \"tartibsiz\" Premer-liga - sifatsizmi yoki avvalgidan ham qiyinroqmi?",
-   "summary": "Angliyaning oliy ligasi Premer-liga yetakchisi \"Arsenal\"ni mag'lub etgan holda, kamdan-kam hollarda bunchalik oldindan aytib bo'lmaydigan bo'lgan. Lekin nima uchun?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797289823,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Nyu-York metrosidagi hujumda o'smir Liang Jie Cayning o'ldirilishiga aloqador emasligini tan oldi",
-   "summary": "Sudya shuningdek, Naizaya Gaddistning ishi jazoni yengilroq qo'llaydigan oilaviy sudda emas, balki jinoiy sudda qoldirilishi haqida qaror chiqardi.",
-   "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797287115,
-   "date": "2026-12-14"
-  },
-  {
    "title": "Oliy sud davlat maktablarida O'nta Amrni talab qiladigan qonunlarni kuchda qoldirdi",
    "summary": "Sud Texas va Luiziana shtatida ushbu qonunlarni o'z holiga qo'yib, kutilgan natijalarga e'tibor bermadi. Texasda qonun sinflardagi Amrlar Qirol Jeyms versiyasi bo'lishi kerakligini belgilaydi.",
    "link": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
@@ -349,16 +359,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797252160,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Tramp Floridada G20 sammitiga mezbonlik qiladi. Oq uy esa Liza Kuk uchun \"tinglov\" o'tkazadi",
-   "summary": "Jahon yetakchilari sammitda sun'iy intellekt kabi asosiy masalalarni muhokama qilishlari kutilmoqda. Bugungi eshituv Tramp Kukni ipoteka firibgarligi ayblovlari bo'yicha ishdan bo'shatishga uringanidan keyin bo'lib o'tdi.",
-   "link": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797249722,
    "date": "2026-12-14"
   },
   {
