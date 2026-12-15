@@ -1,104 +1,84 @@
 {
- "updated": "2026-12-14 23:56 UTC",
+ "updated": "2026-12-15 01:34 UTC",
  "items": [
   {
-   "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
-   "summary": "The White House held an extraordinary \"hearing\" to weigh mortgage fraud allegations against Fed Governor Lisa Cook. She didn't participate in the hearing, which critics have dubbed a \"kangaroo court.\"",
+   "title": "Putin G20 sammitida Ukrainadagi urush bosqinchilik emasligini aytdi, Bernxem esa uni \"hozir o'ldirishni bas qilishga\" chaqirdi",
+   "summary": "Jahon yetakchilari oldida videoaloqa orqali so'zlagan Putin, shuningdek, G'arbning Rossiyaga qarshi sanksiyalarini ham keskin tanqid qildi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797296249,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Nvidia mojarosi raqobatchi chip ishlab chiqaruvchilarga yordam beradimi?",
+   "summary": "Nvidia bosh direktori janjalga tushib qolgan bir paytda, raqobatchi chip ishlab chiqaruvchilari uning bozor ulushidan foydalana oladimi?",
+   "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797292993,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Oq uy Federal rezerv gubernatori Liza Kukka qarshi ayblovlar bo'yicha noodatiy sud majlisini o'tkazdi",
+   "summary": "Oq uy Fed gubernatori Liza Kukga qarshi ipoteka firibgarligi ayblovlarini ko'rib chiqish uchun favqulodda \"tinglov\" o'tkazdi. U tanqidchilar tomonidan \"kenguru sudi\" deb atalgan eshituvda qatnashmadi.",
    "link": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
-   "ok": false,
+   "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797292029,
    "date": "2026-12-14"
   },
   {
-   "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
-   "summary": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+   "title": "De Zerbining yanvar oyidagi muammosi, \"Tottenxem\" hujumchisi bilan bog'liq muammolar oshkor bo'ldi",
+   "summary": "\"Tottenxem\" hujumchi bilan shartnoma imzolashi mumkinligi haqida xabarlar tarqalgan va muxlislarning hujum chizig'ini kuchaytirish haqidagi chaqiriqlari ko'payib bormoqda.",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797291826,
    "date": "2026-12-14"
   },
   {
-   "title": "NFL suspends Lions' Clark one game for altercation, post-ejection actions",
-   "summary": "The NFL is suspending Lions safety Chuck Clark for one game without pay for unsportsmanlike conduct during Sunday's victory over the Titans.",
-   "link": "https://www.espn.com/nfl/story/_/id/50782913/nfl-suspends-lions-safety-clark-one-game",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797291273,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Source: Eagles' chief medical officer takes leave amid Hurts investigation",
-   "summary": "The Eagles' chief medical officer and head team physician, Dr. Arsh Dhanota, has taken a personal leave from the team, a source confirmed to ESPN.",
-   "link": "https://www.espn.com/nfl/story/_/id/50783029/source-eagles-chief-medical-officer-takes-personal-leave",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797291273,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-   "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+   "title": "Milliarder Uorren Baffet uzoq vaqtdan beri ishlayotgan xodimlariga millionlab mablag'larni qoldirdi",
+   "summary": "Afsonaviy xayriyachining rafiqasi 100 million dollar oladi va uning uch farzandining har biri 20 million dollarni meros qilib oladi - bu uning taxminiy boyligining 1 foizidan kamrog'i.",
    "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797290878,
    "date": "2026-12-14"
   },
   {
-   "title": "How a company with ties to Donald Trump Jr received millions in federal money",
-   "summary": "Vulcan Elements — a rare earth magnets start-up — recently received $35 million from the federal government, a move that has gained scrutiny due to its financial ties to Donald Trump Jr.",
+   "title": "Donald Tramp Jr. bilan aloqador kompaniya qanday qilib millionlab federal pullarni oldi",
+   "summary": "Noyob yer magnitlari startapi bo'lgan Vulcan Elements yaqinda federal hukumatdan 35 million dollar oldi, bu harakat Donald Tramp kichik bilan moliyaviy aloqalari tufayli jiddiy e'tiborga sazovor bo'ldi.",
    "link": "https://www.npr.org/2026/12/14/nx-s1-6071908/how-a-company-with-ties-to-donald-trump-jr-received-millions-in-federal-money",
-   "ok": false,
+   "ok": true,
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797290708,
    "date": "2026-12-14"
   },
   {
-   "title": "Trump's Truth Social venture is merging with a nuclear fusion company",
-   "summary": "Trump Media is on the verge of merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – whether in Wall Street or in nuclear fusion – seem to understand.",
+   "title": "Trampning Truth Social loyihasi yadroviy sintez kompaniyasi bilan birlashmoqda",
+   "summary": "Trump Media TAE Technologies deb nomlangan yadroviy sintez kompaniyasi bilan birlashish arafasida. Bu kelishuvni ko'pchilik - xoh Uoll-stritda, xoh yadroviy sintez sohasida bo'lsin - tushunmaydiganga o'xshaydi.",
    "link": "https://www.npr.org/2026/12/14/nx-s1-6071901/trumps-truth-social-venture-is-merging-with-a-nuclear-fusion-company",
-   "ok": false,
+   "ok": true,
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797290324,
    "date": "2026-12-14"
   },
   {
-   "title": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
-   "summary": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+   "title": "\"G'alati\" va \"tartibsiz\" Premer-liga - sifatsizmi yoki avvalgidan ham qiyinroqmi?",
+   "summary": "Angliyaning oliy ligasi Premer-liga yetakchisi \"Arsenal\"ni mag'lub etgan holda, kamdan-kam hollarda bunchalik oldindan aytib bo'lmaydigan bo'lgan. Lekin nima uchun?",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797289823,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Is Trevor Lawrence living up to the hype under Liam Coen? What the Jaguars QB still needs to prove",
-   "summary": "Lawrence has arguably played the best football of his NFL career over the past 29 games. Is he finally considered an elite QB?",
-   "link": "https://www.espn.com/nfl/story/_/id/50771422/jacksonville-jaguars-trevor-lawrence-hype-liam-coen",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797289314,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Quiet by nature, loud in impact: How Patrick Graham is energizing the Steelers' defense",
-   "summary": "Entering Monday's showdown with the Jaguars (8:15 p.m. ET, ESPN), Pittsburgh's D-coordinator is \"a really good leader of men.\"",
-   "link": "https://www.espn.com/nfl/story/_/id/50776574/pittsburgh-steelers-patrick-graham-energizing-defense",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797289314,
    "date": "2026-12-14"
   },
   {
@@ -139,16 +119,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797284298,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Putin G20 sammitida Ukrainadagi urush bosqinchilik emasligini aytdi, Bernxem esa uni \"hozir o'ldirishni bas qilishga\" chaqirdi",
-   "summary": "Jahon yetakchilari oldida videoaloqa orqali so'zlagan Putin, shuningdek, G'arbning Rossiyaga qarshi sanksiyalarini ham keskin tanqid qildi.",
-   "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797276945,
    "date": "2026-12-14"
   },
   {
@@ -429,16 +399,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797079239,
-   "date": "2026-12-12"
-  },
-  {
-   "title": "Ryanair yarim million yo'lovchiga ta'sir ko'rsatgan ma'lumotlarning o'g'irlanishi haqida xabar berdi",
-   "summary": "Buyuk Britaniyaning Gumtree savdo platformasi ham shaxsiy mijozlar ma'lumotlariga ta'sir qiluvchi \"kiberxavfsizlik hodisasi\" haqida xabar berdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797074095,
    "date": "2026-12-12"
   },
   {
