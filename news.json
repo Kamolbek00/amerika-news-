@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-15 20:05 UTC",
+ "updated": "2026-12-15 22:47 UTC",
  "items": [
+  {
+   "title": "BBC advokatlari kelasi oyda Trampni tuhmat ishi bo'yicha qasamyod ostida so'roq qilishadi",
+   "summary": "U sud jarayonlarida ko'p marta guvohlik bergan bo'lsa-da, bu Trampning lavozimda ishlayotgan paytda har qanday sud jarayoni uchun lavozimidan chetlatilishi bo'ladi.",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797374237,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Qutqaruv choralari va tarif yo'qotishlaridan charchagan fermerlar uzoq muddatli barqarorlikni ta'minlaydigan Fermer xo'jaligi to'g'risidagi qonun loyihasini xohlashadi",
+   "summary": "AQSh Vakillar Palatasi ekinlarni sug'urtalashdan tortib, yaylovlarni muhofaza qilishgacha bo'lgan hamma narsani moliyalashtiradigan ikki partiyali fermer xo'jaligi to'g'risidagi qonun loyihasini qabul qildi. Ammo Kongress ishini to'xtatgunga qadar uning Senatdagi taqdiri noma'lum.",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797372416,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "\"Vest Xem\"ning ham egasi Sallivan yangi jinsiy zo'ravonlik ayblovlari bilan yuzlashmoqda",
+   "summary": "Ayollar milliarder biznesmenni jinsiy zo'ravonlik va yirtqich xatti-harakatlarda ayblamoqda - u da'volarni rad etadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797372003,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Rossiya va Ukraina eng yirik harbiy almashinuvda 3000 asir almashadi",
+   "summary": "O'tgan oy Abu-Dabida bo'lib o'tgan muzokaralar chog'ida almashinuvga kelishib olinganidan so'ng, almashinuv seshanba va chorshanba kunlari Belarusda bo'lib o'tadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797370358,
+   "date": "2026-12-15"
+  },
   {
    "title": "Leonardo da Vinchining oxirgi kechki ovqatini ko'rish osonroq - lekin qimmatroq",
    "summary": "Italiya Uyg'onish davri durdonasini o'z ichiga olgan muzey chiptalar narxini oshirish bilan birga kunlik kirishni oshiradi.",
@@ -49,16 +89,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797356589,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Rossiya va Ukraina eng yirik harbiy almashinuvda 3000 asir almashadi",
-   "summary": "O'tgan oy Abu-Dabida bo'lib o'tgan muzokaralar chog'ida almashinuvga kelishib olinganidan so'ng, almashinuv seshanba va chorshanba kunlari Belarusda bo'lib o'tadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797356291,
    "date": "2026-12-15"
   },
   {
@@ -112,16 +142,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "\"Man Siti\"ning apellyatsiyasi oxirning boshlanishimi yoki shunchaki boshlanishning oxirimi?",
-   "summary": "Bu hikoyaning aniq yakuniy nuqtasi yo'qdek tuyuladi - lekin qachon \"Man Siti\"ga nima bo'lishini nihoyat bilib olamiz?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797346117,
-   "date": "2026-12-15"
-  },
-  {
    "title": "Tesla’ning o‘zini o‘zi boshqaradigan tizimi butun Yevropa Ittifoqi uchun tasdiqlandi",
    "summary": "Tesla kompaniyasining ta'kidlashicha, bu texnologiyaning Buyuk Britaniyada chiqarilishiga qaratilgan \"ijobiy qadam\", ammo faollar xavfsizlik bilan bog'liq xavotirlarni bildirishdi.",
    "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
@@ -136,7 +156,7 @@
    "summary": "Yakshanba kuni kechqurun Asansol shahri yaqinidagi shtatning Kulti hududidagi konda portlash sodir bo'ldi.",
    "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797343096,
    "date": "2026-12-15"
@@ -312,16 +332,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Oq uy Federal rezerv gubernatori Liza Kukka qarshi ayblovlar bo'yicha noodatiy sud majlisini o'tkazdi",
-   "summary": "Oq uy Fed gubernatori Liza Kukga qarshi ipoteka firibgarligi ayblovlarini ko'rib chiqish uchun favqulodda \"tinglov\" o'tkazdi. U tanqidchilar tomonidan \"kenguru sudi\" deb atalgan eshituvda qatnashmadi.",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797292029,
-   "date": "2026-12-14"
-  },
-  {
    "title": "Donald Tramp Jr. bilan aloqador kompaniya qanday qilib millionlab federal pullarni oldi",
    "summary": "Noyob yer magnitlari startapi bo'lgan Vulcan Elements yaqinda federal hukumatdan 35 million dollar oldi, bu harakat Donald Tramp kichik bilan moliyaviy aloqalari tufayli jiddiy e'tiborga sazovor bo'ldi.",
    "link": "https://www.npr.org/2026/12/14/nx-s1-6071908/how-a-company-with-ties-to-donald-trump-jr-received-millions-in-federal-money",
@@ -359,16 +369,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797263876,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Netanyaxu bilan kelishmovchilikdan so'ng, Isroilning yangi hukumati 7-oktabr kuni surishtiruv boshladi",
-   "summary": "Hamas G'azodan hujumlar boshlaganidan uch yil o'tgach, Isroilning yangi bosh vaziri Gadi Eisenkot mamlakat razvedkasidagi muvaffaqiyatsizliklar bo'yicha uzoq vaqtdan beri kechiktirilgan mustaqil tekshiruvni boshladi.",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797252160,
    "date": "2026-12-14"
   },
   {
