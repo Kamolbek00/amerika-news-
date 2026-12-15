@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-15 18:45 UTC",
+ "updated": "2026-12-15 20:05 UTC",
  "items": [
+  {
+   "title": "Leonardo da Vinchining oxirgi kechki ovqatini ko'rish osonroq - lekin qimmatroq",
+   "summary": "Italiya Uyg'onish davri durdonasini o'z ichiga olgan muzey chiptalar narxini oshirish bilan birga kunlik kirishni oshiradi.",
+   "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797363173,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Saddam Husaynning tergovchisi ag'darilgan diktator haqida shaxsiy ma'lumotlarni oshkor qildi",
+   "summary": "FQB agenti Jorj Piro Iroqda Saddam bilan olti oy birga bo'lgan. Uning xotiralarida she'r yozgan va uchishdan qo'rqqan, shuningdek, insoniyatga qarshi jinoyatlar sodir etgan murakkab odamning portreti tasvirlangan.",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797361820,
+   "date": "2026-12-15"
+  },
   {
    "title": "Tramp BBCning tuhmat da'vosida qasamyod ostida savollarga javob berishga rozi bo'ldi",
    "summary": "Seshanba kuni advokatlar kelishuvga erishganlaridan so'ng, AQSh prezidenti 19-yanvardan boshlab sudda ko'rsatma berishi kutilmoqda.",
@@ -39,6 +59,16 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797356291,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Muxlislarning sevimli kitoblari ikkinchi bosqichda",
+   "summary": "Jastin Hud o'zining ikkinchi PDC jahon chempionati kampaniyasini shvetsiyalik Daniel Larsson ustidan 3:1 hisobidagi ishonchli g'alaba bilan boshladi.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797354885,
    "date": "2026-12-15"
   },
   {
@@ -146,19 +176,9 @@
    "summary": "Tramp irqchilik siyosati bo'yicha nizo tufayli Janubiy Afrika prezidenti Siril Ramafosani sammitga kiritmadi. 17 yoshli o'smir Liang Szecayning halokatli hujumi uchun ikkinchi darajali qotillik ayblovlari bilan yuzlashmoqda.",
    "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797337861,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Pokiston Superligasining katta pullik takliflari poydevorni larzaga keltirdi - Fleming",
-   "summary": "Angliya terma jamoasi bosh murabbiyi Stiven Flemingning aytishicha, Pokiston Superligasi (PSL) o'yinchilariga, jumladan, Harri Brukga ham katta miqdordagi pul takliflari \"poydevorni silkitgan\".",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797336406,
    "date": "2026-12-15"
   },
   {
@@ -242,16 +262,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Tramp va Si bu yil to'rtinchi marta uchrashayotgan bir paytda nima xavf ostida?",
-   "summary": "Ularning munosabatlari bu yil to'rtinchi va oxirgi marta uchrashishga tayyorgarlik ko'rayotgan bir paytda bir qator to'siqlarga duch kelmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797324472,
-   "date": "2026-12-15"
-  },
-  {
    "title": "Ish haqi o'sishi uch yildan ortiq vaqt ichida birinchi marta narxlarning o'sishidan oshib ketmadi",
    "summary": "Doimiy daromadlarning o'sishi oktyabrgacha bo'lgan uch oy ichida 3,4% gacha sekinlashdi va inflyatsiya ta'siri hisobga olingandan so'ng o'zgarishsiz qoldi.",
    "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
@@ -329,16 +339,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797290324,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Oliy sud davlat maktablarida O'nta Amrni talab qiladigan qonunlarni kuchda qoldirdi",
-   "summary": "Sud Texas va Luiziana shtatida ushbu qonunlarni o'z holiga qo'yib, kutilgan natijalarga e'tibor bermadi. Texasda qonun sinflardagi Amrlar Qirol Jeyms versiyasi bo'lishi kerakligini belgilaydi.",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797285683,
    "date": "2026-12-14"
   },
   {
