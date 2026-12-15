@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 17:24 UTC",
+ "updated": "2026-12-15 18:45 UTC",
  "items": [
   {
    "title": "Tramp BBCning tuhmat da'vosida qasamyod ostida savollarga javob berishga rozi bo'ldi",
@@ -8,17 +8,37 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1797355175,
+   "ts": 1797358978,
    "date": "2026-12-15"
   },
   {
-   "title": "Muxlislarning sevimli kitoblari ikkinchi bosqichda",
-   "summary": "Jastin Hud o'zining ikkinchi PDC jahon chempionati kampaniyasini shvetsiyalik Daniel Larsson ustidan 3:1 hisobidagi ishonchli g'alaba bilan boshladi.",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&at_campaign=rss",
+   "title": "Anthropicning ta'kidlashicha, odamlar endi sun'iy intellektga moslasha olmaydigan nuqta boshlandi",
+   "summary": "Asoschilardan biri Jek Klarkning aytishicha, sun'iy intellekt sohasidagi yetakchi shaxslar tomonidan uzoq vaqtdan beri bashorat qilingan \"yakkalik\" deb ataladigan narsa boshlanmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797357763,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Root bobosining ta'siri uchun \"minnatdor\"",
+   "summary": "Angliya terma jamoasi sardori Jo Rut shu hafta boshida bobosi Donning vafotidan keyin uning faoliyatiga ta'sir ko'rsatganidan \"nihoyatda minnatdor\" ekanligini aytdi.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1797354885,
+   "ts": 1797356589,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Rossiya va Ukraina eng yirik harbiy almashinuvda 3000 asir almashadi",
+   "summary": "O'tgan oy Abu-Dabida bo'lib o'tgan muzokaralar chog'ida almashinuvga kelishib olinganidan so'ng, almashinuv seshanba va chorshanba kunlari Belarusda bo'lib o'tadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797356291,
    "date": "2026-12-15"
   },
   {
@@ -52,16 +72,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Belgiya Kongo Demokratik Respublikasi prezidenti bilan bog'liq uylarga qilingan reydlarni tasdiqladi",
-   "summary": "Félix Tshisekedining to'qqiz nafar qarindoshi pul yuvishda ayblanmoqda, ularning advokatlari ilgari buni rad etgan edi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797353357,
-   "date": "2026-12-15"
-  },
-  {
    "title": "Kuzatuv organlarining xatolaridan so'ng avtomobillarni moliyalashtirish bo'yicha kompensatsiya sxemasi bekor qilindi",
    "summary": "Endi haydovchilar kompensatsiya olish uchun markaziy sxema o'rniga alohida kreditorlarga murojaat qilishlari kerak bo'ladi.",
    "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
@@ -69,16 +79,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797353199,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Rossiya va Ukraina eng yirik harbiy almashinuvda 3000 asir almashadi",
-   "summary": "O'tgan oy Abu-Dabida bo'lib o'tgan muzokaralar chog'ida almashinuvga kelishib olinganidan so'ng, almashinuv seshanba va chorshanba kunlari Belarusda bo'lib o'tadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797348482,
    "date": "2026-12-15"
   },
   {
@@ -246,7 +246,7 @@
    "summary": "Ularning munosabatlari bu yil to'rtinchi va oxirgi marta uchrashishga tayyorgarlik ko'rayotgan bir paytda bir qator to'siqlarga duch kelmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797324472,
    "date": "2026-12-15"
