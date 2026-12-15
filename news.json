@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-15 06:54 UTC",
+ "updated": "2026-12-15 09:00 UTC",
  "items": [
+  {
+   "title": "Ish haqi o'sishi uch yildan ortiq vaqt ichida birinchi marta narxlarning o'sishidan oshib ketmadi",
+   "summary": "Doimiy daromadlarning o'sishi oktyabrgacha bo'lgan uch oy ichida 3,4% gacha sekinlashdi va inflyatsiya ta'siri hisobga olingandan so'ng o'zgarishsiz qoldi.",
+   "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797324260,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Sudya sobiq FQB direktori Jeyms Komiga qarshi maxfiy ma'lumotlarning oqishini rad etdi",
+   "summary": "Dushanba kuni federal sudya sobiq FQB direktori Jeyms Komini jurnalistga maxfiy ma'lumotlarning sizib chiqishiga ruxsat berganlikda ayblab, jinoiy ishni bekor qildi. Tramp ma'muriyati uchta chora ko'rdi",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797323881,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Bosh vazir ogohlantirishicha, xavfli sun'iy intellekt hodisasi bir necha haftadan keyin sodir bo'lishi mumkin",
+   "summary": "Endi Bernxem bu haqda Mayamida bo'lib o'tgan G20 sammiti doirasida sun'iy intellekt rahbarlari bilan uchrashuvdan so'ng aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797323610,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Kuzatuv organlarining xatolaridan so'ng avtomobillarni moliyalashtirish bo'yicha kompensatsiya sxemasi bekor qilindi",
+   "summary": "Endi haydovchilar kompensatsiya olish uchun markaziy sxema o'rniga alohida kreditorlarga murojaat qilishlari kerak bo'ladi.",
+   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797323372,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Soxta ish taklifi juftlikni Janubi-Sharqiy Osiyodagi firibgarlik aralashmalari dunyosiga olib kirdi",
+   "summary": "Minglab odamlar soxta ish takliflari orqali Janubi-Sharqiy Osiyodagi firibgarlik aralashmalariga jalb qilinmoqda. Tailandlik juftlik NPRga qanday qilib Kambodjaga olib ketilganliklari va onlayn pul yuvishda yordam berishga majburlanganliklari haqida gapirib berdi.",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797322889,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Tramp Putinning G20 dagi nutqidan so'ng Ukrainadagi urushni tugatish uchun \"tango uchun ikki kishi kerak\" dedi",
+   "summary": "Seshanba kuni Mayamida kelgusi yilgi tadbir uchun G20 raisligi Buyuk Britaniyaga topshirilishidan oldingi muzokaralarning so'nggi kuni.",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797322107,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Yakshanba kunidan beri hind konchilari qamalib qolgani sababli umid va azob-uqubat",
+   "summary": "Yakshanba kuni G'arbiy Bengal shtatida ko'mir konida sodir bo'lgan portlash oqibatida 50 dan ortiq konchi yer ostida qoldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797321221,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "\"Pozitsiyasiz\" o'yinchilarning g'alati va ajoyib hodisasi",
+   "summary": "BBC Sport \"pozitsiyasiz\" o'yinchilarning g'alati va ajoyib hodisasini va bu yondashuv ortidagi fikrlashni ta'kidlashga qaratilgan.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797318201,
+   "date": "2026-12-15"
+  },
   {
    "title": "Noodatiy uslubi internetda tarqalib ketgan o'smir sprinter",
    "summary": "O'smir Bronson Xirn-Smitning g'ayrioddiy yugurish uslubi internetda tarqaldi, ammo bu unga medallarni olib keldi va sportning eng mashhur nomlarining e'tiborini tortmoqda.",
@@ -12,43 +92,13 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Tramp Putinning G20 dagi nutqidan so'ng Ukrainadagi urushni tugatish uchun \"tango uchun ikki kishi kerak\" dedi",
-   "summary": "Seshanba kuni Mayamida kelgusi yilgi tadbir uchun G20 raisligi Buyuk Britaniyaga topshirilishidan oldingi muzokaralarning so'nggi kuni.",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797308113,
-   "date": "2026-12-15"
-  },
-  {
    "title": "AQSh G20 sammitida Vetnam va Hindiston bilan savdo bitimlarini imzoladi",
    "summary": "Trampning aytishicha, kelishuvlar AQSh eksportiga tariflarni pasaytiradi va Amerika qishloq xo'jaligi, mudofaa va aerokosmik sanoatini rivojlantiradi.",
    "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797307557,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Guterrish Birlashgan Millatlar Tashkiloti bilan xayrlashar ekan, tobora kuchayib borayotgan mojaro va bo'linishdan afsusda",
-   "summary": "Bosh kotibning vorisi hali ham yo'q, u shu oy oxirida lavozimini tark etadi.",
-   "link": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797301109,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Sudya sobiq FQB rahbari Jeyms Komiga qarshi maxfiy ma'lumotlarning oshkor bo'lishi bo'yicha ishni bekor qildi",
-   "summary": "Bu Adliya vazirligi tomonidan Trampning taniqli tanqidchisi Komiga qarshi qo'zg'atilgan uchinchi jinoiy ish bo'ldi. Prezidentning aytishicha, u qayta topshiriladi.",
-   "link": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797300416,
    "date": "2026-12-15"
   },
   {
@@ -96,7 +146,7 @@
    "summary": "Afsonaviy xayriyachining rafiqasi 100 million dollar oladi va uning uch farzandining har biri 20 million dollarni meros qilib oladi - bu uning taxminiy boyligining 1 foizidan kamrog'i.",
    "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797290878,
    "date": "2026-12-14"
@@ -129,16 +179,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797289823,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Hull \"Tottenxem\"ning dastlabki xatolarini jazolab, mag'lubiyatsiz seriyasini uzaytirdi",
-   "summary": "\"Hall\" birinchi bo'limdagi ikkita xatosidan foydalanib, \"Tottenxem\"ni 2:0 hisobida mag'lub etib, Premer-ligada oltinchi o'ringa ko'tarildi va mag'lubiyatsiz seriyasini beshta o'yinga yetkazdi. Darvozabon Antonin Kinskining 10-daqiqadagi o'z goli",
-   "link": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797287577,
    "date": "2026-12-14"
   },
   {
@@ -202,16 +242,6 @@
    "date": "2026-12-14"
   },
   {
-   "title": "Isroilning yangi kabineti 2023-yil 7-oktabrdagi hujum bo'yicha tergovni tasdiqladi",
-   "summary": "Isroil Hamas boshchiligidagi halokatli hujumga sabab bo'lgan rasmiylarning xatolarini birinchi marta tekshiradi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797264182,
-   "date": "2026-12-14"
-  },
-  {
    "title": "Buyuk Britaniya sun'iy intellektni qo'llab-quvvatlash uchun ko'proq ma'lumotlar markazlarini qurishi kerak, deydi sobiq bosh vazir Bler",
    "summary": "Sobiq bosh vazir Toni Blerning aytishicha, ma'lumotlar markazlarisiz sun'iy intellekt ko'mirsiz sanoat inqilobiga o'xshaydi.",
    "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
@@ -219,16 +249,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797263876,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Kosmik nurli neytron sensorlari ilmiy fantastika kabi eshitiladi. Ular haqiqiy va odamlar uchun foydali.",
-   "summary": "Ushbu yangi texnologiya tuproq namligini o'lchashi mumkin - bu o'rmon yong'inlaridan keyin tiklanish va qurg'oqchilikda hosilni ko'paytirishda juda katta foyda keltiradi.",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797258786,
    "date": "2026-12-14"
   },
   {
@@ -246,7 +266,7 @@
    "summary": "Hamas G'azodan hujumlar boshlaganidan uch yil o'tgach, Isroilning yangi bosh vaziri Gadi Eisenkot mamlakat razvedkasidagi muvaffaqiyatsizliklar bo'yicha uzoq vaqtdan beri kechiktirilgan mustaqil tekshiruvni boshladi.",
    "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797252160,
    "date": "2026-12-14"
@@ -302,16 +322,6 @@
    "date": "2026-12-14"
   },
   {
-   "title": "Hindiston bank mijozlari pullari haqida xavotirlanishlari kerakmi?",
-   "summary": "Kreditorlar himoya choralarini kuchaytirayotgan bir paytda, global hujumlar mijozlarning qo'rquvini kuchaytirmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797204851,
-   "date": "2026-12-13"
-  },
-  {
    "title": "Hindiston o'rmonida qo'zichoq ustida 8 kun o'tkazgandan so'ng, qochib ketgan yo'lbars qo'lga olindi",
    "summary": "Hindiston rasmiylariga ko'ra, yo'lbars yovvoyi tabiatni qutqarish markaziga olib kelinishidan oldin ikki kishini o'ldirgan.",
    "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
@@ -319,16 +329,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797200934,
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Gaitidagi Oloffson mehmonxonasiga qaytish",
-   "summary": "Gaitining mashhur Hotel Oloffson mehmonxonasi to'dalar zo'ravonligi va yong'in natijasida vayron bo'lganidan so'ng, uni qariyb qirq yil davomida boshqargan odam xarobalarga qaytib keladi va umid uchun sabab topadi.",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797199313,
    "date": "2026-12-13"
   },
   {
