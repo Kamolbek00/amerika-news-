@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-15 15:53 UTC",
+ "updated": "2026-12-15 17:24 UTC",
  "items": [
+  {
+   "title": "Tramp BBCning tuhmat da'vosida qasamyod ostida savollarga javob berishga rozi bo'ldi",
+   "summary": "Seshanba kuni advokatlar kelishuvga erishganlaridan so'ng, AQSh prezidenti 19-yanvardan boshlab sudda ko'rsatma berishi kutilmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797355175,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Muxlislarning sevimli kitoblari ikkinchi bosqichda",
+   "summary": "Jastin Hud o'zining ikkinchi PDC jahon chempionati kampaniyasini shvetsiyalik Daniel Larsson ustidan 3:1 hisobidagi ishonchli g'alaba bilan boshladi.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/c65y1n08nz57o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797354885,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "AfD bosh vaziri Sharqiy Germaniya shtatidan \"remigratsiya\"ni tashkil qilish uchun ofisni rejalashtirmoqda",
+   "summary": "Ulrich Zigmund Saksoniya-Anhalt yetakchisi sifatidagi birinchi nutqida bir qator siyosatlarni, jumladan, juda bahsli migrantlar rejasini e'lon qildi.",
+   "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797354158,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Tramp o'zini Mayamida G20 markaziga qo'ydi",
+   "summary": "Sammitga mezbonlik qilayotgan Tramp matbuot anjumani o'tkazishi va Xitoy rahbari Si Tszinpin bilan yakkama-yakka uchrashishi kutilmoqda.",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797354060,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Siyosatchi Isoning oilasi ICE tomonidan hibsga olinishini aytdi. Qizg'in munozara boshlandi",
+   "summary": "\"Agar Muqaddas oila bugun Amerikaga kelganida, Jozef ishga ketayotganida ICE tomonidan olib ketilgan bo'lardi\", dedi Texasdan saylangan senator Jeyms Talariko. Bu izoh ICE va konservativ o'tmishning qarshiligiga sabab bo'ldi.",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797353604,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Belgiya Kongo Demokratik Respublikasi prezidenti bilan bog'liq uylarga qilingan reydlarni tasdiqladi",
+   "summary": "Félix Tshisekedining to'qqiz nafar qarindoshi pul yuvishda ayblanmoqda, ularning advokatlari ilgari buni rad etgan edi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797353357,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Kuzatuv organlarining xatolaridan so'ng avtomobillarni moliyalashtirish bo'yicha kompensatsiya sxemasi bekor qilindi",
+   "summary": "Endi haydovchilar kompensatsiya olish uchun markaziy sxema o'rniga alohida kreditorlarga murojaat qilishlari kerak bo'ladi.",
+   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797353199,
+   "date": "2026-12-15"
+  },
   {
    "title": "Rossiya va Ukraina eng yirik harbiy almashinuvda 3000 asir almashadi",
    "summary": "O'tgan oy Abu-Dabida bo'lib o'tgan muzokaralar chog'ida almashinuvga kelishib olinganidan so'ng, almashinuv seshanba va chorshanba kunlari Belarusda bo'lib o'tadi.",
@@ -12,50 +82,10 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Jaguars place QB Lawrence in concussion protocol after win over Steelers",
-   "summary": "Jaguars QB Trevor Lawrence suffered a concussion in Monday night's win over the Steelers, and he has been placed in the concussion protocol.",
-   "link": "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797348087,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Run it back: U.S. vs. World format returning for 2027 NBA All-Star Game",
-   "summary": "After a successful debut last season, the NBA is bringing back its U.S. vs. The World format for the 2027 All Star Game in Phoenix, the league announced Tuesday.",
-   "link": "https://www.espn.com/nba/story/_/id/50789313/us-vs-world-format-returning-2027-nba-all-star-game",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797348087,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Power Rankings: Best, worst teams through 14 weeks, plus shocking statistical rankings",
-   "summary": "How does every NFL team stack up? We made our 1-32 list.",
-   "link": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797346987,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Seven things Solak thinks entering Week 15: Packers will be the best team to not make the playoffs?",
-   "summary": "Let's kick off Week 15 with takes on the Packers' postseason chances, two coaches and a GM on the hot seat, and Chuba Hubbard's breakout.",
-   "link": "https://www.espn.com/nfl/story/_/id/50783365/week-15-seven-things-solak-thinks-packers-jets-chiefs",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797346176,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
-   "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
+   "title": "\"Man Siti\"ning apellyatsiyasi oxirning boshlanishimi yoki shunchaki boshlanishning oxirimi?",
+   "summary": "Bu hikoyaning aniq yakuniy nuqtasi yo'qdek tuyuladi - lekin qachon \"Man Siti\"ga nima bo'lishini nihoyat bilib olamiz?",
    "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797346117,
@@ -82,16 +112,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Kuzatuv organlarining xatolaridan so'ng avtomobillarni moliyalashtirish bo'yicha kompensatsiya sxemasi bekor qilindi",
-   "summary": "Endi haydovchilar kompensatsiya olish uchun markaziy sxema o'rniga alohida kreditorlarga murojaat qilishlari kerak bo'ladi.",
-   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797343094,
-   "date": "2026-12-15"
-  },
-  {
    "title": "Bosh vazir ogohlantirishicha, xavfli sun'iy intellekt hodisasi bir necha haftadan keyin sodir bo'lishi mumkin",
    "summary": "Endi Bernxem bu haqda Mayamida bo'lib o'tgan G20 sammiti doirasida sun'iy intellekt rahbarlari bilan uchrashuvdan so'ng aytdi.",
    "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
@@ -99,16 +119,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797340906,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Fyuri-Joshua jangini 21 million tomoshabin tomosha qildi - bu Pol-Joshua jangidan kamroq",
-   "summary": "Netflix ma'lumotlariga ko'ra, Entoni Joshuaning Tayson Fyuri ustidan qozongan g'alabasi butun dunyo bo'ylab qariyb 21 million, Buyuk Britaniyada esa 7,6 million auditoriyani jalb qildi.",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797340781,
    "date": "2026-12-15"
   },
   {
@@ -132,16 +142,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Nyu-Yorkdagi JFK aeroportida samolyotlar qulashi oqibatida uch kishi jarohat oldi",
-   "summary": "Rasmiylarning aytishicha, uch kishi yengil jarohat olgan va aeroport odatdagidek ishlamoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797339078,
-   "date": "2026-12-15"
-  },
-  {
    "title": "G20 sezilarli darajada yo'qlik bilan boshlanadi. Va o'smir Liangni o'ldirishda voyaga yetgan deb ayblanadi",
    "summary": "Tramp irqchilik siyosati bo'yicha nizo tufayli Janubiy Afrika prezidenti Siril Ramafosani sammitga kiritmadi. 17 yoshli o'smir Liang Szecayning halokatli hujumi uchun ikkinchi darajali qotillik ayblovlari bilan yuzlashmoqda.",
    "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
@@ -162,41 +162,11 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Janubiy Afrika Oliy sudi zo'rlash to'g'risidagi qonunni rozilik to'g'risidagi muhim qaror bilan bekor qildi",
-   "summary": "Ushbu muhim qaror jinsiy zo'ravonlik qurbonlarining ayrimlariga adolatni ta'minlashga imkon bermagan huquqiy bo'shliqni yopadi.",
-   "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797334372,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Muvaffaqiyatli tadbirkorni nima yaratadi? Dastlabki ish tajribasi boshlang'ich puldan ko'ra muhimroq bo'lishi mumkin",
-   "summary": "Deyarli 10 million amerikalik asoschilar ishtirokida o'tkazilgan keng qamrovli tadqiqot shuni ko'rsatadiki, muvaffaqiyatli biznesni kim boshlashini aniqlashda karyeraning boshidanoq olingan tajriba moliyalashtirishdan ko'ra muhimroq bo'lishi mumkin.",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797334200,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Venesuela siyosiy norozilik namoyishlari tufayli hibsga olingan 1000 dan ortiq odamni afv etdi",
-   "summary": "Farmondan keyingi bir necha soat ichida 141 dan ortiq siyosiy mahbus ozod qilindi, deb tasdiqladi himoya guruhi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797333705,
-   "date": "2026-12-15"
-  },
-  {
    "title": "Nvidia hamkori Super Micro chip kontrabandasi bo'yicha tekshiruvlar fonida lobbichilikni kuchaytirmoqda",
    "summary": "Vashington bu yil ilg'or Nvidia AI chiplari oqimini sinchkovlik bilan o'rganib chiqayotgan bir paytda, server ishlab chiqaruvchi Super Micro o'zining DC lobbi faoliyatini keskin oshirdi va eksport nazorati bo'yicha mas'uliyatni o'z zimmasiga olish uchun yetakchi firmalarni yolladi.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797333060,
    "date": "2026-12-15"
@@ -206,7 +176,7 @@
    "summary": "Oklaxoma shtatining kichkina shaharchasida keksa ayolga qalampir sepilib, elektrostatik nurlanish ta'sirida ofat oqibatlari bilan kurashilmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797332417,
    "date": "2026-12-15"
@@ -312,13 +282,13 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Yakshanba kunidan beri hind konchilari qamalib qolgani sababli umid va azob-uqubat",
-   "summary": "Yakshanba kuni G'arbiy Bengal shtatida ko'mir konida sodir bo'lgan portlash oqibatida 50 dan ortiq konchi yer ostida qoldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+   "title": "Tramp G20 yetakchilari haqida: \"Ulardan ba'zilari menga yoqmaydi\"",
+   "summary": "Donald Tramp dushanba kuni kechqurun Florida shtatining Palm-Bich shahridagi Mar-a-Lago mehmonxonasida G20 yetakchilari va taniqli biznes yetakchilari ishtirok etgan ziyofat uyushtirdi.",
+   "link": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "AQSh",
    "source": "BBC",
-   "ts": 1797321221,
+   "ts": 1797320548,
    "date": "2026-12-15"
   },
   {
@@ -430,16 +400,6 @@
    "source": "NPR",
    "ts": 1797164147,
    "date": "2026-12-13"
-  },
-  {
-   "title": "Merilend shtati ish haqi va imtiyozlar tufayli kiberxavfsizlik muammosi tufayli favqulodda holat e'lon qildi",
-   "summary": "O'ndan ortiq shtatlar ishsizlik nafaqalari yoki ish haqi tizimlariga raqamli tahdidlarga duch kelayotgan bir paytda, Merilend gubernatori muammoga javoban favqulodda holat e'lon qildi.",
-   "link": "https://www.npr.org/2026/12/12/nx-s1-6075916/maryland-declares-state-of-emergency-amid-payroll-and-benefits-cybersecurity-concern",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1797114824,
-   "date": "2026-12-12"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
