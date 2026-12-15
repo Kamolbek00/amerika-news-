@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-15 10:48 UTC",
+ "updated": "2026-12-15 12:14 UTC",
  "items": [
+  {
+   "title": "Kuzatuv organlarining xatolaridan so'ng avtomobillarni moliyalashtirish bo'yicha kompensatsiya sxemasi bekor qilindi",
+   "summary": "Endi haydovchilar kompensatsiya olish uchun markaziy sxema o'rniga alohida kreditorlarga murojaat qilishlari kerak bo'ladi.",
+   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797335521,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Janubiy Afrika Oliy sudi zo'rlash to'g'risidagi qonunni rozilik to'g'risidagi muhim qaror bilan bekor qildi",
+   "summary": "Ushbu muhim qaror jinsiy zo'ravonlik qurbonlarining ayrimlariga adolatni ta'minlashga imkon bermagan huquqiy bo'shliqni yopadi.",
+   "link": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797334372,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Muvaffaqiyatli tadbirkorni nima yaratadi? Dastlabki ish tajribasi boshlang'ich puldan ko'ra muhimroq bo'lishi mumkin",
+   "summary": "Deyarli 10 million amerikalik asoschilar ishtirokida o'tkazilgan keng qamrovli tadqiqot shuni ko'rsatadiki, muvaffaqiyatli biznesni kim boshlashini aniqlashda karyeraning boshidanoq olingan tajriba moliyalashtirishdan ko'ra muhimroq bo'lishi mumkin.",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797334200,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Venesuela siyosiy norozilik namoyishlari tufayli hibsga olingan 1000 dan ortiq odamni afv etdi",
+   "summary": "Farmondan keyingi bir necha soat ichida 141 dan ortiq siyosiy mahbus ozod qilindi, deb tasdiqladi himoya guruhi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797333705,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Nvidia hamkori Super Micro chip kontrabandasi bo'yicha tekshiruvlar fonida lobbichilikni kuchaytirmoqda",
+   "summary": "Vashington bu yil ilg'or Nvidia AI chiplari oqimini sinchkovlik bilan o'rganib chiqayotgan bir paytda, server ishlab chiqaruvchi Super Micro o'zining DC lobbi faoliyatini keskin oshirdi va eksport nazorati bo'yicha mas'uliyatni o'z zimmasiga olish uchun yetakchi firmalarni yolladi.",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797333060,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Shahar politsiyasi 70 yoshli ayolga yo'l harakati to'xtatuvchisida tasma bilan hujum qilinganidan keyin iste'foga chiqdi",
+   "summary": "Oklaxoma shtatining kichkina shaharchasida keksa ayolga qalampir sepilib, elektrostatik nurlanish ta'sirida ofat oqibatlari bilan kurashilmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797332417,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Bosh vazir ogohlantirishicha, xavfli sun'iy intellekt hodisasi bir necha haftadan keyin sodir bo'lishi mumkin",
+   "summary": "Endi Bernxem bu haqda Mayamida bo'lib o'tgan G20 sammiti doirasida sun'iy intellekt rahbarlari bilan uchrashuvdan so'ng aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797331798,
+   "date": "2026-12-15"
+  },
   {
    "title": "Tramp Putinning G20 dagi nutqidan so'ng Ukrainadagi urushni tugatish uchun \"tango uchun ikki kishi kerak\" dedi",
    "summary": "Seshanba kuni Mayamida kelgusi yilgi tadbir uchun G20 raisligi Buyuk Britaniyaga topshirilishidan oldingi muzokaralarning so'nggi kuni.",
@@ -19,26 +89,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797329780,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Kuzatuv organlarining xatolaridan so'ng avtomobillarni moliyalashtirish bo'yicha kompensatsiya sxemasi bekor qilindi",
-   "summary": "Endi haydovchilar kompensatsiya olish uchun markaziy sxema o'rniga alohida kreditorlarga murojaat qilishlari kerak bo'ladi.",
-   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797329241,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Bosh vazir ogohlantirishicha, xavfli sun'iy intellekt hodisasi bir necha haftadan keyin sodir bo'lishi mumkin",
-   "summary": "Endi Bernxem bu haqda Mayamida bo'lib o'tgan G20 sammiti doirasida sun'iy intellekt rahbarlari bilan uchrashuvdan so'ng aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797328946,
    "date": "2026-12-15"
   },
   {
@@ -66,7 +116,7 @@
    "summary": "Truth Social kompaniyasini boshqaradigan Trump Media, TAE Technologies deb nomlangan yadroviy sintez kompaniyasi bilan birlashmoqda. Bu kelishuvni ko'pchilik - Uoll-stritda ham, yadroviy sintez sohasida ham tushunmaydiganga o'xshaydi.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797328800,
    "date": "2026-12-15"
@@ -96,7 +146,7 @@
    "summary": "Avstraliyalik xaridorlar kiberhujumlar mijozlar ma'lumotlarini oshkor qilgani va logistika tizimini buzganidan so'ng, Woolworths do'konlarining ba'zilarida bo'sh javonlar bilan ishlamoqda. Kompaniyaning ma'lumotlarning oqib ketishini to'xtatishga qaratilgan sa'y-harakatlari kuchga kirdi.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797327015,
    "date": "2026-12-15"
@@ -109,16 +159,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797326101,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Kaliforniya Oliy sudi gubernator Nyusomning o'lim jazosini yengillashtirish to'g'risidagi qarorini rad etishga tayyorlanmoqda",
-   "summary": "Kaliforniya Oliy sudi gubernator Gavin Newsom shtatning o'lim jazosiga hukm qilinganlarni ozod qilish uchun buyruq berishga umid qilgan o'lim jazosini yengillashtirishning ko'plab qarorlarini rad etishga tayyor ko'rinadi.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6078549/californias-supreme-court-set-to-reject-gov-newsoms-death-penalty-commutations",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797325948,
    "date": "2026-12-15"
   },
   {
@@ -172,16 +212,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Gananing LGBTga qarshi bahsli qonun loyihasi prezident tomonidan tasdiqlanish uchun yuborildi",
-   "summary": "Ushbu qonunchilik Afrikadagi eng qattiq qonunlar qatoriga kiradi, gomoseksualizmni \"targ'ib qilish\"da ayblangan har bir kishi qamoq jazosiga hukm qilinadi.",
-   "link": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797321188,
-   "date": "2026-12-15"
-  },
-  {
    "title": "\"Pozitsiyasiz\" o'yinchilarning g'alati va ajoyib hodisasi",
    "summary": "BBC Sport \"pozitsiyasiz\" o'yinchilarning g'alati va ajoyib hodisasini va bu yondashuv ortidagi fikrlashni ta'kidlashga qaratilgan.",
    "link": "https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&at_campaign=rss",
@@ -222,16 +252,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Shahar politsiyasi 70 yoshli ayolga yo'l harakati to'xtatuvchisida tasma bilan hujum qilinganidan keyin iste'foga chiqdi",
-   "summary": "Oklaxoma shtatining kichkina shaharchasida keksa ayolga qalampir sepilib, elektrostatik nurlanish ta'sirida ofat oqibatlari bilan kurashilmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797294306,
-   "date": "2026-12-15"
-  },
-  {
    "title": "Nvidia mojarosi raqobatchi chip ishlab chiqaruvchilarga yordam beradimi?",
    "summary": "Nvidia bosh direktori janjalga tushib qolgan bir paytda, raqobatchi chip ishlab chiqaruvchilari uning bozor ulushidan foydalana oladimi?",
    "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
@@ -249,16 +269,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797292029,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Milliarder Uorren Baffet uzoq vaqtdan beri ishlayotgan xodimlariga millionlab mablag'larni qoldirdi",
-   "summary": "Afsonaviy xayriyachining rafiqasi 100 million dollar oladi va uning uch farzandining har biri 20 million dollarni meros qilib oladi - bu uning taxminiy boyligining 1 foizidan kamrog'i.",
-   "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797290878,
    "date": "2026-12-14"
   },
   {
@@ -346,7 +356,7 @@
    "summary": "Jahon yetakchilari sammitda sun'iy intellekt kabi asosiy masalalarni muhokama qilishlari kutilmoqda. Bugungi eshituv Tramp Kukni ipoteka firibgarligi ayblovlari bo'yicha ishdan bo'shatishga uringanidan keyin bo'lib o'tdi.",
    "link": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797249722,
    "date": "2026-12-14"
@@ -380,16 +390,6 @@
    "source": "NPR",
    "ts": 1797164147,
    "date": "2026-12-13"
-  },
-  {
-   "title": "Go'zallik favqulodda vaziyatida she'riyat sizga qanday yordam berishi mumkin",
-   "summary": "NPR muxbiri Feliks Kontreras hayotni she'riyat orqali yanada go'zal qilish haqidagi WBUR podkastidan \"You Could Make This Beautiful\" ko'rsatuvining hamraisi Maggie Smith bilan suhbatlashdi.",
-   "link": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1797114943,
-   "date": "2026-12-12"
   },
   {
    "title": "Merilend shtati ish haqi va imtiyozlar tufayli kiberxavfsizlik muammosi tufayli favqulodda holat e'lon qildi",
