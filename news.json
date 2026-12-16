@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-16 16:03 UTC",
+ "updated": "2026-12-16 16:49 UTC",
  "items": [
+  {
+   "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797439573,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
+   "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797439502,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Oliy sud E. Jean Carroll ishi bo'yicha Trampning apellyatsiyasini ko'rib chiqishga rozi bo'ldi",
+   "summary": "AQSh prezidentiga 2024-yilda yozuvchi E. Jin Kerrollga tuhmat qilgani uchun 83,3 million dollar (65,6 million funt sterling) tovon puli to'lash buyurilgan edi.",
+   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797439210,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
+   "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797438724,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Fifa to revamp Peace Prize after Trump controversy",
+   "summary": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797437199,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Bucs' Irving 'closing a chapter' as sources call situation around star RB 'fluid'",
+   "summary": "Buccaneers running back Bucky Irving wrote that he is \"closing a chapter\" on social media, as sources told ESPN that he is not expected at the team facility as he deals with an ankle injury.",
+   "link": "https://www.espn.com/nfl/story/_/id/50798430/bucky-irving-closing-chapter-post-sources-say-rb-not-expected-facility",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797436916,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Texas Tech board chair Campbell on QB Castellanos: 'Going to play either way'",
+   "summary": "Texas Tech billionaire board chair Cody Campbell said on ESPN's \"Get Up\" on Wednesday that he believes quarterback Thomas Castellanos will play in Saturday's CFP game at Miami.",
+   "link": "https://www.espn.com/college-football/story/_/id/50799604/texas-tech-board-chair-says-castellanos-going-play",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797436916,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
+   "summary": "An amended version of the Protect College Sports Act passed by a House vote of 218-205 and now heads back to the Senate, which must approve the bill before it can be signed into law.",
+   "link": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797436916,
+   "date": "2026-12-16"
+  },
   {
    "title": "Batter MakKinni Angliya bo'ylab gastrol safarida qatnasha olmaydi",
    "summary": "Angliya terma jamoasi hujumchisi Ben MakKinni barmog'i singanligi sababli Janubiy Afrikaga gastrol safariga chiqa olmadi, uning o'rniga Asa Tribe maydonga tushdi.",
@@ -12,13 +92,13 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Oliy sud E. Jean Carroll ishi bo'yicha Trampning apellyatsiyasini ko'rib chiqishga rozi bo'ldi",
-   "summary": "AQSh prezidentiga 2024-yilda yozuvchi E. Jin Kerrollga tuhmat qilgani uchun 83,3 million dollar (65,6 million funt sterling) tovon puli to'lash buyurilgan edi.",
-   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797434684,
+   "title": "CJ Carr to the Falcons? Yates predicts every Round 1 pick in his new 2027 NFL mock draft",
+   "summary": "With the College Football Playoff on deck, Field Yates is projecting which draft prospects could go in Round 1 -- including four QBs in the top 10.",
+   "link": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797432607,
    "date": "2026-12-16"
   },
   {
@@ -102,16 +182,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "RFU Kleallni sobiq Angliya terma jamoasidagi sherigini og'zaki haqorat qilgani uchun ogohlantirdi",
-   "summary": "Poppy Cleall oktyabr oyida bo'lib o'tgan o'yindan keyin Angliya terma jamoasining sobiq a'zosi Lark Atkin-Devisni og'zaki haqorat qilgani uchun RFU tomonidan yozma ogohlantirish oldi.",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6p3eg0vp870o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797425489,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Buyuk Britaniya narxlari bilan nima sodir bo'lmoqda?",
    "summary": "Buyuk Britaniyada inflyatsiya sentyabr oyida benzin va dizel yoqilg'isining yuqori narxlarining oshishi bilan ko'tarildi.",
    "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
@@ -126,7 +196,7 @@
    "summary": "Bu federal agent Aleks Prettining o'ldirilishi uchun jinoiy ayblovlarga duch kelgan birinchi holat. Va G20 sammiti tugaganidan keyin bitta rahbar qoldi: Xitoy prezidenti.",
    "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797423699,
    "date": "2026-12-16"
@@ -152,6 +222,16 @@
    "date": "2026-12-16"
   },
   {
+   "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+   "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1797418800,
+   "date": "2026-12-16"
+  },
+  {
    "title": "Tramp G20 sammitini Putin bilan munosabatlarni himoya qilish bilan yakunladi",
    "summary": "Ikki kunlik sammit AQSh va uning ittifoqchilari o'rtasidagi bir qator masalalar bo'yicha kelishmovchiliklarni ochib berdi. Endi G20 kelasi yilgi yig'ilishga mezbonlik qilish uchun Buyuk Britaniyaga yo'l oladi.",
    "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
@@ -166,7 +246,7 @@
    "summary": "Lutnikning Savdo Departamentidan moliyalashtirish va uning Uoll-stritdagi sobiq firmasi tomonidan yig'ilgan mablag'lar bilan AQShda noyob yer uchastkalari eng yuqori pog'onaga ko'tarildi.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797415200,
    "date": "2026-12-16"
@@ -199,16 +279,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797406960,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Kagame Ruandaning yangi konchilik vaziriga qarshi sanksiyalar tufayli Yevropa Ittifoqiga javob qaytardi",
-   "summary": "Kagame sanksiyalarni rad etdi va ularni \"hurmatsizlik\" va Ruandani jazolashga urinish deb atadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797406720,
    "date": "2026-12-16"
   },
   {
@@ -276,19 +346,9 @@
    "summary": "U sud jarayonlarida ko'p marta guvohlik bergan bo'lsa-da, bu Trampning lavozimda ishlayotgan paytda har qanday sud jarayoni uchun lavozimidan chetlatilishi bo'ladi.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797374237,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Qutqaruv choralari va tarif yo'qotishlaridan charchagan fermerlar uzoq muddatli barqarorlikni ta'minlaydigan Fermer xo'jaligi to'g'risidagi qonun loyihasini xohlashadi",
-   "summary": "Fermerlar Kongressdan hafta oxiriga qadar besh yillik Fermer xo'jaligi to'g'risidagi qonun loyihasini qabul qilishni talab qilmoqdalar. Ammo ba'zilarning fikricha, ikki partiyaviy kelishuv Amerikaning uzoq muddatli iqtisodiy hayotiyligini hal qilish uchun yetarli emas.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797372416,
    "date": "2026-12-15"
   },
   {
@@ -362,16 +422,6 @@
    "date": "2026-12-14"
   },
   {
-   "title": "Trampning Truth Social loyihasi yadroviy sintez kompaniyasi bilan birlashmoqda",
-   "summary": "Trump Media TAE Technologies deb nomlangan yadroviy sintez kompaniyasi bilan birlashish arafasida. Bu kelishuvni ko'pchilik - xoh Uoll-stritda, xoh yadroviy sintez sohasida bo'lsin - tushunmaydiganga o'xshaydi.",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-6071901/trumps-truth-social-venture-is-merging-with-a-nuclear-fusion-company",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1797290324,
-   "date": "2026-12-14"
-  },
-  {
    "title": "Milliy Mehnat Huquqi Loyihasi direktori bir nechta shtatlarda xakerlik amaliyotlari haqida gapirdi",
    "summary": "NPR muxbiri Mishel Martin Milliy Mehnat Qonuni Loyihasi vakili Mishel Evermor bilan bir nechta shtatlarda ishsizlik, ish haqi va tibbiy sug'urta almashinuvlariga xalaqit bergan kiberhujumlar haqida suhbatlashdi.",
    "link": "https://www.npr.org/2026/12/14/nx-s1-6074593/director-of-national-employment-law-project-discusses-hacking-in-several-states",
@@ -389,16 +439,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797164149,
-   "date": "2026-12-13"
-  },
-  {
-   "title": "Sobiq savdo vazirining aytishicha, AQSh Nvidia ustidan sun'iy intellekt bo'yicha yetakchilikni xavf ostiga qo'ymoqda",
-   "summary": "NPR muxbiri Ayesha Rascoe Bayden ma'muriyatida ishlagan sobiq savdo kotibi Gina Raimondo bilan Nvidia mojarosi va sun'iy intellekt chiplari kontrabandasi haqida suhbatlashmoqda.",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6071941/former-commerce-secretary-says-u-s-is-risking-its-ai-lead-over-nvidia",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1797164147,
    "date": "2026-12-13"
   },
   {
