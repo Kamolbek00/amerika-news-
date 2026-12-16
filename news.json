@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-16 01:15 UTC",
+ "updated": "2026-12-16 02:13 UTC",
  "items": [
+  {
+   "title": "Oliy sud Vashingtonlik o'smirning trans sportchilarni maktab sport turlaridan chetlashtirish haqidagi iltimosini rad etdi",
+   "summary": "Deyarli 20 yil davomida Vashington shtati qonunlari transgender sportchilarga o'zlarining jinsiga qarab davlat maktab sport turlarida ishtirok etishga ruxsat bergan.",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797386620,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "G20 Tramp va ittifoqchilari o'rtasidagi Rossiya bo'yicha kelishmovchiliklarni fosh qildi",
+   "summary": "BBC muxbiri Sara Smit sammitning asosiy lahzalarini va AQSh va uning eng yaqin hamkorlari o'rtasida yuzaga kelgan kelishmovchiliklarni yoritib beradi.",
+   "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797385467,
+   "date": "2026-12-16"
+  },
   {
    "title": "Tesco oziq-ovqat mahsulotlarini dronlar orqali yetkazib berishni rejalashtirmoqda",
    "summary": "Agar sinov o'tkazilsa, bu yetkazib berish uchun dronlardan kengroq foydalanish yo'lida muhim qadam bo'lishi mumkin.",
@@ -102,16 +122,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Tramp BBCning tuhmat da'vosida qasamyod ostida savollarga javob berishga rozi bo'ldi",
-   "summary": "Seshanba kuni advokatlar kelishuvga erishganlaridan so'ng, AQSh prezidenti 19-yanvardan boshlab sudda ko'rsatma berishi kutilmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797358978,
-   "date": "2026-12-15"
-  },
-  {
    "title": "Anthropicning ta'kidlashicha, odamlar endi sun'iy intellektga moslasha olmaydigan nuqta boshlandi",
    "summary": "Asoschilardan biri Jek Klarkning aytishicha, sun'iy intellekt sohasidagi yetakchi shaxslar tomonidan uzoq vaqtdan beri bashorat qilingan \"yakkalik\" deb ataladigan narsa boshlanmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
@@ -156,7 +166,7 @@
    "summary": "Sammitga mezbonlik qilayotgan Tramp matbuot anjumani o'tkazishi va Xitoy rahbari Si Tszinpin bilan yakkama-yakka uchrashishi kutilmoqda.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797354060,
    "date": "2026-12-15"
@@ -330,16 +340,6 @@
    "source": "BBC",
    "ts": 1797320548,
    "date": "2026-12-15"
-  },
-  {
-   "title": "Oq uy Federal rezerv gubernatori Liza Kukka qarshi ayblovlar bo'yicha noodatiy sud majlisini o'tkazdi",
-   "summary": "Oq uy Fed gubernatori Liza Kukga qarshi ipoteka firibgarligi ayblovlarini ko'rib chiqish uchun favqulodda \"tinglov\" o'tkazdi. U tanqidchilar tomonidan \"kenguru sudi\" deb atalgan eshituvda qatnashmadi.",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797292029,
-   "date": "2026-12-14"
   },
   {
    "title": "Donald Tramp Jr. bilan aloqador kompaniya qanday qilib millionlab federal pullarni oldi",
