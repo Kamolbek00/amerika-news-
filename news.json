@@ -1,12 +1,52 @@
 {
- "updated": "2026-12-16 05:59 UTC",
+ "updated": "2026-12-16 06:56 UTC",
  "items": [
+  {
+   "title": "Rossiya va Ukraina har ikki tomondan 500 tadan mahbus almashganini ma'lum qilishdi",
+   "summary": "Seshanba kuni Ukraina va Rossiya har ikki tomondan 500 ta harbiy asir almashdilar. Bu deyarli 5 yillik urushdagi eng yirik asir almashinuvi bo'lishi kutilmoqda.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797403698,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "BSL foydalanuvchilari uchun ishlab chiqilgan 100 ta yangi sun'iy intellekt atamalari orasida \"Deepfake\" ham bor",
+   "summary": "Britaniya imo-ishora tilida (BSL) 100 ta sun'iy intellekt atamalari uchun yangi maxsus belgilar ishlab chiqildi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797402065,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Tennis bo'yicha sobiq bosh murabbiy kelishilgan o'yinlar uchun 18 yilga diskvalifikatsiya qilindi",
+   "summary": "Xorvatiyalik tennischining sobiq rahbari jinoiy tarmoqqa o'yinlarni boshqarishda yordam bergan, buning uchun unga \"wildcards\"lar ajratish va turnir jadvalini tuzish kerak bo'lgan.",
+   "link": "https://www.bbc.co.uk/sport/tennis/articles/cwkgmj42dzp7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797400955,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Hukumat BBCni moliyalashtirish uchun barcha xonadonlardan 150 funt sterling miqdorida to'lovni taklif qilmoqda",
+   "summary": "Bosh vazirning aytishicha, yangi modelga ko'ra, \"hamma hissa qo'shishi so'raladi\", bu esa litsenziya to'lovini 180 funt sterlingdan kamaytirishni ko'zda tutadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797400793,
+   "date": "2026-12-16"
+  },
   {
    "title": "Lutnik Nvidia mojarosi bo'yicha duch kelishi mumkin bo'lgan asosiy savollar",
    "summary": "Savdo kotibi Xovard Lutnik Senatning Bank qo'mitasi oldida guvohlik beradi va kompaniyaning chiplari va Xitoy bo'yicha bosim o'tkazishini kutishi mumkin.",
    "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Texnologiya",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797400559,
    "date": "2026-12-16"
@@ -146,7 +186,7 @@
    "summary": "FQB agenti Jorj Piro Iroqda Saddam bilan olti oy birga bo'lgan. Uning xotiralarida she'r yozgan va uchishdan qo'rqqan, shuningdek, insoniyatga qarshi jinoyatlar sodir etgan murakkab odamning portreti tasvirlangan.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797361820,
    "date": "2026-12-15"
@@ -159,16 +199,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797357763,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Root bobosining ta'siri uchun \"minnatdor\"",
-   "summary": "Angliya terma jamoasi sardori Jo Rut shu hafta boshida bobosi Donning vafotidan keyin uning faoliyatiga ta'sir ko'rsatganidan \"nihoyatda minnatdor\" ekanligini aytdi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797356589,
    "date": "2026-12-15"
   },
   {
@@ -202,16 +232,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Kuzatuv organlarining xatolaridan so'ng avtomobillarni moliyalashtirish bo'yicha kompensatsiya sxemasi bekor qilindi",
-   "summary": "Endi haydovchilar kompensatsiya olish uchun markaziy sxema o'rniga alohida kreditorlarga murojaat qilishlari kerak bo'ladi.",
-   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797353199,
-   "date": "2026-12-15"
-  },
-  {
    "title": "Tesla’ning o‘zini o‘zi boshqaradigan tizimi butun Yevropa Ittifoqi uchun tasdiqlandi",
    "summary": "Tesla kompaniyasining ta'kidlashicha, bu texnologiyaning Buyuk Britaniyada chiqarilishiga qaratilgan \"ijobiy qadam\", ammo faollar xavfsizlik bilan bog'liq xavotirlarni bildirishdi.",
    "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
@@ -239,16 +259,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797340906,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Kiberhujumlar ko'payib borayotgan bir paytda, Sainsbury ma'lumotlar o'g'irlanishidan aziyat chekmoqda",
-   "summary": "Ismlar, telefon raqamlari, elektron pochta va uy manzillari uning \"Food to Order\" veb-saytini nishonga olgan jinoyatchilar tomonidan buzib kirilgan deb taxmin qilinmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797340043,
    "date": "2026-12-15"
   },
   {
@@ -359,16 +369,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797290324,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Amazon global o'rmonlari uchun kurashni o'z zimmasiga olgan Braziliya bosh vaziri Raoni 94 yoshida vafot etdi",
-   "summary": "Raoni Metuktire o'nlab yillar davomida Amazon va tubjoy xalqlarning huquqlarini himoya qilish uchun kurashning global ramziga aylandi.",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797275089,
    "date": "2026-12-14"
   },
   {
