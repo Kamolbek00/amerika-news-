@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-16 13:31 UTC",
+ "updated": "2026-12-16 14:29 UTC",
  "items": [
-  {
-   "title": "Travelodge qo'pol uxlaydiganlar uchun buyurtmalarni bekor qilgani uchun tanqid qilindi",
-   "summary": "Byudjet tarmog'i o'z mehmonxonalari ko'chalardan olib kelingan va ko'pincha \"murakkab ehtiyojlarga\" ega bo'lgan odamlarni joylashtirish uchun mos joy emasligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797427540,
-   "date": "2026-12-16"
-  },
   {
    "title": "AQSh elchilari Kushner va Vitkoff Ukraina va Rossiya o'rtasidagi eng yirik mahbus almashinuvida ishtirok etishdi",
    "summary": "Chorshanba kuni davom etayotgan urush davridagi eng yirik mahbus almashinuvining ikkinchi kuni.",
@@ -18,7 +8,47 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1797427003,
+   "ts": 1797430978,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Travelodge qo'pol uxlaydiganlar uchun buyurtmalarni bekor qilgani uchun tanqid qilindi",
+   "summary": "Byudjet tarmog'i o'z mehmonxonalari ko'chalardan olib kelingan va ko'pincha \"murakkab ehtiyojlarga\" ega bo'lgan odamlarni joylashtirish uchun mos joy emasligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797430321,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Hindistonning Himolay qishlog'idan \"arvoh uylar\" bilan bezatilgan salomlar",
+   "summary": "Hindistonning Xitoy bilan chegarasi yaqinidagi Himolay tog'larida hech kim yashamaydigan beton konstruksiyalar to'plami paydo bo'ldi. Mahalliy aholi ularni \"arvoh uylar\" deb ataydi.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797429496,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Meta AQShda 18 milliard dollarlik kelishuvdan so'ng o'smirlar uchun o'zgarishlarni boshladi",
+   "summary": "O'smirlarga ekranni ko'rish uchun tanaffuslar qilish aytiladi va ota-onalar o'z tasmalarini qisman nazorat qila oladilar.",
+   "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797427915,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Gaitida bolalarga jinsiy zo'ravonlik qilgani uchun Ogayo shtatining sobiq missioneri 33 yilga ozodlikdan mahrum qilindi",
+   "summary": "45 yoshli Jeriah West politsiyaga Gaitida 15 yil davomida 30 dan ortiq o'g'il bolalarni zo'rlaganini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797427666,
    "date": "2026-12-16"
   },
   {
@@ -132,16 +162,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Chegara patrul agenti Aleks Prettini o'ldirishda qotillikda ayblanmoqda",
-   "summary": "Chegara patrul xizmati agenti yanvar oyida Minnesota shtatida Tramp ma'muriyatining immigratsiyaga qarshi agressiv choralari paytida Aleks Prettini o'ldirishda ayblanmoqda.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797412176,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Spiker Mayk Jonson xayrlashuv nutqini so'zlamoqda",
    "summary": "Mayk Jonson Vakillar palatasi spikeri sifatidagi so'nggi nutqini so'zlab, ushbu lavozimda uch yil davomida ishlagan ajoyib faoliyati haqida fikr bildirdi.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
@@ -159,6 +179,16 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797406960,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Kagame Ruandaning yangi konchilik vaziriga qarshi sanksiyalar tufayli Yevropa Ittifoqiga javob qaytardi",
+   "summary": "Kagame sanksiyalarni rad etdi va ularni \"hurmatsizlik\" va Ruandani jazolashga urinish deb atadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797406720,
    "date": "2026-12-16"
   },
   {
@@ -242,16 +272,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Tomosha qiling: Janubiy Koreyaning bepul rasmiy AI chatbotini sinab ko'rish",
-   "summary": "Seul muxbiri Jeyk Kvon hukumat tomonidan qo'llab-quvvatlanadigan \"Hamma uchun sun'iy intellekt\" xizmatini sinab ko'rmoqda.",
-   "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797376137,
-   "date": "2026-12-15"
-  },
-  {
    "title": "BBC advokatlari kelasi oyda Trampni tuhmat ishi bo'yicha qasamyod ostida so'roq qilishadi",
    "summary": "U sud jarayonlarida ko'p marta guvohlik bergan bo'lsa-da, bu Trampning lavozimda ishlayotgan paytda har qanday sud jarayoni uchun lavozimidan chetlatilishi bo'ladi.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
@@ -272,16 +292,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Rossiya va Ukraina eng yirik harbiy almashinuvda 3000 asir almashadi",
-   "summary": "O'tgan oy Abu-Dabida bo'lib o'tgan muzokaralar chog'ida almashinuvga kelishib olinganidan so'ng, almashinuv seshanba va chorshanba kunlari Belarusda bo'lib o'tadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797370358,
-   "date": "2026-12-15"
-  },
-  {
    "title": "Saddam Husaynning tergovchisi ag'darilgan diktator haqida shaxsiy ma'lumotlarni oshkor qildi",
    "summary": "FQB agenti Jorj Piro Iroqda Saddam bilan olti oy birga bo'lgan. Uning xotiralarida she'r yozgan va uchishdan qo'rqqan, shuningdek, insoniyatga qarshi jinoyatlar sodir etgan murakkab odamning portreti tasvirlangan.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
@@ -289,16 +299,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797361820,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Anthropicning ta'kidlashicha, odamlar endi sun'iy intellektga moslasha olmaydigan nuqta boshlandi",
-   "summary": "Asoschilardan biri Jek Klarkning aytishicha, sun'iy intellekt sohasidagi yetakchi shaxslar tomonidan uzoq vaqtdan beri bashorat qilingan \"yakkalik\" deb ataladigan narsa boshlanmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797357763,
    "date": "2026-12-15"
   },
   {
