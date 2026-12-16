@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-16 22:22 UTC",
+ "updated": "2026-12-16 23:02 UTC",
  "items": [
+  {
+   "title": "Trampning buyrug'i faqat ingliz tilida so'zlashiladigan federal saylovchilarni ro'yxatga olish shakli va sudga da'vo arizasiga olib keldi",
+   "summary": "Fuqarolik huquqlari guruhlari Tramp amaldorlari federal saylovchilarni ro'yxatga olish shakllari va boshqa resurslarning 20 tildagi tarjimalariga havolalarni olib tashlash orqali AQSh fuqaroligini olgan fuqarolarga nisbatan kamsitishlar qilganini ta'kidlamoqda.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797461826,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Rossiya qanday qilib o'zining iqtisodiy og'irligidan yuqori natija ko'rsatmoqda?",
+   "summary": "Yevropa Komissiyasi Rossiyaning Ukrainaga bostirib kirishi munosabati bilan unga qarshi yana bir sanksiyalar paketini taklif qildi. Xo'sh, nima uchun nisbatan kichik iqtisodiyotga ega Rossiya bunchalik tashvishlanmayotganga o'xshaydi?",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1797461669,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Bu haftaning unchalik jiddiy bo'lmagan texnologiya hikoyalari haqida qisqacha ma'lumot",
+   "summary": "Bu hafta NPRning eng yangi podkasti — Machine Gods’da boshlovchilar Kevin Roose va Casey Newton yetakchilari e’tibordan chetda qolgan unchalik jiddiy bo‘lmagan texnologik hikoyalarni taqdim etadilar.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081310/a-round-up-of-this-weeks-not-so-serious-tech-stories",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1797461640,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Pokistondagi halokatli hujumlar Trampning diqqatini tortayotgan AQSh tomonidan qo'llab-quvvatlanadigan konchilik sektoriga tahdid solmoqda",
+   "summary": "Pokistonning janubi-g'arbiy qismida AQSh tomonidan qo'llab-quvvatlanadigan konga ayirmachilarning hujumi ilgari Prezident Trampning tasavvurini o'ziga jalb qilgan sektor xavfsizligi haqida yangi savollarni tug'dirdi.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6071635/deadly-attacks-in-pakistan-threaten-u-s-backed-mining-sector-eyed-by-trump",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1797461629,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Tramp afv etgan vakil Genri Kuellar endi Vakillar palatasida tanqidga duch kelishi mumkin",
+   "summary": "Vakillar palatasining axloq qo'mitasi Texas shtatidan demokratga xorijiy tashkilotlardan yuz minglab dollar \"ruxsat etilmagan to'lovlar\" olgani haqida xulosa chiqarganidan so'ng, uni qoralash ovozi bilan qarshi chiqishni tavsiya qildi.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797461535,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Hearn Matchroom Sport uchun takliflarni ko'rib chiqmoqda",
+   "summary": "Eddi Xirnning aytishicha, Matchroom Sport oilaviy biznesida ulush sotib olish yoki kompaniyani to'liq sotish haqidagi takliflar \"jiddiy\" qabul qilinmoqda.",
+   "link": "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797461528,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "AQShning noyob yer osti boyliklariga investitsiyalaridan foyda ko'rayotgan firmaning ortida kim turibdi? Hatto Kongress ham buni bilmaydi",
+   "summary": "Savdo vaziri Xovard Lutnik noyob yer minerallarini qazib olish bo'yicha maxfiy, ko'p milliard dollarlik bitimdagi roli uchun qattiq tekshiruv ostida.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1797461452,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Q boshpana so'rashdan oldin deportatsiya qilindi. Bir necha oy o'tgach, u o'limga mahkum qilindi",
+   "summary": "Transgender ayol AQShdan o'zining tug'ilgan Venesuelaga deportatsiya qilinganidan bir necha oy o'tgach o'ldirildi.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797460739,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Nvidia rahbari Huang yopiq sud majlisida chet elliklar bilan ko'proq jinsiy aloqada bo'lganini tan oldi",
+   "summary": "Huang sun'iy intellekt gigantining bosh direktori lavozimiga qayta tiklanganidan bir necha hafta o'tgach, unga nisbatan tekshiruvlar kuchaytirilishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797460393,
+   "date": "2026-12-16"
+  },
   {
    "title": "Google 1 milliard dollarlik kelishuvdan so'ng maktablarga sun'iy intellekt funksiyalarini o'chirishga ruxsat berishini aytdi",
    "summary": "Google, texnologiya gigantini sun'iy intellektni dasturiy ta'minotga aldamchi tarzda integratsiya qilishda ayblagan FTC bilan 1 milliard dollarlik kelishuvga erishganidan so'ng, maktablarga qidiruv tizimidagi sun'iy intellekt funksiyalarini o'chirishga ruxsat berishini aytdi.",
@@ -12,26 +102,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Oliy sud Trampning E. Jan Kerrollning tuhmat haqidagi hukmi bo'yicha apellyatsiyasini ko'rib chiqadi",
-   "summary": "Oliy sud yozuvchi E. Jan Kerroll tomonidan qo'lga kiritilgan ko'p million dollarlik hakamlar hay'ati mukofotiga qarshi Prezident Trampning da'vosini qayta ko'rib chiqdi.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/supreme-court-to-hear-trumps-appeal-of-e-jean-carroll-defamation-verdict",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797457967,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Federal amaldorlarni javobgarlikka tortishda shtatlarning vakolatlariga va uning chegaralariga nazar",
-   "summary": "NPR muxbiri Skott Detrou Minnesota universitetining Twin Cities huquq professori Jill Hasday bilan Aleks Prettining o'ldirilishida ayblovlar qo'yilgandan so'ng, shtatlarning federal amaldorlarni javobgarlikka tortish vakolati haqida suhbatlashmoqda.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6081186/a-look-at-the-power-states-have-in-prosecuting-federal-officials-and-its-limits",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797457966,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Oliy sud E. Jean Carroll ishi bo'yicha Trampning apellyatsiyasini ko'rib chiqishga rozi bo'ldi",
    "summary": "AQSh prezidentiga 2024-yilda yozuvchi E. Jin Kerrollga tuhmat qilgani uchun 83,3 million dollar (65,6 million funt sterling) tovon puli to'lash buyurilgan edi.",
    "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
@@ -39,16 +109,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797457842,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Nvidia rahbari Huang yopiq sud majlisida chet elliklar bilan ko'proq jinsiy aloqada bo'lganini tan oldi",
-   "summary": "Huang sun'iy intellekt gigantining bosh direktori lavozimiga qayta tiklanganidan bir necha hafta o'tgach, unga nisbatan tekshiruvlar kuchaytirilishi mumkin.",
-   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797457731,
    "date": "2026-12-16"
   },
   {
@@ -76,7 +136,7 @@
    "summary": "Bu yil sarlavhalardan tashqari yana nimalar haqida gaplashganimizga qiziqyapsizmi? Mana, ikkinchi marta tinglashga arziydigan sakkizta \"Morning Edition\" intervyusi.",
    "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797454311,
    "date": "2026-12-16"
@@ -116,7 +176,7 @@
    "summary": "26 yoshli Karter Nelsonning otasi klassik 5 gallonli chelak bilan bog'liq muammoni ko'rganida, Minneapolislik tadbirkor Nelson ishga kirishdi. U yangisini loyihalashtirdi — va endi ijtimoiy tarmoqlar bunga yetarli emas.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797446256,
    "date": "2026-12-16"
@@ -152,21 +212,11 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Rok uchun kutilmagan chiqish, ammo Doets ikki barobar qiyinchilikdan omon qoldi",
-   "summary": "Kevin Doets juftlik bahslarida katta qiyinchiliklarga duch kelayotgan bir paytda, Josh Rok dart bo'yicha jahon chempionatining birinchi bosqichida kutilmaganda mag'lubiyatga uchradi.",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797440815,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Demokratlar nazoratidagi Kongress Tramp Oq uyda bo'lganida nima qila oladi?",
    "summary": "The New York Times gazetasining bosh Kongress muxbiri Karl Xuls yanvar oyida Vashingtonda yuz beradigan keskin o'zgarishlarni, demokratlar Vakillar palatasi va Senatni sog'lom ko'pchilik bilan nazorat qilishini tahlil qilmoqda.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797439502,
    "date": "2026-12-16"
@@ -292,6 +342,16 @@
    "date": "2026-12-16"
   },
   {
+   "title": "Spiker Mayk Jonson xayrlashuv nutqini so'zlamoqda",
+   "summary": "Mayk Jonson Vakillar palatasi spikeri sifatidagi so'nggi nutqini so'zlab, ushbu lavozimda uch yil davomida ishlagan ajoyib faoliyati haqida fikr bildirdi.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797411852,
+   "date": "2026-12-16"
+  },
+  {
    "title": "Avstraliyaning chakana savdo giganti Woolworths xakerlik hujumi ostidagi veb-saytlar kelgusi yilgacha ishlamay qolishini aytdi",
    "summary": "So'nggi haftalarda o'nlab Avstraliya tashkilotlari kiberxavfsizlik hodisalaridan zarar ko'rdi.",
    "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
@@ -312,36 +372,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "BBC advokatlari kelasi oyda Trampni tuhmat ishi bo'yicha qasamyod ostida so'roq qilishadi",
-   "summary": "U sud jarayonlarida ko'p marta guvohlik bergan bo'lsa-da, bu Trampning lavozimda ishlayotgan paytda har qanday sud jarayoni uchun lavozimidan chetlatilishi bo'ladi.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1797374237,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Saddam Husaynning tergovchisi ag'darilgan diktator haqida shaxsiy ma'lumotlarni oshkor qildi",
-   "summary": "FQB agenti Jorj Piro Iroqda Saddam bilan olti oy birga bo'lgan. Uning xotiralarida she'r yozgan va uchishdan qo'rqqan, shuningdek, insoniyatga qarshi jinoyatlar sodir etgan murakkab odamning portreti tasvirlangan.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797361820,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Tramp mezbonlik qilgan G20 sammitidan xulosalar",
-   "summary": "Sammitga mezbonlik qilayotgan Tramp matbuot anjumani o'tkazishi va Xitoy rahbari Si Tszinpin bilan yakkama-yakka uchrashishi kutilmoqda.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797354060,
-   "date": "2026-12-15"
-  },
-  {
    "title": "Nvidia hamkori Super Micro chip kontrabandasi bo'yicha tekshiruvlar fonida lobbichilikni kuchaytirmoqda",
    "summary": "Vashington bu yil ilg'or Nvidia AI chiplari oqimini sinchkovlik bilan o'rganib chiqayotgan bir paytda, server ishlab chiqaruvchi Super Micro o'zining DC lobbi faoliyatini keskin oshirdi va eksport nazorati bo'yicha mas'uliyatni o'z zimmasiga olish uchun yetakchi firmalarni yolladi.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
@@ -349,16 +379,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797333060,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "\"Juda tasodifiy\": Trampning Truth Social loyihasi yadroviy sintez kompaniyasi bilan birlashmoqda",
-   "summary": "Truth Social kompaniyasini boshqaradigan Trump Media, TAE Technologies deb nomlangan yadroviy sintez kompaniyasi bilan birlashmoqda. Bu kelishuvni ko'pchilik - Uoll-stritda ham, yadroviy sintez sohasida ham tushunmaydiganga o'xshaydi.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1797328800,
    "date": "2026-12-15"
   },
   {
@@ -380,26 +400,6 @@
    "source": "BBC",
    "ts": 1797292993,
    "date": "2026-12-15"
-  },
-  {
-   "title": "Donald Tramp Jr. bilan aloqador kompaniya qanday qilib millionlab federal pullarni oldi",
-   "summary": "Noyob yer magnitlari startapi bo'lgan Vulcan Elements yaqinda federal hukumatdan 35 million dollar oldi, bu harakat Donald Tramp kichik bilan moliyaviy aloqalari tufayli jiddiy e'tiborga sazovor bo'ldi.",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-6071908/how-a-company-with-ties-to-donald-trump-jr-received-millions-in-federal-money",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1797290708,
-   "date": "2026-12-14"
-  },
-  {
-   "title": "Milliy Mehnat Huquqi Loyihasi direktori bir nechta shtatlarda xakerlik amaliyotlari haqida gapirdi",
-   "summary": "NPR muxbiri Mishel Martin Milliy Mehnat Qonuni Loyihasi vakili Mishel Evermor bilan bir nechta shtatlarda ishsizlik, ish haqi va tibbiy sug'urta almashinuvlariga xalaqit bergan kiberhujumlar haqida suhbatlashdi.",
-   "link": "https://www.npr.org/2026/12/14/nx-s1-6074593/director-of-national-employment-law-project-discusses-hacking-in-several-states",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1797240155,
-   "date": "2026-12-14"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
