@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-16 14:29 UTC",
+ "updated": "2026-12-16 15:19 UTC",
  "items": [
+  {
+   "title": "Oliy sud E. Jean Carroll ishi bo'yicha Trampning apellyatsiyasini ko'rib chiqishga rozi bo'ldi",
+   "summary": "AQSh prezidentiga 2024-yilda yozuvchi E. Jin Kerrollga tuhmat qilgani uchun 83,3 million dollar (65,6 million funt sterling) tovon puli to'lash buyurilgan edi.",
+   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797433564,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "CJ Carr Falconsga o'tadimi? Yeyts o'zining 2027-yilgi NFL sinov draftidagi har bir 1-raund tanlovini bashorat qilmoqda",
+   "summary": "Kollej futboli pley-off bosqichi boshlanishi bilan Fild Yeyts 1-bosqichda qaysi istiqbolli o'yinchilar, jumladan, eng yaxshi 10 talikka kirgan to'rtta himoyachini taxmin qilmoqda.",
+   "link": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
+   "ok": true,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797432607,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "AQSh shtatlari \"o'ta xavfli\" sun'iy intellektni to'xtatish uchun OpenAI, Anthropic va Google kompaniyalarini sudga berdi",
+   "summary": "Ular bir qator xavfsizlik choralari, masalan, sun'iy intellekt firmalari o'z modellari keltirib chiqaradigan zarar uchun javobgar bo'lishlari majburiy bo'lishini xohlashadi.",
+   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797432360,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Lutnik Nvidia mojarosi bo'yicha duch kelishi mumkin bo'lgan asosiy savollar",
+   "summary": "Savdo kotibi Xovard Lutnik Senatning Bank qo'mitasi oldida guvohlik beradi va kompaniyaning chiplari va Xitoy bo'yicha bosim o'tkazishini kutishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797431412,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Manbalar yulduz RB atrofidagi vaziyatni \"suyuqlik\" deb ataganligi sababli, Bucsdan Irving \"bobni yopmoqda\".",
+   "summary": "\"Buccaneers\" jamoasining himoyachisi Baki Irving ijtimoiy tarmoqlarda \"bir bobni yopayotganini\" yozdi, manbalar ESPNga aytishicha, u to'pig'idan olgan jarohati tufayli jamoa bazasida kutilmaydi.",
+   "link": "https://www.espn.com/nfl/story/_/id/50798430/bucky-irving-closing-chapter-post-sources-say-rb-not-expected-facility",
+   "ok": true,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797431202,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Vakillar palatasi \"barqarorlikni tiklash\" maqsadida Kollej sportini himoya qilish to'g'risidagi qonunga o'zgartirish kiritdi",
+   "summary": "Kollej sportini himoya qilish to'g'risidagi qonunning o'zgartirilgan versiyasi Vakillar palatasining 218-205 ovozi bilan qabul qilindi va endi Senatga qaytariladi, u qonun loyihasini imzolashdan oldin uni ma'qullashi kerak.",
+   "link": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
+   "ok": true,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797431202,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Sud Texas Tech QB Castellanosning CFP maqomi bo'yicha qarorni bekor qilganidan keyin shubha ostida qolmoqda",
+   "summary": "Seshanba kuni Kentukki shtatida sud qarori 38 ta to'p olishga ruxsat bergan avvalgi buyruqni bekor qilganidan so'ng, Texas Tech QB Tomas Kastellanosning shanba kuni Mayamida bo'lib o'tadigan CFP ochilish o'yinidagi maqomi to'satdan shubha ostiga qo'yildi.",
+   "link": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
+   "ok": true,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797431202,
+   "date": "2026-12-16"
+  },
   {
    "title": "AQSh elchilari Kushner va Vitkoff Ukraina va Rossiya o'rtasidagi eng yirik mahbus almashinuvida ishtirok etishdi",
    "summary": "Chorshanba kuni davom etayotgan urush davridagi eng yirik mahbus almashinuvining ikkinchi kuni.",
@@ -39,16 +109,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797427915,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Gaitida bolalarga jinsiy zo'ravonlik qilgani uchun Ogayo shtatining sobiq missioneri 33 yilga ozodlikdan mahrum qilindi",
-   "summary": "45 yoshli Jeriah West politsiyaga Gaitida 15 yil davomida 30 dan ortiq o'g'il bolalarni zo'rlaganini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797427666,
    "date": "2026-12-16"
   },
   {
@@ -199,26 +259,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797403698,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "BSL foydalanuvchilari uchun ishlab chiqilgan 100 ta yangi sun'iy intellekt atamalari orasida \"Deepfake\" ham bor",
-   "summary": "Britaniya imo-ishora tilida (BSL) 100 ta sun'iy intellekt atamalari uchun yangi maxsus belgilar ishlab chiqildi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797402065,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Lutnik Nvidia mojarosi bo'yicha duch kelishi mumkin bo'lgan asosiy savollar",
-   "summary": "Savdo kotibi Xovard Lutnik Senatning Bank qo'mitasi oldida guvohlik beradi va kompaniyaning chiplari va Xitoy bo'yicha bosim o'tkazishini kutishi mumkin.",
-   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797400559,
    "date": "2026-12-16"
   },
   {
