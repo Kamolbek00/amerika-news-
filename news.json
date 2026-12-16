@@ -1,24 +1,74 @@
 {
- "updated": "2026-12-16 12:24 UTC",
+ "updated": "2026-12-16 13:31 UTC",
  "items": [
   {
-   "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-   "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
-   "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-   "ok": false,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797423699,
+   "title": "Travelodge qo'pol uxlaydiganlar uchun buyurtmalarni bekor qilgani uchun tanqid qilindi",
+   "summary": "Byudjet tarmog'i o'z mehmonxonalari ko'chalardan olib kelingan va ko'pincha \"murakkab ehtiyojlarga\" ega bo'lgan odamlarni joylashtirish uchun mos joy emasligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797427540,
    "date": "2026-12-16"
   },
   {
-   "title": "Newcastle United announce plan to build new stadium",
-   "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+   "title": "AQSh elchilari Kushner va Vitkoff Ukraina va Rossiya o'rtasidagi eng yirik mahbus almashinuvida ishtirok etishdi",
+   "summary": "Chorshanba kuni davom etayotgan urush davridagi eng yirik mahbus almashinuvining ikkinchi kuni.",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797427003,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "\"Nyukasl Yunayted\" yangi stadion qurish rejasini e'lon qildi",
+   "summary": "\"Nyukasl Yunayted\" klubi yangi stadion qurishni kelajakdagi \"afzal ko'rgan yo'nalishi\" deb e'lon qildi.",
    "link": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1797423536,
+   "ts": 1797426209,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Shtatlar OpenAI, Meta, Anthropic va Xitoy sun'iy intellekt gigantlarini \"halokatli\" xavflar uchun sudga berishdi",
+   "summary": "Ikki partiyali bosh prokurorlar guruhi federal suddan sun'iy intellekt ishlab chiquvchilarini xavfsizlik va muhim infratuzilmaga tahdidlar yuzaga kelganda yangi xavfsizlik amaliyotlarini qo'llashga majburlashni so'ramoqda.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797426003,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "RFU Kleallni sobiq Angliya terma jamoasidagi sherigini og'zaki haqorat qilgani uchun ogohlantirdi",
+   "summary": "Poppy Cleall oktyabr oyida bo'lib o'tgan o'yindan keyin Angliya terma jamoasining sobiq a'zosi Lark Atkin-Devisni og'zaki haqorat qilgani uchun RFU tomonidan yozma ogohlantirish oldi.",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6p3eg0vp870o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797425489,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Buyuk Britaniya narxlari bilan nima sodir bo'lmoqda?",
+   "summary": "Buyuk Britaniyada inflyatsiya sentyabr oyida benzin va dizel yoqilg'isining yuqori narxlarining oshishi bilan ko'tarildi.",
+   "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797424105,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Aleks Prettining o'limida qotillikda ayblangan ofitser. Va G20 dan xulosalar",
+   "summary": "Bu federal agent Aleks Prettining o'ldirilishi uchun jinoiy ayblovlarga duch kelgan birinchi holat. Va G20 sammiti tugaganidan keyin bitta rahbar qoldi: Xitoy prezidenti.",
+   "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797423699,
    "date": "2026-12-16"
   },
   {
@@ -32,20 +82,10 @@
    "date": "2026-12-16"
   },
   {
-   "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
-   "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
-   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797420962,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-   "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+   "title": "\"Bema'nilik\" - klublar \"Man Siti\"ning yanvar oyidagi transferlaridan norozi",
+   "summary": "Premer-liganing boshqa klublari \"Manchester Siti\"ning yanvar oyidagi transfer oynasida biznes yurita olishidan norozilik bildirmoqda.",
    "link": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797420718,
@@ -102,23 +142,13 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Hukumat BBCni moliyalashtirish uchun barcha xonadonlardan 150 funt sterling miqdorida to'lovni taklif qilmoqda",
-   "summary": "Bosh vazirning aytishicha, yangi modelga ko'ra, \"hamma hissa qo'shishi so'raladi\", bu esa litsenziya to'lovini 180 funt sterlingdan kamaytirishni ko'zda tutadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+   "title": "Spiker Mayk Jonson xayrlashuv nutqini so'zlamoqda",
+   "summary": "Mayk Jonson Vakillar palatasi spikeri sifatidagi so'nggi nutqini so'zlab, ushbu lavozimda uch yil davomida ishlagan ajoyib faoliyati haqida fikr bildirdi.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
    "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797412165,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Ertalabki yangiliklar qisqacha mazmuni",
-   "summary": "Chegara patrul agenti Aleks Prettining o'ldirilishida qotillikda ayblanmoqda, Tramp mezbonlik qilgan G20 sammiti yakunlandi, Ukraina va Rossiya mingdan ortiq mahbuslarni almashishadi.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
-   "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
-   "ts": 1797411786,
+   "ts": 1797411852,
    "date": "2026-12-16"
   },
   {
@@ -132,61 +162,11 @@
    "date": "2026-12-16"
   },
   {
-   "title": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
-   "summary": "The status of Texas Tech QB Thomas Castellanos for Saturday's CFP opener at Miami is suddenly in question after a court ruling in Kentucky on Tuesday overturned a prior order that had allowed 38 colle",
-   "link": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797406147,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "DOJ: Ex-Lakers asst. Jones sold injury info from Lue without Clips coach knowing",
-   "summary": "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document.",
-   "link": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797406147,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
-   "summary": "An amended version of the Protect College Sports Act passed by a House vote of 218-205 and now heads back to the Senate, which must approve the bill before it can be signed into law.",
-   "link": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797406146,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Lillard says he doesn't have blood clot as NBA reviews Blazers star's health",
-   "summary": "Following a report that Damian Lillard was being evaluated by the NBA for another potential blood clot, the Blazers guard said he does not have a clot and is ready to play.",
-   "link": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797406146,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "\"Manchester Yunayted\"dan ketishdan \"yaxshi lahzalar\"gacha - Amorim keyin nima qildi",
-   "summary": "\"Manchester Yunayted\"dan iste'foga chiqarilganidan deyarli bir yil o'tgach, BBC Sport Ruben Amorimning \"Milan\"ni qayta tiklashdagi qiyinchiliklarini ko'rib chiqadi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797406107,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Rossiya va Ukraina har ikki tomondan 500 tadan mahbus almashganini ma'lum qilishdi",
    "summary": "Seshanba kuni Ukraina va Rossiya har ikki tomondan 500 ta harbiy asir almashdilar. Bu deyarli 5 yillik urushdagi eng yirik asir almashinuvi bo'lishi kutilmoqda.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797403698,
    "date": "2026-12-16"
@@ -206,7 +186,7 @@
    "summary": "Savdo kotibi Xovard Lutnik Senatning Bank qo'mitasi oldida guvohlik beradi va kompaniyaning chiplari va Xitoy bo'yicha bosim o'tkazishini kutishi mumkin.",
    "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797400559,
    "date": "2026-12-16"
@@ -302,16 +282,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Leonardo da Vinchining oxirgi kechki ovqatini ko'rish osonroq - lekin qimmatroq",
-   "summary": "Italiya Uyg'onish davri durdonasini o'z ichiga olgan muzey chiptalar narxini oshirish bilan birga kunlik kirishni oshiradi.",
-   "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797363173,
-   "date": "2026-12-15"
-  },
-  {
    "title": "Saddam Husaynning tergovchisi ag'darilgan diktator haqida shaxsiy ma'lumotlarni oshkor qildi",
    "summary": "FQB agenti Jorj Piro Iroqda Saddam bilan olti oy birga bo'lgan. Uning xotiralarida she'r yozgan va uchishdan qo'rqqan, shuningdek, insoniyatga qarshi jinoyatlar sodir etgan murakkab odamning portreti tasvirlangan.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
@@ -326,7 +296,7 @@
    "summary": "Asoschilardan biri Jek Klarkning aytishicha, sun'iy intellekt sohasidagi yetakchi shaxslar tomonidan uzoq vaqtdan beri bashorat qilingan \"yakkalik\" deb ataladigan narsa boshlanmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Texnologiya",
+   "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797357763,
    "date": "2026-12-15"
@@ -336,7 +306,7 @@
    "summary": "Sammitga mezbonlik qilayotgan Tramp matbuot anjumani o'tkazishi va Xitoy rahbari Si Tszinpin bilan yakkama-yakka uchrashishi kutilmoqda.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797354060,
    "date": "2026-12-15"
@@ -349,16 +319,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797343096,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "G20 sezilarli darajada yo'qlik bilan boshlanadi. Va o'smir Liangni o'ldirishda voyaga yetgan deb ayblanadi",
-   "summary": "Tramp irqchilik siyosati bo'yicha nizo tufayli Janubiy Afrika prezidenti Siril Ramafosani sammitga kiritmadi. 17 yoshli o'smir Liang Szecayning halokatli hujumi uchun ikkinchi darajali qotillik ayblovlari bilan yuzlashmoqda.",
-   "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797337861,
    "date": "2026-12-15"
   },
   {
