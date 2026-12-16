@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16 09:51 UTC",
+ "updated": "2026-12-16 10:48 UTC",
  "items": [
+  {
+   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+   "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+   "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797417899,
+   "date": "2026-12-16"
+  },
   {
    "title": "Tramp G20 sammitini Putin bilan munosabatlarni himoya qilish bilan yakunladi",
    "summary": "Ikki kunlik sammit AQSh va uning ittifoqchilari o'rtasidagi bir qator masalalar bo'yicha kelishmovchiliklarni ochib berdi. Endi G20 kelasi yilgi yig'ilishga mezbonlik qilish uchun Buyuk Britaniyaga yo'l oladi.",
@@ -8,7 +18,17 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1797414563,
+   "ts": 1797415356,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+   "summary": "With funding from Lutnick's Department of Commerce, and money raised by his former firm on Wall Street, USA Rare Earth vaulted to the top",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797415200,
    "date": "2026-12-16"
   },
   {
@@ -19,46 +39,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797412487,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Ukraina qonun chiqaruvchisi besh yillik chegaraga yaqinlashib kelayotgan Ukrainadagi urushni muhokama qilmoqda",
-   "summary": "NPR muxbiri Stiv Inskip Ukraina parlamenti a'zosi Oleksandr Merezxo bilan Ukrainadagi urush davridagi hayot haqida suhbatlashmoqda.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079935/ukrainian-lawmaker-discusses-war-in-ukraine-as-it-approaches-the-five-year-mark",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797412472,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Ukraina va Rossiya sulh tuzishdan oldin mahbuslarni almashishdi",
-   "summary": "Ukraina va Rossiya Rojdestvo sulhidan oldin mingdan ortiq mahbuslarni almashishga kelishib oldilar. 500 nafar ukrainalik allaqachon qaytarilgan.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797412452,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Faxriylar imtiyozlar to'g'risidagi qonun loyihasi bo'yicha ovoz berishni kutmoqdalar",
-   "summary": "Faxriylar jamoasida bir yillik kurashdan so'ng, veteranlar uchun imtiyozlar to'g'risidagi qonun loyihasi Senat tomonidan qabul qilindi, ammo Vakillar palatasida ovoz berishni kutmoqda.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6078225/veterans-await-vote-on-benefits-bill",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797412420,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "\"Vaziyatning murakkabligi\": Lutnik bilan bog'liq firma Pentagon tomonidan moliyalashtiriladigan maxfiy mijozga ega",
-   "summary": "Kongress oldida Nvidia haqida guvohlik berishga tayyorgarlik ko'rayotgan bir paytda, Savdo kotibi Xovard Lutnik ham noyob yer qazib oluvchi kompaniyani qazib olish bo'yicha maxfiy, ko'p milliard dollarlik hukumat bitimidagi roli uchun tekshiruvga duch kelmoqda.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/screwed-up-situation-firm-tied-to-lutnick-has-secretive-pentagon-funded-customer",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797412371,
    "date": "2026-12-16"
   },
   {
@@ -82,46 +62,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Iste'fodagi armiya brigadasi generali Stiven M. Anderson Adliya vazirligining asosiy shikoyati bo'yicha",
-   "summary": "NPR muxbiri Stiv Inskip nafaqadagi brigada generali Stiven M. Anderson bilan Adliya vazirligining Vashingtonda milliy xavfsizlik uchun hukumat ark qurishi kerakligi haqidagi hujjati haqida suhbatlashdi.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079941/ret-army-brig-gen-steven-m-anderson-on-dojs-arch-appeal",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797412019,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Adliya vazirligi ark qurilishini to'xtatish qaroriga apellyatsiya berdi",
-   "summary": "Tramp ma'muriyati federal apellyatsiya sudidan Prezident Trampning zafarli arki ustida ishlarni boshlashga ruxsat berishni so'radi. Agar bunday bo'lmasa, Adliya vazirligi advokatlarining ta'kidlashicha, odamlar o'lishi mumkin.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079993/justice-department-appeals-decision-to-halt-archs-construction",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797411970,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "G20 sammitida Tramp va Si uchrashuvidan xulosalar",
-   "summary": "NPR muxbiri Stiv Inskip AQShning Xitoydagi sobiq elchisi Nikolas Berns bilan Florida shtatida bo'lib o'tgan G20 sammiti doirasida Prezident Trampning Xitoy rahbari Si Tszinpin bilan uchrashuvi haqida suhbatlashdi.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079932/takeaways-from-trump-xi-meeting-at-g20",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797411833,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Tramp mezbonlik qilgan G20 sammiti yakunlandi",
-   "summary": "Prezident Tramp Mayami golf klubida G20 sammitiga mezbonlik qilish vaqtini matbuot anjumani va Xitoy prezidenti Si Szinpin bilan kechki ovqat bilan yakunladi.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797411809,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Ertalabki yangiliklar qisqacha mazmuni",
    "summary": "Chegara patrul agenti Aleks Prettining o'ldirilishida qotillikda ayblanmoqda, Tramp mezbonlik qilgan G20 sammiti yakunlandi, Ukraina va Rossiya mingdan ortiq mahbuslarni almashishadi.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
@@ -132,16 +72,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Tesco oziq-ovqat mahsulotlarini dronlar orqali yetkazib berishni rejalashtirmoqda",
-   "summary": "Agar sinov o'tkazilsa, bu yetkazib berish uchun dronlardan kengroq foydalanish yo'lida muhim qadam bo'lishi mumkin.",
-   "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797407072,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Avstraliyaning chakana savdo giganti Woolworths xakerlik hujumi ostidagi veb-saytlar kelgusi yilgacha ishlamay qolishini aytdi",
    "summary": "So'nggi haftalarda o'nlab Avstraliya tashkilotlari kiberxavfsizlik hodisalaridan zarar ko'rdi.",
    "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
@@ -149,6 +79,46 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797406960,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
+   "summary": "The status of Texas Tech QB Thomas Castellanos for Saturday's CFP opener at Miami is suddenly in question after a court ruling in Kentucky on Tuesday overturned a prior order that had allowed 38 colle",
+   "link": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797406147,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "DOJ: Ex-Lakers asst. Jones sold injury info from Lue without Clips coach knowing",
+   "summary": "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document.",
+   "link": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797406147,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
+   "summary": "An amended version of the Protect College Sports Act passed by a House vote of 218-205 and now heads back to the Senate, which must approve the bill before it can be signed into law.",
+   "link": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797406146,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Lillard says he doesn't have blood clot as NBA reviews Blazers star's health",
+   "summary": "Following a report that Damian Lillard was being evaluated by the NBA for another potential blood clot, the Blazers guard said he does not have a clot and is ready to play.",
+   "link": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797406146,
    "date": "2026-12-16"
   },
   {
@@ -196,19 +166,19 @@
    "summary": "Savdo kotibi Xovard Lutnik Senatning Bank qo'mitasi oldida guvohlik beradi va kompaniyaning chiplari va Xitoy bo'yicha bosim o'tkazishini kutishi mumkin.",
    "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797400559,
    "date": "2026-12-16"
   },
   {
-   "title": "Kourtney Kardashian Barkerning Lemme qo'shimcha brendi 1 milliard dollarlik shartnoma asosida sotildi",
-   "summary": "To'rt yil oldin realiti-shou yulduzi tomonidan asos solingan Lemme ayollar uchun sog'lomlashtirish va parhez qo'shimchalarini ishlab chiqaradi.",
-   "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
+   "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+   "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
+   "link": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "AQSh",
    "source": "BBC",
-   "ts": 1797390046,
+   "ts": 1797388949,
    "date": "2026-12-16"
   },
   {
@@ -220,6 +190,16 @@
    "source": "NPR",
    "ts": 1797386620,
    "date": "2026-12-15"
+  },
+  {
+   "title": "Divisions over Ukraine overshadow Trump's G20 summit",
+   "summary": "Instead of global economic growth, Trump's G20 in Miami was largely marked by divisions over Russia's war in Ukraine, writes BBC's North America editor Sarah Smith.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797386533,
+   "date": "2026-12-16"
   },
   {
    "title": "G20 Tramp va ittifoqchilari o'rtasidagi Rossiya bo'yicha kelishmovchiliklarni fosh qildi",
@@ -266,9 +246,19 @@
    "summary": "U sud jarayonlarida ko'p marta guvohlik bergan bo'lsa-da, bu Trampning lavozimda ishlayotgan paytda har qanday sud jarayoni uchun lavozimidan chetlatilishi bo'ladi.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797374237,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+   "summary": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+   "ok": false,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797372416,
    "date": "2026-12-15"
   },
   {
@@ -292,6 +282,16 @@
    "date": "2026-12-15"
   },
   {
+   "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+   "summary": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+   "ok": false,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1797361820,
+   "date": "2026-12-15"
+  },
+  {
    "title": "Anthropicning ta'kidlashicha, odamlar endi sun'iy intellektga moslasha olmaydigan nuqta boshlandi",
    "summary": "Asoschilardan biri Jek Klarkning aytishicha, sun'iy intellekt sohasidagi yetakchi shaxslar tomonidan uzoq vaqtdan beri bashorat qilingan \"yakkalik\" deb ataladigan narsa boshlanmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
@@ -312,6 +312,36 @@
    "date": "2026-12-15"
   },
   {
+   "title": "Takeaways from the Trump-hosted G20 summit",
+   "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+   "ok": false,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797354060,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+   "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
+   "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+   "ok": false,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1797343096,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+   "summary": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai",
+   "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+   "ok": false,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797337861,
+   "date": "2026-12-15"
+  },
+  {
    "title": "Nvidia hamkori Super Micro chip kontrabandasi bo'yicha tekshiruvlar fonida lobbichilikni kuchaytirmoqda",
    "summary": "Vashington bu yil ilg'or Nvidia AI chiplari oqimini sinchkovlik bilan o'rganib chiqayotgan bir paytda, server ishlab chiqaruvchi Super Micro o'zining DC lobbi faoliyatini keskin oshirdi va eksport nazorati bo'yicha mas'uliyatni o'z zimmasiga olish uchun yetakchi firmalarni yolladi.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
@@ -319,6 +349,16 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797333060,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+   "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+   "ok": false,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1797329780,
    "date": "2026-12-15"
   },
   {
@@ -332,6 +372,16 @@
    "date": "2026-12-15"
   },
   {
+   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+   "summary": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has force",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+   "ok": false,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1797327015,
+   "date": "2026-12-15"
+  },
+  {
    "title": "Microsoft prezidenti sun'iy intellekt xavfi haqidagi ogohlantirishini muhokama qildi",
    "summary": "NPR muxbiri Stiv Inskip Microsoft prezidenti Bred Smitdan sun'iy intellekt xavflari haqidagi keskin ogohlantirishi haqida so'radi.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6078611/microsoft-president-discusses-his-warning-of-ai-risks",
@@ -339,16 +389,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797326101,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Tramp G20 yetakchilari haqida: \"Ulardan ba'zilari menga yoqmaydi\"",
-   "summary": "Donald Tramp dushanba kuni kechqurun Florida shtatining Palm-Bich shahridagi Mar-a-Lago mehmonxonasida G20 yetakchilari va taniqli biznes yetakchilari ishtirok etgan ziyofat uyushtirdi.",
-   "link": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797320548,
    "date": "2026-12-15"
   },
   {
