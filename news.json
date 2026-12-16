@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-16 23:02 UTC",
+ "updated": "2026-12-16 23:40 UTC",
  "items": [
+  {
+   "title": "Tramp bosim o'tkazayotgan bir paytda Kuba 700 mahbusni ozod qildi",
+   "summary": "Kuba AQShning siyosiy bosimi va harbiy tahdidlari kuchayib borayotgan bir paytda hukumatning katta avf etish harakati sifatida siyosiy mahbuslarni ham qo'shib hisoblaganda 700 dan ortiq mahbusni afv etdi.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1797464116,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Grippga chalingan Barney Hayterni mag'lub etgani sababli Humphries uchun yaxshi boshlanish",
+   "summary": "Lyuk Xamfris ikkinchi jahon chempionligi uchun kurashini birinchi raundda qulay g'alaba bilan boshlaydi, Raymond van Barneveld esa Gemma Xeyterni mag'lub etadi va Josh Rok kutilmaganda raunddan chiqib ketadi.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797463336,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Google ota-onalar va maktablarga FTC bilan 1 milliard dollarlik kelishuv doirasida qidiruvda sun'iy intellektni o'chirishga ruxsat beradi",
+   "summary": "Google bolalarning shaxsiy hayoti to'g'risidagi qonunni buzganlik ayblovlarini hal qilish uchun FTC bilan rekord darajadagi 1 milliard dollarlik kelishuvga erishdi.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1797463157,
+   "date": "2026-12-16"
+  },
   {
    "title": "Trampning buyrug'i faqat ingliz tilida so'zlashiladigan federal saylovchilarni ro'yxatga olish shakli va sudga da'vo arizasiga olib keldi",
    "summary": "Fuqarolik huquqlari guruhlari Tramp amaldorlari federal saylovchilarni ro'yxatga olish shakllari va boshqa resurslarning 20 tildagi tarjimalariga havolalarni olib tashlash orqali AQSh fuqaroligini olgan fuqarolarga nisbatan kamsitishlar qilganini ta'kidlamoqda.",
@@ -12,16 +42,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Rossiya qanday qilib o'zining iqtisodiy og'irligidan yuqori natija ko'rsatmoqda?",
-   "summary": "Yevropa Komissiyasi Rossiyaning Ukrainaga bostirib kirishi munosabati bilan unga qarshi yana bir sanksiyalar paketini taklif qildi. Xo'sh, nima uchun nisbatan kichik iqtisodiyotga ega Rossiya bunchalik tashvishlanmayotganga o'xshaydi?",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1797461669,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Bu haftaning unchalik jiddiy bo'lmagan texnologiya hikoyalari haqida qisqacha ma'lumot",
    "summary": "Bu hafta NPRning eng yangi podkasti — Machine Gods’da boshlovchilar Kevin Roose va Casey Newton yetakchilari e’tibordan chetda qolgan unchalik jiddiy bo‘lmagan texnologik hikoyalarni taqdim etadilar.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6081310/a-round-up-of-this-weeks-not-so-serious-tech-stories",
@@ -29,16 +49,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797461640,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Pokistondagi halokatli hujumlar Trampning diqqatini tortayotgan AQSh tomonidan qo'llab-quvvatlanadigan konchilik sektoriga tahdid solmoqda",
-   "summary": "Pokistonning janubi-g'arbiy qismida AQSh tomonidan qo'llab-quvvatlanadigan konga ayirmachilarning hujumi ilgari Prezident Trampning tasavvurini o'ziga jalb qilgan sektor xavfsizligi haqida yangi savollarni tug'dirdi.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6071635/deadly-attacks-in-pakistan-threaten-u-s-backed-mining-sector-eyed-by-trump",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797461629,
    "date": "2026-12-16"
   },
   {
@@ -89,6 +99,16 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797460393,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Burnham \"hokimiyatni odamlar qo'liga qaytarish\" bo'yicha 10 yillik rejani e'lon qiladi",
+   "summary": "Bosh vazirning aytishicha, ushbu reja \"Buyuk Britaniyani boshqarishdagi hayotimizdagi eng katta o'zgarish\" bo'ladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797460272,
    "date": "2026-12-16"
   },
   {
@@ -182,16 +202,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Uels jamoalari Premer-ligaga qo'shilish uchun \"jiddiy variant emas\"",
-   "summary": "Oliy liga bosh ijrochi direktori Saymon Massi-Teylorning so'zlariga ko'ra, Uels jamoalarining Angliya Premer-ligasiga qo'shilishi \"jiddiy variant emas\".",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797445731,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Kuba Rojdestvo arafasida 700 dan ortiq mahbusni ozod qilishini ma'lum qildi",
    "summary": "Muxolifat ommaviy axborot vositalari hozirgacha faqat bir nechta odam, jumladan, ba'zi siyosiy mahbuslar ozod qilingani haqida xabar berishmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
@@ -282,16 +292,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Buyuk Britaniya narxlari bilan nima sodir bo'lmoqda?",
-   "summary": "Buyuk Britaniyada inflyatsiya sentyabr oyida benzin va dizel yoqilg'isining yuqori narxlarining oshishi bilan ko'tarildi.",
-   "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797424105,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Aleks Prettining o'limida qotillikda ayblangan ofitser. Va G20 dan xulosalar",
    "summary": "Bu federal agent Aleks Prettining o'ldirilishi uchun jinoiy ayblovlarga duch kelgan birinchi holat. Va G20 sammiti tugaganidan keyin bitta rahbar qoldi: Xitoy prezidenti.",
    "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
@@ -372,6 +372,16 @@
    "date": "2026-12-16"
   },
   {
+   "title": "BBC advokatlari kelasi oyda Trampni tuhmat ishi bo'yicha qasamyod ostida so'roq qilishadi",
+   "summary": "U sud jarayonlarida ko'p marta guvohlik bergan bo'lsa-da, bu Trampning lavozimda ishlayotgan paytda har qanday sud jarayoni uchun lavozimidan chetlatilishi bo'ladi.",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1797374237,
+   "date": "2026-12-15"
+  },
+  {
    "title": "Nvidia hamkori Super Micro chip kontrabandasi bo'yicha tekshiruvlar fonida lobbichilikni kuchaytirmoqda",
    "summary": "Vashington bu yil ilg'or Nvidia AI chiplari oqimini sinchkovlik bilan o'rganib chiqayotgan bir paytda, server ishlab chiqaruvchi Super Micro o'zining DC lobbi faoliyatini keskin oshirdi va eksport nazorati bo'yicha mas'uliyatni o'z zimmasiga olish uchun yetakchi firmalarni yolladi.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
@@ -379,16 +389,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797333060,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Microsoft prezidenti sun'iy intellekt xavfi haqidagi ogohlantirishini muhokama qildi",
-   "summary": "NPR muxbiri Stiv Inskip Microsoft prezidenti Bred Smitdan sun'iy intellekt xavflari haqidagi keskin ogohlantirishi haqida so'radi.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6078611/microsoft-president-discusses-his-warning-of-ai-risks",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1797326101,
    "date": "2026-12-15"
   },
   {
