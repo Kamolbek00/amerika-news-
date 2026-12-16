@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-16 11:31 UTC",
+ "updated": "2026-12-16 12:24 UTC",
  "items": [
+  {
+   "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+   "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
+   "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+   "ok": false,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1797423699,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Newcastle United announce plan to build new stadium",
+   "summary": "Newcastle United announce that building a new stadium is the club's \"preferred direction\" for the future.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797423536,
+   "date": "2026-12-16"
+  },
   {
    "title": "Range, Wilko va Homebase mijozlar ma'lumotlariga so'nggi kiberhujumlar haqida ogohlantirmoqda",
    "summary": "High Street chakana savdo do'konining bosh kompaniyasi ruxsatsiz uchinchi tomon uning tizimlariga kirganini aytdi.",
@@ -8,7 +28,27 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1797417899,
+   "ts": 1797422519,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap",
+   "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797420962,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+   "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797420718,
    "date": "2026-12-16"
   },
   {
@@ -92,6 +132,46 @@
    "date": "2026-12-16"
   },
   {
+   "title": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
+   "summary": "The status of Texas Tech QB Thomas Castellanos for Saturday's CFP opener at Miami is suddenly in question after a court ruling in Kentucky on Tuesday overturned a prior order that had allowed 38 colle",
+   "link": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797406147,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "DOJ: Ex-Lakers asst. Jones sold injury info from Lue without Clips coach knowing",
+   "summary": "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document.",
+   "link": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797406147,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
+   "summary": "An amended version of the Protect College Sports Act passed by a House vote of 218-205 and now heads back to the Senate, which must approve the bill before it can be signed into law.",
+   "link": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797406146,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Lillard says he doesn't have blood clot as NBA reviews Blazers star's health",
+   "summary": "Following a report that Damian Lillard was being evaluated by the NBA for another potential blood clot, the Blazers guard said he does not have a clot and is ready to play.",
+   "link": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797406146,
+   "date": "2026-12-16"
+  },
+  {
    "title": "\"Manchester Yunayted\"dan ketishdan \"yaxshi lahzalar\"gacha - Amorim keyin nima qildi",
    "summary": "\"Manchester Yunayted\"dan iste'foga chiqarilganidan deyarli bir yil o'tgach, BBC Sport Ruben Amorimning \"Milan\"ni qayta tiklashdagi qiyinchiliklarini ko'rib chiqadi.",
    "link": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
@@ -109,16 +189,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797403698,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Cho'qqisi tobora balandlashib borayotgan ko'rish qobiliyati zaif \"alpinist nerd\"",
-   "summary": "Abbi Robinson o'z sportining cho'qqisiga chiqqan deb o'ylagan, shuning uchun uni tashlab ketdi. Keyin Paralimpiya o'yinlariga alpinizm qo'shildi.",
-   "link": "https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797403455,
    "date": "2026-12-16"
   },
   {
@@ -192,16 +262,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Cherkining mukammal javobi sehrli iste'dodni eslatadi",
-   "summary": "Rayan Cherki so'nggi paytlarda maydonni bezash o'rniga zaxira o'rindig'ini isitdi, ammo shafqatsiz fransuz o'z iste'dodini namoyish etdi, chunki chempion \"Manchester Siti\" \"Bradford Siti\"ni mag'lub etib, Carabao Cupga yo'llanma oldi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797376806,
-   "date": "2026-12-15"
-  },
-  {
    "title": "Tomosha qiling: Janubiy Koreyaning bepul rasmiy AI chatbotini sinab ko'rish",
    "summary": "Seul muxbiri Jeyk Kvon hukumat tomonidan qo'llab-quvvatlanadigan \"Hamma uchun sun'iy intellekt\" xizmatini sinab ko'rmoqda.",
    "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
@@ -272,16 +332,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "AfD bosh vaziri Sharqiy Germaniya shtatidan \"remigratsiya\"ni tashkil qilish uchun ofisni rejalashtirmoqda",
-   "summary": "Ulrich Zigmund Saksoniya-Anhalt yetakchisi sifatidagi birinchi nutqida bir qator siyosatlarni, jumladan, juda bahsli migrantlar rejasini e'lon qildi.",
-   "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797354158,
-   "date": "2026-12-15"
-  },
-  {
    "title": "Tramp mezbonlik qilgan G20 sammitidan xulosalar",
    "summary": "Sammitga mezbonlik qilayotgan Tramp matbuot anjumani o'tkazishi va Xitoy rahbari Si Tszinpin bilan yakkama-yakka uchrashishi kutilmoqda.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
@@ -319,16 +369,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797333060,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Putin G20 sammitiga videomurojaatida Rossiya Ukraina bilan tinchlikka ochiqligini aytdi",
-   "summary": "Putinning \"20-guruh\" sammitidagi noyob videomurojaati va Yevropa yetakchilarining noroziligi Rossiya rahbarining Ukrainadagi jangovar harakatlarni to'xtatish bo'yicha xalqaro bosimga bo'ysunmasligini ta'kidladi.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797329780,
    "date": "2026-12-15"
   },
   {
