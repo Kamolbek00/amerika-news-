@@ -1,24 +1,14 @@
 {
- "updated": "2026-12-16 20:13 UTC",
+ "updated": "2026-12-16 20:59 UTC",
  "items": [
   {
-   "title": "Madaniyat kotibi tomonidan har bir xonadon uchun yangi BBC litsenziya to'lovlari rejasi belgilandi",
-   "summary": "BBC bosh direktori Mett Brittin rejani olqishlab, BBC endi jamoatchilik uchun qanday xizmat ko'rsatganini \"qaytadan kashf etishi\" kerakligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797451325,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Minnesota shtati Aleks Prettining o'limida ayblanib, immigratsiya agentini hibsga olishni talab qilmoqda",
-   "summary": "AQSh fuqarosini o'ldirishda ayblanib, qotillikda ayblanayotgan Jesus Ochoa uchun butun mamlakat bo'ylab hibsga olish ordeni chiqarildi.",
-   "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+   "title": "\"Morning Edition\" boshlovchilari 2026-yilning eng sevimli intervyularini qayta ko'rib chiqdilar",
+   "summary": "Bu yil sarlavhalardan tashqari yana nimalar haqida gaplashganimizga qiziqyapsizmi? Mana, ikkinchi marta tinglashga arziydigan sakkizta \"Morning Edition\" intervyusi.",
+   "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
    "ok": true,
    "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797449176,
+   "source": "NPR",
+   "ts": 1797454311,
    "date": "2026-12-16"
   },
   {
@@ -28,7 +18,27 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1797449083,
+   "ts": 1797453994,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Madaniyat kotibi tomonidan har bir xonadon uchun yangi BBC litsenziya to'lovlari rejasi belgilandi",
+   "summary": "BBC bosh direktori Mett Brittin rejani olqishlab, BBC endi jamoatchilik uchun qanday xizmat ko'rsatganini \"qaytadan kashf etishi\" kerakligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797452026,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Minnesota shtati Aleks Prettining o'limida ayblanib, immigratsiya agentini hibsga olishni talab qilmoqda",
+   "summary": "AQSh fuqarosini o'ldirishda ayblanib, qotillikda ayblanayotgan Jesus Ochoa uchun butun mamlakat bo'ylab hibsga olish ordeni chiqarildi.",
+   "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797449176,
    "date": "2026-12-16"
   },
   {
@@ -59,6 +69,16 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797445731,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Kuba Rojdestvo arafasida 700 dan ortiq mahbusni ozod qilishini ma'lum qildi",
+   "summary": "Muxolifat ommaviy axborot vositalari hozirgacha faqat bir nechta odam, jumladan, ba'zi siyosiy mahbuslar ozod qilingani haqida xabar berishmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797443134,
    "date": "2026-12-16"
   },
   {
@@ -176,7 +196,7 @@
    "summary": "O'smirlarga ekranni ko'rish uchun tanaffuslar qilish aytiladi va ota-onalar o'z tasmalarini qisman nazorat qila oladilar.",
    "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797427915,
    "date": "2026-12-16"
@@ -302,16 +322,6 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Tomosha qiling: Janubiy Koreyaning bepul rasmiy AI chatbotini sinab ko'rish",
-   "summary": "Seul muxbiri Jeyk Kvon hukumat tomonidan qo'llab-quvvatlanadigan \"Hamma uchun sun'iy intellekt\" xizmatini sinab ko'rmoqda.",
-   "link": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797376137,
-   "date": "2026-12-15"
-  },
-  {
    "title": "BBC advokatlari kelasi oyda Trampni tuhmat ishi bo'yicha qasamyod ostida so'roq qilishadi",
    "summary": "U sud jarayonlarida ko'p marta guvohlik bergan bo'lsa-da, bu Trampning lavozimda ishlayotgan paytda har qanday sud jarayoni uchun lavozimidan chetlatilishi bo'ladi.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
@@ -339,16 +349,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797354060,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Hindistondagi qutqaruvchilar kon portlashidan keyin yer ostida qolib ketgan o'nlab odamlarga yordam berishga shoshilmoqdalar",
-   "summary": "Yakshanba kuni kechqurun Asansol shahri yaqinidagi shtatning Kulti hududidagi konda portlash sodir bo'ldi.",
-   "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797343096,
    "date": "2026-12-15"
   },
   {
