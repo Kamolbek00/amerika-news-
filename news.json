@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16 05:17 UTC",
+ "updated": "2026-12-16 05:59 UTC",
  "items": [
+  {
+   "title": "Lutnik Nvidia mojarosi bo'yicha duch kelishi mumkin bo'lgan asosiy savollar",
+   "summary": "Savdo kotibi Xovard Lutnik Senatning Bank qo'mitasi oldida guvohlik beradi va kompaniyaning chiplari va Xitoy bo'yicha bosim o'tkazishini kutishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797400559,
+   "date": "2026-12-16"
+  },
   {
    "title": "Tramp G20 sammitini Putin bilan munosabatlarni himoya qilish bilan yakunladi",
    "summary": "Ikki kunlik sammit AQSh va uning ittifoqchilari o'rtasidagi bir qator masalalar bo'yicha kelishmovchiliklarni ochib berdi. Endi G20 kelasi yilgi yig'ilishga mezbonlik qilish uchun Buyuk Britaniyaga yo'l oladi.",
@@ -8,48 +18,8 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1797396540,
+   "ts": 1797400395,
    "date": "2026-12-16"
-  },
-  {
-   "title": "Blazers' Lillard says he doesn't have blood clot",
-   "summary": "Following a report that Damian Lillard was being evaluated by the NBA for another potential blood clot, the Blazers guard said he does not have a clot and is ready to play.",
-   "link": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797394169,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "DOJ: Ex-Lakers asst. Jones sold injury info from Lue without Clips coach knowing",
-   "summary": "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document.",
-   "link": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797394169,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
-   "summary": "An amended version of the Protect College Sports Act passed by a House vote of 218-205 and now heads back to the Senate, which must approve the bill before it can be signed into law.",
-   "link": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797394168,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
-   "summary": "The status of Texas Tech QB Thomas Castellanos for Saturday's CFP opener at Miami is suddenly in question after a court ruling in Kentucky on Tuesday overturned a prior order that had allowed 38 colle",
-   "link": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797394168,
-   "date": "2026-12-15"
   },
   {
    "title": "Kourtney Kardashian Barkerning Lemme qo'shimcha brendi 1 milliard dollarlik shartnoma asosida sotildi",
@@ -309,16 +279,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797329780,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Karan Johar \"Koffee\", yolg'iz ota-onalar va AIni tugatish haqida",
-   "summary": "BBC muxbiri Rajini Vaydianathan o'nlab mashhur romantik va dramatik filmlar rejissyori va prodyuseri bilan suhbatlashdi.",
-   "link": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797328820,
    "date": "2026-12-15"
   },
   {
