@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16 15:19 UTC",
+ "updated": "2026-12-16 16:03 UTC",
  "items": [
+  {
+   "title": "Batter MakKinni Angliya bo'ylab gastrol safarida qatnasha olmaydi",
+   "summary": "Angliya terma jamoasi hujumchisi Ben MakKinni barmog'i singanligi sababli Janubiy Afrikaga gastrol safariga chiqa olmadi, uning o'rniga Asa Tribe maydonga tushdi.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797434779,
+   "date": "2026-12-16"
+  },
   {
    "title": "Oliy sud E. Jean Carroll ishi bo'yicha Trampning apellyatsiyasini ko'rib chiqishga rozi bo'ldi",
    "summary": "AQSh prezidentiga 2024-yilda yozuvchi E. Jin Kerrollga tuhmat qilgani uchun 83,3 million dollar (65,6 million funt sterling) tovon puli to'lash buyurilgan edi.",
@@ -8,17 +18,7 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1797433564,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "CJ Carr Falconsga o'tadimi? Yeyts o'zining 2027-yilgi NFL sinov draftidagi har bir 1-raund tanlovini bashorat qilmoqda",
-   "summary": "Kollej futboli pley-off bosqichi boshlanishi bilan Fild Yeyts 1-bosqichda qaysi istiqbolli o'yinchilar, jumladan, eng yaxshi 10 talikka kirgan to'rtta himoyachini taxmin qilmoqda.",
-   "link": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
-   "ok": true,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797432607,
+   "ts": 1797434684,
    "date": "2026-12-16"
   },
   {
@@ -39,36 +39,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797431412,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Manbalar yulduz RB atrofidagi vaziyatni \"suyuqlik\" deb ataganligi sababli, Bucsdan Irving \"bobni yopmoqda\".",
-   "summary": "\"Buccaneers\" jamoasining himoyachisi Baki Irving ijtimoiy tarmoqlarda \"bir bobni yopayotganini\" yozdi, manbalar ESPNga aytishicha, u to'pig'idan olgan jarohati tufayli jamoa bazasida kutilmaydi.",
-   "link": "https://www.espn.com/nfl/story/_/id/50798430/bucky-irving-closing-chapter-post-sources-say-rb-not-expected-facility",
-   "ok": true,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797431202,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Vakillar palatasi \"barqarorlikni tiklash\" maqsadida Kollej sportini himoya qilish to'g'risidagi qonunga o'zgartirish kiritdi",
-   "summary": "Kollej sportini himoya qilish to'g'risidagi qonunning o'zgartirilgan versiyasi Vakillar palatasining 218-205 ovozi bilan qabul qilindi va endi Senatga qaytariladi, u qonun loyihasini imzolashdan oldin uni ma'qullashi kerak.",
-   "link": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
-   "ok": true,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797431202,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Sud Texas Tech QB Castellanosning CFP maqomi bo'yicha qarorni bekor qilganidan keyin shubha ostida qolmoqda",
-   "summary": "Seshanba kuni Kentukki shtatida sud qarori 38 ta to'p olishga ruxsat bergan avvalgi buyruqni bekor qilganidan so'ng, Texas Tech QB Tomas Kastellanosning shanba kuni Mayamida bo'lib o'tadigan CFP ochilish o'yinidagi maqomi to'satdan shubha ostiga qo'yildi.",
-   "link": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
-   "ok": true,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797431202,
    "date": "2026-12-16"
   },
   {
@@ -199,16 +169,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797415200,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Stokes shartnoma imzoladi va Pathirana IPL auktsion rekordini yangiladi",
-   "summary": "Ben Stokes Kolkata Knight Riders bilan shartnoma imzoladi va Matheesha Pathirana Hindiston Premer-ligasi auktsionida rekord darajadagi transferga aylandi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797412487,
    "date": "2026-12-16"
   },
   {
