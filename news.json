@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16 10:48 UTC",
+ "updated": "2026-12-16 11:31 UTC",
  "items": [
   {
-   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-   "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+   "title": "Range, Wilko va Homebase mijozlar ma'lumotlariga so'nggi kiberhujumlar haqida ogohlantirmoqda",
+   "summary": "High Street chakana savdo do'konining bosh kompaniyasi ruxsatsiz uchinchi tomon uning tizimlariga kirganini aytdi.",
    "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797417899,
@@ -22,10 +22,10 @@
    "date": "2026-12-16"
   },
   {
-   "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
-   "summary": "With funding from Lutnick's Department of Commerce, and money raised by his former firm on Wall Street, USA Rare Earth vaulted to the top",
+   "title": "\"Vaziyatning murakkabligi\": Lutnik bilan bog'liq firma Pentagon tomonidan moliyalashtiriladigan maxfiy mijozga ega",
+   "summary": "Lutnikning Savdo Departamentidan moliyalashtirish va uning Uoll-stritdagi sobiq firmasi tomonidan yig'ilgan mablag'lar bilan AQShda noyob yer uchastkalari eng yuqori pog'onaga ko'tarildi.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797415200,
@@ -49,6 +49,16 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797412290,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Chegara patrul agenti Aleks Prettini o'ldirishda qotillikda ayblanmoqda",
+   "summary": "Chegara patrul xizmati agenti yanvar oyida Minnesota shtatida Tramp ma'muriyatining immigratsiyaga qarshi agressiv choralari paytida Aleks Prettini o'ldirishda ayblanmoqda.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797412176,
    "date": "2026-12-16"
   },
   {
@@ -79,46 +89,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797406960,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
-   "summary": "The status of Texas Tech QB Thomas Castellanos for Saturday's CFP opener at Miami is suddenly in question after a court ruling in Kentucky on Tuesday overturned a prior order that had allowed 38 colle",
-   "link": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797406147,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "DOJ: Ex-Lakers asst. Jones sold injury info from Lue without Clips coach knowing",
-   "summary": "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document.",
-   "link": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797406147,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
-   "summary": "An amended version of the Protect College Sports Act passed by a House vote of 218-205 and now heads back to the Senate, which must approve the bill before it can be signed into law.",
-   "link": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797406146,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Lillard says he doesn't have blood clot as NBA reviews Blazers star's health",
-   "summary": "Following a report that Damian Lillard was being evaluated by the NBA for another potential blood clot, the Blazers guard said he does not have a clot and is ready to play.",
-   "link": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797406146,
    "date": "2026-12-16"
   },
   {
@@ -172,10 +142,10 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Why Trump's G20 press conference remarks matter for Ukraine",
-   "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
+   "title": "Nima uchun Trampning G20 matbuot anjumanidagi nutqi Ukraina uchun muhim?",
+   "summary": "Floridadagi so'nggi kun yakunlanayotgan bir paytda BBC muxbiri Tom Bateman AQSh prezidentining matbuot anjumani uchun xonada edi.",
    "link": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797388949,
@@ -186,16 +156,16 @@
    "summary": "Deyarli 20 yil davomida Vashington shtati qonunlari transgender sportchilarga o'zlarining jinsiga qarab davlat maktab sport turlarida ishtirok etishga ruxsat bergan.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797386620,
    "date": "2026-12-15"
   },
   {
-   "title": "Divisions over Ukraine overshadow Trump's G20 summit",
-   "summary": "Instead of global economic growth, Trump's G20 in Miami was largely marked by divisions over Russia's war in Ukraine, writes BBC's North America editor Sarah Smith.",
+   "title": "Ukraina bo'yicha kelishmovchiliklar Trampning G20 sammitiga soya soldi",
+   "summary": "BBCning Shimoliy Amerika bo'yicha muharriri Sara Smitning yozishicha, global iqtisodiy o'sish o'rniga, Trampning Mayamidagi G20 sammiti asosan Rossiyaning Ukrainadagi urushi bo'yicha kelishmovchiliklar bilan o'tdi.",
    "link": "https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797386533,
@@ -252,10 +222,10 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
-   "summary": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American",
+   "title": "Qutqaruv choralari va tarif yo'qotishlaridan charchagan fermerlar uzoq muddatli barqarorlikni ta'minlaydigan Fermer xo'jaligi to'g'risidagi qonun loyihasini xohlashadi",
+   "summary": "Fermerlar Kongressdan hafta oxiriga qadar besh yillik Fermer xo'jaligi to'g'risidagi qonun loyihasini qabul qilishni talab qilmoqdalar. Ammo ba'zilarning fikricha, ikki partiyaviy kelishuv Amerikaning uzoq muddatli iqtisodiy hayotiyligini hal qilish uchun yetarli emas.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
-   "ok": false,
+   "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797372416,
@@ -282,10 +252,10 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
-   "summary": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
+   "title": "Saddam Husaynning tergovchisi ag'darilgan diktator haqida shaxsiy ma'lumotlarni oshkor qildi",
+   "summary": "FQB agenti Jorj Piro Iroqda Saddam bilan olti oy birga bo'lgan. Uning xotiralarida she'r yozgan va uchishdan qo'rqqan, shuningdek, insoniyatga qarshi jinoyatlar sodir etgan murakkab odamning portreti tasvirlangan.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797361820,
@@ -312,31 +282,31 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Takeaways from the Trump-hosted G20 summit",
-   "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+   "title": "Tramp mezbonlik qilgan G20 sammitidan xulosalar",
+   "summary": "Sammitga mezbonlik qilayotgan Tramp matbuot anjumani o'tkazishi va Xitoy rahbari Si Tszinpin bilan yakkama-yakka uchrashishi kutilmoqda.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-   "ok": false,
+   "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797354060,
    "date": "2026-12-15"
   },
   {
-   "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
-   "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
+   "title": "Hindistondagi qutqaruvchilar kon portlashidan keyin yer ostida qolib ketgan o'nlab odamlarga yordam berishga shoshilmoqdalar",
+   "summary": "Yakshanba kuni kechqurun Asansol shahri yaqinidagi shtatning Kulti hududidagi konda portlash sodir bo'ldi.",
    "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797343096,
    "date": "2026-12-15"
   },
   {
-   "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-   "summary": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai",
+   "title": "G20 sezilarli darajada yo'qlik bilan boshlanadi. Va o'smir Liangni o'ldirishda voyaga yetgan deb ayblanadi",
+   "summary": "Tramp irqchilik siyosati bo'yicha nizo tufayli Janubiy Afrika prezidenti Siril Ramafosani sammitga kiritmadi. 17 yoshli o'smir Liang Szecayning halokatli hujumi uchun ikkinchi darajali qotillik ayblovlari bilan yuzlashmoqda.",
    "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
-   "ok": false,
-   "cat": "Siyosat",
+   "ok": true,
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797337861,
    "date": "2026-12-15"
@@ -352,10 +322,10 @@
    "date": "2026-12-15"
   },
   {
-   "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-   "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+   "title": "Putin G20 sammitiga videomurojaatida Rossiya Ukraina bilan tinchlikka ochiqligini aytdi",
+   "summary": "Putinning \"20-guruh\" sammitidagi noyob videomurojaati va Yevropa yetakchilarining noroziligi Rossiya rahbarining Ukrainadagi jangovar harakatlarni to'xtatish bo'yicha xalqaro bosimga bo'ysunmasligini ta'kidladi.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797329780,
@@ -369,16 +339,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797328800,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-   "summary": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has force",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-   "ok": false,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797327015,
    "date": "2026-12-15"
   },
   {
