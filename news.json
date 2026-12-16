@@ -1,11 +1,21 @@
 {
- "updated": "2026-12-16 19:36 UTC",
+ "updated": "2026-12-16 20:13 UTC",
  "items": [
   {
-   "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-   "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+   "title": "Madaniyat kotibi tomonidan har bir xonadon uchun yangi BBC litsenziya to'lovlari rejasi belgilandi",
+   "summary": "BBC bosh direktori Mett Brittin rejani olqishlab, BBC endi jamoatchilik uchun qanday xizmat ko'rsatganini \"qaytadan kashf etishi\" kerakligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797451325,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Minnesota shtati Aleks Prettining o'limida ayblanib, immigratsiya agentini hibsga olishni talab qilmoqda",
+   "summary": "AQSh fuqarosini o'ldirishda ayblanib, qotillikda ayblanayotgan Jesus Ochoa uchun butun mamlakat bo'ylab hibsga olish ordeni chiqarildi.",
    "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797449176,
@@ -22,36 +32,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Amid AD rumors, Nurse dismisses idea that Sixers are looking to trade Embiid",
-   "summary": "Nick Nurse dismissed the idea that the 76ers are looking to trade Joel Embiid, adding that \"all kinds of stars\" are included in trade rumors every season.",
-   "link": "https://www.espn.com/nba/story/_/id/50801114/nick-nurse-says-76ers-looking-trade-joel-embiid",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797449000,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays",
-   "summary": "Leaders of the College Football Playoff are strongly considering requiring Texas Tech to forfeit its first-round game at Miami on Saturday if the Red Raiders decide to play QB Thomas Castellanos while",
-   "link": "https://www.espn.com/college-football/story/_/id/50800050/sources-texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797448951,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Bucs excuse Irving for 'personal reasons'; Mayfield to back RB 'no matter what'",
-   "summary": "Buccaneers running back Bucky Irving has been excused from team activities Wednesday \"for personal reasons,\" coach Todd Bowles said.",
-   "link": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797448951,
-   "date": "2026-12-16"
-  },
-  {
    "title": "AQSh shtatlari \"o'ta xavfli\" sun'iy intellektni to'xtatish uchun OpenAI, Anthropic va Google kompaniyalarini sudga berdi",
    "summary": "Ular bir qator xavfsizlik choralari, masalan, sun'iy intellekt firmalari o'z modellari keltirib chiqaradigan zarar uchun javobgar bo'lishlari majburiy bo'lishini xohlashadi.",
    "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
@@ -62,33 +42,23 @@
    "date": "2026-12-16"
   },
   {
-   "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-   "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough",
+   "title": "Dam olish kunlari 5 gallonli ko'k chelak internetda tarqaldi. Ha, chelak",
+   "summary": "26 yoshli Karter Nelsonning otasi klassik 5 gallonli chelak bilan bog'liq muammoni ko'rganida, Minneapolislik tadbirkor Nelson ishga kirishdi. U yangisini loyihalashtirdi — va endi ijtimoiy tarmoqlar bunga yetarli emas.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797446256,
    "date": "2026-12-16"
   },
   {
-   "title": "Welsh teams 'not a serious option' to join Prem",
-   "summary": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
+   "title": "Uels jamoalari Premer-ligaga qo'shilish uchun \"jiddiy variant emas\"",
+   "summary": "Oliy liga bosh ijrochi direktori Saymon Massi-Teylorning so'zlariga ko'ra, Uels jamoalarining Angliya Premer-ligasiga qo'shilishi \"jiddiy variant emas\".",
    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797445731,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "New BBC licence fee plan for every household set out by Nandy",
-   "summary": "BBC director general Matt Brittin said the announcement brought \"clarity\" and welcomed the move to expand payments to all households.",
-   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797445226,
    "date": "2026-12-16"
   },
   {
@@ -129,16 +99,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797439502,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "ESPN FC Women's Rank: The top 50 soccer players in the world",
-   "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
-   "link": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797438835,
    "date": "2026-12-16"
   },
   {
