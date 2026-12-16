@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16 07:56 UTC",
+ "updated": "2026-12-16 08:55 UTC",
  "items": [
+  {
+   "title": "To'qqiztasida g'alaba qozonilmadi - O'Nil katta xarajatlar bilan \"Ipsvich\"ni qutqara oladimi?",
+   "summary": "\"Ipsvich\" Premer-ligada 18-o'rinda bormoqda va so'nggi to'qqizta o'yinda g'alaba qozona olmadi - bosh murabbiy Gari O'Nil vaziyatni o'zgartira oladimi?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797409382,
+   "date": "2026-12-16"
+  },
   {
    "title": "Hukumat BBCni moliyalashtirish uchun barcha xonadonlardan 150 funt sterling miqdorida to'lovni taklif qilmoqda",
    "summary": "Bosh vazirning aytishicha, yangi modelga ko'ra, \"hamma hissa qo'shishi so'raladi\", bu esa litsenziya to'lovini 180 funt sterlingdan kamaytirishni ko'zda tutadi.",
@@ -8,7 +18,7 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1797407537,
+   "ts": 1797407966,
    "date": "2026-12-16"
   },
   {
@@ -29,16 +39,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797406960,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "\"Men juda ko'p azob chekdim\" - Xelif boksga qaytishda g'alaba qozondi",
-   "summary": "Imane Khelif 2024-yilgi Olimpiada oltin medalini qo'lga kiritganidan beri birinchi professional jangida g'alaba qozonganidan so'ng, \"faqat ijobiy narsalarga qarayotganini\" aytdi.",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797406149,
    "date": "2026-12-16"
   },
   {
@@ -86,7 +86,7 @@
    "summary": "Savdo kotibi Xovard Lutnik Senatning Bank qo'mitasi oldida guvohlik beradi va kompaniyaning chiplari va Xitoy bo'yicha bosim o'tkazishini kutishi mumkin.",
    "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "AQSh",
    "source": "BBC",
    "ts": 1797400559,
    "date": "2026-12-16"
@@ -216,7 +216,7 @@
    "summary": "Asoschilardan biri Jek Klarkning aytishicha, sun'iy intellekt sohasidagi yetakchi shaxslar tomonidan uzoq vaqtdan beri bashorat qilingan \"yakkalik\" deb ataladigan narsa boshlanmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797357763,
    "date": "2026-12-15"
@@ -239,16 +239,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797354060,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Tesla’ning o‘zini o‘zi boshqaradigan tizimi butun Yevropa Ittifoqi uchun tasdiqlandi",
-   "summary": "Tesla kompaniyasining ta'kidlashicha, bu texnologiyaning Buyuk Britaniyada chiqarilishiga qaratilgan \"ijobiy qadam\", ammo faollar xavfsizlik bilan bog'liq xavotirlarni bildirishdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797343598,
    "date": "2026-12-15"
   },
   {
@@ -349,6 +339,16 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797320548,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Nvidia mojarosi raqobatchi chip ishlab chiqaruvchilarga yordam beradimi?",
+   "summary": "Nvidia bosh direktori janjalga tushib qolgan bir paytda, raqobatchi chip ishlab chiqaruvchilari uning bozor ulushidan foydalana oladimi?",
+   "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797292993,
    "date": "2026-12-15"
   },
   {
