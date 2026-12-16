@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-15 23:58 UTC",
+ "updated": "2026-12-16 01:15 UTC",
  "items": [
+  {
+   "title": "Tesco oziq-ovqat mahsulotlarini dronlar orqali yetkazib berishni rejalashtirmoqda",
+   "summary": "Agar sinov o'tkazilsa, bu yetkazib berish uchun dronlardan kengroq foydalanish yo'lida muhim qadam bo'lishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797380163,
+   "date": "2026-12-16"
+  },
   {
    "title": "AQSh immigratsiya agenti Aleks Prettining otishmasi bo'yicha qotillikda ayblanmoqda",
    "summary": "Chegara patrul xizmati agenti Xesus Ochoa AQSh fuqarosi Prettining o'limi bo'yicha ikkita qotillikda ayblanmoqda, uning o'limi butun mamlakat bo'ylab norozilik namoyishlariga sabab bo'ldi.",
@@ -8,8 +18,8 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1797377711,
-   "date": "2026-12-15"
+   "ts": 1797379621,
+   "date": "2026-12-16"
   },
   {
    "title": "Cherkining mukammal javobi sehrli iste'dodni eslatadi",
@@ -69,6 +79,16 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797370358,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Leonardo da Vinchining oxirgi kechki ovqatini ko'rish osonroq - lekin qimmatroq",
+   "summary": "Italiya Uyg'onish davri durdonasini o'z ichiga olgan muzey chiptalar narxini oshirish bilan birga kunlik kirishni oshiradi.",
+   "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797363173,
    "date": "2026-12-15"
   },
   {
@@ -156,7 +176,7 @@
    "summary": "Tesla kompaniyasining ta'kidlashicha, bu texnologiyaning Buyuk Britaniyada chiqarilishiga qaratilgan \"ijobiy qadam\", ammo faollar xavfsizlik bilan bog'liq xavotirlarni bildirishdi.",
    "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797343598,
    "date": "2026-12-15"
@@ -209,16 +229,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797333060,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Shahar politsiyasi 70 yoshli ayolga yo'l harakati to'xtatuvchisida tasma bilan hujum qilinganidan keyin iste'foga chiqdi",
-   "summary": "Oklaxoma shtatining kichkina shaharchasida keksa ayolga qalampir sepilib, elektrostatik nurlanish ta'sirida ofat oqibatlari bilan kurashilmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797332417,
    "date": "2026-12-15"
   },
   {
@@ -319,16 +329,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797320548,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Nvidia mojarosi raqobatchi chip ishlab chiqaruvchilarga yordam beradimi?",
-   "summary": "Nvidia bosh direktori janjalga tushib qolgan bir paytda, raqobatchi chip ishlab chiqaruvchilari uning bozor ulushidan foydalana oladimi?",
-   "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797292993,
    "date": "2026-12-15"
   },
   {
