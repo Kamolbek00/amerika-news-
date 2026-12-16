@@ -1,12 +1,42 @@
 {
- "updated": "2026-12-16 20:59 UTC",
+ "updated": "2026-12-16 21:40 UTC",
  "items": [
+  {
+   "title": "Madaniyat kotibi tomonidan har bir xonadon uchun yangi BBC litsenziya to'lovlari rejasi belgilandi",
+   "summary": "BBC bosh direktori Mett Brittin rejani olqishlab, BBC endi jamoatchilik uchun qanday xizmat ko'rsatganini \"qaytadan kashf etishi\" kerakligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797456462,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Oliy sud E. Jean Carroll ishi bo'yicha Trampning apellyatsiyasini ko'rib chiqishga rozi bo'ldi",
+   "summary": "AQSh prezidentiga 2024-yilda yozuvchi E. Jin Kerrollga tuhmat qilgani uchun 83,3 million dollar (65,6 million funt sterling) tovon puli to'lash buyurilgan edi.",
+   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797456311,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Google bolalar va maktablarga sun'iy intellekt vositalarini \"bosgani\" uchun rekord darajadagi 1 milliard dollar to'laydi",
+   "summary": "Google shuningdek, maktablarga sun'iy intellektni taqiqlagan taqdirda ham uning qidiruv tizimidan foydalanishga ruxsat berilishini aytdi - bu noyabr oyida e'lon qilinganidan katta farq.",
+   "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797455758,
+   "date": "2026-12-16"
+  },
   {
    "title": "\"Morning Edition\" boshlovchilari 2026-yilning eng sevimli intervyularini qayta ko'rib chiqdilar",
    "summary": "Bu yil sarlavhalardan tashqari yana nimalar haqida gaplashganimizga qiziqyapsizmi? Mana, ikkinchi marta tinglashga arziydigan sakkizta \"Morning Edition\" intervyusi.",
    "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "AQSh",
    "source": "NPR",
    "ts": 1797454311,
    "date": "2026-12-16"
@@ -19,16 +49,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797453994,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Madaniyat kotibi tomonidan har bir xonadon uchun yangi BBC litsenziya to'lovlari rejasi belgilandi",
-   "summary": "BBC bosh direktori Mett Brittin rejani olqishlab, BBC endi jamoatchilik uchun qanday xizmat ko'rsatganini \"qaytadan kashf etishi\" kerakligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797452026,
    "date": "2026-12-16"
   },
   {
@@ -46,7 +66,7 @@
    "summary": "Ular bir qator xavfsizlik choralari, masalan, sun'iy intellekt firmalari o'z modellari keltirib chiqaradigan zarar uchun javobgar bo'lishlari majburiy bo'lishini xohlashadi.",
    "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797447916,
    "date": "2026-12-16"
@@ -102,13 +122,13 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Oliy sud E. Jean Carroll ishi bo'yicha Trampning apellyatsiyasini ko'rib chiqishga rozi bo'ldi",
-   "summary": "AQSh prezidentiga 2024-yilda yozuvchi E. Jin Kerrollga tuhmat qilgani uchun 83,3 million dollar (65,6 million funt sterling) tovon puli to'lash buyurilgan edi.",
-   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+   "title": "Rok uchun kutilmagan chiqish, ammo Doets ikki barobar qiyinchilikdan omon qoldi",
+   "summary": "Kevin Doets juftlik bahslarida katta qiyinchiliklarga duch kelayotgan bir paytda, Josh Rok dart bo'yicha jahon chempionatining birinchi bosqichida kutilmaganda mag'lubiyatga uchradi.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Sport",
    "source": "BBC",
-   "ts": 1797440090,
+   "ts": 1797440815,
    "date": "2026-12-16"
   },
   {
@@ -186,7 +206,7 @@
    "summary": "Hindistonning Xitoy bilan chegarasi yaqinidagi Himolay tog'larida hech kim yashamaydigan beton konstruksiyalar to'plami paydo bo'ldi. Mahalliy aholi ularni \"arvoh uylar\" deb ataydi.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797429496,
    "date": "2026-12-16"
@@ -199,16 +219,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797427915,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "\"Nyukasl Yunayted\" yangi stadion qurish rejasini e'lon qildi",
-   "summary": "\"Nyukasl Yunayted\" klubi yangi stadion qurishni kelajakdagi \"afzal ko'rgan yo'nalishi\" deb e'lon qildi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797426209,
    "date": "2026-12-16"
   },
   {
@@ -299,16 +309,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797403698,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "BSL foydalanuvchilari uchun ishlab chiqilgan 100 ta yangi sun'iy intellekt atamalari orasida \"Deepfake\" ham bor",
-   "summary": "Britaniya imo-ishora tilida (BSL) 100 ta sun'iy intellekt atamalari uchun yangi maxsus belgilar ishlab chiqildi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797402065,
    "date": "2026-12-16"
   },
   {
