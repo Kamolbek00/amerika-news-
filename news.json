@@ -1,14 +1,34 @@
 {
- "updated": "2026-12-16 21:40 UTC",
+ "updated": "2026-12-16 22:22 UTC",
  "items": [
   {
-   "title": "Madaniyat kotibi tomonidan har bir xonadon uchun yangi BBC litsenziya to'lovlari rejasi belgilandi",
-   "summary": "BBC bosh direktori Mett Brittin rejani olqishlab, BBC endi jamoatchilik uchun qanday xizmat ko'rsatganini \"qaytadan kashf etishi\" kerakligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+   "title": "Google 1 milliard dollarlik kelishuvdan so'ng maktablarga sun'iy intellekt funksiyalarini o'chirishga ruxsat berishini aytdi",
+   "summary": "Google, texnologiya gigantini sun'iy intellektni dasturiy ta'minotga aldamchi tarzda integratsiya qilishda ayblagan FTC bilan 1 milliard dollarlik kelishuvga erishganidan so'ng, maktablarga qidiruv tizimidagi sun'iy intellekt funksiyalarini o'chirishga ruxsat berishini aytdi.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
    "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797456462,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797458502,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Oliy sud Trampning E. Jan Kerrollning tuhmat haqidagi hukmi bo'yicha apellyatsiyasini ko'rib chiqadi",
+   "summary": "Oliy sud yozuvchi E. Jan Kerroll tomonidan qo'lga kiritilgan ko'p million dollarlik hakamlar hay'ati mukofotiga qarshi Prezident Trampning da'vosini qayta ko'rib chiqdi.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/supreme-court-to-hear-trumps-appeal-of-e-jean-carroll-defamation-verdict",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797457967,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Federal amaldorlarni javobgarlikka tortishda shtatlarning vakolatlariga va uning chegaralariga nazar",
+   "summary": "NPR muxbiri Skott Detrou Minnesota universitetining Twin Cities huquq professori Jill Hasday bilan Aleks Prettining o'ldirilishida ayblovlar qo'yilgandan so'ng, shtatlarning federal amaldorlarni javobgarlikka tortish vakolati haqida suhbatlashmoqda.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081186/a-look-at-the-power-states-have-in-prosecuting-federal-officials-and-its-limits",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797457966,
    "date": "2026-12-16"
   },
   {
@@ -18,7 +38,27 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1797456311,
+   "ts": 1797457842,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Nvidia rahbari Huang yopiq sud majlisida chet elliklar bilan ko'proq jinsiy aloqada bo'lganini tan oldi",
+   "summary": "Huang sun'iy intellekt gigantining bosh direktori lavozimiga qayta tiklanganidan bir necha hafta o'tgach, unga nisbatan tekshiruvlar kuchaytirilishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797457731,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Madaniyat kotibi tomonidan har bir xonadon uchun yangi BBC litsenziya to'lovlari rejasi belgilandi",
+   "summary": "BBC bosh direktori Mett Brittin rejani olqishlab, BBC endi jamoatchilik uchun qanday xizmat ko'rsatganini \"qaytadan kashf etishi\" kerakligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797456462,
    "date": "2026-12-16"
   },
   {
@@ -102,16 +142,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "AQShning ikki aviakompaniyasi LaGuardia aviahalokatidan oldin erta jo'nab ketgani uchun ishdan bo'shatildi",
-   "summary": "AQSh transport departamenti Air Canada reysi o't o'chirish mashinasi bilan to'qnashgani oqibatida ikki uchuvchi halok bo'lgan kechasi erta tongda ishdan ketganliklarini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cw8r7zzyzd43o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797443079,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Sekin inqilobdan so'ng, Angliya Bullringni boshqardi",
    "summary": "Stefan Shemiltning yozishicha, bir yil o'tib, Angliyaning yangi davri amaldagi jahon chempioni Janubiy Afrikaning qo'rqinchli Wanderersga qarshi o'yinidan ko'ra qiyinroq boshlanishi mumkin emas edi.",
    "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo?at_medium=RSS&at_campaign=rss",
@@ -142,26 +172,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Yangi tug'ruq uchun to'lov tizimi 1-yanvardan ishga tushadi va bu unchalik katta quvonch emas",
-   "summary": "Farzand kutayotgan bemorlar uchun 1-yanvardan boshlab rejalashtirilgan tug'ruqxona xizmatlari uchun to'lovlarni hisoblash tartibiga o'tish ko'proq qo'shimcha to'lovlar va o'z cho'ntagidan xarajatlarning oshishiga olib kelishi mumkin.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797438724,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "FIFA Tramp bilan bog'liq mojarodan keyin Tinchlik mukofotini qayta ko'rib chiqadi",
-   "summary": "FIFA Tinchlik mukofoti bu yil berilmaydi va 12 oy oldin AQSh prezidenti Donald Trampga berilganidan keyin u qayta tasavvur qilinadi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797437199,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Lutnik Nvidia mojarosi bo'yicha duch kelishi mumkin bo'lgan asosiy savollar",
    "summary": "Savdo kotibi Xovard Lutnik Senatning Bank qo'mitasi oldida guvohlik beradi va kompaniyaning chiplari va Xitoy bo'yicha bosim o'tkazishini kutishi mumkin.",
    "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
@@ -189,16 +199,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797430916,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Travelodge qo'pol uxlaydiganlar uchun buyurtmalarni bekor qilgani uchun tanqid qilindi",
-   "summary": "Byudjet tarmog'i o'z mehmonxonalari ko'chalardan olib kelingan va ko'pincha \"murakkab ehtiyojlarga\" ega bo'lgan odamlarni joylashtirish uchun mos joy emasligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797430321,
    "date": "2026-12-16"
   },
   {
@@ -272,6 +272,16 @@
    "date": "2026-12-16"
   },
   {
+   "title": "Beyker IPLning eng qimmat Angliya futbolchisiga aylandi va Stokes qaytdi",
+   "summary": "Ben Stokes Kalkutta Knight Riders bilan shartnoma imzolagani sababli, Sonny Baker Hindiston Premer-ligasi tarixidagi eng qimmat Angliya futbolchisiga aylandi.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797412487,
+   "date": "2026-12-16"
+  },
+  {
    "title": "Buyuk Britaniyada inflyatsiya darajasi 3,6% darajasida saqlanib qolmoqda",
    "summary": "Milliy statistika boshqarmasi ma'lumotlariga ko'ra, dizel va benzin narxlarining pasayishi oziq-ovqat va kiyim-kechak narxlaridagi yuqori inflyatsiyani qoplashga yordam berdi.",
    "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
@@ -279,16 +289,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797412290,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Spiker Mayk Jonson xayrlashuv nutqini so'zlamoqda",
-   "summary": "Mayk Jonson Vakillar palatasi spikeri sifatidagi so'nggi nutqini so'zlab, ushbu lavozimda uch yil davomida ishlagan ajoyib faoliyati haqida fikr bildirdi.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797411852,
    "date": "2026-12-16"
   },
   {
@@ -310,16 +310,6 @@
    "source": "NPR",
    "ts": 1797403698,
    "date": "2026-12-16"
-  },
-  {
-   "title": "Oliy sud Vashingtonlik o'smirning trans sportchilarni maktab sport turlaridan chetlashtirish haqidagi iltimosini rad etdi",
-   "summary": "Deyarli 20 yil davomida Vashington shtati qonunlari transgender sportchilarga o'zlarining jinsiga qarab davlat maktab sport turlarida ishtirok etishga ruxsat bergan.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797386620,
-   "date": "2026-12-15"
   },
   {
    "title": "BBC advokatlari kelasi oyda Trampni tuhmat ishi bo'yicha qasamyod ostida so'roq qilishadi",
@@ -379,6 +369,16 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797326101,
+   "date": "2026-12-15"
+  },
+  {
+   "title": "Nvidia mojarosi raqobatchi chip ishlab chiqaruvchilarga yordam beradimi?",
+   "summary": "Nvidia bosh direktori janjalga tushib qolgan bir paytda, raqobatchi chip ishlab chiqaruvchilari uning bozor ulushidan foydalana oladimi?",
+   "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797292993,
    "date": "2026-12-15"
   },
   {
