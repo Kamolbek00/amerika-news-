@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-17 03:51 UTC",
+ "updated": "2026-12-17 05:29 UTC",
  "items": [
+  {
+   "title": "Tramp Epsteinning shaffoflik bo'yicha ikkinchi qonun loyihasiga veto qo'ydi",
+   "summary": "Veto prezidentning ikkinchi muddatdagi uchinchi vetosidir. Bu uning partiyasi yana bir bor uning xohishlariga qarshi chiqqan ikki partiyaviy masala bo'yicha noroziligini anglatadi.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797485169,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Tramp Epstein qonun loyihasini muddatidan bir necha daqiqa oldin taqdim etishga veto qo'ydi",
+   "summary": "Ushbu qonun loyihasi uning ma'muriyatini marhum jinsiy jinoyatchi bilan bog'liq ko'proq fayllarni oshkor qilishga majburlovchi qonunga aylangan bo'lar edi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797484035,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Guterresning so'zlariga ko'ra, Suriya janubida Isroil artilleriya o'qi natijasida ikki BMT tinchlikparvari halok bo'lgan",
+   "summary": "Isroil harbiylarining ta'kidlashicha, Nepal tinchlikparvar kuchlari BMT obyektiga \"bexosdan\" artilleriya o'qi otilganda halok bo'lgan.",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797482582,
+   "date": "2026-12-17"
+  },
   {
    "title": "Microsoft va Amazon Trampning AI kelishuviga qo'shilishdi, chunki texnologiya rahbari kiberhujumlar kuchayishi haqida ogohlantirmoqda",
    "summary": "Bu Microsoft rahbari Bred Smitning BBCga bergan intervyusida texnologiya sanoati \"kiberhujumlar bilan kurashayotgani\" haqida gapirganidan keyin sodir bo'ldi.",
@@ -39,16 +69,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797470372,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Guterresning so'zlariga ko'ra, Suriya janubida Isroil artilleriya o'qi natijasida ikki BMT tinchlikparvari halok bo'lgan",
-   "summary": "Isroil harbiylarining ta'kidlashicha, Nepal tinchlikparvar kuchlari BMT obyektiga \"bexosdan\" artilleriya o'qi otilganda halok bo'lgan.",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797469252,
    "date": "2026-12-17"
   },
   {
@@ -232,16 +252,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Oliy sud E. Jean Carroll ishi bo'yicha Trampning apellyatsiyasini ko'rib chiqishga rozi bo'ldi",
-   "summary": "AQSh prezidentiga 2024-yilda yozuvchi E. Jin Kerrollga tuhmat qilgani uchun 83,3 million dollar (65,6 million funt sterling) tovon puli to'lash buyurilgan edi.",
-   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797457842,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Google bolalar va maktablarga sun'iy intellekt vositalarini \"bosgani\" uchun rekord darajadagi 1 milliard dollar to'laydi",
    "summary": "Google shuningdek, maktablarga sun'iy intellektni taqiqlagan taqdirda ham uning qidiruv tizimidan foydalanishga ruxsat berilishini aytdi - bu noyabr oyida e'lon qilinganidan katta farq.",
    "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
@@ -349,16 +359,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797418800,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "\"Vaziyatning murakkabligi\": Lutnik bilan bog'liq firma Pentagon tomonidan moliyalashtiriladigan maxfiy mijozga ega",
-   "summary": "Lutnikning Savdo Departamentidan moliyalashtirish va uning Uoll-stritdagi sobiq firmasi tomonidan yig'ilgan mablag'lar bilan AQShda noyob yer uchastkalari eng yuqori pog'onaga ko'tarildi.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797415200,
    "date": "2026-12-16"
   },
   {
