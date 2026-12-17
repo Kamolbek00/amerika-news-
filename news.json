@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-17 11:01 UTC",
+ "updated": "2026-12-17 11:46 UTC",
  "items": [
   {
-   "title": "Zelenskiy Trampning Ukraina tinchlik kelishuvi \"bema'nilik\" bo'lishini istamasligi haqidagi bayonotini aytdi",
-   "summary": "Ukraina prezidentining aytishicha, Trampning Mayamidagi G20 sammitidagi nutqi uning \"Rossiya tomonini tutayotganini\" ko'rsatmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "title": "TikTok 1,9 milliard yevro jarimaga tortildi va \"o'ziga qaram qiluvchi funksiyalar\"ni to'xtatishni buyurdi",
+   "summary": "Ijtimoiy media platformasi qarorga qat'iyan qo'shilmasligini va apellyatsiya berishini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1797505094,
+   "ts": 1797507503,
    "date": "2026-12-17"
   },
   {
-   "title": "\"Allianz\" stadioni daromadni oshirish uchun ko'proq tadbirlarni o'tkazadi",
-   "summary": "RFUning ta'kidlashicha, Allianz stadioniga qo'shimcha sportga oid bo'lmagan tadbirlarni olib kelish qarori Angliya regbisi uchun ham, mahalliy hudud uchun ham \"mazmunli foyda\" keltiradi.",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss",
+   "title": "Yiliga 83 funt sterling miqdoridagi pensiya prognozim hayratlanarli bo'ldi - pul yig'ishni boshlash uchun hech qachon kech emas",
+   "summary": "BBC \"pensiyalarni ortda qoldirish\" o'yinini o'ynayotgan, keyinchalik hayotga hissa qo'sha boshlagan yoki o'z hissalarini oshirayotgan ayollarning chiqishlarini eshitadi.",
+   "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Sport",
+   "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1797504731,
+   "ts": 1797507367,
    "date": "2026-12-17"
   },
   {
@@ -28,7 +28,47 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1797504472,
+   "ts": 1797506938,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Sara Duterte Filippin vitse-prezidenti lavozimidan chetlashtirildi va siyosatdan chetlashtirildi",
+   "summary": "Senatning impichment sudi 48 yoshli shaxsni asossiz boylikda aybdor deb topdi.",
+   "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797506414,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Belgiya Futbol Assotsiatsiyasi Balogun bo'yicha FIFAga qarshi sudga da'vo arizasi berishni ko'rib chiqmoqda",
+   "summary": "Belgiya Futbol Assotsiatsiyasi amerikalik hujumchi Folarin Balogunning Jahon chempionatida shartli ravishda diskvalifikatsiya qilinishi bo'yicha javob olmaganidan so'ng, \"tashqi huquqiy ekspertiza\" so'rashini ma'lum qildi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797505543,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Yangi Epstein qonun loyihasida nima bor va nima uchun Tramp uni bloklashga harakat qilmoqda?",
+   "summary": "AQSh qonun chiqaruvchilari marhum jinsiy jinoyatchi Epstein bilan bog'liq ko'proq fayllarni oshkor qilishga majburlash uchun kurashmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797505160,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Zelenskiy Trampning Ukraina tinchlik kelishuvi \"bema'nilik\" bo'lishini istamasligi haqidagi bayonotini aytdi",
+   "summary": "Ukraina prezidentining aytishicha, Trampning Mayamidagi G20 sammitidagi nutqi uning \"Rossiya tomonini tutayotganini\" ko'rsatmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797505094,
    "date": "2026-12-17"
   },
   {
@@ -99,16 +139,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797501600,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Nigeriya elektr tarmog'ining qulashi oqibatida butun mamlakat bo'ylab elektr uzilishidan aziyat chekdi",
-   "summary": "Nigeriya elektr tarmog'ining qulashi mamlakat elektr sektoridagi uzoq vaqtdan beri mavjud bo'lgan muammolarni ochib berdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797500019,
    "date": "2026-12-17"
   },
   {
@@ -202,16 +232,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Guterresning so'zlariga ko'ra, Suriya janubida Isroil artilleriya o'qi natijasida ikki BMT tinchlikparvari halok bo'lgan",
-   "summary": "Isroil harbiylarining ta'kidlashicha, Nepal tinchlikparvar kuchlari BMT obyektiga \"bexosdan\" artilleriya o'qi otilganda halok bo'lgan.",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797482582,
-   "date": "2026-12-17"
-  },
-  {
    "title": "Microsoft va Amazon Trampning AI kelishuviga qo'shilishdi, chunki texnologiya rahbari kiberhujumlar kuchayishi haqida ogohlantirmoqda",
    "summary": "Bu Microsoft rahbari Bred Smitning BBCga bergan intervyusida texnologiya sanoati \"kiberhujumlar bilan kurashayotgani\" haqida gapirganidan keyin sodir bo'ldi.",
    "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
@@ -252,16 +272,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Yiliga 83 funt sterling miqdoridagi pensiya prognozim hayratlanarli bo'ldi - pul yig'ishni boshlash uchun hech qachon kech emas",
-   "summary": "BBC \"pensiyalarni ortda qoldirish\" o'yinini o'ynayotgan, keyinchalik hayotga hissa qo'sha boshlagan yoki o'z hissalarini oshirayotgan ayollarning chiqishlarini eshitadi.",
-   "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797466230,
-   "date": "2026-12-17"
-  },
-  {
    "title": "Qaror qabul qilishdan oldin foiz stavkasi bo'yicha ovoz berish pichoq bilan amalga oshirildi",
    "summary": "Aksariyat tahlilchilar payshanba kuni stavkalar 4% dan 4,25% gacha ko'tarilishini kutishmoqda, ammo o'sish hali aniq emas.",
    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
@@ -269,16 +279,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797466049,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Trampning tariflari Irlandiya viski savdo bozorini qanday o'zgartirmoqda",
-   "summary": "Irland viskisi so'nggi o'n yillikda global muvaffaqiyat tarixiga aylandi, ammo sanoat hozirda qiyin davrlarni boshdan kechirmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797465662,
    "date": "2026-12-17"
   },
   {
