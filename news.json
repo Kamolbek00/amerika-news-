@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-17 18:14 UTC",
+ "updated": "2026-12-17 19:10 UTC",
  "items": [
+  {
+   "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
+   "summary": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.",
+   "link": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797532574,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+   "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
+   "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797531969,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+   "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797531913,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "CJ Carr to the Falcons? Yates predicts every Round 1 pick in his new 2027 NFL mock draft",
+   "summary": "Field Yates projects which draft prospects could go in Round 1 -- including four QBs in the top 10.",
+   "link": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797530715,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "NFL draft order dominoes: Barnwell plays out 12 scenarios for how the top five picks fall",
+   "summary": "There are nine teams with legitimate shots at picking in the top five at the draft next April. How could the final four weeks of the season shake things up?",
+   "link": "https://www.espn.com/nfl/story/_/id/50789931/early-2027-draft-top-five-picks-race-dolphins-chargers-titans",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797530714,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn",
+   "summary": "The Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and a 2032 second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.",
+   "link": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797530060,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Crump-led Duke ends UCLA's 41-game win streak",
+   "summary": "No. 16 Duke earned a 65-56 win over No. 10 UCLA on Wednesday night, ending the Bruins' 41-game winning streak.",
+   "link": "https://www.espn.com/womens-college-basketball/story/_/id/50805154/aaliyah-crump-duke-end-ucla-41-game-winning-streak",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797530060,
+   "date": "2026-12-17"
+  },
   {
    "title": "Vakillar palatasi Epsteinning vetosini bekor qilganidan keyin Tramp uchun keyingi qadamlar.",
    "summary": "AQSh Vakillar palatasi Prezident Donald Trampning Epsteinning boshqa hujjatlarini oshkor qilish to'g'risidagi qonun loyihasiga veto qo'yishini bloklash uchun 415-5 ovoz bilan ovoz berdi. BBCning Shimoliy Amerika muharriri Sara Smit tushuntiradi.",
@@ -9,16 +79,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797529728,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Bunting qiyinchilik bilan g'alaba qozonib, ikkinchi raundga yo'l oldi",
-   "summary": "Stiven Banting PDC Jahon chempionatining ikkinchi bosqichiga chiqish uchun yaponiyalik Motomu Sakaiga qarshi qiyin jang o'tkazdi.",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797526692,
    "date": "2026-12-17"
   },
   {
@@ -142,13 +202,13 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Florida shtatida halokatli samolyot halokatidan oldin uchuvchilar yomon ob-havo haqida ogohlantirilgan edi",
-   "summary": "Yangi hisobotda shuningdek, Learjet halokatdan bir necha soniya oldin daqiqasiga 50 000 futdan ko'proq tezlikda qulagani aytilgan.",
-   "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
+   "title": "Smith poised to join Hearn's expanding rugby stable",
+   "summary": "England fly-half Fin Smith is set to join Eddie Hearn's growing rugby roster",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
    "source": "BBC",
-   "ts": 1797515549,
+   "ts": 1797513453,
    "date": "2026-12-17"
   },
   {
@@ -182,16 +242,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "O'zingizni tuzatishga urinishni qanday to'xtatish va qoniqishni qanday ochish kerak",
-   "summary": "Bu Yangi yilda hayotingizni optimallashtirishga urinish o'rniga, \"mavjud narsangizda dam olish\" nimani anglatishini bilib oling. Psixiatr va Zen ruhoniysidan fikrlash tarzingizni o'zgartirish bo'yicha maslahatlar.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797508800,
-   "date": "2026-12-17"
-  },
-  {
    "title": "Sara Duterte Filippin vitse-prezidenti lavozimidan chetlashtirildi va siyosatdan chetlashtirildi",
    "summary": "Senatning impichment sudi 48 yoshli shaxsni asossiz boylikda aybdor deb topdi.",
    "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
@@ -219,16 +269,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797502953,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Faxriy senator siyosatdan voz kechganidan so'ng Mitch Makkonnellning portreti namoyish etildi",
-   "summary": "84 yoshli prezident 1985-yildan beri AQSh Senatida hokimiyat tepasida bo'lib kelgan, ammo so'nggi yillarda sog'liq muammolari bilan kurashib kelmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797502368,
    "date": "2026-12-17"
   },
   {
@@ -392,14 +432,14 @@
    "date": "2026-12-16"
   },
   {
-   "title": "BBC advokatlari kelasi oyda Trampni tuhmat ishi bo'yicha qasamyod ostida so'roq qilishadi",
-   "summary": "U sud jarayonlarida ko'p marta guvohlik bergan bo'lsa-da, bu Trampning lavozimda ishlayotgan paytda har qanday sud jarayoni uchun lavozimidan chetlatilishi bo'ladi.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
-   "ok": true,
+   "title": "Despite near-record taxpayer subsidies, farmers scrape by",
+   "summary": "Federal farm subsidies hit near-record levels this year, accounting for more than a third of farm income. Farmers say the payments didn't make up for money lost over President Trump's foreign policy.",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
+   "ok": false,
    "cat": "Iqtisod",
    "source": "NPR",
-   "ts": 1797374237,
-   "date": "2026-12-15"
+   "ts": 1797412077,
+   "date": "2026-12-16"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
