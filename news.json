@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 03:06 UTC",
+ "updated": "2026-12-17 03:51 UTC",
  "items": [
   {
    "title": "Microsoft va Amazon Trampning AI kelishuviga qo'shilishdi, chunki texnologiya rahbari kiberhujumlar kuchayishi haqida ogohlantirmoqda",
@@ -8,7 +8,7 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1797476288,
+   "ts": 1797478081,
    "date": "2026-12-17"
   },
   {
@@ -19,6 +19,16 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797474189,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Tramp ma'muriyatidagi o'zgarish AQSh milliy bog'lari ob'ektlarida qurolga ruxsat berdi",
+   "summary": "Qonun bilan maxsus ruxsat berilmagan bo'lsa, tashrif buyuruvchilar hali ham milliy bog'da o'qotar quroldan foydalana olmaydilar yoki o'q uzmaydilar.",
+   "link": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797474044,
    "date": "2026-12-17"
   },
   {
@@ -49,6 +59,16 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797469149,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "AQSh Oliy sudi yuqori sig'imli qurol do'konlariga shtat tomonidan taqiq qo'yilgan qonunni qayta ko'rib chiqadi",
+   "summary": "Sud, shuningdek, millionlab amerikaliklarga tegishli bo'lgan hujum miltiqlariga shtat va mahalliy taqiqlarning konstitutsiyaga muvofiqligiga alohida e'tiroz bildirishni ko'rib chiqmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cvze77gjn204o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797468118,
    "date": "2026-12-17"
   },
   {
@@ -226,7 +246,7 @@
    "summary": "Google shuningdek, maktablarga sun'iy intellektni taqiqlagan taqdirda ham uning qidiruv tizimidan foydalanishga ruxsat berilishini aytdi - bu noyabr oyida e'lon qilinganidan katta farq.",
    "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797455758,
    "date": "2026-12-16"
@@ -239,16 +259,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797454311,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Minnesota shtati Aleks Prettining o'limida ayblanib, immigratsiya agentini hibsga olishni talab qilmoqda",
-   "summary": "AQSh fuqarosini o'ldirishda ayblanib, qotillikda ayblanayotgan Jesus Ochoa uchun butun mamlakat bo'ylab hibsga olish ordeni chiqarildi.",
-   "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797449176,
    "date": "2026-12-16"
   },
   {
@@ -369,16 +379,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797403698,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "BSL foydalanuvchilari uchun ishlab chiqilgan 100 ta yangi sun'iy intellekt atamalari orasida \"Deepfake\" ham bor",
-   "summary": "Britaniya imo-ishora tilida (BSL) 100 ta sun'iy intellekt atamalari uchun yangi maxsus belgilar ishlab chiqildi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797402065,
    "date": "2026-12-16"
   },
   {
