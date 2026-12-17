@@ -1,74 +1,74 @@
 {
- "updated": "2026-12-17 19:10 UTC",
+ "updated": "2026-12-17 19:50 UTC",
  "items": [
   {
-   "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
-   "summary": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.",
-   "link": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "AQSh",
+   "title": "Bullringda debyutant Tribe kunni qanday o'tkazdi",
+   "summary": "24 soatdan sal ko'proq vaqt ichida Asa Tribe Angliya terma jamoasidan tashqarida bo'lishdan test o'yinidagi debyutida yarim asrlik golga aylandi - u Yoxannesburgdagi kunni shunday qo'lga kiritdi.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
    "source": "BBC",
-   "ts": 1797532574,
+   "ts": 1797535960,
    "date": "2026-12-17"
   },
   {
-   "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-   "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
+   "title": "Lutnik Nvidia chiplari kontrabandasi ayblovini qizg'in sud majlisida rad etgani uchun iste'foga chiqishga chaqiriqlarga duch kelmoqda",
+   "summary": "Lutnik qo'mita eshituvi paytida ko'pincha asabiylashgan ko'rinardi va senatorlarni \"soxta yangiliklar\"ni iqtibos keltirishda ayblardi.",
+   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797535757,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Britaniyalik ot sporti yulduzlari 2032-yilgi Brisben qaroridan \"ko'zlarini yo'qotdilar\"",
+   "summary": "Britaniyalik ot sporti yulduzlari BBC Sport nashriga sport turlari 2032-yilgi Brisben Olimpiadasida avtomatik ravishda yo'llanmani qo'ldan boy berganidan \"xavotirda\" ekanliklarini aytishdi.",
+   "link": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797535559,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Ikki kishi \"Tottenxem\" futbolchisi Udogie bilan qurol bilan tahdid qilganlikda ayblanmoqda",
+   "summary": "\"Tottenxem\" himoyachisi Destiny Udogiega yasama qurol bilan tahdid qilinganidan keyin politsiya tomonidan ayblanayotgan ikki kishidan biri futbol agenti.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797535456,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Kongress Trampning vetosini bekor qildi va ikkinchi Epstein qonun loyihasini qonunga aylantirdi",
+   "summary": "Chorshanba kuni kechqurun prezident veto qo'yganidan so'ng, qonun chiqaruvchilar uning qarorini bekor qilishga va'da berishdi. Ular ikkala palatada ham osongina uchdan ikki qismdan iborat ko'pchilik ovozga ega bo'lishdi.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797534258,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Tahlil: Epsteinning yana bir bor qarshiligi avj olgani sababli Tramp yangi respublikachilarning g'azabiga duch kelmoqda",
+   "summary": "Prezident Epstein hujjatlari bilan ishini tugatishni xohlashi mumkin, ammo Epstein hujjatlari u bilan tugamaydi, deb yozadi BBC muxbiri Entoni Zurcher.",
    "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797531969,
    "date": "2026-12-17"
   },
   {
-   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-   "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
+   "title": "Senatning Bank qo'mitasidagi janjalli eshituvda Lutnik Nvidiaga bo'lgan yondashuvini himoya qiladi",
+   "summary": "Savdo kotibi Xovard Lutnik Senat Bank qo'mitasining qiyin savollariga duch keldi, unda uning Nvidia bilan aloqalari va texnologiya gigantining chiplari eksport nazoratini buzayotgani shubha ostiga qo'yildi.",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797531913,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "CJ Carr to the Falcons? Yates predicts every Round 1 pick in his new 2027 NFL mock draft",
-   "summary": "Field Yates projects which draft prospects could go in Round 1 -- including four QBs in the top 10.",
-   "link": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797530715,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "NFL draft order dominoes: Barnwell plays out 12 scenarios for how the top five picks fall",
-   "summary": "There are nine teams with legitimate shots at picking in the top five at the draft next April. How could the final four weeks of the season shake things up?",
-   "link": "https://www.espn.com/nfl/story/_/id/50789931/early-2027-draft-top-five-picks-race-dolphins-chargers-titans",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797530714,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn",
-   "summary": "The Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and a 2032 second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.",
-   "link": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797530060,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Crump-led Duke ends UCLA's 41-game win streak",
-   "summary": "No. 16 Duke earned a 65-56 win over No. 10 UCLA on Wednesday night, ending the Bruins' 41-game winning streak.",
-   "link": "https://www.espn.com/womens-college-basketball/story/_/id/50805154/aaliyah-crump-duke-end-ucla-41-game-winning-streak",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797530060,
    "date": "2026-12-17"
   },
   {
@@ -152,16 +152,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Nortje Angliyaning Fleming davrining mustahkam boshlanishini barbod qildi",
-   "summary": "Angliya terma jamoasining murabbiy Stiven Fleming boshqaruvidagi umidli boshlanishi Janubiy Afrika terma jamoasi vakili Anrich Nortjening kuchli zarbasi va birinchi Tening birinchi kunidagi Bazbol davridagi xatolar tufayli barbod bo'ldi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797522183,
-   "date": "2026-12-17"
-  },
-  {
    "title": "Qaror qabul qilishdan oldin foiz stavkasi bo'yicha ovoz berish pichoq bilan amalga oshirildi",
    "summary": "Aksariyat tahlilchilar payshanba kuni stavkalar 4% dan 4,25% gacha ko'tarilishini kutishmoqda, ammo o'sish hali aniq emas.",
    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
@@ -202,16 +192,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Smith poised to join Hearn's expanding rugby stable",
-   "summary": "England fly-half Fin Smith is set to join Eddie Hearn's growing rugby roster",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797513453,
-   "date": "2026-12-17"
-  },
-  {
    "title": "Angliya kibersport jamoasi Yevropa chempioni bo'ldi",
    "summary": "Bu o'yin olamidagi eng yirik nomlardan biri bo'lgan Donovan \"Tekkz\" Hunt uchun olti yil ichidagi birinchi shaxsiy chempionlik unvoni.",
    "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
@@ -226,7 +206,7 @@
    "summary": "Prezident Trampning vetosi shaffoflik to'g'risidagi qonun loyihasi kuchga kirishidan sal oldin paydo bo'ldi. Va Trampning aytishicha, AQSh uni sudda javobgar sifatida almashtirishi kerak, chunki u bu bayonotlarni prezident sifatida aytgan.",
    "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797509604,
    "date": "2026-12-17"
@@ -249,16 +229,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797506414,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Makilroy putter bilan to'pni bir teshikka kiritishga yaqinlashdi",
-   "summary": "Florida shtatining Yupiter shahrida bo'lib o'tgan Optum Golf Channel Games musobaqasida Rori Makilroy 150 yarddan mo''jizaviy zarbani amalga oshirishga oz qoldi.",
-   "link": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797504255,
    "date": "2026-12-17"
   },
   {
@@ -312,16 +282,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Swing saylovchilari Nvidia mojarosi bo'yicha fikr bildirmoqdalar",
-   "summary": "Savdo kotibi Xovard Lutnik AQSh Senatida Nvidia mojarosi bo'yicha savollarga javob berar ekan, NPR bu haqda qanday fikrda ekanliklarini bilish uchun saylovchilar bilan bog'lanmoqda.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6078654/swing-voters-weigh-in-on-nvidia-scandal",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797499516,
-   "date": "2026-12-17"
-  },
-  {
    "title": "AQSh bosimi ostida Kuba 700 dan ortiq mahbusni ozod qilishga rozi bo'ldi",
    "summary": "AQShning Kubaga bosimi kuchayib, harbiy harakatlar ehtimoli haqida taxminlar kuchayib borayotgan bir paytda, Gavana 700 dan ortiq mahbusni ozod qilishga rozilik berib, diplomatik yo'l tutmoqda.",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
@@ -329,6 +289,16 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797499271,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "AQShning sobiq savdo xodimi Lutnikning Nvidia va eksport nazoratidagi roli haqida gapirdi",
+   "summary": "NPR muxbiri Mishel Martin AQSh savdo vakili yordamchisining sobiq o'rinbosari Emili Kilkreas bilan savdo vaziri Xovard Lutnik va Xitoyda paydo bo'lgan Nvidia AI chiplari haqida suhbatlashdi.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1797499214,
    "date": "2026-12-17"
   },
   {
@@ -392,16 +362,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Google 1 milliard dollarlik kelishuvdan so'ng maktablarga sun'iy intellekt funksiyalarini o'chirishga ruxsat berishini aytdi",
-   "summary": "Google, texnologiya gigantini sun'iy intellektni dasturiy ta'minotga aldamchi tarzda integratsiya qilishda ayblagan FTC bilan 1 milliard dollarlik kelishuvga erishganidan so'ng, maktablarga qidiruv tizimidagi sun'iy intellekt funksiyalarini o'chirishga ruxsat berishini aytdi.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1797458502,
-   "date": "2026-12-16"
-  },
-  {
    "title": "\"Morning Edition\" boshlovchilari 2026-yilning eng sevimli intervyularini qayta ko'rib chiqdilar",
    "summary": "Bu yil sarlavhalardan tashqari yana nimalar haqida gaplashganimizga qiziqyapsizmi? Mana, ikkinchi marta tinglashga arziydigan sakkizta \"Morning Edition\" intervyusi.",
    "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
@@ -432,10 +392,10 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Despite near-record taxpayer subsidies, farmers scrape by",
-   "summary": "Federal farm subsidies hit near-record levels this year, accounting for more than a third of farm income. Farmers say the payments didn't make up for money lost over President Trump's foreign policy.",
+   "title": "Soliq to'lovchilarning deyarli rekord darajadagi subsidiyalariga qaramay, fermerlar qiyinchiliklarga duch kelishmoqda",
+   "summary": "Federal fermer xo'jaliklariga subsidiyalar bu yil rekord darajaga yetdi va fermer xo'jaliklari daromadining uchdan bir qismidan ko'prog'ini tashkil etdi. Fermerlarning aytishicha, to'lovlar Prezident Trampning tashqi siyosati tufayli yo'qotilgan pullarni qoplamagan.",
    "link": "https://www.npr.org/2026/12/15/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
-   "ok": false,
+   "ok": true,
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797412077,
