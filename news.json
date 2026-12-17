@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-17 01:29 UTC",
+ "updated": "2026-12-17 02:18 UTC",
  "items": [
+  {
+   "title": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+   "summary": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+   "link": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797473623,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays, committee says",
+   "summary": "Leaders of the College Football Playoff are strongly considering requiring Texas Tech to forfeit its first-round game at Miami on Saturday if the Red Raiders decide to play QB Thomas Castellanos while",
+   "link": "https://www.espn.com/college-football/story/_/id/50800050/texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797473623,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Creditors file $15.7M involuntary bankruptcy petition vs. Mayweather",
+   "summary": "Three creditors have filed a $15.7 million involuntary bankruptcy petition against boxer Floyd Mayweather Jr. over unpaid debts.",
+   "link": "https://www.espn.com/boxing/story/_/id/50800424/creditors-file-157m-bankruptcy-petition-vs-floyd-mayweather",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797473623,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Bucs excuse Irving for 'personal reasons'; Mayfield to back RB 'no matter what'",
+   "summary": "Buccaneers running back Bucky Irving has been excused from team activities Wednesday \"for personal reasons,\" coach Todd Bowles said.",
+   "link": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797473623,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Lutnik Nvidia mojarosi bo'yicha duch kelishi mumkin bo'lgan asosiy savollar",
+   "summary": "Savdo kotibi Xovard Lutnik Senatning Bank qo'mitasi oldida guvohlik beradi va kompaniyaning chiplari va Xitoy bo'yicha bosim o'tkazishini kutishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797472534,
+   "date": "2026-12-17"
+  },
   {
    "title": "AQSh shtatlari \"o'ta xavfli\" sun'iy intellektni to'xtatish uchun OpenAI, Anthropic va Google kompaniyalarini sudga berdi",
    "summary": "Ular bir qator xavfsizlik choralari, masalan, sun'iy intellekt firmalari o'z modellari keltirib chiqaradigan zarar uchun javobgar bo'lishlari majburiy bo'lishini xohlashadi.",
@@ -19,6 +69,16 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797469252,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+   "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+   "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797469149,
    "date": "2026-12-17"
   },
   {
@@ -232,16 +292,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Kuba Rojdestvo arafasida 700 dan ortiq mahbusni ozod qilishini ma'lum qildi",
-   "summary": "Muxolifat ommaviy axborot vositalari hozirgacha faqat bir nechta odam, jumladan, ba'zi siyosiy mahbuslar ozod qilingani haqida xabar berishmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797443134,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Sekin inqilobdan so'ng, Angliya Bullringni boshqardi",
    "summary": "Stefan Shemiltning yozishicha, bir yil o'tib, Angliyaning yangi davri amaldagi jahon chempioni Janubiy Afrikaning qo'rqinchli Wanderersga qarshi o'yinidan ko'ra qiyinroq boshlanishi mumkin emas edi.",
    "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo?at_medium=RSS&at_campaign=rss",
@@ -259,16 +309,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797439502,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Lutnik Nvidia mojarosi bo'yicha duch kelishi mumkin bo'lgan asosiy savollar",
-   "summary": "Savdo kotibi Xovard Lutnik Senatning Bank qo'mitasi oldida guvohlik beradi va kompaniyaning chiplari va Xitoy bo'yicha bosim o'tkazishini kutishi mumkin.",
-   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797431412,
    "date": "2026-12-16"
   },
   {
