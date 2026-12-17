@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-16 23:40 UTC",
+ "updated": "2026-12-17 00:20 UTC",
  "items": [
+  {
+   "title": "Nvidia rahbari Huang yopiq sud majlisida chet elliklar bilan ko'proq jinsiy aloqada bo'lganini tan oldi",
+   "summary": "Huang sun'iy intellekt gigantining bosh direktori lavozimiga qayta tiklanganidan bir necha hafta o'tgach, unga nisbatan tekshiruvlar kuchaytirilishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797466693,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+   "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+   "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797466230,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Interest rate vote on knife-edge ahead of decision",
+   "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797466049,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+   "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797465414,
+   "date": "2026-12-16"
+  },
   {
    "title": "Tramp bosim o'tkazayotgan bir paytda Kuba 700 mahbusni ozod qildi",
    "summary": "Kuba AQShning siyosiy bosimi va harbiy tahdidlari kuchayib borayotgan bir paytda hukumatning katta avf etish harakati sifatida siyosiy mahbuslarni ham qo'shib hisoblaganda 700 dan ortiq mahbusni afv etdi.",
@@ -9,16 +49,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797464116,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Grippga chalingan Barney Hayterni mag'lub etgani sababli Humphries uchun yaxshi boshlanish",
-   "summary": "Lyuk Xamfris ikkinchi jahon chempionligi uchun kurashini birinchi raundda qulay g'alaba bilan boshlaydi, Raymond van Barneveld esa Gemma Xeyterni mag'lub etadi va Josh Rok kutilmaganda raunddan chiqib ketadi.",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797463336,
    "date": "2026-12-16"
   },
   {
@@ -82,6 +112,46 @@
    "date": "2026-12-16"
   },
   {
+   "title": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+   "summary": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+   "link": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797461430,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays",
+   "summary": "Leaders of the College Football Playoff are strongly considering requiring Texas Tech to forfeit its first-round game at Miami on Saturday if the Red Raiders decide to play QB Thomas Castellanos while",
+   "link": "https://www.espn.com/college-football/story/_/id/50800050/texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797461430,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Bucs excuse Irving for 'personal reasons'; Mayfield to back RB 'no matter what'",
+   "summary": "Buccaneers running back Bucky Irving has been excused from team activities Wednesday \"for personal reasons,\" coach Todd Bowles said.",
+   "link": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797461430,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Benson had talks about moving Pels to Louisville amid funding battle",
+   "summary": "Gayle Benson acknowledged she has had discussions about relocating the team to Louisville amidst a battle over funding renovations for the Smoothie King Center.",
+   "link": "https://www.espn.com/nba/story/_/id/50802802/gayle-benson-had-talks-moving-pelicans-louisville",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797461430,
+   "date": "2026-12-16"
+  },
+  {
    "title": "Q boshpana so'rashdan oldin deportatsiya qilindi. Bir necha oy o'tgach, u o'limga mahkum qilindi",
    "summary": "Transgender ayol AQShdan o'zining tug'ilgan Venesuelaga deportatsiya qilinganidan bir necha oy o'tgach o'ldirildi.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
@@ -89,16 +159,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797460739,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Nvidia rahbari Huang yopiq sud majlisida chet elliklar bilan ko'proq jinsiy aloqada bo'lganini tan oldi",
-   "summary": "Huang sun'iy intellekt gigantining bosh direktori lavozimiga qayta tiklanganidan bir necha hafta o'tgach, unga nisbatan tekshiruvlar kuchaytirilishi mumkin.",
-   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797460393,
    "date": "2026-12-16"
   },
   {
@@ -129,16 +189,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797457842,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Madaniyat kotibi tomonidan har bir xonadon uchun yangi BBC litsenziya to'lovlari rejasi belgilandi",
-   "summary": "BBC bosh direktori Mett Brittin rejani olqishlab, BBC endi jamoatchilik uchun qanday xizmat ko'rsatganini \"qaytadan kashf etishi\" kerakligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797456462,
    "date": "2026-12-16"
   },
   {
@@ -389,16 +439,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797333060,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Nvidia mojarosi raqobatchi chip ishlab chiqaruvchilarga yordam beradimi?",
-   "summary": "Nvidia bosh direktori janjalga tushib qolgan bir paytda, raqobatchi chip ishlab chiqaruvchilari uning bozor ulushidan foydalana oladimi?",
-   "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797292993,
    "date": "2026-12-15"
   },
   {
