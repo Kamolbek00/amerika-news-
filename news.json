@@ -1,24 +1,34 @@
 {
- "updated": "2026-12-17 11:46 UTC",
+ "updated": "2026-12-17 12:24 UTC",
  "items": [
   {
-   "title": "TikTok 1,9 milliard yevro jarimaga tortildi va \"o'ziga qaram qiluvchi funksiyalar\"ni to'xtatishni buyurdi",
-   "summary": "Ijtimoiy media platformasi qarorga qat'iyan qo'shilmasligini va apellyatsiya berishini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+   "title": "Qaror qabul qilishdan oldin foiz stavkasi bo'yicha ovoz berish pichoq bilan amalga oshirildi",
+   "summary": "Aksariyat tahlilchilar payshanba kuni stavkalar 4% dan 4,25% gacha ko'tarilishini kutishmoqda, ammo o'sish hali aniq emas.",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1797507503,
+   "ts": 1797509917,
    "date": "2026-12-17"
   },
   {
-   "title": "Yiliga 83 funt sterling miqdoridagi pensiya prognozim hayratlanarli bo'ldi - pul yig'ishni boshlash uchun hech qachon kech emas",
-   "summary": "BBC \"pensiyalarni ortda qoldirish\" o'yinini o'ynayotgan, keyinchalik hayotga hissa qo'sha boshlagan yoki o'z hissalarini oshirayotgan ayollarning chiqishlarini eshitadi.",
-   "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+   "title": "Tramp Epstein qonun loyihasiga veto qo'ydi. Va SCOTUS E. Jan Kerroll ishi bo'yicha Adliya vazirligining apellyatsiyasini ko'rib chiqadi",
+   "summary": "Prezident Trampning vetosi shaffoflik to'g'risidagi qonun loyihasi kuchga kirishidan sal oldin paydo bo'ldi. Va Trampning aytishicha, AQSh uni sudda javobgar sifatida almashtirishi kerak, chunki u bu bayonotlarni prezident sifatida aytgan.",
+   "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797509604,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Tramp Epstein qonun loyihasini muddatidan bir necha daqiqa oldin taqdim etishga veto qo'ydi",
+   "summary": "Ushbu qonun loyihasi uning ma'muriyatini marhum jinsiy jinoyatchi bilan bog'liq ko'proq fayllarni oshkor qilishga majburlovchi qonunga aylangan bo'lar edi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
    "source": "BBC",
-   "ts": 1797507367,
+   "ts": 1797509584,
    "date": "2026-12-17"
   },
   {
@@ -28,7 +38,47 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1797506938,
+   "ts": 1797509301,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Yiliga 83 funt sterling miqdoridagi pensiya prognozim hayratlanarli bo'ldi - pul yig'ishni boshlash uchun hech qachon kech emas",
+   "summary": "BBC \"pensiyalarni ortda qoldirish\" o'yinini o'ynayotgan, keyinchalik hayotga hissa qo'sha boshlagan yoki o'z hissalarini oshirayotgan ayollarning chiqishlarini eshitadi.",
+   "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797508946,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "O'zingizni tuzatishga urinishni qanday to'xtatish va qoniqishni qanday ochish kerak",
+   "summary": "Bu Yangi yilda hayotingizni optimallashtirishga urinish o'rniga, \"mavjud narsangizda dam olish\" nimani anglatishini bilib oling. Psixiatr va Zen ruhoniysidan fikrlash tarzingizni o'zgartirish bo'yicha maslahatlar.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797508800,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "TikTok 1,9 milliard yevro jarimaga tortildi va \"o'ziga qaram qiluvchi funksiyalar\"ni to'xtatishni buyurdi",
+   "summary": "Ijtimoiy media platformasi qarorga qat'iyan qo'shilmasligini va apellyatsiya berishini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797508596,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Ferrari yangi jamoa murabbiyidan \"o'ziga ishongan kamtarlik\"ni talab qilmoqda",
+   "summary": "Ferrari bosh direktori Benedetto Vigna keyingi jamoa rahbarida qanday fazilatlarga ega bo'lishini istashini aytib o'tdi.",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797508507,
    "date": "2026-12-17"
   },
   {
@@ -102,16 +152,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Erps London Siti penaltilar seriyasida g'alaba qozonib, beshta penaltini qaytarib oldi",
-   "summary": "Angliya terma jamoasining sobiq darvozaboni Meri Erps penaltilar seriyasida beshta penaltini qaytarib oldi va London Siti Lionesses jamoasiga ayollar o'yinchilari kubogi bahsida Bristol Siti ustidan g'alaba qozonishga yordam berdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797501975,
-   "date": "2026-12-17"
-  },
-  {
    "title": "\"Yuruvchi futbol\" sportchilarni qarilik chog'ida maydonda ushlab turadi",
    "summary": "Hozirda butun dunyoda mashhur bo'lgan ushbu sport turi futbolning barcha afzalliklaridan (jismoniy mashqlar, ijtimoiy aloqalar va o'yin-kulgi) foydalanish va jarohatlar xavfini minimallashtirish uchun mo'ljallangan.",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
@@ -122,43 +162,23 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Savdo kotibi Xovard Lutnik Nvidia mojarosi fonida Senatda ko'rsatma beradi",
-   "summary": "Yarimo'tkazgichlar bilan bog'liq davom etayotgan mojaro fonida Lutnikdan Tramp ma'muriyati eksport nazoratini qanday amalga oshirgani va yuqori lavozimli amaldorlar Xitoyga chip kontrabandasi haqida nimalarni bilishgani so'raladi.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797501600,
-   "date": "2026-12-17"
-  },
-  {
    "title": "Federal qamoqxona tizimi rahbari kadrlar inqirozini qanday hal qilishga harakat qilmoqda",
    "summary": "Federal qamoqxonalarda xodimlar yetishmasligi ishchilar kasaba uyushmasi \"halokatli nuqta\" deb ataydigan holatga yetdi. NPR Qamoqxonalar byurosi rahbari bilan birga qamoqxonaga tashrif buyurdi, u sharoitlarni yaxshilash rejalarini tuzdi.",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797501600,
    "date": "2026-12-17"
   },
   {
-   "title": "Tramp Epstein qonun loyihasini muddatidan bir necha daqiqa oldin taqdim etishga veto qo'ydi",
-   "summary": "Ushbu qonun loyihasi uning ma'muriyatini marhum jinsiy jinoyatchi bilan bog'liq ko'proq fayllarni oshkor qilishga majburlovchi qonunga aylangan bo'lar edi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+   "title": "Savdo kotibi Xovard Lutnik Nvidia mojarosi fonida Senatda ko'rsatma beradi",
+   "summary": "Yarimo'tkazgichlar bilan bog'liq davom etayotgan mojaro fonida Lutnikdan Tramp ma'muriyati eksport nazoratini qanday amalga oshirgani va yuqori lavozimli amaldorlar Xitoyga chip kontrabandasi haqida nimalarni bilishgani so'raladi.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
    "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797499868,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Shtatlar sun'iy intellekt firmalarini sudga berishdi",
-   "summary": "To'rtta shtatning bosh prokurorlari sun'iy intellekt kompaniyalarini sudga bermoqda. Zararni qoplash o'rniga, ular suddan sun'iy intellekt modellarini tartibga solishni so'rashmoqda, toki ular jamoatchilikka zarar yetkaza olmasligi uchun.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6081568/states-sue-ai-firms",
-   "ok": true,
-   "cat": "Texnologiya",
+   "cat": "Siyosat",
    "source": "NPR",
-   "ts": 1797499565,
+   "ts": 1797501600,
    "date": "2026-12-17"
   },
   {
@@ -222,16 +242,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Tramp Epsteinning shaffoflik bo'yicha ikkinchi qonun loyihasiga veto qo'ydi",
-   "summary": "Veto prezidentning ikkinchi muddatdagi uchinchi vetosidir. Bu uning partiyasi yana bir bor uning xohishlariga qarshi chiqqan ikki partiyaviy masala bo'yicha noroziligini anglatadi.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797485169,
-   "date": "2026-12-17"
-  },
-  {
    "title": "Microsoft va Amazon Trampning AI kelishuviga qo'shilishdi, chunki texnologiya rahbari kiberhujumlar kuchayishi haqida ogohlantirmoqda",
    "summary": "Bu Microsoft rahbari Bred Smitning BBCga bergan intervyusida texnologiya sanoati \"kiberhujumlar bilan kurashayotgani\" haqida gapirganidan keyin sodir bo'ldi.",
    "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
@@ -272,16 +282,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Qaror qabul qilishdan oldin foiz stavkasi bo'yicha ovoz berish pichoq bilan amalga oshirildi",
-   "summary": "Aksariyat tahlilchilar payshanba kuni stavkalar 4% dan 4,25% gacha ko'tarilishini kutishmoqda, ammo o'sish hali aniq emas.",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797466049,
-   "date": "2026-12-17"
-  },
-  {
    "title": "Tramp bosim o'tkazayotgan bir paytda Kuba 700 mahbusni ozod qildi",
    "summary": "Kuba AQShning siyosiy bosimi va harbiy tahdidlari kuchayib borayotgan bir paytda hukumatning katta avf etish harakati sifatida siyosiy mahbuslarni ham qo'shib hisoblaganda 700 dan ortiq mahbusni afv etdi.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
@@ -299,16 +299,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797463157,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Trampning buyrug'i faqat ingliz tilida so'zlashiladigan federal saylovchilarni ro'yxatga olish shakli va sudga da'vo arizasiga olib keldi",
-   "summary": "Fuqarolik huquqlari guruhlari Tramp amaldorlari federal saylovchilarni ro'yxatga olish shakllari va boshqa resurslarning 20 tildagi tarjimalariga havolalarni olib tashlash orqali AQSh fuqaroligini olgan fuqarolarga nisbatan kamsitishlar qilganini ta'kidlamoqda.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797461826,
    "date": "2026-12-16"
   },
   {
@@ -379,6 +369,16 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797429496,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Shtatlar OpenAI, Meta, Anthropic va Xitoy sun'iy intellekt gigantlarini \"halokatli\" xavflar uchun sudga berishdi",
+   "summary": "Ikki partiyali bosh prokurorlar guruhi federal suddan sun'iy intellekt ishlab chiquvchilarini xavfsizlik va muhim infratuzilmaga tahdidlar yuzaga kelganda yangi xavfsizlik amaliyotlarini qo'llashga majburlashni so'ramoqda.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1797426003,
    "date": "2026-12-16"
   },
   {
