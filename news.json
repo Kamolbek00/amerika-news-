@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-17 05:29 UTC",
+ "updated": "2026-12-17 06:18 UTC",
  "items": [
-  {
-   "title": "Tramp Epsteinning shaffoflik bo'yicha ikkinchi qonun loyihasiga veto qo'ydi",
-   "summary": "Veto prezidentning ikkinchi muddatdagi uchinchi vetosidir. Bu uning partiyasi yana bir bor uning xohishlariga qarshi chiqqan ikki partiyaviy masala bo'yicha noroziligini anglatadi.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797485169,
-   "date": "2026-12-17"
-  },
   {
    "title": "Tramp Epstein qonun loyihasini muddatidan bir necha daqiqa oldin taqdim etishga veto qo'ydi",
    "summary": "Ushbu qonun loyihasi uning ma'muriyatini marhum jinsiy jinoyatchi bilan bog'liq ko'proq fayllarni oshkor qilishga majburlovchi qonunga aylangan bo'lar edi.",
@@ -18,7 +8,17 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1797484035,
+   "ts": 1797487850,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Tramp Epsteinning shaffoflik bo'yicha ikkinchi qonun loyihasiga veto qo'ydi",
+   "summary": "Veto prezidentning ikkinchi muddatdagi uchinchi vetosidir. Bu uning partiyasi yana bir bor uning xohishlariga qarshi chiqqan ikki partiyaviy masala bo'yicha noroziligini anglatadi.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797485169,
    "date": "2026-12-17"
   },
   {
@@ -30,6 +30,46 @@
    "source": "BBC",
    "ts": 1797482582,
    "date": "2026-12-17"
+  },
+  {
+   "title": "Sources: Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn",
+   "summary": "The Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and one second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.",
+   "link": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797481853,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
+   "summary": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
+   "link": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797481853,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays, committee says",
+   "summary": "Leaders of the College Football Playoff are strongly considering requiring Texas Tech to forfeit its first-round game at Miami on Saturday if the Red Raiders decide to play QB Thomas Castellanos while",
+   "link": "https://www.espn.com/college-football/story/_/id/50800050/texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797481853,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Creditors file $15.7M involuntary bankruptcy petition vs. Mayweather",
+   "summary": "Three creditors have filed a $15.7 million involuntary bankruptcy petition against boxer Floyd Mayweather Jr. over unpaid debts.",
+   "link": "https://www.espn.com/boxing/story/_/id/50800424/creditors-file-157m-bankruptcy-petition-vs-floyd-mayweather",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797481853,
+   "date": "2026-12-16"
   },
   {
    "title": "Microsoft va Amazon Trampning AI kelishuviga qo'shilishdi, chunki texnologiya rahbari kiberhujumlar kuchayishi haqida ogohlantirmoqda",
@@ -236,7 +276,7 @@
    "summary": "Google, texnologiya gigantini sun'iy intellektni dasturiy ta'minotga aldamchi tarzda integratsiya qilishda ayblagan FTC bilan 1 milliard dollarlik kelishuvga erishganidan so'ng, maktablarga qidiruv tizimidagi sun'iy intellekt funksiyalarini o'chirishga ruxsat berishini aytdi.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797458502,
    "date": "2026-12-16"
@@ -362,6 +402,16 @@
    "date": "2026-12-16"
   },
   {
+   "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+   "summary": "With funding from Lutnick's Department of Commerce, and money raised by his former firm on Wall Street, USA Rare Earth vaulted to the top.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
+   "ok": false,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797415200,
+   "date": "2026-12-16"
+  },
+  {
    "title": "Avstraliyaning chakana savdo giganti Woolworths xakerlik hujumi ostidagi veb-saytlar kelgusi yilgacha ishlamay qolishini aytdi",
    "summary": "So'nggi haftalarda o'nlab Avstraliya tashkilotlari kiberxavfsizlik hodisalaridan zarar ko'rdi.",
    "link": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
@@ -389,16 +439,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797374237,
-   "date": "2026-12-15"
-  },
-  {
-   "title": "Nvidia hamkori Super Micro chip kontrabandasi bo'yicha tekshiruvlar fonida lobbichilikni kuchaytirmoqda",
-   "summary": "Vashington bu yil ilg'or Nvidia AI chiplari oqimini sinchkovlik bilan o'rganib chiqayotgan bir paytda, server ishlab chiqaruvchi Super Micro o'zining DC lobbi faoliyatini keskin oshirdi va eksport nazorati bo'yicha mas'uliyatni o'z zimmasiga olish uchun yetakchi firmalarni yolladi.",
-   "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1797333060,
    "date": "2026-12-15"
   },
   {
