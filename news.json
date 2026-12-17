@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-17 00:20 UTC",
+ "updated": "2026-12-17 01:29 UTC",
  "items": [
+  {
+   "title": "AQSh shtatlari \"o'ta xavfli\" sun'iy intellektni to'xtatish uchun OpenAI, Anthropic va Google kompaniyalarini sudga berdi",
+   "summary": "Ular bir qator xavfsizlik choralari, masalan, sun'iy intellekt firmalari o'z modellari keltirib chiqaradigan zarar uchun javobgar bo'lishlari majburiy bo'lishini xohlashadi.",
+   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797470372,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Guterresning so'zlariga ko'ra, Suriya janubida Isroil artilleriya o'qi natijasida ikki BMT tinchlikparvari halok bo'lgan",
+   "summary": "Isroil harbiylarining ta'kidlashicha, Nepal tinchlikparvar kuchlari BMT obyektiga \"bexosdan\" artilleriya o'qi otilganda halok bo'lgan.",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797469252,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Nima uchun \"Arsenal\" va \"Man Siti\" qo'rqmasdan pley-offga chiqishadi?",
+   "summary": "\"Manchester Siti\" va \"Arsenal\" ayollar Chempionlar Ligasida yaxshiroq mavsumlarni kutishgan edi, ammo ular pley-off bosqichiga yanada oldinga siljishlariga ishonch bilan yo'l olishadi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797466859,
+   "date": "2026-12-17"
+  },
   {
    "title": "Nvidia rahbari Huang yopiq sud majlisida chet elliklar bilan ko'proq jinsiy aloqada bo'lganini tan oldi",
    "summary": "Huang sun'iy intellekt gigantining bosh direktori lavozimiga qayta tiklanganidan bir necha hafta o'tgach, unga nisbatan tekshiruvlar kuchaytirilishi mumkin.",
@@ -12,30 +42,30 @@
    "date": "2026-12-17"
   },
   {
-   "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-   "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+   "title": "Yiliga 83 funt sterling miqdoridagi pensiya prognozim hayratlanarli bo'ldi - pul yig'ishni boshlash uchun hech qachon kech emas",
+   "summary": "BBC \"pensiyalarni ortda qoldirish\" o'yinini o'ynayotgan, keyinchalik hayotga hissa qo'sha boshlagan yoki o'z hissalarini oshirayotgan ayollarning chiqishlarini eshitadi.",
    "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797466230,
    "date": "2026-12-17"
   },
   {
-   "title": "Interest rate vote on knife-edge ahead of decision",
-   "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+   "title": "Qaror qabul qilishdan oldin foiz stavkasi bo'yicha ovoz berish pichoq bilan amalga oshirildi",
+   "summary": "Aksariyat tahlilchilar payshanba kuni stavkalar 4% dan 4,25% gacha ko'tarilishini kutishmoqda, ammo o'sish hali aniq emas.",
    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797466049,
    "date": "2026-12-17"
   },
   {
-   "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
-   "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+   "title": "\"Maxsus\" Nyoni yoshlar \"Enfild\"ga hayajonni qaytarayotgani bilan hayratda qoldirdi",
+   "summary": "O'smir Trey Nyonining ajoyib mavsumi davom etmoqda, u \"Liverpul\"ni EFL Kubogi yarim finaliga olib chiqqan maxsus individual golni urdi.",
    "link": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797465414,
@@ -112,46 +142,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
-   "summary": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
-   "link": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797461430,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Sources: Texas Tech could forfeit CFP game if ineligible QB Castellanos plays",
-   "summary": "Leaders of the College Football Playoff are strongly considering requiring Texas Tech to forfeit its first-round game at Miami on Saturday if the Red Raiders decide to play QB Thomas Castellanos while",
-   "link": "https://www.espn.com/college-football/story/_/id/50800050/texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797461430,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Bucs excuse Irving for 'personal reasons'; Mayfield to back RB 'no matter what'",
-   "summary": "Buccaneers running back Bucky Irving has been excused from team activities Wednesday \"for personal reasons,\" coach Todd Bowles said.",
-   "link": "https://www.espn.com/nfl/story/_/id/50800472/buccaneers-say-bucky-irving-excused-personal-reasons",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797461430,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Benson had talks about moving Pels to Louisville amid funding battle",
-   "summary": "Gayle Benson acknowledged she has had discussions about relocating the team to Louisville amidst a battle over funding renovations for the Smoothie King Center.",
-   "link": "https://www.espn.com/nba/story/_/id/50802802/gayle-benson-had-talks-moving-pelicans-louisville",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797461430,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Q boshpana so'rashdan oldin deportatsiya qilindi. Bir necha oy o'tgach, u o'limga mahkum qilindi",
    "summary": "Transgender ayol AQShdan o'zining tug'ilgan Venesuelaga deportatsiya qilinganidan bir necha oy o'tgach o'ldirildi.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
@@ -179,6 +169,16 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797458502,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Oliy sud Trampning E. Jan Kerrollning tuhmat haqidagi hukmi bo'yicha apellyatsiyasini ko'rib chiqadi",
+   "summary": "Oliy sud yozuvchi E. Jan Kerroll tomonidan qo'lga kiritilgan ko'p million dollarlik hakamlar hay'ati mukofotiga qarshi Prezident Trampning da'vosini qayta ko'rib chiqdi.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797457967,
    "date": "2026-12-16"
   },
   {
@@ -212,16 +212,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Guterresning so'zlariga ko'ra, Suriya janubida Isroil artilleriya o'qi natijasida ikki BMT tinchlikparvari halok bo'lgan",
-   "summary": "Isroil harbiylarining ta'kidlashicha, Nepal tinchlikparvar kuchlari BMT obyektiga \"bexosdan\" artilleriya o'qi otilganda halok bo'lgan.",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797453994,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Minnesota shtati Aleks Prettining o'limida ayblanib, immigratsiya agentini hibsga olishni talab qilmoqda",
    "summary": "AQSh fuqarosini o'ldirishda ayblanib, qotillikda ayblanayotgan Jesus Ochoa uchun butun mamlakat bo'ylab hibsga olish ordeni chiqarildi.",
    "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
@@ -229,16 +219,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797449176,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "AQSh shtatlari \"o'ta xavfli\" sun'iy intellektni to'xtatish uchun OpenAI, Anthropic va Google kompaniyalarini sudga berdi",
-   "summary": "Ular bir qator xavfsizlik choralari, masalan, sun'iy intellekt firmalari o'z modellari keltirib chiqaradigan zarar uchun javobgar bo'lishlari majburiy bo'lishini xohlashadi.",
-   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797447916,
    "date": "2026-12-16"
   },
   {
@@ -372,16 +352,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Beyker IPLning eng qimmat Angliya futbolchisiga aylandi va Stokes qaytdi",
-   "summary": "Ben Stokes Kalkutta Knight Riders bilan shartnoma imzolagani sababli, Sonny Baker Hindiston Premer-ligasi tarixidagi eng qimmat Angliya futbolchisiga aylandi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797412487,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Buyuk Britaniyada inflyatsiya darajasi 3,6% darajasida saqlanib qolmoqda",
    "summary": "Milliy statistika boshqarmasi ma'lumotlariga ko'ra, dizel va benzin narxlarining pasayishi oziq-ovqat va kiyim-kechak narxlaridagi yuqori inflyatsiyani qoplashga yordam berdi.",
    "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
@@ -389,16 +359,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797412290,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Spiker Mayk Jonson xayrlashuv nutqini so'zlamoqda",
-   "summary": "Mayk Jonson Vakillar palatasi spikeri sifatidagi so'nggi nutqini so'zlab, ushbu lavozimda uch yil davomida ishlagan ajoyib faoliyati haqida fikr bildirdi.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797411852,
    "date": "2026-12-16"
   },
   {
