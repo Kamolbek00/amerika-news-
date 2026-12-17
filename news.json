@@ -1,14 +1,34 @@
 {
- "updated": "2026-12-17 09:22 UTC",
+ "updated": "2026-12-17 10:16 UTC",
  "items": [
   {
-   "title": "Tramp Epstein qonun loyihasini muddatidan bir necha daqiqa oldin taqdim etishga veto qo'ydi",
-   "summary": "Ushbu qonun loyihasi uning ma'muriyatini marhum jinsiy jinoyatchi bilan bog'liq ko'proq fayllarni oshkor qilishga majburlovchi qonunga aylangan bo'lar edi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+   "title": "Kompaniya xakerlik hujumiga uchradi va ma'lumotlarim o'g'irlandi - nima qilishim kerak?",
+   "summary": "Ko'proq firmalar ma'lumotlarning buzilishi qurboni bo'lganligi sababli, o'zingizni himoya qilish uchun nima qilishingiz mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797502036,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Erps London Siti penaltilar seriyasida g'alaba qozonib, beshta penaltini qaytarib oldi",
+   "summary": "Angliya terma jamoasining sobiq darvozaboni Meri Erps penaltilar seriyasida beshta penaltini qaytarib oldi va London Siti Lionesses jamoasiga ayollar o'yinchilari kubogi bahsida Bristol Siti ustidan g'alaba qozonishga yordam berdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797501975,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "\"Yuruvchi futbol\" sportchilarni qarilik chog'ida maydonda ushlab turadi",
+   "summary": "Hozirda butun dunyoda mashhur bo'lgan ushbu sport turi futbolning barcha afzalliklaridan (jismoniy mashqlar, ijtimoiy aloqalar va o'yin-kulgi) foydalanish va jarohatlar xavfini minimallashtirish uchun mo'ljallangan.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
    "ok": true,
    "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797496769,
+   "source": "NPR",
+   "ts": 1797501960,
    "date": "2026-12-17"
   },
   {
@@ -18,7 +38,47 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1797495970,
+   "ts": 1797501625,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Federal qamoqxona tizimi rahbari kadrlar inqirozini qanday hal qilishga harakat qilmoqda",
+   "summary": "Federal qamoqxonalarda xodimlar yetishmasligi ishchilar kasaba uyushmasi \"halokatli nuqta\" deb ataydigan holatga yetdi. NPR Qamoqxonalar byurosi rahbari bilan birga qamoqxonaga tashrif buyurdi, u sharoitlarni yaxshilash rejalarini tuzdi.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797501600,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "\"Xitoy shoki\" 2000-yillarda ommaviy ishdan bo'shatishga olib keldi. AQSh sun'iy intellektga qanday qilib yaxshiroq tayyorgarlik ko'rishi mumkin?",
+   "summary": "Ish o'rinlarini Xitoyga offshor qilish 2000-yillarda ommaviy ravishda ishdan bo'shatishga olib keldi va o'n yillik siyosiy inqiloblarni keltirib chiqardi. AQSh bugungi ishchi kuchini sun'iy intellekt bilan bog'liq ish o'rinlaridagi shoklarga qanday qilib yaxshiroq tayyorlashi mumkin?",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797501600,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Yolg'iz migratsiya qiluvchi bolalar himoyalanish huquqiga ega. AQSh 2026-yilda 30 000 kishini deportatsiya qildi.",
+   "summary": "AQShga yolg'iz kirgan bolalarni himoya qilish tizimi bu yozda barbod bo'ldi. O'shandan beri bolalar misli ko'rilmagan darajada deportatsiya qilindi, deydi advokatlar.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797501600,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Savdo kotibi Xovard Lutnik Nvidia mojarosi fonida Senatda ko'rsatma beradi",
+   "summary": "Yarimo'tkazgichlar bilan bog'liq davom etayotgan mojaro fonida Lutnikdan Tramp ma'muriyati eksport nazoratini qanday amalga oshirgani va yuqori lavozimli amaldorlar Xitoyga chip kontrabandasi haqida nimalarni bilishgani so'raladi.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797501600,
    "date": "2026-12-17"
   },
   {
@@ -28,17 +88,57 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1797495212,
+   "ts": 1797500019,
    "date": "2026-12-17"
   },
   {
-   "title": "Miya operatsiyasidan to'rt oy o'tgach, \"Tottenxem\" futbolchisi safga qaytdi",
-   "summary": "Lenna Gunning-Uilyams bosh suyagining bir qismini olib tashlash uchun jiddiy jarrohlik amaliyotini o'tkazdi, ammo to'rt oy ichida sog'ayib, \"Tottenxem\" safida o'ynadi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
+   "title": "Tramp Epstein qonun loyihasini muddatidan bir necha daqiqa oldin taqdim etishga veto qo'ydi",
+   "summary": "Ushbu qonun loyihasi uning ma'muriyatini marhum jinsiy jinoyatchi bilan bog'liq ko'proq fayllarni oshkor qilishga majburlovchi qonunga aylangan bo'lar edi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Sport",
+   "cat": "AQSh",
    "source": "BBC",
-   "ts": 1797494347,
+   "ts": 1797499868,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Shtatlar sun'iy intellekt firmalarini sudga berishdi",
+   "summary": "To'rtta shtatning bosh prokurorlari sun'iy intellekt kompaniyalarini sudga bermoqda. Zararni qoplash o'rniga, ular suddan sun'iy intellekt modellarini tartibga solishni so'rashmoqda, toki ular jamoatchilikka zarar yetkaza olmasligi uchun.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6081568/states-sue-ai-firms",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1797499565,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Swing saylovchilari Nvidia mojarosi bo'yicha fikr bildirmoqdalar",
+   "summary": "Savdo kotibi Xovard Lutnik AQSh Senatida Nvidia mojarosi bo'yicha savollarga javob berar ekan, NPR bu haqda qanday fikrda ekanliklarini bilish uchun saylovchilar bilan bog'lanmoqda.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6078654/swing-voters-weigh-in-on-nvidia-scandal",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797499516,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "AQSh bosimi ostida Kuba 700 dan ortiq mahbusni ozod qilishga rozi bo'ldi",
+   "summary": "AQShning Kubaga bosimi kuchayib, harbiy harakatlar ehtimoli haqida taxminlar kuchayib borayotgan bir paytda, Gavana 700 dan ortiq mahbusni ozod qilishga rozilik berib, diplomatik yo'l tutmoqda.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1797499271,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Sobiq UStrade rasmiysi Lutnikning Nvidia va eksport nazoratidagi roli haqida gapirdi",
+   "summary": "NPR muxbiri Mishel Martin AQSh savdo vakili yordamchisining sobiq o'rinbosari Emili Kilkreas bilan savdo vaziri Xovard Lutnik va Xitoyda paydo bo'lgan Nvidia AI chiplari haqida suhbatlashdi.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797499214,
    "date": "2026-12-17"
   },
   {
@@ -62,6 +162,16 @@
    "date": "2026-12-17"
   },
   {
+   "title": "Tramp global savdoni qayta shakllantirar ekan, Hindiston va Yevropa Ittifoqi \"barcha kelishuvlarning onasi\"ni imzoladilar",
+   "summary": "Hindiston va Yevropa Ittifoqi Trampning global tarif urushlari davrida bozorlarni ochish va aloqalarni qayta shakllantirish bo'yicha muhim savdo bitimini imzoladilar.",
+   "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797488525,
+   "date": "2026-12-17"
+  },
+  {
    "title": "Meni doim sekin deb atashgan va endi nima uchunligini bilaman - Joys",
    "summary": "Jo Joys neyrodivergensiya tashxisi 40 yil \"qattiq rejimda\" yashaganidan keyin uning dunyoqarashini qanday o'zgartirganini ochib beradi.",
    "link": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&at_campaign=rss",
@@ -76,7 +186,7 @@
    "summary": "Veto prezidentning ikkinchi muddatdagi uchinchi vetosidir. Bu uning partiyasi yana bir bor uning xohishlariga qarshi chiqqan ikki partiyaviy masala bo'yicha noroziligini anglatadi.",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797485169,
    "date": "2026-12-17"
@@ -132,16 +242,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Bler Putin bilan munosabatlarni o'rnatishga qiziqayotgani, 1999-yilgi telefon qo'ng'irog'ini o'z ichiga olgan yangi fayllar oshkor bo'ldi",
-   "summary": "Vazirlar Mahkamasi tomonidan e'lon qilingan yangi hujjatlar Toni Blerning global yetakchilar bilan munosabatlariga oydinlik kiritdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797469149,
-   "date": "2026-12-17"
-  },
-  {
    "title": "Nvidia rahbari Huang yopiq sud majlisida chet elliklar bilan ko'proq jinsiy aloqada bo'lganini tan oldi",
    "summary": "Huang sun'iy intellekt gigantining bosh direktori lavozimiga qayta tiklanganidan bir necha hafta o'tgach, unga nisbatan tekshiruvlar kuchaytirilishi mumkin.",
    "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
@@ -169,6 +269,16 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797466049,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Trampning tariflari Irlandiya viski savdo bozorini qanday o'zgartirmoqda",
+   "summary": "Irland viskisi so'nggi o'n yillikda global muvaffaqiyat tarixiga aylandi, ammo sanoat hozirda qiyin davrlarni boshdan kechirmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797465662,
    "date": "2026-12-17"
   },
   {
@@ -202,16 +312,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Trampning buyrug'i faqat ingliz tilida so'zlashiladigan federal saylovchilarni ro'yxatga olish shakli va sudga da'vo arizasiga olib keldi",
-   "summary": "Fuqarolik huquqlari guruhlari Tramp amaldorlari federal saylovchilarni ro'yxatga olish shakllari va boshqa resurslarning 20 tildagi tarjimalariga havolalarni olib tashlash orqali AQSh fuqaroligini olgan fuqarolarga nisbatan kamsitishlar qilganini ta'kidlamoqda.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797461826,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Bu haftaning unchalik jiddiy bo'lmagan texnologiya hikoyalari haqida qisqacha ma'lumot",
    "summary": "Bu hafta NPRning eng yangi podkasti — Machine Gods’da boshlovchilar Kevin Roose va Casey Newton yetakchilari e’tibordan chetda qolgan unchalik jiddiy bo‘lmagan texnologik hikoyalarni taqdim etadilar.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6081310/a-round-up-of-this-weeks-not-so-serious-tech-stories",
@@ -219,16 +319,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797461640,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Tramp afv etgan vakil Genri Kuellar endi Vakillar palatasida tanqidga duch kelishi mumkin",
-   "summary": "Vakillar palatasining axloq qo'mitasi Texas shtatidan demokratga xorijiy tashkilotlardan yuz minglab dollar \"ruxsat etilmagan to'lovlar\" olgani haqida xulosa chiqarganidan so'ng, uni qoralash ovozi bilan qarshi chiqishni tavsiya qildi.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797461535,
    "date": "2026-12-16"
   },
   {
@@ -242,26 +332,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Q boshpana so'rashdan oldin deportatsiya qilindi. Bir necha oy o'tgach, u o'limga mahkum qilindi",
-   "summary": "Transgender ayol AQShdan o'zining tug'ilgan Venesuelaga deportatsiya qilinganidan bir necha oy o'tgach o'ldirildi.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797460739,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Burnham \"hokimiyatni odamlar qo'liga qaytarish\" bo'yicha 10 yillik rejani e'lon qiladi",
-   "summary": "Bosh vazirning aytishicha, ushbu reja \"Buyuk Britaniyani boshqarishdagi hayotimizdagi eng katta o'zgarish\" bo'ladi.",
-   "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797460272,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Google 1 milliard dollarlik kelishuvdan so'ng maktablarga sun'iy intellekt funksiyalarini o'chirishga ruxsat berishini aytdi",
    "summary": "Google, texnologiya gigantini sun'iy intellektni dasturiy ta'minotga aldamchi tarzda integratsiya qilishda ayblagan FTC bilan 1 milliard dollarlik kelishuvga erishganidan so'ng, maktablarga qidiruv tizimidagi sun'iy intellekt funksiyalarini o'chirishga ruxsat berishini aytdi.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
@@ -269,16 +339,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797458502,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Oliy sud Trampning E. Jan Kerrollning tuhmat haqidagi hukmi bo'yicha apellyatsiyasini ko'rib chiqadi",
-   "summary": "Oliy sud yozuvchi E. Jan Kerroll tomonidan qo'lga kiritilgan ko'p million dollarlik hakamlar hay'ati mukofotiga qarshi Prezident Trampning da'vosini qayta ko'rib chiqdi.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797457967,
    "date": "2026-12-16"
   },
   {
@@ -312,16 +372,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Demokratlar nazoratidagi Kongress Tramp Oq uyda bo'lganida nima qila oladi?",
-   "summary": "The New York Times gazetasining bosh Kongress muxbiri Karl Xuls yanvar oyida Vashingtonda yuz beradigan keskin o'zgarishlarni, demokratlar Vakillar palatasi va Senatni sog'lom ko'pchilik bilan nazorat qilishini tahlil qilmoqda.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797439502,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Hindistonning Himolay qishlog'idan \"arvoh uylar\" bilan bezatilgan salomlar",
    "summary": "Hindistonning Xitoy bilan chegarasi yaqinidagi Himolay tog'larida hech kim yashamaydigan beton konstruksiyalar to'plami paydo bo'ldi. Mahalliy aholi ularni \"arvoh uylar\" deb ataydi.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
@@ -332,36 +382,6 @@
    "date": "2026-12-16"
   },
   {
-   "title": "Meta AQShda 18 milliard dollarlik kelishuvdan so'ng o'smirlar uchun o'zgarishlarni boshladi",
-   "summary": "O'smirlarga ekranni ko'rish uchun tanaffuslar qilish aytiladi va ota-onalar o'z tasmalarini qisman nazorat qila oladilar.",
-   "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797427915,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Shtatlar OpenAI, Meta, Anthropic va Xitoy sun'iy intellekt gigantlarini \"halokatli\" xavflar uchun sudga berishdi",
-   "summary": "Ikki partiyali bosh prokurorlar guruhi federal suddan sun'iy intellekt ishlab chiquvchilarini xavfsizlik va muhim infratuzilmaga tahdidlar yuzaga kelganda yangi xavfsizlik amaliyotlarini qo'llashga majburlashni so'ramoqda.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1797426003,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Aleks Prettining o'limida qotillikda ayblangan ofitser. Va G20 dan xulosalar",
-   "summary": "Bu federal agent Aleks Prettining o'ldirilishi uchun jinoiy ayblovlarga duch kelgan birinchi holat. Va G20 sammiti tugaganidan keyin bitta rahbar qoldi: Xitoy prezidenti.",
-   "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797423699,
-   "date": "2026-12-16"
-  },
-  {
    "title": "Muvaffaqiyatli tadbirkorni nima yaratadi? Dastlabki ish tajribasi boshlang'ich puldan ko'ra muhimroq bo'lishi mumkin",
    "summary": "Deyarli 10 million amerikalik asoschilar ishtirokida o'tkazilgan keng qamrovli tadqiqot shuni ko'rsatadiki, muvaffaqiyatli biznesni kim boshlashini aniqlashda karyeraning boshidanoq olingan tajriba moliyalashtirishdan ko'ra muhimroq bo'lishi mumkin.",
    "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
@@ -369,26 +389,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797418800,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "\"Vaziyatning murakkabligi\": Lutnik bilan bog'liq firma Pentagon tomonidan moliyalashtiriladigan maxfiy mijozga ega",
-   "summary": "Lutnikning Savdo departamenti tomonidan moliyalashtirilishi va uning AQShning Uoll-strit shahridagi sobiq firmasi tomonidan yig'ilgan mablag'lar bilan Noyob Yer eng yuqori cho'qqilarga ko'tarildi.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797415200,
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Rossiya va Ukraina har ikki tomondan 500 tadan mahbus almashganini ma'lum qilishdi",
-   "summary": "Seshanba kuni Ukraina va Rossiya har ikki tomondan 500 ta harbiy asir almashdilar. Bu deyarli 5 yillik urushdagi eng yirik asir almashinuvi bo'lishi kutilmoqda.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797403698,
    "date": "2026-12-16"
   },
   {
