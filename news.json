@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-17 10:16 UTC",
+ "updated": "2026-12-17 11:01 UTC",
  "items": [
+  {
+   "title": "Zelenskiy Trampning Ukraina tinchlik kelishuvi \"bema'nilik\" bo'lishini istamasligi haqidagi bayonotini aytdi",
+   "summary": "Ukraina prezidentining aytishicha, Trampning Mayamidagi G20 sammitidagi nutqi uning \"Rossiya tomonini tutayotganini\" ko'rsatmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797505094,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "\"Allianz\" stadioni daromadni oshirish uchun ko'proq tadbirlarni o'tkazadi",
+   "summary": "RFUning ta'kidlashicha, Allianz stadioniga qo'shimcha sportga oid bo'lmagan tadbirlarni olib kelish qarori Angliya regbisi uchun ham, mahalliy hudud uchun ham \"mazmunli foyda\" keltiradi.",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797504731,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Poundland so'nggi daqiqada qutqaruv bitimida qutqarildi",
+   "summary": "Chegirmali chakana sotuvchi 10 000 dan ortiq ish o'rinlarini xavf ostiga qo'ygan ma'muriyatdan qutqarildi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797504472,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Makilroy putter bilan to'pni bir teshikka kiritishga yaqinlashdi",
+   "summary": "Florida shtatining Yupiter shahrida bo'lib o'tgan Optum Golf Channel Games musobaqasida Rori Makilroy 150 yarddan mo''jizaviy zarbani amalga oshirishga oz qoldi.",
+   "link": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797504255,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Filippin senatorlari Sara Duterteni tushunarsiz boylikka egalik qilishda aybdor deb topdilar",
+   "summary": "Filippin senatorlari payshanba kuni impichment sudyalari sifatida vitse-prezident Sara Duterteni asossiz boylik to'plashda aybdor deb topdilar va uni lavozimidan va doimiy lavozimidan chetlatish bilan jazolashdi.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797502953,
+   "date": "2026-12-17"
+  },
   {
    "title": "Kompaniya xakerlik hujumiga uchradi va ma'lumotlarim o'g'irlandi - nima qilishim kerak?",
    "summary": "Ko'proq firmalar ma'lumotlarning buzilishi qurboni bo'lganligi sababli, o'zingizni himoya qilish uchun nima qilishingiz mumkin.",
@@ -32,13 +82,13 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Poundland so'nggi daqiqada qutqaruv bitimida qutqarildi",
-   "summary": "Chegirmali chakana sotuvchi 10 000 dan ortiq ish o'rinlarini xavf ostiga qo'ygan ma'muriyatdan qutqarildi.",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+   "title": "Savdo kotibi Xovard Lutnik Nvidia mojarosi fonida Senatda ko'rsatma beradi",
+   "summary": "Yarimo'tkazgichlar bilan bog'liq davom etayotgan mojaro fonida Lutnikdan Tramp ma'muriyati eksport nazoratini qanday amalga oshirgani va yuqori lavozimli amaldorlar Xitoyga chip kontrabandasi haqida nimalarni bilishgani so'raladi.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
    "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797501625,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797501600,
    "date": "2026-12-17"
   },
   {
@@ -47,36 +97,6 @@
    "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
    "ok": true,
    "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797501600,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "\"Xitoy shoki\" 2000-yillarda ommaviy ishdan bo'shatishga olib keldi. AQSh sun'iy intellektga qanday qilib yaxshiroq tayyorgarlik ko'rishi mumkin?",
-   "summary": "Ish o'rinlarini Xitoyga offshor qilish 2000-yillarda ommaviy ravishda ishdan bo'shatishga olib keldi va o'n yillik siyosiy inqiloblarni keltirib chiqardi. AQSh bugungi ishchi kuchini sun'iy intellekt bilan bog'liq ish o'rinlaridagi shoklarga qanday qilib yaxshiroq tayyorlashi mumkin?",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797501600,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Yolg'iz migratsiya qiluvchi bolalar himoyalanish huquqiga ega. AQSh 2026-yilda 30 000 kishini deportatsiya qildi.",
-   "summary": "AQShga yolg'iz kirgan bolalarni himoya qilish tizimi bu yozda barbod bo'ldi. O'shandan beri bolalar misli ko'rilmagan darajada deportatsiya qilindi, deydi advokatlar.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797501600,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Savdo kotibi Xovard Lutnik Nvidia mojarosi fonida Senatda ko'rsatma beradi",
-   "summary": "Yarimo'tkazgichlar bilan bog'liq davom etayotgan mojaro fonida Lutnikdan Tramp ma'muriyati eksport nazoratini qanday amalga oshirgani va yuqori lavozimli amaldorlar Xitoyga chip kontrabandasi haqida nimalarni bilishgani so'raladi.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-   "ok": true,
-   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797501600,
    "date": "2026-12-17"
@@ -152,16 +172,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "\"Allianz\" stadioni daromadni oshirish uchun ko'proq tadbirlarni o'tkazadi",
-   "summary": "RFUning ta'kidlashicha, Allianz stadioniga qo'shimcha sportga oid bo'lmagan tadbirlarni olib kelish qarori Angliya regbisi uchun ham, mahalliy hudud uchun ham \"mazmunli foyda\" keltiradi.",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797493398,
-   "date": "2026-12-17"
-  },
-  {
    "title": "Tramp global savdoni qayta shakllantirar ekan, Hindiston va Yevropa Ittifoqi \"barcha kelishuvlarning onasi\"ni imzoladilar",
    "summary": "Hindiston va Yevropa Ittifoqi Trampning global tarif urushlari davrida bozorlarni ochish va aloqalarni qayta shakllantirish bo'yicha muhim savdo bitimini imzoladilar.",
    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
@@ -189,16 +199,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797485169,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Zelenskiy Trampning Ukraina tinchlik kelishuvi \"bema'nilik\" bo'lishini istamasligi haqidagi bayonotini aytdi",
-   "summary": "Ukraina prezidentining aytishicha, Trampning Mayamidagi G20 sammitidagi nutqi uning \"Rossiya tomonini tutayotganini\" ko'rsatmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797484435,
    "date": "2026-12-17"
   },
   {
@@ -282,16 +282,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Avstraliya va Yangi Zelandiya - ikkinchi test natijalari jadvali",
-   "summary": "Avstraliya Adelaidadagi ikkinchi sinov o'yinida Yangi Zelandiyaga qarshi o'yinda so'nggi ochkolar jadvali.",
-   "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797465600,
-   "date": "2026-12-17"
-  },
-  {
    "title": "Tramp bosim o'tkazayotgan bir paytda Kuba 700 mahbusni ozod qildi",
    "summary": "Kuba AQShning siyosiy bosimi va harbiy tahdidlari kuchayib borayotgan bir paytda hukumatning katta avf etish harakati sifatida siyosiy mahbuslarni ham qo'shib hisoblaganda 700 dan ortiq mahbusni afv etdi.",
    "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
@@ -309,6 +299,16 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797463157,
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Trampning buyrug'i faqat ingliz tilida so'zlashiladigan federal saylovchilarni ro'yxatga olish shakli va sudga da'vo arizasiga olib keldi",
+   "summary": "Fuqarolik huquqlari guruhlari Tramp amaldorlari federal saylovchilarni ro'yxatga olish shakllari va boshqa resurslarning 20 tildagi tarjimalariga havolalarni olib tashlash orqali AQSh fuqaroligini olgan fuqarolarga nisbatan kamsitishlar qilganini ta'kidlamoqda.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797461826,
    "date": "2026-12-16"
   },
   {
