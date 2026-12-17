@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17 19:50 UTC",
+ "updated": "2026-12-17 20:35 UTC",
  "items": [
+  {
+   "title": "AQSh aholisi o'sishi keskin pasaymoqda, chunki mamlakatga kirishdan ko'ra ko'proq mamlakatni tark etmoqda",
+   "summary": "Bu vahiy payshanba kuni e'lon qilingan AQSh aholini ro'yxatga olish byurosining 2026-yil iyulgacha bo'lgan 12 oyni qamrab oluvchi yangi ma'lumotlarida keltirilgan.",
+   "link": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797539446,
+   "date": "2026-12-17"
+  },
   {
    "title": "Bullringda debyutant Tribe kunni qanday o'tkazdi",
    "summary": "24 soatdan sal ko'proq vaqt ichida Asa Tribe Angliya terma jamoasidan tashqarida bo'lishdan test o'yinidagi debyutida yarim asrlik golga aylandi - u Yoxannesburgdagi kunni shunday qo'lga kiritdi.",
@@ -29,16 +39,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797535559,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Ikki kishi \"Tottenxem\" futbolchisi Udogie bilan qurol bilan tahdid qilganlikda ayblanmoqda",
-   "summary": "\"Tottenxem\" himoyachisi Destiny Udogiega yasama qurol bilan tahdid qilinganidan keyin politsiya tomonidan ayblanayotgan ikki kishidan biri futbol agenti.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797535456,
    "date": "2026-12-17"
   },
   {
@@ -102,16 +102,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "AQSh aholisi o'sishi keskin pasaymoqda, chunki mamlakatga kirishdan ko'ra ko'proq mamlakatni tark etmoqda",
-   "summary": "Bu vahiy payshanba kuni e'lon qilingan AQSh aholini ro'yxatga olish byurosining 2026-yil iyulgacha bo'lgan 12 oyni qamrab oluvchi yangi ma'lumotlarida keltirilgan.",
-   "link": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797524867,
-   "date": "2026-12-17"
-  },
-  {
    "title": "Epsteindan omon qolgan Trampning Epstein shaffofligi to'g'risidagi qonun loyihasiga veto qo'yishiga munosabat bildirdi",
    "summary": "NPR Jeffrey Epsteinning zo'ravonligidan omon qolgan Dani Bensky bilan Prezident Trampning Epstein shaffofligi to'g'risidagi qonunchilikka kechqurun veto qo'yishi haqida suhbatlashdi.",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation",
@@ -159,6 +149,16 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797521648,
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Angliyaning sobiq yulduzi Ins politsiya xodimiga hujum qilganlikda ayblanmoqda",
+   "summary": "\"Manchester Yunayted\" va \"Liverpul\"ning sobiq yulduzi tezlik chegarasidan yuqori tezlikda mashina boshqarayotgani ko'rilgan.",
+   "link": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797521495,
    "date": "2026-12-17"
   },
   {
