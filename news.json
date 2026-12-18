@@ -1,71 +1,51 @@
 {
- "updated": "2026-12-18 21:37 UTC",
+ "updated": "2026-12-18 22:12 UTC",
  "items": [
   {
-   "title": "Sources: Pacers' Haliburton (hamstring) to miss extended time",
-   "summary": "Pacers star Tyrese Haliburton will miss extended time due to an aggravated strain of his left hamstring, sources told ESPN's Shams Charania.",
-   "link": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
-   "ok": false,
+   "title": "Diaz va Upamekano \"Bavariya\"ga \"Verder\" ustidan g'alaba keltirdi",
+   "summary": "\"Bavariya\" 2026-yilni Bundesligada \"Verder\" ustidan qozonilgan g'alaba bilan yakunlagan eng yaxshi o'yinlarni tomosha qiling.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
    "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797629547,
+   "source": "BBC",
+   "ts": 1797630369,
    "date": "2026-12-18"
   },
   {
-   "title": "Sources: Martínez nears deal to replace Pochettino as USMNT coach",
-   "summary": "The U.S. Soccer Federation is in the final stages of striking a deal with former Belgium and Portugal manager Roberto Martínez to become the next USMNT coach.",
-   "link": "https://www.espn.com/soccer/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797629547,
+   "title": "Ukraina Qrimga Rossiya ko'prigini urib tushirdi, deb xabar berdi Moskva rasmiysi",
+   "summary": "Yetkazilgan zarar miqdori noma'lum, ammo Qrimning Rossiya tomonidan tayinlangan rahbari transport harakati to'xtatilganini va favqulodda xizmatlar voqea joyida ekanligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797630315,
    "date": "2026-12-18"
   },
   {
-   "title": "Niners optimistic that injured Evans, Samuel won't miss extended time",
-   "summary": "49ers coach Kyle Shanahan said injuries to Mike Evans and Deebo Samuel will be monitored, and he was optimistic that neither player would be out long term.",
-   "link": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797629547,
+   "title": "\"Narsisistik buzuq bola\" - Brayan Tompsonning ko'z yoshli oilasi Mangionega sudda murojaat qildi",
+   "summary": "2024-yilda Nyu-Yorkda o'ldirilgan bosh direktorning oilasi juma kuni bo'lib o'tgan sud majlisida jabrlanuvchilarga nisbatan hissiy ta'sir ko'rsatuvchi bayonotlar berdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqd010ej0977o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797630014,
    "date": "2026-12-18"
   },
   {
-   "title": "NCAA files emergency request to keep Castellanos from playing in CFP",
-   "summary": "The NCAA is asking a Texas appeals court for an emergency order to prevent Texas Tech quarterback Thomas Castellanos from playing in this weekend's College Football Playoff.",
-   "link": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797629309,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-   "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+   "title": "Chili o't o'chiruvchilari va o'rmon xo'jaligi xodimlari halokatli yong'inlarni qo'zg'atgani uchun uzoq muddatli qamoq jazosiga hukm qilindi",
+   "summary": "2024-yilda 138 kishining hayotiga zomin bo'lgan yong'inlarni qo'zg'atgani uchun yetti nafar sudlanuvchi 20 yildan 38 yilgacha qamoq jazosiga hukm qilindi.",
    "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797628704,
    "date": "2026-12-18"
   },
   {
-   "title": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
-   "summary": "The family of the CEO, who was killed in New York in 2024, delivered emotional victim impact statements during a hearing on Friday.",
-   "link": "https://www.bbc.co.uk/news/articles/cqd010ej0977o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797625447,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-   "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+   "title": "Rihanna uyida suratga olish paytida \"ruhi tanamdan chiqib ketdi\" deb aytdi",
+   "summary": "Sudda yangi ochilgan ko'rsatmalarida qo'shiqchi Beverli-Xillzdagi mulkidan o'qlar o'tib ketayotganida yerga yiqilib, emaklab yurganini hikoya qiladi.",
    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797625434,
@@ -122,16 +102,6 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Ukraina Qrimga Rossiya ko'prigini urib tushirdi, deb xabar berdi Moskva rasmiysi",
-   "summary": "Yetkazilgan zarar miqdori noma'lum, ammo Qrimning Rossiya tomonidan tayinlangan rahbari transport harakati to'xtatilganini va favqulodda xizmatlar voqea joyida ekanligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797618179,
-   "date": "2026-12-18"
-  },
-  {
    "title": "007 qaytadi - Jeyms Bond o'yinining davomi ustida ish olib borilayotgani ma'lum bo'ldi",
    "summary": "Studiya rahbari Hakan Abrakning aytishicha, o'yin \"ko'p jihatdan\" First Lightning davomi bo'ladi.",
    "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
@@ -149,16 +119,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797614343,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Nima uchun \"Arsenal\" Kushingni murabbiy qilish uchun 850 ming funt sterling sarfladi?",
-   "summary": "\"Arsenal\" ayollar jamoasi Nik Kushingni Denver sammitida 850 ming funt sterlingga sotib olganidan so'ng, yangi murabbiy etib tayinladi.",
-   "link": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797613207,
    "date": "2026-12-18"
   },
   {
