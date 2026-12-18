@@ -1,21 +1,81 @@
 {
- "updated": "2026-12-18 11:48 UTC",
+ "updated": "2026-12-18 12:26 UTC",
  "items": [
   {
-   "title": "Man Utd boss Pochettino happy with Rashford talks",
-   "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Sport",
+   "title": "Meta Ofcomning Onlayn Xavfsizlik Qonuniga qarshi sud da'vosini yutqazdi",
+   "summary": "Meta regulyatorning global daromad asosida kompaniyalarni jarimaga tortish qobiliyati \"nomutanosib\" ekanligini da'vo qilmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
    "source": "BBC",
-   "ts": 1797593875,
+   "ts": 1797596765,
    "date": "2026-12-18"
   },
   {
-   "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
-   "summary": "António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. chief at the end of the mo",
+   "title": "Kongress Trampning Epstein qonun loyihasi vetosini bekor qildi. Va Luigi Mangione jazoga tortilishi mumkin",
+   "summary": "Kongress vetoni bekor qilish va Epsteinning ko'proq hujjatlarini oshkor qilishga majburlovchi qonun loyihasini qabul qilish uchun ovoz berdi. Va Luigi Mangione Brayan Tompsonning o'ldirilishi uchun umrbod qamoq jazosiga hukm qilinishi mumkin.",
+   "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797596679,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Regulyatorning ta'kidlashicha, qurilish firmalari karteli maktablar va kasalxonalar uchun ortiqcha haq oladi",
+   "summary": "Raqobat va bozorlar boshqarmasi qurilish sohasidagi noqonuniy kartel davlat loyihalari uchun tenderlarni soxtalashtirganini aniqladi.",
+   "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797596442,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Ota-ona ta'tili iste'mol qilish odatlariga qanday ta'sir qiladi?",
+   "summary": "Chaqaloqlar ota-onalarining iste'mol qilish odatlarini qanday o'zgartiradilar? Yangi maqolada ularning chaqalog'i ularning xarajatlari uchun nimani anglatishi mumkinligi ko'rib chiqiladi.",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797595200,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Italiya oroli yaqinida qayiqning toshlarga urilishi oqibatida kamida 14 muhojir halok bo'ldi",
+   "summary": "Ulardan sakkiz nafari ayollar va olti nafari bolalar edi. Yana 32 kishi qutqarildi, yana bir nechtasi bedarak yo'qolgan.",
+   "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797595020,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "\"Kiberxavfsizlikning tartibsiz bosqichi keldi\" - bitta sun'iy intellekt vositasi xakerlik hujumlarini qanday kuchaytirmoqda",
+   "summary": "So'nggi ikki oy ichida xakerlik hujumlari keskin ko'paydi, xizmatlar va yirik brendlarga hujumlar sodir bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797594973,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Pochettino Reshforddan mamnun, tungi klubdagi o'yinidan mamnun",
+   "summary": "\"Manchester Yunayted\" bosh murabbiyi Maurisio Pochettino hujumchi Markus Reshford bilan yaxshi suhbatlashganini aytdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797594753,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Bosh kotib Antoniu Guterrish BMT bilan \"chuqur xavotirda\" xayrlashdi",
+   "summary": "António Guterres \"dunyomizdagi ahvoldan chuqur xavotirda\" ekanligini aytdi, ammo oy oxirida BMT bosh kotibi lavozimidan ketishga tayyorgarlik ko'rayotgan bir paytda \"ko'p tomonlamalik kuchiga sodiq ishonch\"ni saqlab qoldi.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797591600,
@@ -82,11 +142,11 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Washington ditched a plan to teach kids to read. New research suggests it was working",
-   "summary": "The program, Reading First, was abandoned by Congress over concerns about its effectiveness. Years later, some researchers have a different view.",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
-   "ok": false,
-   "cat": "AQSh",
+   "title": "Luigi Mangionega hukm chiqarilishidan oldin, Brayan Tompsonning oilasi qayg'u va yo'qotishni bildirmoqda",
+   "summary": "UnitedHealthcare bosh direktori Brayan Tompsonning o'ldirilishi prokurorlar tomonidan siyosiy qatl sifatida ta'riflangan. Tompsonning oilasi va Mangionening qarindoshlaridan kelgan xatlarda shaxsiy vayronagarchilik batafsil bayon etilgan.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+   "ok": true,
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797588000,
    "date": "2026-12-18"
@@ -95,16 +155,6 @@
    "title": "Yirik shtatlar federal kannabis THC taqiqini amalga oshirmasligini aytishmoqda. Bu qanday ishlaydi?",
    "summary": "Shtatlarning harakatlari biznes uchun kannabis tarkibidagi psixoaktiv kimyoviy modda bo'lgan 0,4 milligrammdan ortiq THC mahsulotlarini ishlab chiqarish va sotish yo'lini ochadi. Ammo shtatlar o'rtasidagi savdo mumkin emas.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797588000,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Luigi Mangionega hukm chiqarilishidan oldin, Brayan Tompsonning oilasi qayg'u va yo'qotishni bildirmoqda",
-   "summary": "UnitedHealthcare bosh direktori Brayan Tompsonning o'ldirilishi prokurorlar tomonidan siyosiy qatl sifatida ta'riflangan. Tompsonning oilasi va Mangionening qarindoshlaridan kelgan xatlarda shaxsiy vayronagarchilik batafsil bayon etilgan.",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
@@ -152,16 +202,6 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Luigi Mangione sog'liqni saqlash rahbarining o'ldirilishi bo'yicha federal sudda hukm qilinadi",
-   "summary": "Manxetten ko'chasida sog'liqni saqlash sohasi rahbarini ta'qib qilib o'ldirganini tan olgan 28 yoshli Luigi Mangione federal sudda hukm chiqarilmoqda.",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6081535/luigi-mangione-to-be-sentenced-in-federal-court-over-health-care-executives-killing",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797584740,
-   "date": "2026-12-18"
-  },
-  {
    "title": "Antisemitizm bo'yicha tergovga ko'ra, qo'shimcha terrorizmga qarshi kurash resurslari Bondi hujumining oldini ololmagan bo'lishi mumkin",
    "summary": "Qirollik komissiyasi o'tgan yilning dekabr oyida yahudiylar festivalida ikki qurolli shaxs 15 kishini o'ldirganidan keyin tuzilgan edi.",
    "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
@@ -169,16 +209,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797582147,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Yaponiya foiz stavkasini yana oshirdi va yilni 1989-yildan beri eng ko'p o'sish bilan yakunladi",
-   "summary": "Bu qadam BoJ inflyatsiyani nazorat qilish bilan kurashayotgan bir paytda bu yil qarz olish xarajatlarini uchinchi marta oshirdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797581532,
    "date": "2026-12-18"
   },
   {
@@ -192,16 +222,6 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Elizabet Xolms dalillar yashirilganini aytib, firibgarlik bo'yicha sudlanganlikni bekor qilishga harakat qilmoqda",
-   "summary": "Theranos kompaniyasining sobiq bosh direktorining advokatlari Xolmsning himoyasida \"asosiy o'rin tutadigan\" dalillar prokurorlar tomonidan \"bostirilganini\" da'vo qilishdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797580101,
-   "date": "2026-12-18"
-  },
-  {
    "title": "Anthropic yuzlab potentsial biologik sun'iy intellekt kashfiyotlarini ochib berdi",
    "summary": "Texnologiya giganti olimlarga o'z topilmalarini o'rganish uchun 100 million dollargacha grantlar taklif qilmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
@@ -209,46 +229,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797577564,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Arizona's Lloyd rips revised PCSA, calls international cap 'discrimination'",
-   "summary": "Arizona basketball coach Tommy Lloyd said he \"vehemently\" opposed the revised PCSA's proposed cap on international student-athletes, calling the provision \"an act of discrimination.\"",
-   "link": "https://www.espn.com/college-football/story/_/id/50815622/arizona-tommy-lloyd-rips-protect-college-sports-act-amendments",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797576803,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "49ers win but lose Evans to new Achilles injury, Samuel to shoulder issue",
-   "summary": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
-   "link": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797576803,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Embiid shines with 30, declares 'I'm not getting traded' after Sixers' win",
-   "summary": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks.",
-   "link": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797576803,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Judge grants TRO to Castellanos, clearing way for Texas Tech QB to play in CFP",
-   "summary": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
-   "link": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797571490,
    "date": "2026-12-18"
   },
   {
@@ -292,16 +272,6 @@
    "date": "2026-12-18"
   },
   {
-   "title": "\"Kiberxavfsizlikning tartibsiz bosqichi keldi\" - bitta sun'iy intellekt vositasi xakerlik hujumlarini qanday kuchaytirmoqda",
-   "summary": "So'nggi ikki oy ichida xakerlik hujumlari keskin ko'paydi, xizmatlar va yirik brendlarga hujumlar sodir bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797553968,
-   "date": "2026-12-18"
-  },
-  {
    "title": "Amazon va Walmart - tezroq yetkazib berish uchun poyga",
    "summary": "Ikki chakana savdo giganti yetkazib berishni tezlashtirish uchun milliardlab dollar sarmoya kiritmoqda. Kim yutadi?",
    "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
@@ -339,16 +309,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797549870,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Lutnik Nvidia chiplari kontrabandasi ayblovini qizg'in sud majlisida rad etgani uchun iste'foga chiqishga chaqiriqlarga duch kelmoqda",
-   "summary": "Lutnik qo'mita eshituvi paytida ko'pincha asabiylashgan ko'rinardi va senatorlarni \"soxta yangiliklar\"ni iqtibos keltirishda ayblardi.",
-   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797549753,
    "date": "2026-12-17"
   },
   {
