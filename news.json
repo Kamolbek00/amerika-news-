@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18 13:30 UTC",
+ "updated": "2026-12-18 14:27 UTC",
  "items": [
   {
-   "title": "Remembering artist, writer and filmmaker Frank Miller",
-   "summary": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil. Originally broadcast in 2005.",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
-   "ok": false,
+   "title": "FAAning sun'iy intellekt vositasini \"shoshilinch\" tarzda joriy etishi samolyotda uchish uchun odamlarni xavf ostiga qo'yishi haqida ogohlantirmoqda",
+   "summary": "Uzoq vaqtdan beri havo harakatini boshqaruvchi bo'lgan shaxs FAAning yangi sun'iy intellekt bilan takomillashtirilgan dasturiy ta'minot tizimini shoshilinch ravishda joriy etishi havo yo'lovchilarini xavf ostiga qo'yganini da'vo qilmoqda. Ogohlantiruvchi bugun Kongressga yo'llagan xatida ommaga ma'lum qildi.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+   "ok": true,
    "cat": "AQSh",
    "source": "NPR",
-   "ts": 1797599559,
+   "ts": 1797603336,
    "date": "2026-12-18"
   },
   {
@@ -18,7 +18,47 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1797599549,
+   "ts": 1797602900,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "ChatGPTning kelib chiqish tarixi bo'lgan \"Sun'iy\" film yilning eng kulgili dahshatli yoki eng qo'rqinchli komediyasidir",
+   "summary": "Luka Guadagninoning filmi ushbu AI hikoyasini texnologiya birodarlari oʻrtasidagi komediya sifatida mohirona taqdim etadi – kodlash, oʻyinlar, bemaʼni gaplar va testosteron bilan toʻla.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797602507,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Germaniya shtatlari AfD taqiqini baholash uchun komissiyani qo'llab-quvvatladi",
+   "summary": "Germaniyaning 16 shtatidan 12 tasi AfDni konstitutsiyaga muvofiq taqiqlash mumkinmi yoki yo'qligini tekshirish bo'yicha harakatni qo'llab-quvvatladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797602505,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "007 qaytadi - Jeyms Bond o'yinining davomi ustida ish olib borilayotgani ma'lum bo'ldi",
+   "summary": "Studiya rahbari Hakan Abrakning aytishicha, o'yin \"ko'p jihatdan\" First Lightning davomi bo'ladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797602456,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Rassom, yozuvchi va kinorejissyor Frank Millerni xotirlash",
+   "summary": "6-dekabr kuni vafot etgan Miller Marvel va DC Comics franshizalari uchun nufuzli seriallar yozgan. Uning asarlari orasida \"Gunoh shahri\", \"Ajoyib o'rgimchak odam\" va \"Daredevil\" bor. Dastlab 2005-yilda efirga uzatilgan.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797599559,
    "date": "2026-12-18"
   },
   {
@@ -32,33 +72,23 @@
    "date": "2026-12-18"
   },
   {
-   "title": "The organization Charlie Kirk founded looks to a post-Trump future",
-   "summary": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.",
+   "title": "Charli Kirk asos solgan tashkilot Trampdan keyingi kelajakka qaraydi",
+   "summary": "Tramp Vashingtonda muvaffaqiyatsizlikka uchrayotgan bir paytda, yosh konservatorlar uchun Turning Point USA yillik tadbiri uchun noqulay vaqt.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797599018,
    "date": "2026-12-18"
   },
   {
-   "title": "Arsenal to face PSG in Champions League play-off",
-   "summary": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+   "title": "\"Arsenal\" Chempionlar Ligasi pley-off bosqichida PSJga qarshi o'ynaydi",
+   "summary": "\"Arsenal\" ayollar o'rtasidagi Chempionlar Ligasi pley-off bosqichida \"Pari Sen-Jermen\"ga qarshi o'ynaydi.",
    "link": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797598638,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "German states back commission to assess possible AfD ban",
-   "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-   "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797597875,
    "date": "2026-12-18"
   },
   {
@@ -76,7 +106,7 @@
    "summary": "Kongress vetoni bekor qilish va Epsteinning ko'proq hujjatlarini oshkor qilishga majburlovchi qonun loyihasini qabul qilish uchun ovoz berdi. Va Luigi Mangione Brayan Tompsonning o'ldirilishi uchun umrbod qamoq jazosiga hukm qilinishi mumkin.",
    "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797596679,
    "date": "2026-12-18"
@@ -96,39 +126,9 @@
    "summary": "Chaqaloqlar ota-onalarining iste'mol qilish odatlarini qanday o'zgartiradilar? Yangi maqolada ularning chaqalog'i ularning xarajatlari uchun nimani anglatishi mumkinligi ko'rib chiqiladi.",
    "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797595200,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Arizona's Lloyd rips revised PCSA, calls international cap 'discrimination'",
-   "summary": "Arizona men's basketball coach Tommy Lloyd says he \"vehemently\" opposes the revised PCSA's proposed cap on international athletes, calling the provision \"an act of discrimination.\"",
-   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50815622/arizona-tommy-lloyd-rips-protect-college-sports-act-amendments",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797595175,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "49ers win but lose Evans to new Achilles injury, Samuel to shoulder issue",
-   "summary": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
-   "link": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797595175,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Embiid shines with 30, declares 'I'm not getting traded' after Sixers win",
-   "summary": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks.",
-   "link": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797595175,
    "date": "2026-12-18"
   },
   {
@@ -272,16 +272,6 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Judge grants TRO to Castellanos, clearing way for Texas Tech QB to play in CFP",
-   "summary": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
-   "link": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797571490,
-   "date": "2026-12-18"
-  },
-  {
    "title": "Tahlil: Epsteinning yana bir bor qarshiligi avj olgani sababli Tramp yangi respublikachilarning g'azabiga duch kelmoqda",
    "summary": "Prezident Epstein hujjatlari bilan ishini tugatishni xohlashi mumkin, ammo Epstein hujjatlari u bilan tugamaydi, deb yozadi BBC muxbiri Entoni Zurcher.",
    "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
@@ -309,16 +299,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797557409,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Amazon va Walmart - tezroq yetkazib berish uchun poyga",
-   "summary": "Ikki chakana savdo giganti yetkazib berishni tezlashtirish uchun milliardlab dollar sarmoya kiritmoqda. Kim yutadi?",
-   "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797552170,
    "date": "2026-12-18"
   },
   {
@@ -382,16 +362,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Sen. Cortez Masto says Commerce Secretary Lutnick failed to enforce U.S. export laws",
-   "summary": "NPR's Ailsa Chang talks with Sen. Catherine Cortez Masto, D-Nev., about her biggest takeaways from Secretary of Commerce Howard Lutnick's testimony to the Senate Banking Committee.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6080219/sen-cortez-masto-says-commerce-secretary-lutnick-failed-to-enforce-u-s-export-laws",
-   "ok": false,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797543046,
-   "date": "2026-12-17"
-  },
-  {
    "title": "Senatning Bank qo'mitasidagi janjalli eshituvda Lutnik Nvidiaga bo'lgan yondashuvini himoya qiladi",
    "summary": "Savdo kotibi Xovard Lutnik Senat Bank qo'mitasining qiyin savollariga duch keldi, unda uning Nvidia bilan aloqalari va texnologiya gigantining chiplari eksport nazoratini buzayotgani shubha ostiga qo'yildi.",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
@@ -430,16 +400,6 @@
    "source": "NPR",
    "ts": 1797499604,
    "date": "2026-12-17"
-  },
-  {
-   "title": "AQShning noyob yer osti boyliklariga investitsiyalaridan foyda ko'rayotgan firmaning ortida kim turibdi? Hatto Kongress ham buni bilmaydi",
-   "summary": "Savdo vaziri Xovard Lutnik noyob yer minerallarini qazib olish bo'yicha maxfiy, ko'p milliard dollarlik bitimdagi roli uchun qattiq tekshiruv ostida.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1797461452,
-   "date": "2026-12-16"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
