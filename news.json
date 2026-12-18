@@ -1,14 +1,24 @@
 {
- "updated": "2026-12-18 22:54 UTC",
+ "updated": "2026-12-18 23:27 UTC",
  "items": [
   {
-   "title": "Luigi Mangione sog'liqni saqlash bosh direktorini o'ldirgani uchun 35 yildan ortiq qamoq jazosiga hukm qilindi",
-   "summary": "Hukm sudda ta'sirli kundan keyin chiqarildi, unda Brayan Tompsonning oilasi qayg'ularini batafsil bayon qildi va Mangione nishonga olingan qotillik uchun batafsil uzr so'radi.",
-   "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+   "title": "Maduroning ag'darilishiga 400 ming dollarlik garov evaziga amerikalik askar firibgarlikda aybdor deb topildi",
+   "summary": "Gannon Ken Van Dayk yana to'rtta ayblov bo'yicha, jumladan, Venesuela rahbarining qo'lga olinishiga pul tikish uchun maxfiy ma'lumotlardan noqonuniy foydalanish bo'yicha oqlandi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1797633700,
+   "ts": 1797635869,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Tramp ma'muriyati uchun Nvidia mojarosi yaqinlashmoqda",
+   "summary": "Nvidia mojarosi boshlanganidan keyingi haftalarda biz siyosiy, biznes va milliy xavfsizlik sohalarida tobora kengayib borayotgan oqibatlarga guvoh bo'ldik.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797635259,
    "date": "2026-12-18"
   },
   {
@@ -18,7 +28,17 @@
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1797632856,
+   "ts": 1797635240,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Luigi Mangione sog'liqni saqlash bosh direktorini o'ldirgani uchun 35 yildan ortiq qamoq jazosiga hukm qilindi",
+   "summary": "Hukm sudda ta'sirli kundan keyin chiqarildi, unda Brayan Tompsonning oilasi qayg'ularini batafsil bayon qildi va Mangione nishonga olingan qotillik uchun batafsil uzr so'radi.",
+   "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797633700,
    "date": "2026-12-18"
   },
   {
@@ -202,16 +222,6 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Jastin Timberleyk bolaligida zo'ravonlikka uchraganini hujjatli filmda aytib berdi",
-   "summary": "Pop yulduzi va aktyor haqidagi teleserialda zo'ravonlik Baptistlar kunduzgi parvarish markazida sodir bo'lganligi aytiladi.",
-   "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797598163,
-   "date": "2026-12-18"
-  },
-  {
    "title": "Kongress Trampning Epstein qonun loyihasi vetosini bekor qildi. Va Luigi Mangione jazoga tortilishi mumkin",
    "summary": "Kongress vetoni bekor qilish va Epsteinning ko'proq hujjatlarini oshkor qilishga majburlovchi qonun loyihasini qabul qilish uchun ovoz berdi. Va Luigi Mangione Brayan Tompsonning o'ldirilishi uchun umrbod qamoq jazosiga hukm qilinishi mumkin.",
    "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
@@ -265,16 +275,6 @@
    "title": "Yirik shtatlar federal kannabis THC taqiqini amalga oshirmasligini aytishmoqda. Bu qanday ishlaydi?",
    "summary": "Shtatlarning harakatlari biznes uchun kannabis tarkibidagi psixoaktiv kimyoviy modda bo'lgan 0,4 milligrammdan ortiq THC mahsulotlarini ishlab chiqarish va sotish yo'lini ochadi. Ammo shtatlar o'rtasidagi savdo mumkin emas.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797588000,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Luigi Mangionega hukm chiqarilishidan oldin, Brayan Tompsonning oilasi qayg'u va yo'qotishni bildirmoqda",
-   "summary": "UnitedHealthcare bosh direktori Brayan Tompsonning o'ldirilishi prokurorlar tomonidan siyosiy qatl sifatida ta'riflangan. Tompsonning oilasi va Mangionening qarindoshlaridan kelgan xatlarda shaxsiy vayronagarchilik batafsil bayon etilgan.",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
