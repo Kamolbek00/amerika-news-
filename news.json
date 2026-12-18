@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-18 14:27 UTC",
+ "updated": "2026-12-18 15:17 UTC",
  "items": [
+  {
+   "title": "Ukraina Qrimga Rossiya ko'prigini urib tushirdi, deb xabar berdi Moskva rasmiysi",
+   "summary": "Yetkazilgan zarar miqdori noma'lum, ammo Qrimning Rossiya tomonidan tayinlangan rahbari transport harakati to'xtatilganini va favqulodda xizmatlar voqea joyida ekanligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797606986,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Sudya to'qqiz marta qatl etilgan amerikalik erkakka sud zalidan ozodlikda yurish mumkinligini aytdi",
+   "summary": "Richard Glossip 1997-yilda qotillikda aybdor deb topilgan va uning aybsizligini isbotlash uchun kurashi mashhurlar tomonidan qo'llab-quvvatlangan.",
+   "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797605034,
+   "date": "2026-12-18"
+  },
   {
    "title": "FAAning sun'iy intellekt vositasini \"shoshilinch\" tarzda joriy etishi samolyotda uchish uchun odamlarni xavf ostiga qo'yishi haqida ogohlantirmoqda",
    "summary": "Uzoq vaqtdan beri havo harakatini boshqaruvchi bo'lgan shaxs FAAning yangi sun'iy intellekt bilan takomillashtirilgan dasturiy ta'minot tizimini shoshilinch ravishda joriy etishi havo yo'lovchilarini xavf ostiga qo'yganini da'vo qilmoqda. Ogohlantiruvchi bugun Kongressga yo'llagan xatida ommaga ma'lum qildi.",
@@ -9,16 +29,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797603336,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Ukraina Qrimga Rossiya ko'prigini urib tushirdi, deb xabar berdi Moskva rasmiysi",
-   "summary": "Yetkazilgan zarar miqdori noma'lum, ammo Qrimning Rossiya tomonidan tayinlangan rahbari transport harakati to'xtatilganini va favqulodda xizmatlar voqea joyida ekanligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797602900,
    "date": "2026-12-18"
   },
   {
@@ -62,16 +72,6 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Juma kuni sudda Luigi Mangione umrbod qamoq jazosiga hukm qilinishi mumkin",
-   "summary": "Hukm AQSh gazetalarida ikki yildan beri hukmronlik qilib kelayotgan huquqiy dostonning bir bobini yopadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797599279,
-   "date": "2026-12-18"
-  },
-  {
    "title": "Charli Kirk asos solgan tashkilot Trampdan keyingi kelajakka qaraydi",
    "summary": "Tramp Vashingtonda muvaffaqiyatsizlikka uchrayotgan bir paytda, yosh konservatorlar uchun Turning Point USA yillik tadbiri uchun noqulay vaqt.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
@@ -82,13 +82,13 @@
    "date": "2026-12-18"
   },
   {
-   "title": "\"Arsenal\" Chempionlar Ligasi pley-off bosqichida PSJga qarshi o'ynaydi",
-   "summary": "\"Arsenal\" ayollar o'rtasidagi Chempionlar Ligasi pley-off bosqichida \"Pari Sen-Jermen\"ga qarshi o'ynaydi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+   "title": "Jastin Timberleyk bolaligida zo'ravonlikka uchraganini hujjatli filmda aytib berdi",
+   "summary": "Pop yulduzi va aktyor haqidagi teleserialda zo'ravonlik Baptistlar kunduzgi parvarish markazida sodir bo'lganligi aytiladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Sport",
+   "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1797598638,
+   "ts": 1797598163,
    "date": "2026-12-18"
   },
   {
@@ -149,6 +149,16 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797594753,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Purdy 49ersni Chargersni mag'lub etib, ketma-ket yettinchi g'alabasini qo'lga kiritdi",
+   "summary": "Brok Perdi uchta touchdown urib, San Francisco 49ers jamoasini Los-Anjeles Chargers ustidan 31-21 hisobida g'alaba qozonishiga olib keldi.",
+   "link": "https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797592864,
    "date": "2026-12-18"
   },
   {
@@ -349,16 +359,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797545362,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Noyob tanbeh: Kongress Trampning Epstein qonun loyihasiga veto qo'yishini bekor qildi",
-   "summary": "Vakillar palatasi va Senat AQSh prezidentining vetosini bekor qilish uchun ovoz berishdi. BBC muxbiri Sara Smit bu Tramp uchun nimani anglatishini tushuntiradi.",
-   "link": "https://www.bbc.co.uk/news/videos/c6vg2218y7zwo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797543661,
    "date": "2026-12-17"
   },
   {
