@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-18 11:01 UTC",
+ "updated": "2026-12-18 11:48 UTC",
  "items": [
+  {
+   "title": "Man Utd boss Pochettino happy with Rashford talks",
+   "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797593875,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
+   "summary": "António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. chief at the end of the mo",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797591600,
+   "date": "2026-12-18"
+  },
   {
    "title": "Ukraina Qrimga Rossiya ko'prigini urib tushirdi, deb xabar berdi Moskva rasmiysi",
    "summary": "Yetkazilgan zarar miqdori noma'lum, ammo Qrimning Rossiya tomonidan tayinlangan rahbari transport harakati to'xtatilganini va favqulodda xizmatlar voqea joyida ekanligini aytdi.",
@@ -62,10 +82,10 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Braziliyada ma'lumotlar markazlari gullab-yashnaganligi sababli, ba'zi braziliyaliklar iqlim ta'siridan xavotirda",
-   "summary": "Braziliya AQSh texnologiya kompaniyalari uchun ma'lumotlar markazlarini qurish uchun eng muhim nuqtadir. Hukumat qazilma yoqilg'i bilan ishlaydigan ma'lumotlar markazlari uchun soliq imtiyozlarini ko'rib chiqayotgan bir paytda, braziliyaliklar bu mamlakatni orqaga surib qo'yishi mumkinligidan xavotirda.",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-   "ok": true,
+   "title": "Washington ditched a plan to teach kids to read. New research suggests it was working",
+   "summary": "The program, Reading First, was abandoned by Congress over concerns about its effectiveness. Years later, some researchers have a different view.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6069541/reading-first-worked-phonics-literacy",
+   "ok": false,
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797588000,
@@ -76,7 +96,7 @@
    "summary": "Shtatlarning harakatlari biznes uchun kannabis tarkibidagi psixoaktiv kimyoviy modda bo'lgan 0,4 milligrammdan ortiq THC mahsulotlarini ishlab chiqarish va sotish yo'lini ochadi. Ammo shtatlar o'rtasidagi savdo mumkin emas.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797588000,
    "date": "2026-12-18"
@@ -87,6 +107,16 @@
    "link": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
    "ok": true,
    "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797588000,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Braziliyada ma'lumotlar markazlari gullab-yashnaganligi sababli, ba'zi braziliyaliklar iqlim ta'siridan xavotirda",
+   "summary": "Braziliya AQSh texnologiya kompaniyalari uchun ma'lumotlar markazlarini qurish uchun eng muhim nuqtadir. Hukumat qazilma yoqilg'i bilan ishlaydigan ma'lumotlar markazlari uchun soliq imtiyozlarini ko'rib chiqayotgan bir paytda, braziliyaliklar bu mamlakatni orqaga surib qo'yishi mumkinligidan xavotirda.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+   "ok": true,
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797588000,
    "date": "2026-12-18"
@@ -142,16 +172,6 @@
    "date": "2026-12-18"
   },
   {
-   "title": "\"Quyi ligaga tushib ketish\" - nima uchun ba'zi \"Manchester Yunayted\" muxlislari tushishni xohlashadi",
-   "summary": "Ba'zi \"Manchester Yunayted\" muxlislari klubning quyi ligaga tushib ketishini xohlashadi, chunki ular bu egalarining o'zgarishiga olib keladi deb hisoblashadi - lekin bu albatta amalga oshadimi?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797581629,
-   "date": "2026-12-18"
-  },
-  {
    "title": "Yaponiya foiz stavkasini yana oshirdi va yilni 1989-yildan beri eng ko'p o'sish bilan yakunladi",
    "summary": "Bu qadam BoJ inflyatsiyani nazorat qilish bilan kurashayotgan bir paytda bu yil qarz olish xarajatlarini uchinchi marta oshirdi.",
    "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
@@ -189,6 +209,46 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797577564,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Arizona's Lloyd rips revised PCSA, calls international cap 'discrimination'",
+   "summary": "Arizona basketball coach Tommy Lloyd said he \"vehemently\" opposed the revised PCSA's proposed cap on international student-athletes, calling the provision \"an act of discrimination.\"",
+   "link": "https://www.espn.com/college-football/story/_/id/50815622/arizona-tommy-lloyd-rips-protect-college-sports-act-amendments",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797576803,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "49ers win but lose Evans to new Achilles injury, Samuel to shoulder issue",
+   "summary": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
+   "link": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797576803,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Embiid shines with 30, declares 'I'm not getting traded' after Sixers' win",
+   "summary": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks.",
+   "link": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797576803,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Judge grants TRO to Castellanos, clearing way for Texas Tech QB to play in CFP",
+   "summary": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
+   "link": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797571490,
    "date": "2026-12-18"
   },
   {
@@ -322,16 +382,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Senator Kortez Mastoning aytishicha, Savdo kotibi Lutnik AQSh eksport qonunlarini bajarmagan",
-   "summary": "NPR muxbiri Ailsa Chang, Nevada shtatidan senator Ketrin Kortes Masto bilan Savdo kotibi Xovard Lutnikning Senat bank qo'mitasida bergan ko'rsatmasidan eng muhim xulosalar haqida suhbatlashmoqda.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6080219/sen-cortez-masto-says-commerce-secretary-lutnick-failed-to-enforce-u-s-export-laws",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797543046,
-   "date": "2026-12-17"
-  },
-  {
    "title": "Senatning Bank qo'mitasidagi janjalli eshituvda Lutnik Nvidiaga bo'lgan yondashuvini himoya qiladi",
    "summary": "Savdo kotibi Xovard Lutnik Senat Bank qo'mitasining qiyin savollariga duch keldi, unda uning Nvidia bilan aloqalari va texnologiya gigantining chiplari eksport nazoratini buzayotgani shubha ostiga qo'yildi.",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
@@ -379,16 +429,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797499604,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Keyingisi Kubami? Tramp Gavanaga bosimni kuchaytirmoqda",
-   "summary": "AQShning Kubaga bosimi kuchayib, harbiy harakatlar ehtimoli haqida taxminlar kuchayib borayotgan bir paytda, Gavana 700 dan ortiq mahbusni ozod qilishga rozilik berib, diplomatik yo'l tutmoqda.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797499271,
    "date": "2026-12-17"
   },
   {
