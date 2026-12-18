@@ -1,12 +1,42 @@
 {
- "updated": "2026-12-18 15:57 UTC",
+ "updated": "2026-12-18 16:38 UTC",
  "items": [
   {
-   "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-   "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-   "ok": false,
+   "title": "\"Kiberxavfsizlikning tartibsiz bosqichi keldi\" - bitta sun'iy intellekt vositasi xakerlik hujumlarini qanday kuchaytirmoqda",
+   "summary": "So'nggi ikki oy ichida xakerlik hujumlari keskin ko'paydi, xizmatlar va yirik brendlarga hujumlar sodir bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
    "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797611148,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Futbol regulyatori Hull City ustidan tergov boshladi",
+   "summary": "Mustaqil futbol regulyatori Hull Cityda Futbolni boshqarish to'g'risidagi qonunning buzilishi bo'yicha tergovni boshladi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797610386,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Kongress uzoq kutilgan qishloq xo'jaligi qonun loyihasini qabul qildi, federal SNAP qisqartirishlari 2 yilga kechiktirildi",
+   "summary": "Qonunchilikda SNAP bilan bog'liq bir qancha boshqa qoidalar, masalan, oluvchilarga oziq-ovqat imtiyozlaridan foydalangan holda issiq qovurilgan tovuqlarni sotib olishga ruxsat berish kabi qoidalar mavjud.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797609195,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Arzonroq benzin yo'ldami? Kongress E15 ni yil davomida qonuniylashtirish uchun ovoz berdi",
+   "summary": "2026-yilgi qishloq xo'jaligi to'g'risidagi qonun loyihasining bir qismini tashkil etuvchi qoida benzin narxini biroz pasaytirishi mumkin; bu qishloq xo'jaligi sektori uchun ham turtki bo'ladi.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+   "ok": true,
+   "cat": "AQSh",
    "source": "NPR",
    "ts": 1797609134,
    "date": "2026-12-18"
@@ -22,20 +52,20 @@
    "date": "2026-12-18"
   },
   {
-   "title": "49ers win but lose Evans to new Achilles injury, Samuel to shoulder issue",
-   "summary": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
-   "link": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
-   "ok": false,
+   "title": "Ajoyib Angliya Janubiy Afrikadagi birinchi sinov o'yinini o'tkazdi",
+   "summary": "Angliyaning yangi davri sayyohlarga Janubiy Afrikaga qarshi birinchi sinov o'yinini to'liq nazorat qilish imkonini beruvchi ajoyib bouling namoyishi bilan boshlandi.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
    "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797608870,
+   "source": "BBC",
+   "ts": 1797608884,
    "date": "2026-12-18"
   },
   {
-   "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-   "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
+   "title": "Epstein hujjatlari bo'yicha kurashda Tomas Massi Tramp ustidan so'nggi so'zni aytadi",
+   "summary": "Kentukki shtatidan respublikachi Jeffri Epshteyn ishi bo'yicha fayllarni oshkor qilishga urinishi uchun ikkala tomondagi hamkasblari tomonidan maqtovga sazovor bo'ldi.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797607612,
@@ -49,16 +79,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797607254,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Judge grants TRO to Castellanos, clearing way for Texas Tech QB to play in CFP",
-   "summary": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
-   "link": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797607213,
    "date": "2026-12-18"
   },
   {
@@ -82,26 +102,6 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Our guide to remaining NFL Week 15 games: Matchup previews, predictions, picks and nuggets",
-   "summary": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, key stats and more for 15 games this weekend.",
-   "link": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797604198,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Is Browns vs. Giants the biggest game at MetLife Stadium in a decade?",
-   "summary": "The matchup is playoff-like for both teams, so let's look back at the biggest games at MetLife Stadium.",
-   "link": "https://www.espn.com/nfl/story/_/id/50799467/giants-browns-week-15-biggest-game-metlife-decade",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797604198,
-   "date": "2026-12-18"
-  },
-  {
    "title": "FAAning sun'iy intellekt vositasini \"shoshilinch\" tarzda joriy etishi samolyotda uchish uchun odamlarni xavf ostiga qo'yishi haqida ogohlantirmoqda",
    "summary": "Uzoq vaqtdan beri havo harakatini boshqaruvchi bo'lgan shaxs FAAning yangi sun'iy intellekt bilan takomillashtirilgan dasturiy ta'minot tizimini shoshilinch ravishda joriy etishi havo yo'lovchilarini xavf ostiga qo'yganini da'vo qilmoqda. Ogohlantiruvchi bugun Kongressga yo'llagan xatida ommaga ma'lum qildi.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
@@ -116,7 +116,7 @@
    "summary": "Luka Guadagninoning filmi ushbu AI hikoyasini texnologiya birodarlari oʻrtasidagi komediya sifatida mohirona taqdim etadi – kodlash, oʻyinlar, bemaʼni gaplar va testosteron bilan toʻla.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797602507,
    "date": "2026-12-18"
@@ -132,16 +132,6 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Rassom, yozuvchi va kinorejissyor Frank Millerni xotirlash",
-   "summary": "6-dekabr kuni vafot etgan Miller Marvel va DC Comics franshizalari uchun nufuzli seriallar yozgan. Uning asarlari orasida \"Gunoh shahri\", \"Ajoyib o'rgimchak odam\" va \"Daredevil\" bor. Dastlab 2005-yilda efirga uzatilgan.",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797599559,
-   "date": "2026-12-18"
-  },
-  {
    "title": "Charli Kirk asos solgan tashkilot Trampdan keyingi kelajakka qaraydi",
    "summary": "Tramp Vashingtonda muvaffaqiyatsizlikka uchrayotgan bir paytda, yosh konservatorlar uchun Turning Point USA yillik tadbiri uchun noqulay vaqt.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
@@ -149,16 +139,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797599018,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Arsenal to face PSG in Champions League play-off",
-   "summary": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797598638,
    "date": "2026-12-18"
   },
   {
@@ -202,16 +182,6 @@
    "date": "2026-12-18"
   },
   {
-   "title": "\"Kiberxavfsizlikning tartibsiz bosqichi keldi\" - bitta sun'iy intellekt vositasi xakerlik hujumlarini qanday kuchaytirmoqda",
-   "summary": "So'nggi ikki oy ichida xakerlik hujumlari keskin ko'paydi, xizmatlar va yirik brendlarga hujumlar sodir bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797594973,
-   "date": "2026-12-18"
-  },
-  {
    "title": "Pochettino Reshforddan mamnun, tungi klubdagi o'yinidan mamnun",
    "summary": "\"Manchester Yunayted\" bosh murabbiyi Maurisio Pochettino hujumchi Markus Reshford bilan yaxshi suhbatlashganini aytdi.",
    "link": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
@@ -249,16 +219,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797589736,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Ferrari yo'l muhandisligi boshlig'i Togninallini ishdan bo'shatdi",
-   "summary": "Ferrari kompaniyasi Matteo Togninallini yo'l muhandisligi rahbari lavozimidan ozod qildi.",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797589404,
    "date": "2026-12-18"
   },
   {
@@ -302,10 +262,10 @@
    "date": "2026-12-18"
   },
   {
-   "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
-   "summary": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.",
+   "title": "G'azo ichkarisiga noyob bir nazar tashlaganidan so'ng, Xose Andres qayta qurish \"kutib bo'lmasligini\" aytdi",
+   "summary": "World Central Kitchen asoschisi Xose Andres G'azoga so'nggi tashrifi va uni qayta tiklash uchun nimalar qilinishi haqida fikr yuritmoqda.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797585060,
@@ -436,7 +396,7 @@
    "summary": "Yarimo'tkazgichlar bilan bog'liq davom etayotgan mojaro fonida Lutnikdan Tramp ma'muriyati eksport nazoratini qanday amalga oshirgani va yuqori lavozimli amaldorlar Xitoyga chip kontrabandasi haqida nimalarni bilishgani so'raladi.",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
    "ok": true,
-   "cat": "Texnologiya",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797501600,
    "date": "2026-12-17"
