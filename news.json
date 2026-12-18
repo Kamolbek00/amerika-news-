@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-17 23:45 UTC",
+ "updated": "2026-12-18 00:19 UTC",
  "items": [
+  {
+   "title": "Amazon va Walmart - tezroq yetkazib berish uchun poyga",
+   "summary": "Ikki chakana savdo giganti yetkazib berishni tezlashtirish uchun milliardlab dollar sarmoya kiritmoqda. Kim yutadi?",
+   "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797552170,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Nima uchun ba'zi velosipedchilar qizil svetofordan o'tishadi - va ularni nima to'xtatishi mumkin",
+   "summary": "Dalillar bizga buni qanday hal qilishning eng yaxshi yo'li haqida nimani aytadi - xulq-atvor fanining potentsial rolini ham o'z ichiga oladi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797552115,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "AQSh Kongressi Tramp vetosini bekor qilganidan keyin yangi Epstein taqdim etgan qonun loyihasi qonunga aylandi",
+   "summary": "Trampning kamdan-kam uchraydigan tanbehi qonun loyihasiga veto qo'yganidan bir necha soat o'tgach paydo bo'ldi, chunki u qonun loyihasi qurbonlarning shaxsiy hayotini xavf ostiga qo'yishi va amaldorlarni qonuniy \"hujum\"ga olib kirishi mumkinligini ta'kidladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797551839,
+   "date": "2026-12-17"
+  },
   {
    "title": "Venesuela prezidenti Maduro suveren daxlsizlikka tayanib, AQSh sudyasini uning jinoiy ishini tugatishga chaqirdi",
    "summary": "Nikolas Maduro va uning rafiqasi Nyu-York sudida Maduro davlat rahbari sifatida ta'qib qilinmasligini ta'kidlab, ma'muriyatning ularga qarshi ishini to'xtatishga urinish uchun paydo bo'lishdi.",
@@ -26,7 +56,7 @@
    "summary": "Lutnik qo'mita eshituvi paytida ko'pincha asabiylashgan ko'rinardi va senatorlarni \"soxta yangiliklar\"ni iqtibos keltirishda ayblardi.",
    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797549753,
    "date": "2026-12-17"
@@ -79,16 +109,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797546626,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "AQSh Kongressi Tramp vetosini bekor qilganidan keyin yangi Epstein taqdim etgan qonun loyihasi qonunga aylandi",
-   "summary": "Trampning kamdan-kam uchraydigan tanbehi qonun loyihasiga veto qo'yganidan bir necha soat o'tgach paydo bo'ldi, chunki u qonun loyihasi qurbonlarning shaxsiy hayotini xavf ostiga qo'yishi va amaldorlarni qonuniy \"hujum\"ga olib kirishi mumkinligini ta'kidladi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797546097,
    "date": "2026-12-17"
   },
   {
@@ -292,16 +312,6 @@
    "date": "2026-12-17"
   },
   {
-   "title": "Kompaniya xakerlik hujumiga uchradi va ma'lumotlarim o'g'irlandi - nima qilishim kerak?",
-   "summary": "Ko'proq firmalar ma'lumotlarning buzilishi qurboni bo'lganligi sababli, o'zingizni himoya qilish uchun nima qilishingiz mumkin.",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797502036,
-   "date": "2026-12-17"
-  },
-  {
    "title": "Savdo kotibi Xovard Lutnik Nvidia mojarosi fonida Senatda ko'rsatma beradi",
    "summary": "Yarimo'tkazgichlar bilan bog'liq davom etayotgan mojaro fonida Lutnikdan Tramp ma'muriyati eksport nazoratini qanday amalga oshirgani va yuqori lavozimli amaldorlar Xitoyga chip kontrabandasi haqida nimalarni bilishgani so'raladi.",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
@@ -322,9 +332,9 @@
    "date": "2026-12-17"
   },
   {
-   "title": "AQSh bosimi ostida Kuba 700 dan ortiq mahbusni ozod qilishga rozi bo'ldi",
+   "title": "Keyingisi Kubami? Tramp Gavanaga bosimni kuchaytirmoqda",
    "summary": "AQShning Kubaga bosimi kuchayib, harbiy harakatlar ehtimoli haqida taxminlar kuchayib borayotgan bir paytda, Gavana 700 dan ortiq mahbusni ozod qilishga rozilik berib, diplomatik yo'l tutmoqda.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
    "ok": true,
    "cat": "Dunyo",
    "source": "NPR",
@@ -339,16 +349,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797499214,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Microsoft va Amazon Trampning AI kelishuviga qo'shilishdi, chunki texnologiya rahbari kiberhujumlar kuchayishi haqida ogohlantirmoqda",
-   "summary": "Bu Microsoft rahbari Bred Smitning BBCga bergan intervyusida texnologiya sanoati \"kiberhujumlar bilan kurashayotgani\" haqida gapirganidan keyin sodir bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797478081,
    "date": "2026-12-17"
   },
   {
