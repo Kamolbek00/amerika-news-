@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-18 12:26 UTC",
+ "updated": "2026-12-18 13:30 UTC",
  "items": [
+  {
+   "title": "Remembering artist, writer and filmmaker Frank Miller",
+   "summary": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil. Originally broadcast in 2005.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797599559,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Ukraina Qrimga Rossiya ko'prigini urib tushirdi, deb xabar berdi Moskva rasmiysi",
+   "summary": "Yetkazilgan zarar miqdori noma'lum, ammo Qrimning Rossiya tomonidan tayinlangan rahbari transport harakati to'xtatilganini va favqulodda xizmatlar voqea joyida ekanligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797599549,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Juma kuni sudda Luigi Mangione umrbod qamoq jazosiga hukm qilinishi mumkin",
+   "summary": "Hukm AQSh gazetalarida ikki yildan beri hukmronlik qilib kelayotgan huquqiy dostonning bir bobini yopadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797599279,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "The organization Charlie Kirk founded looks to a post-Trump future",
+   "summary": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797599018,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Arsenal to face PSG in Champions League play-off",
+   "summary": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797598638,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "German states back commission to assess possible AfD ban",
+   "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+   "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797597875,
+   "date": "2026-12-18"
+  },
   {
    "title": "Meta Ofcomning Onlayn Xavfsizlik Qonuniga qarshi sud da'vosini yutqazdi",
    "summary": "Meta regulyatorning global daromad asosida kompaniyalarni jarimaga tortish qobiliyati \"nomutanosib\" ekanligini da'vo qilmoqda.",
@@ -16,7 +76,7 @@
    "summary": "Kongress vetoni bekor qilish va Epsteinning ko'proq hujjatlarini oshkor qilishga majburlovchi qonun loyihasini qabul qilish uchun ovoz berdi. Va Luigi Mangione Brayan Tompsonning o'ldirilishi uchun umrbod qamoq jazosiga hukm qilinishi mumkin.",
    "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "AQSh",
    "source": "NPR",
    "ts": 1797596679,
    "date": "2026-12-18"
@@ -42,13 +102,33 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Italiya oroli yaqinida qayiqning toshlarga urilishi oqibatida kamida 14 muhojir halok bo'ldi",
-   "summary": "Ulardan sakkiz nafari ayollar va olti nafari bolalar edi. Yana 32 kishi qutqarildi, yana bir nechtasi bedarak yo'qolgan.",
-   "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797595020,
+   "title": "Arizona's Lloyd rips revised PCSA, calls international cap 'discrimination'",
+   "summary": "Arizona men's basketball coach Tommy Lloyd says he \"vehemently\" opposes the revised PCSA's proposed cap on international athletes, calling the provision \"an act of discrimination.\"",
+   "link": "https://www.espn.com/mens-college-basketball/story/_/id/50815622/arizona-tommy-lloyd-rips-protect-college-sports-act-amendments",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797595175,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "49ers win but lose Evans to new Achilles injury, Samuel to shoulder issue",
+   "summary": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
+   "link": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797595175,
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Embiid shines with 30, declares 'I'm not getting traded' after Sixers win",
+   "summary": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks.",
+   "link": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797595175,
    "date": "2026-12-18"
   },
   {
@@ -76,19 +156,9 @@
    "summary": "António Guterres \"dunyomizdagi ahvoldan chuqur xavotirda\" ekanligini aytdi, ammo oy oxirida BMT bosh kotibi lavozimidan ketishga tayyorgarlik ko'rayotgan bir paytda \"ko'p tomonlamalik kuchiga sodiq ishonch\"ni saqlab qoldi.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797591600,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Ukraina Qrimga Rossiya ko'prigini urib tushirdi, deb xabar berdi Moskva rasmiysi",
-   "summary": "Yetkazilgan zarar miqdori noma'lum, ammo Qrimning Rossiya tomonidan tayinlangan rahbari transport harakati to'xtatilganini va favqulodda xizmatlar voqea joyida ekanligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797591310,
    "date": "2026-12-18"
   },
   {
@@ -122,21 +192,11 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Omar salatlari, mashhur Justinlar va chelak — bu 2026-yilning so'nggi yangiliklar viktorinasi!",
-   "summary": "Qo'shimcha: Siz O'nta Amrni qanchalik yaxshi bilasiz?",
-   "link": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
+   "title": "Yirik shtatlar federal kannabis THC taqiqini amalga oshirmasligini aytishmoqda. Bu qanday ishlaydi?",
+   "summary": "Shtatlarning harakatlari biznes uchun kannabis tarkibidagi psixoaktiv kimyoviy modda bo'lgan 0,4 milligrammdan ortiq THC mahsulotlarini ishlab chiqarish va sotish yo'lini ochadi. Ammo shtatlar o'rtasidagi savdo mumkin emas.",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
    "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797588000,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Qizamiq, sun'iy intellekt va robotlar, sarflanmagan OIV pullari: 2026-yilning eng yaxshi global sog'liqni saqlash hikoyalarimiz",
-   "summary": "O'quvchilarimiz har xil mavzularga qiziqishadi — eng ko'p ko'rilgan hikoyalar ro'yxatiga qarang.",
-   "link": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-   "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797588000,
    "date": "2026-12-18"
@@ -145,16 +205,6 @@
    "title": "Luigi Mangionega hukm chiqarilishidan oldin, Brayan Tompsonning oilasi qayg'u va yo'qotishni bildirmoqda",
    "summary": "UnitedHealthcare bosh direktori Brayan Tompsonning o'ldirilishi prokurorlar tomonidan siyosiy qatl sifatida ta'riflangan. Tompsonning oilasi va Mangionening qarindoshlaridan kelgan xatlarda shaxsiy vayronagarchilik batafsil bayon etilgan.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797588000,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Yirik shtatlar federal kannabis THC taqiqini amalga oshirmasligini aytishmoqda. Bu qanday ishlaydi?",
-   "summary": "Shtatlarning harakatlari biznes uchun kannabis tarkibidagi psixoaktiv kimyoviy modda bo'lgan 0,4 milligrammdan ortiq THC mahsulotlarini ishlab chiqarish va sotish yo'lini ochadi. Ammo shtatlar o'rtasidagi savdo mumkin emas.",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
@@ -212,16 +262,6 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Braziliyalik hujumchi Endrick \"Real\"ni tark etmoqchi",
-   "summary": "Bu mavsumda \"Real Madrid\" safida atigi ikkita o'yinda maydonga tushgan hujumchi Endrik: \"Yanvarda yoki dekabr oxirida yana o'ynashim uchun ketishga umid qilaman\", dedi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797580960,
-   "date": "2026-12-18"
-  },
-  {
    "title": "Anthropic yuzlab potentsial biologik sun'iy intellekt kashfiyotlarini ochib berdi",
    "summary": "Texnologiya giganti olimlarga o'z topilmalarini o'rganish uchun 100 million dollargacha grantlar taklif qilmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
@@ -232,13 +272,13 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Juma kuni sudda Luigi Mangione umrbod qamoq jazosiga hukm qilinishi mumkin",
-   "summary": "Hukm AQSh gazetalarida ikki yildan beri hukmronlik qilib kelayotgan huquqiy dostonning bir bobini yopadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797563639,
+   "title": "Judge grants TRO to Castellanos, clearing way for Texas Tech QB to play in CFP",
+   "summary": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
+   "link": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1797571490,
    "date": "2026-12-18"
   },
   {
@@ -342,6 +382,16 @@
    "date": "2026-12-17"
   },
   {
+   "title": "Sen. Cortez Masto says Commerce Secretary Lutnick failed to enforce U.S. export laws",
+   "summary": "NPR's Ailsa Chang talks with Sen. Catherine Cortez Masto, D-Nev., about her biggest takeaways from Secretary of Commerce Howard Lutnick's testimony to the Senate Banking Committee.",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6080219/sen-cortez-masto-says-commerce-secretary-lutnick-failed-to-enforce-u-s-export-laws",
+   "ok": false,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797543046,
+   "date": "2026-12-17"
+  },
+  {
    "title": "Senatning Bank qo'mitasidagi janjalli eshituvda Lutnik Nvidiaga bo'lgan yondashuvini himoya qiladi",
    "summary": "Savdo kotibi Xovard Lutnik Senat Bank qo'mitasining qiyin savollariga duch keldi, unda uning Nvidia bilan aloqalari va texnologiya gigantining chiplari eksport nazoratini buzayotgani shubha ostiga qo'yildi.",
    "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
@@ -359,16 +409,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797509604,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Filippin senatorlari Sara Duterteni tushunarsiz boylikka egalik qilishda aybdor deb topdilar",
-   "summary": "Filippin senatorlari payshanba kuni impichment sudyalari sifatida vitse-prezident Sara Duterteni asossiz boylik to'plashda aybdor deb topdilar va uni lavozimidan va doimiy lavozimidan chetlatish bilan jazolashdi.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797502953,
    "date": "2026-12-17"
   },
   {
