@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-19 21:09 UTC",
+ "updated": "2026-12-19 23:53 UTC",
  "items": [
+  {
+   "title": "Uning ajoyib imtihon natijalari sun'iy intellektni aldashda shubha uyg'otdi - keyin u o'lik holda topildi",
+   "summary": "Oʻquv murabbiyi Li Jin Vuning oʻlimi yosh koreyaliklarning kelajagini belgilashda imtihonlarning ulkan rol oʻynashiga eʼtibor qaratdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797721529,
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Bo'ronlar ta'tilga sayohat qilish xavfini tug'dirayotgan bir paytda, DOT: \"Sabringizni to'plang\", deydi",
+   "summary": "Seshanba kunidan boshlab AQShning markaziy va sharqiy qismida qor, shamol va kuchli momaqaldiroq millionlab odamlar uchun havo va yo'l harakatini to'xtatishi mumkin.",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797719502,
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Turning Point USA’ning “Amerika festivali”dagi keskin lahzalar",
+   "summary": "Vitse-prezident J.D. Vans Turning Point USA ning yillik America Fest konferensiyasida nutq so'zlaganida, minglab yosh konservatorlar Respublikaning kelajagini muhokama qilish uchun uchrashayotgan paytdagi keskin lahzalar.",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6081640/tense-moments-at-turning-point-usas-america-fest",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797719235,
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Fuqarolar urushi avj olgan paytda Sudanning Darfur mintaqasidan noyob reportajlar",
+   "summary": "NPR muxbiri Feliks Kontreras AP muxbiri Sem Mednik bilan Sudanning Darfur mintaqasidan olgan so'nggi reportaji haqida suhbatlashdi.",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1797719230,
+   "date": "2026-12-19"
+  },
   {
    "title": "Rubio somalilik qochqinlar \"tahdid\" ekanligini aytib, minglab odamlarni deportatsiya qilishga harakat qilmoqda",
    "summary": "Davlat kotibi Marko Rubio AQShdagi bir guruh somalilik qochqinlarni tashqi siyosatga tahdid deb ataydigan buyruq chiqardi. Ushbu harakat 4400 dan ortiq somalilik fuqarolarni deportatsiya qilishga qaratilgan.",
@@ -156,7 +196,7 @@
    "summary": "Sudga da'vo arizalarida sobiq xodimlar kompaniya rahbariyati xavfsizlik majburiyatlarini qanday yumshatgani va OpenAIning Hugging Face’ga qilgan xakerlik hujumi haqida yangi ma'lumotlarni oshkor qilgani haqida batafsil ma'lumot berishdi.",
    "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797674400,
    "date": "2026-12-19"
@@ -199,16 +239,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797637660,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Tramp ma'muriyati uchun Nvidia mojarosi yaqinlashmoqda",
-   "summary": "Nvidia mojarosi boshlanganidan keyingi haftalarda biz siyosiy, biznes va milliy xavfsizlik sohalarida tobora kengayib borayotgan oqibatlarga guvoh bo'ldik.",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797635259,
    "date": "2026-12-18"
   },
   {
@@ -332,16 +362,6 @@
    "date": "2026-12-18"
   },
   {
-   "title": "G'azo ichkarisiga noyob bir nazar tashlaganidan so'ng, Xose Andres qayta qurish \"kutib bo'lmasligini\" aytdi",
-   "summary": "World Central Kitchen asoschisi Xose Andres G'azoga so'nggi tashrifi va uni qayta tiklash uchun nimalar qilinishi haqida fikr yuritmoqda.",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797585060,
-   "date": "2026-12-18"
-  },
-  {
    "title": "Maktablar maktablarda texnologiyalardan foydalanishni qayta ko'rib chiqmoqdalar va ekran vaqtini cheklamoqdalar",
    "summary": "Mamlakat bo'ylab maktab tumanlari maktablarda texnologiyani qayta ko'rib chiqishni boshlamoqda, ekranlarni amaliy o'rganish bilan almashtirmoqda.",
    "link": "https://www.npr.org/2026/12/18/nx-s1-6077478/schools-are-rethinking-use-of-technology-in-schools-limiting-screen-time",
@@ -362,16 +382,6 @@
    "date": "2026-12-18"
   },
   {
-   "title": "Tadqiqotchilarning ta'kidlashicha, kriptovalyuta o'g'irliklari 9 milliard dollardan oshib, yangi rekord darajaga yetdi",
-   "summary": "Buning katta qismi Binance birjasida misli ko'rilmagan 6,3 milliard dollarlik o'g'irlik bilan bog'liq edi.",
-   "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797560008,
-   "date": "2026-12-18"
-  },
-  {
    "title": "Nima uchun ba'zi velosipedchilar qizil svetofordan o'tishadi - va ularni nima to'xtatishi mumkin",
    "summary": "Dalillar bizga buni qanday hal qilishning eng yaxshi yo'li haqida nimani aytadi - xulq-atvor fanining potentsial rolini ham o'z ichiga oladi.",
    "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
@@ -389,16 +399,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797549870,
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Qurolli shaxsning masjidga hujumi videosi X’da tarqaldi. Mutaxassislarning ta'kidlashicha, yillar oldin bunday bo'lmas edi",
-   "summary": "Miluokidagi masjidga hujum qilgan qurolli shaxsning jonli efirdagi videosi X platformasida millionlab marta ko'rildi. Bu bunday kontentning virualligi va uni jilovlashdagi muvaffaqiyatsizliklar haqida xavotirlarni kuchaytirmoqda.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6078565/a-gunmans-mosque-attack-video-went-viral-on-x-experts-say-years-ago-it-wouldnt-have",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1797546710,
    "date": "2026-12-17"
   },
   {
