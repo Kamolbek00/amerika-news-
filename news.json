@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 00:00 UTC",
+ "updated": "2026-12-19 01:02 UTC",
  "items": [
   {
    "title": "Rihanna uyida suratga olish paytida \"ruhi tanamdan chiqib ketdi\" deb aytdi",
@@ -8,8 +8,18 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1797638121,
-   "date": "2026-12-18"
+   "ts": 1797640430,
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Maduroning ag'darilishiga 400 ming dollarlik garov evaziga amerikalik askar firibgarlikda aybdor deb topildi",
+   "summary": "Gannon Ken Van Dayk yana to'rtta ayblov bo'yicha, jumladan, Venesuela rahbarining qo'lga olinishiga pul tikish uchun maxfiy ma'lumotlardan noqonuniy foydalanish bo'yicha oqlandi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797639159,
+   "date": "2026-12-19"
   },
   {
    "title": "Luigi Mangione sog'liqni saqlash bosh direktorini o'ldirgani uchun 35 yildan ortiq qamoq jazosiga hukm qilindi",
@@ -39,16 +49,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797637660,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Maduroning ag'darilishiga 400 ming dollarlik garov evaziga amerikalik askar firibgarlikda aybdor deb topildi",
-   "summary": "Gannon Ken Van Dayk yana to'rtta ayblov bo'yicha, jumladan, Venesuela rahbarining qo'lga olinishiga pul tikish uchun maxfiy ma'lumotlardan noqonuniy foydalanish bo'yicha oqlandi.",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797635869,
    "date": "2026-12-18"
   },
   {
