@@ -1,161 +1,171 @@
 {
- "updated": "2026-12-20 10:28 UTC",
+ "updated": "2026-12-20 15:48 UTC",
  "items": [
   {
-   "title": "What to know about Trump Accounts — and its $1,000 gift",
-   "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+   "title": "Senat 119-Kongressning so'nggi damlarida yarim tunda yoqilg'i sarfladi",
+   "summary": "Senat yakshanba kuni erta tongda yil uchun ishini yakunladi. Ular kollej sporti bo'yicha federal islohotni ma'qulladi, ammo yillik mudofaa qonun loyihasini qabul qilmadi.",
+   "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797780200,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Tribe tanlov qarorini o'zi yaratdimi? SA-Angliya o'yinchilarining reytinglari",
+   "summary": "Asa Tribe Angliya terma jamoasi tarkibiga Janubiy Afrikaga qarshi birinchi test o'yini ertalabgina kirdi, ammo ikkita ta'sirli va xotirjam zarba Stiven Fleming va Jo Rutga qaror qabul qilishda yordam bergan bo'lishi mumkin.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797779049,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Angliya Fleming davrini Janubiy Afrikada g'alaba bilan boshladi",
+   "summary": "Angliya Yoxannesburg ob-havosidan qochib, Temba Bavumaning qarshiligini yengib, Janubiy Afrikaga qarshi birinchi sinov o'yinida g'alaba qozondi.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797777757,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Ukraina Putinning Qrim ko'prigiga qilingan yangi zarbalar temir yo'l qatnovini to'xtatib qo'yganini aytdi",
+   "summary": "Rasmiylar inshootni shikastlanganligini tekshirib ko'rishlari sababli ko'prik bo'ylab xizmatlar to'xtatildi.",
+   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797777731,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Bayrut markazida o'n minglab Hizbulloh tarafdorlari ommaviy norozilik namoyishi o'tkazdilar",
+   "summary": "Qurolli guruh tarafdorlarining norozilik namoyishi Livan davlati bilan so'nggi ikki o'n yillikdagi eng yomon to'qnashuv davrida bo'lib o'tdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797777503,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Papa Kuba mahbuslarini ozod qilish va Ukrainada sulh tuzish bo'yicha Rojdestvo tashabbuslarini olqishlaydi",
+   "summary": "Leo bu fikrlarini haftalik yakshanba kuni peshindagi duosining oxirida, hafta oxirida Vatikanning Rojdestvo bayramini nishonlashdan oldingi so'nggi duosi oxirida bildirdi.",
+   "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797775960,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Hizbulloh tarafdorlari hukumatga qarshi norozilik namoyishi uchun Bayrutga yoyildi",
+   "summary": "Yakshanba kuni Livanning Hizbulloh jangari guruhining minglab tarafdorlari Bayrutda bir necha hafta ichida eng yirik hukumatga qarshi namoyishlarni o'tkazdilar, chunki ikki tomon o'rtasidagi hokimiyat uchun kurash kuchayib bormoqda.",
+   "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797774094,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Siyosat suhbati: Respublikachilar Epstein hujjatlari bo'yicha Tramp bilan kelishmovchilikka kirishdilar",
+   "summary": "Kongressdagi respublikachilarning muvaffaqiyatsizliklariga qaramay, Prezident Tramp Respublikachilar partiyasidagi ta'sirida hech qanday o'zgarish ko'rmayotganini aytdi.",
+   "link": "https://www.npr.org/2026/12/20/nx-s1-6085578/politics-chat-republicans-break-with-trump-on-the-epstein-files",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797768177,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Nyu-York shahar kengashi Amazonning uchinchi tomon drayverlaridan foydalanishini cheklovchi qoidalarni qabul qildi",
+   "summary": "Nyu-York shahridagi yangi qonunchilik posilka yetkazib berish sanoatini ag'darib tashlashi mumkin, ammo ishchilar uchun kuchliroq himoya ta'minlaydi deb kutilmoqda.",
+   "link": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1797768175,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Isroil bosh vaziri Eysenkot norozilik namoyishlari zo'ravonlikka aylanib borayotgan bir paytda hukumat \"taslim bo'lmasligini\" aytdi",
+   "summary": "Tel-Avivda minglab odamlar sobiq bosh vazir Benyamin Netanyaxuning chaqiriqlaridan so'ng ko'chalarga chiqishdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797765262,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Tramp hisoblari va uning 1000 dollarlik sovg'asi haqida nimalarni bilishingiz kerak",
+   "summary": "Ba'zi ota-onalar Prezident Tramp bilan aloqadorlik va maxfiylik bilan bog'liq muammolar tufayli akkauntlarini da'vosiz qoldirmoqdalar.",
    "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797760800,
    "date": "2026-12-20"
   },
   {
-   "title": "4 million Americans have no vote in Congress. Who represents them?",
-   "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+   "title": "4 million amerikalik Kongressda ovoz berish huquqiga ega emas. Ularni kim ifodalaydi?",
+   "summary": "Guam, Amerika Samoasi, Shimoliy Mariana orollari, AQSh Virjiniya orollari, Puerto-Riko va Vashington aholisi iqtisodiyotga hissa qo'shadi va harbiy xizmat qiladi, ammo Kongressda ovoz berish huquqiga ega emas.",
    "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-   "ok": false,
-   "cat": "AQSh",
+   "ok": true,
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797760800,
    "date": "2026-12-20"
   },
   {
-   "title": "Iran bans sale of GTA 6 over violence and nudity",
-   "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+   "title": "Eron zo'ravonlik va yalang'ochlik tufayli GTA 6 sotilishini taqiqladi",
+   "summary": "Mamlakatning o'yinlarni tartibga soluvchi organi, shuningdek, bolalar uchun mos bo'lmagan \"noan'anaviy munosabatlar\"ni ham taqdim etishini aytdi.",
    "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797759428,
    "date": "2026-12-20"
   },
   {
-   "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-   "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797758669,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "New Zealand declare to set up thrilling finish v Australia",
-   "summary": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+   "title": "Yangi Zelandiya Avstraliyaga qarshi ajoyib yakun yasashini e'lon qildi",
+   "summary": "Yangi Zelandiya ikkinchi sinovning so'nggi kunida mezbonlarga 351 ochko to'plash maqsadini qo'yganidan so'ng, Adelaida shahrida Avstraliyaga qarshi mashhur g'alabaga umid qilmoqda.",
    "link": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797757524,
    "date": "2026-12-20"
   },
   {
-   "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
-   "summary": "After completing her comeback from a career-threatening injury to win major medals this year, Jazmin Sawyers is targeting the Olympic podium at LA 2028.",
-   "link": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797757422,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-   "summary": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark inte",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
-   "ok": false,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797755230,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Senate passes college sports bill; NCAA calls it 'huge win' for athletes",
-   "summary": "The U.S. Senate voted 71-27 early Sunday morning to approve the Protect College Sports Act, sending the bill to President Donald Trump in a move the NCAA hailed as \"a huge win\" for student-athletes.",
-   "link": "https://www.espn.com/college-sports/story/_/id/50835734/senate-passes-protect-college-sports-act-ncaa-calls-huge-win",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797751406,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "NBA to strip Bucks of two first-round picks for Trent deal",
-   "summary": "The NBA found the Bucks guilty of salary cap circumvention when they re-signed Gary Trent Jr., and it is stripping them of two first-round picks.",
-   "link": "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797751406,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Mensah, Miami complete comeback to stun Texas Tech in 2OT CFP classic",
-   "summary": "With a 3.3% chance to win in the final minute of regulation, Miami rallied behind Darian Mensah to beat Texas Tech 35-33 and set up a CFP quarterfinal with Utah.",
-   "link": "https://www.espn.com/college-football/story/_/id/50835070/mensah-miami-complete-comeback-stun-texas-tech-2ot",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797751406,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Bills outlast Bears, improve to 4-0 against juggernaut NFC North",
-   "summary": "With another imperfect performance that was simply strong enough to get the job done, the 12-2 Buffalo Bills posted a 34-28 victory over the Chicago Bears at Highmark Stadium on Saturday night, moving",
-   "link": "https://www.espn.com/nfl/story/_/id/50835505/buffalo-bills-hold-outlast-chicago-bears-get-12-2",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1797751406,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-   "summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+   "title": "\"Manchester Yunayted\"ning yanvar oyidagi transferlari \"qulash uchun kurash uchun mentalitetga\" muhtoj",
+   "summary": "Toni Pulis \"Manchester Yunayted\" bosh murabbiyi Maurisio Pochettino yanvar oyidagi transferlardan nimani kutishi va nima uchun o'yin uslubini o'zgartirish kerakligini tushuntirdi.",
    "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797748655,
    "date": "2026-12-20"
   },
   {
-   "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-   "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this mont",
+   "title": "Isroil bosh vaziri Eyzenkot lavozimga kirishganidan beri minglab odamlar eng katta norozilik namoyishiga yig'ilishdi",
+   "summary": "Shanba kuni kechqurun Isroilda minglab hukumatga qarshi namoyishchilar bosh vazir Gadi Eisenkot shu oy boshida lavozimga kirishganidan beri eng katta miting bo'lib, yirik avtomagistralni to'sib qo'yishdi va gulxan yoqdilar.",
    "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-   "ok": false,
-   "cat": "AQSh",
+   "ok": true,
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797748031,
    "date": "2026-12-20"
   },
   {
-   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-   "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-   "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797744403,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Vance calls out hecklers as he's booed at conservative conference",
-   "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-   "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797740107,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Serbia seeks international help to investigate factory explosion",
-   "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+   "title": "Serbiya zavoddagi portlashni tekshirish uchun xalqaro yordam so'ramoqda",
+   "summary": "Serbiya 16 kishining o'limiga sabab bo'lgan portlashning biron bir sababini istisno qilmayotganini aytmoqda, AQSh rasmiylari esa bu portlashda Rossiya josuslarini ayblamoqda.",
    "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797732053,
@@ -192,26 +202,6 @@
    "date": "2026-12-19"
   },
   {
-   "title": "Painful but feeling great - Arteta reflects on seven years in charge",
-   "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797719448,
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Turning Point USA’ning “Amerika festivali”dagi keskin lahzalar",
-   "summary": "Vitse-prezident J.D. Vans Turning Point USA ning yillik America Fest konferensiyasida nutq so'zlaganida, minglab yosh konservatorlar Respublikaning kelajagini muhokama qilish uchun uchrashayotgan paytdagi keskin lahzalar.",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6081640/tense-moments-at-turning-point-usas-america-fest",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797719235,
-   "date": "2026-12-19"
-  },
-  {
    "title": "Fuqarolar urushi avj olgan paytda Sudanning Darfur mintaqasidan noyob reportajlar",
    "summary": "NPR muxbiri Feliks Kontreras AP muxbiri Sem Mednik bilan Sudanning Darfur mintaqasidan olgan so'nggi reportaji haqida suhbatlashdi.",
    "link": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
@@ -222,16 +212,6 @@
    "date": "2026-12-19"
   },
   {
-   "title": "Rubio somalilik qochqinlar \"tahdid\" ekanligini aytib, minglab odamlarni deportatsiya qilishga harakat qilmoqda",
-   "summary": "Davlat kotibi Marko Rubio AQShdagi bir guruh somalilik qochqinlarni tashqi siyosatga tahdid deb ataydigan buyruq chiqardi. Ushbu harakat 4400 dan ortiq somalilik fuqarolarni deportatsiya qilishga qaratilgan.",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797714036,
-   "date": "2026-12-19"
-  },
-  {
    "title": "AQShning Isroilga 6 milliard dollarlik qurol yetkazib berish rejasi demokratlarning yuqori lavozimli a'zosini \"g'azablantirdi\".",
    "summary": "AQSh Davlat departamenti to'rtta ittifoqdoshiga 7,8 milliard dollar (6,1 milliard funt sterling) miqdorida qurol sotishini ma'lum qildi.",
    "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
@@ -239,16 +219,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1797707558,
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Kongress oldidan Howard Lutnick uchun og'ir hafta bo'ldi. Uning ko'rsatmalari nimani ochib berdi?",
-   "summary": "Savdo vaziri Xovard Lutnik bu hafta Kongress oldida o'ziga juda kam yaxshilik qildi. Lekin biz uning ko'rsatmalaridan aslida nimani o'rgandik?",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797683854,
    "date": "2026-12-19"
   },
   {
@@ -389,16 +359,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797596442,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Ota-ona ta'tili iste'mol qilish odatlariga qanday ta'sir qiladi?",
-   "summary": "Chaqaloqlar ota-onalarining iste'mol qilish odatlarini qanday o'zgartiradilar? Yangi maqolada ularning chaqalog'i ularning xarajatlari uchun nimani anglatishi mumkinligi ko'rib chiqiladi.",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1797595200,
    "date": "2026-12-18"
   },
   {
