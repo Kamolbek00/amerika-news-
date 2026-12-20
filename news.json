@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-19 23:53 UTC",
+ "updated": "2026-12-20 04:41 UTC",
  "items": [
+  {
+   "title": "Serbia seeks international help to investigate factory explosion",
+   "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+   "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797732053,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Men sun'iy intellekt botidan telefon qo'ng'iroqlarimni amalga oshirishini so'radim. Mana nima bo'ldi",
+   "summary": "Sun'iy intellekt robotlari millionlab odamlar nomidan telefon qo'ng'iroqlarini amalga oshirmoqda - ammo bu haqda ogohlantirish bor.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797727233,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "AQSh askari Maduroga qarshi reyd garovlari uchun firibgarlikda aybdor deb topildi. Bilishingiz kerak bo'lgan narsalar",
+   "summary": "Gannon Van Dayk bashorat qilish bozori platformasida pul tikishdan foyda olish uchun maxfiy ma'lumotlardan foydalangani uchun bitta firibgarlik ayblovi uchun federal qamoq jazosiga hukm qilinishi mumkin.",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797727121,
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Police officers injured as Israel anti-government protests turn violent",
+   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797725123,
+   "date": "2026-12-20"
+  },
   {
    "title": "Uning ajoyib imtihon natijalari sun'iy intellektni aldashda shubha uyg'otdi - keyin u o'lik holda topildi",
    "summary": "Oʻquv murabbiyi Li Jin Vuning oʻlimi yosh koreyaliklarning kelajagini belgilashda imtihonlarning ulkan rol oʻynashiga eʼtibor qaratdi.",
@@ -102,16 +142,6 @@
    "date": "2026-12-19"
   },
   {
-   "title": "Chilidagi Anglo American mis konida to'kilgan suvdan keyin ishlar to'xtatildi",
-   "summary": "Chilining atrof-muhitni muhofaza qilish bo'yicha nazorati poytaxt sharqidagi konga 10 kunga ishlarni to'xtatishni buyurdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797707240,
-   "date": "2026-12-19"
-  },
-  {
    "title": "Ruminiya Rossiyani NATO suvlarida uchta yuk kemasiga hujum qilganlikda aybladi",
    "summary": "Yevropada Rossiyaning Ukrainani qo'llab-quvvatlovchi davlatlarga qarshi harakatlaridan xavotir kuchayib bormoqda.",
    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
@@ -182,16 +212,6 @@
    "date": "2026-12-19"
   },
   {
-   "title": "Yoqilg'i narxining yuqoriligi shahar byudjetiga putur yetkazmoqda, bu esa domino effektiga ega",
-   "summary": "Benzin narxlari pasaymoqda, ammo shaharlar yoqilg'i byudjetlarini haddan tashqari oshirib yubormoqda. Bu ularning boshqa ustuvor vazifalarni moliyalashtirish qobiliyatiga putur yetkazmoqda.",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797678000,
-   "date": "2026-12-19"
-  },
-  {
    "title": "Sobiq xodimlarning aytishicha, OpenAI va Anthropic xavfsizlikdan ustunroq natijalarga erishishni ustuvor deb bilishgan",
    "summary": "Sudga da'vo arizalarida sobiq xodimlar kompaniya rahbariyati xavfsizlik majburiyatlarini qanday yumshatgani va OpenAIning Hugging Face’ga qilgan xakerlik hujumi haqida yangi ma'lumotlarni oshkor qilgani haqida batafsil ma'lumot berishdi.",
    "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
@@ -199,16 +219,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797674400,
-   "date": "2026-12-19"
-  },
-  {
-   "title": "AQSh minglab somalilik qochqinlar deportatsiya qilinishi mumkinligini aytdi",
-   "summary": "Davlat departamenti somalilik qochqinlar AQSh uchun \"doimiy terroristik tahdid\" ekanligini da'vo qilmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797665243,
    "date": "2026-12-19"
   },
   {
@@ -369,16 +379,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797584898,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Anthropic yuzlab potentsial biologik sun'iy intellekt kashfiyotlarini ochib berdi",
-   "summary": "Texnologiya giganti olimlarga o'z topilmalarini o'rganish uchun 100 million dollargacha grantlar taklif qilmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797577564,
    "date": "2026-12-18"
   },
   {
