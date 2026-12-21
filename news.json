@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-21 01:57 UTC",
+ "updated": "2026-12-21 08:44 UTC",
  "items": [
+  {
+   "title": "Ukraina Putinning Qrim ko'prigiga qilingan yangi zarbalar temir yo'l qatnovini to'xtatib qo'yganini aytdi",
+   "summary": "Rasmiylar inshootni shikastlanganligini tekshirib ko'rishlari sababli ko'prik bo'ylab xizmatlar to'xtatildi.",
+   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797834754,
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Professional va intizomli Angliya aynan kerakli narsa edi - Agnew",
+   "summary": "Jonathan Agnewning yozishicha, Stiven Fleming va Jo Rut Angliya Janubiy Afrika ustidan qozonilgan birinchi Test g'alabasida umid qilgan professional va intizomli o'yinni namoyish etishdi.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797834225,
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Four Seasons guruhining solisti Frenki Valli 92 yoshida vafot etdi",
+   "summary": "Amerikalik qo'shiqchi 60-70-yillarda shuhrat qozongan va \"Oh What a Night\" va \"Can't Take My Eyes Of You\" kabi xitlari bilan tanilgan.",
+   "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797831300,
+   "date": "2026-12-21"
+  },
+  {
+   "title": "\"Four Seasons\" guruhining solisti va \"Jersey Boys\" myuziklining ilhomlantiruvchisi Frenki Valli 92 yoshida vafot etdi",
+   "summary": "Nyuarklik Frenki Valli 92 yoshida vafot etdi. The Four Seasons guruhining solisti bo'lgan u 1960-yillarda o'nlab xit qo'shiqlarni yozib olgan va Brodveydagi \"Jersey Boys\" myuzikliga ilhom bergan.",
+   "link": "https://www.npr.org/2026/12/21/847583087/frankie-valli-the-four-seasons-obituary",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797830731,
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Yevropalik tergovchilar Serbiyaga halokatli portlash sababini aniqlashda yordam berishadi",
+   "summary": "Eurojust jamoasi mahalliy prokurorlarga Yevropaning boshqa joylaridan qilingan shubhali sabotaj va dron hujumlarini taqqoslashda yordam beradi.",
+   "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797830099,
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Frenki Valli: Eng yuqori cho'qqiga ko'tarilgan \"Four Seasons\" falsetto yulduzi",
+   "summary": "\"Four Seasons\" yulduzi \"Grease\" va \"My Eyes Adored You\" kabi xit qo'shiqlari bilan muvaffaqiyatli yakkaxon karyerasini ham boshdan kechirdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797828640,
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Bayrut markazida o'n minglab Hizbulloh tarafdorlari ommaviy norozilik namoyishi o'tkazdilar",
+   "summary": "Qurolli guruh tarafdorlarining norozilik namoyishi Livan davlati bilan so'nggi ikki o'n yillikdagi eng yomon to'qnashuv davrida bo'lib o'tdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797823239,
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Zo'rlashda ayblangan Stenford talabasi yana darsga qaytdi - kampusdagi ko'pchilik buning sababini bilishni xohlaydi",
+   "summary": "Bu AQShning yana bir elit universiteti Kornellda sodir bo'lgan voqea virusga aylanib, butun mamlakat bo'ylab kampusdagi jinsiy zo'ravonlik haqidagi muhokamani qayta avj oldirishidan keyin yuz berdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797821327,
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Yorliqlarni saqlang va darhol soting - keraksiz Rojdestvo sovg'alaridan qanday qilib pul ishlash mumkin",
+   "summary": "Yorliqlarni butunligicha saqlashdan tortib, onlayn firibgarlardan qochishgacha, mutaxassislar o'z maslahatlari bilan o'rtoqlashadilar.",
+   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797813794,
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Giyohvand moddalarni olib yuradigan dronlar Hindistonning Panjob viloyatini qo'rquv va giyohvandlik girdobiga solib qo'ydi",
+   "summary": "Dronlar Pokistondan chegaradan geroin olib o'tayotgan bir paytda, Hindistonning Panjob shtatidagi oilalar farzandlarini giyohvand moddalarning haddan tashqari dozasi tufayli yo'qotmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797811942,
+   "date": "2026-12-21"
+  },
   {
    "title": "Yangi so'rovda ko'plab amerikaliklar sun'iy intellektga qarshi chiqishmoqda; Timoti Chalamet ular bilan birga",
    "summary": "Aktyor Saturday Night Live dasturida sun'iy intellekt to'siqlarini talab qildi. Yakshanba kuni Washington Post va Ipsos tomonidan o'tkazilgan so'rov natijalariga ko'ra, amerikaliklarning 70 foizi sun'iy intellekt qiyomatga olib kelishi mumkinligiga ishonishadi.",
@@ -42,33 +142,23 @@
    "date": "2026-12-20"
   },
   {
-   "title": "Ukraina Putinning Qrim ko'prigiga qilingan yangi zarbalar temir yo'l qatnovini to'xtatib qo'yganini aytdi",
-   "summary": "Rasmiylar inshootni shikastlanganligini tekshirib ko'rishlari sababli ko'prik bo'ylab xizmatlar to'xtatildi.",
-   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797805155,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "\"Manchester Yunayted\" eng past cho'qqiga chiqdi, ammo Pochettino vaqtinchalik \"falokat\"ga duch keldi",
-   "summary": "Bosh murabbiy Maurisio Pochettino va sardor Bruno Fernandes \"Manchester Yunayted\" Rojdestvo kunini birinchi marta oliy ligada eng quyi pog'onada o'tkazsa ham, ligaga tushib ketmasligiga ishonishmoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+   "title": "Greaves qaytishi va Littlerning g'alabalari bilan tarixga kirdi",
+   "summary": "Bo Grivz ajoyib tarzda qaytdi va PDC Jahon chempionatida uchinchi raundga chiqqan ikkinchi ayol bo'ldi, himoyachi chempion Lyuk Littler esa uchinchi raund uchun kurashni davom ettirmoqda.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1797800679,
+   "ts": 1797802426,
    "date": "2026-12-20"
   },
   {
-   "title": "\"Arsenal\" beshta gol farqi bilan g'alaba qozonib, \"Manchester Yunayted\"ni Rojdestvoda eng past pog'onada qoldirdi",
-   "summary": "Amaldagi chempion \"Arsenal\" \"Manchester Yunayted\" ustidan 3:2 hisobida g'alaba qozonib, Premer-liga peshqadamligidagi olti ochkolik ustunligini tikladi va Maurisio Pochettino jamoasini Rojdestvoda eng past pog'onada qoldirdi.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+   "title": "\"Dunesday\" filmi dam olish kunlari AQSh kassa rekordini yangilashga yordam berdi, unda 465 million dollar yig'ildi",
+   "summary": "\"Qasoskorlar: Qiyomat\" va \"Dune: Uchinchi qism\" filmlari Disney filmining yomon sharhlariga qaramay, AQSh va Kanadada kinoteatr chiptalari savdosining katta qismini tashkil qilish uchun birlashadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Sport",
+   "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1797797001,
+   "ts": 1797797113,
    "date": "2026-12-20"
   },
   {
@@ -79,36 +169,6 @@
    "cat": "Sport",
    "source": "BBC",
    "ts": 1797792832,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "AQShda bo'ron Rojdestvo sayohatlarida \"muammolar\" keltirib chiqaradi",
-   "summary": "Ba'zilar uchun bu oq Rojdestvo bo'ladi, ammo bu haftagi bo'ron sayohatlarda tartibsizliklarni keltirib chiqarishi mumkin.",
-   "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797790830,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Bayrut markazida o'n minglab Hizbulloh tarafdorlari ommaviy norozilik namoyishi o'tkazdilar",
-   "summary": "Qurolli guruh tarafdorlarining norozilik namoyishi Livan davlati bilan so'nggi ikki o'n yillikdagi eng yomon to'qnashuv davrida bo'lib o'tdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797789428,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Birinchi xonim Melaniya Tramp respublikachi Epsteinning ayblovlarini \"yolg'on\" deb atadi",
-   "summary": "Tomas Massi yakshanba kuni birinchi xonimning so'zlarini siyosiy \"chalg'ituvchi\" deb atab, o'z fikridan qaytmadi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797786748,
    "date": "2026-12-20"
   },
   {
@@ -146,7 +206,7 @@
    "summary": "Leo bu fikrlarini haftalik yakshanba kuni peshindagi duosining oxirida, hafta oxirida Vatikanning Rojdestvo bayramini nishonlashdan oldingi so'nggi duosi oxirida bildirdi.",
    "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797775960,
    "date": "2026-12-20"
@@ -179,16 +239,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797768175,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Isroil bosh vaziri Eysenkot norozilik namoyishlari zo'ravonlikka aylanib borayotgan bir paytda hukumat \"taslim bo'lmasligini\" aytdi",
-   "summary": "Tel-Avivda minglab odamlar sobiq bosh vazir Benyamin Netanyaxuning chaqiriqlaridan so'ng ko'chalarga chiqishdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797765262,
    "date": "2026-12-20"
   },
   {
@@ -232,16 +282,6 @@
    "date": "2026-12-20"
   },
   {
-   "title": "Serbiya zavoddagi portlashni tekshirish uchun xalqaro yordam so'ramoqda",
-   "summary": "Serbiya 16 kishining o'limiga sabab bo'lgan portlashning biron bir sababini istisno qilmayotganini aytmoqda, AQSh rasmiylari esa bu portlashda Rossiya josuslarini ayblamoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797732053,
-   "date": "2026-12-20"
-  },
-  {
    "title": "Men sun'iy intellekt botidan telefon qo'ng'iroqlarimni amalga oshirishini so'radim. Mana nima bo'ldi",
    "summary": "Sun'iy intellekt robotlari millionlab odamlar nomidan telefon qo'ng'iroqlarini amalga oshirmoqda - ammo bu haqda ogohlantirish bor.",
    "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
@@ -282,16 +322,6 @@
    "date": "2026-12-19"
   },
   {
-   "title": "AQShning Isroilga 6 milliard dollarlik qurol yetkazib berish rejasi demokratlarning yuqori lavozimli a'zosini \"g'azablantirdi\".",
-   "summary": "AQSh Davlat departamenti to'rtta ittifoqdoshiga 7,8 milliard dollar (6,1 milliard funt sterling) miqdorida qurol sotishini ma'lum qildi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797707558,
-   "date": "2026-12-19"
-  },
-  {
    "title": "Nike qayerda xato qildi? Chakana savdo bo'yicha tahlilchi Mett Pauell qanday qilib o'z o'rnini yo'qotgani haqida",
    "summary": "Nike bir vaqtlar yuksalib ketdi, ammo endi o'z o'rnini yo'qotdi. NPR muxbiri Alina Selyux Spurwink River kompaniyasining chakana savdo bo'yicha tahlilchisi Mett Pauell bilan krossovka kompaniyasi qayerda xato qilgani haqida suhbatlashdi.",
    "link": "https://www.npr.org/2026/12/19/nx-s1-6083869/where-did-nike-go-wrong-retail-analyst-matt-powell-on-how-it-lost-its-footing",
@@ -299,16 +329,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797683850,
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Bu beva ayollar deyarli hamma narsasini yo'qotishdi. Ular boshqalar bilan hech qachon bunday bo'lmasligini ta'minlashni xohlashadi",
-   "summary": "Keniya kabi ko'plab mamlakatlarda, erini yo'qotgan ayol ham mol-mulkini yo'qotishi va boshqa adolatsizliklarga duch kelishi mumkin. Endi mulksiz beva ayollarning huquqlarini himoya qilish kampaniyasi olib borilmoqda.",
-   "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797681489,
    "date": "2026-12-19"
   },
   {
@@ -359,26 +379,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797602507,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Regulyatorning ta'kidlashicha, qurilish firmalari karteli maktablar va kasalxonalar uchun ortiqcha haq oladi",
-   "summary": "Raqobat va bozorlar boshqarmasi qurilish sohasidagi noqonuniy kartel davlat loyihalari uchun tenderlarni soxtalashtirganini aniqladi.",
-   "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797596442,
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Grand Theft Auto VI versiyasi Buyuk Britaniyadagi chakana savdoni oshirdi",
-   "summary": "Qora juma chegirmalari ham talabni oshirishga yordam berdi va savdo hajmi noyabr oyida oldingi oyga nisbatan 0,3% ga oshdi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797589736,
    "date": "2026-12-18"
   },
   {
