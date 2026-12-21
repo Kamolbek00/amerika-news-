@@ -1,14 +1,24 @@
 {
- "updated": "2026-12-20 22:54 UTC",
+ "updated": "2026-12-21 01:57 UTC",
  "items": [
   {
-   "title": "Kunning eng yaxshi o'yini",
-   "summary": "To'rtta o'yin, jumladan, ikkinchi o'rindagi \"Manchester Yunayted\"ning liga peshqadami \"Arsenal\"ga qarshi safari.",
-   "link": "https://www.bbc.co.uk/iplayer/episode/m0035xqv?at_medium=RSS&at_campaign=rss",
+   "title": "Yangi so'rovda ko'plab amerikaliklar sun'iy intellektga qarshi chiqishmoqda; Timoti Chalamet ular bilan birga",
+   "summary": "Aktyor Saturday Night Live dasturida sun'iy intellekt to'siqlarini talab qildi. Yakshanba kuni Washington Post va Ipsos tomonidan o'tkazilgan so'rov natijalariga ko'ra, amerikaliklarning 70 foizi sun'iy intellekt qiyomatga olib kelishi mumkinligiga ishonishadi.",
+   "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797811735,
+   "date": "2026-12-20"
+  },
+  {
+   "title": "\"Ipsvich\" bosh murabbiyi O'Nil olti oydan so'ng ishdan bo'shatildi",
+   "summary": "\"Ipswich Town\" bosh murabbiyi Gari O'Nilni atigi olti oylik faoliyatidan so'ng, Premer-ligada ikkinchi o'rinda turganidan so'ng ishdan bo'shatdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1797807915,
+   "ts": 1797807298,
    "date": "2026-12-20"
   },
   {
@@ -146,7 +156,7 @@
    "summary": "Yakshanba kuni Livanning Hizbulloh jangari guruhining minglab tarafdorlari Bayrutda bir necha hafta ichida eng yirik hukumatga qarshi namoyishlarni o'tkazdilar, chunki ikki tomon o'rtasidagi hokimiyat uchun kurash kuchayib bormoqda.",
    "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797774094,
    "date": "2026-12-20"
@@ -310,16 +320,6 @@
    "source": "NPR",
    "ts": 1797674400,
    "date": "2026-12-19"
-  },
-  {
-   "title": "Italiyada tinchlik faollarining yangi avlodi Yevropa mamlakatlari qayta qurollanayotgan bir paytda orqaga chekinmoqda",
-   "summary": "Yevropa Rossiyaning Ukrainadagi urushiga javoban qayta qurollanayotgan bir paytda, italiyalik tinchlik faollarining yangi avlodi yosh yigitlarni vijdonan harbiy xizmatdan voz kechishga undab, jang qilishdan bosh tortayotganini e'lon qilmoqda.",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797637917,
-   "date": "2026-12-18"
   },
   {
    "title": "007 qaytadi - Jeyms Bond o'yinining davomi ustida ish olib borilayotgani ma'lum bo'ldi",
