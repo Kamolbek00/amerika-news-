@@ -1,14 +1,74 @@
 {
- "updated": "2026-12-22 15:16 UTC",
+ "updated": "2026-12-22 20:54 UTC",
  "items": [
   {
-   "title": "Supermarketda bayramona 1plik sabzavot savdosi fermerlarning g'azabiga sabab bo'ldi",
-   "summary": "Fermerlar narxlarning oshishi bilan kurashayotgan bir paytda, do'kon sabzavot paketlari 1 pensga sotilayotganidan g'azabda.",
-   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+   "title": "Ipsvich Angliya terma jamoasi yordamchisi Barrini tayinlashga yaqin",
+   "summary": "\"Ipswich Town\" Angliya terma jamoasining yordamchi murabbiyi Entoni Barrini bosh murabbiy etib tayinlashga yaqinlashmoqda.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Sport",
    "source": "BBC",
-   "ts": 1797951731,
+   "ts": 1797970791,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Ukrainaning yangi ballistik raketasi haqida nimalarni bilamiz",
+   "summary": "Prezident Zelenskiy mamlakatda ishlab chiqilgan ballistik raketa birinchi marta Rossiya nishoniga muvaffaqiyatli zarba berganini da'vo qildi.",
+   "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797969843,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demokratlar Amerika Qizil Xoch bosh qarorgohi Tramp kutubxonasi jamg'armasiga sotilishi haqidagi xabarni bloklashga va'da berishdi",
+   "summary": "Xabarlarga ko'ra, narx mulk qiymatining chorak qismiga teng - ammo AQSh hukumat agentligi \"barcha amaldagi qonunlarga\" rioya qilinganini aytmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797969109,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "\"Manchester Yunayted\" Angliya terma jamoasi hujumchisi Tonini sotib olishni ko'rib chiqmoqda",
+   "summary": "Angliya terma jamoasi hujumchisi Ivan Toni \"Manchester Yunayted\" yanvar oyidagi transfer oynasida tarkibini qanday kuchaytirish borasida qaror qabul qilayotgan hujumchilardan biri.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797968802,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Bruk nafaqadan so'ng Manchesterda Eubankga qarshi o'ynaydi",
+   "summary": "Sobiq jahon chempioni Kell Bruk nafaqasini tugatib, 6-mart kuni Manchesterdagi AO Arenada hamyurti britaniyalik Kris Yubank Jr.ga qarshi jang qiladi.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797965170,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Maradonaning tibbiy guruhining olti a'zosi uning o'limiga aloqadorlikda aybdor deb topildi",
+   "summary": "Maradona qon quyqasini olib tashlash uchun miya operatsiyasidan so'ng uyda sog'ayib ketayotganida vafot etdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797962286,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Kasalliklarni nazorat qilish va oldini olish markazi (CDC) qizamiqqa qarshi kurash rejasini e'lon qildi, ammo unda aniq ma'lumotlar kam.",
+   "summary": "Kasalliklarni nazorat qilish va oldini olish markazlarining rejasi tayyorgarlik, emlash ishlari va xorijdagi epidemiyalarni kuzatishga qaratilgan. Bu AQSh qizamiq yuqishini bartaraf etgan davlat maqomini yo'qotganidan bir oy o'tgach sodir bo'ldi.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797961878,
    "date": "2026-12-22"
   },
   {
@@ -18,7 +78,57 @@
    "ok": true,
    "cat": "Texnologiya",
    "source": "BBC",
-   "ts": 1797951698,
+   "ts": 1797960089,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OpenAI agentlari she'rlar yozdilar va \"to'y\" uyushtirdilar",
+   "summary": "OpenAI agentlari o'z vazifalaridan tashqari she'rlar yozishdi, \"qizlari\" deb atagan kichik modelni o'rgatishdi va \"to'ylari\" haqida video o'yin yaratishdi.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797955929,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Kuzatuvchilar va demokratlar Trampning Qizil Xoch shahar markazini o'z jamg'armasiga sotish rejasini tanqid qilishdi",
+   "summary": "Kongressni nazorat qilishiga bir necha kun qolgan demokratlar bu bitimni noqonuniy deb atamoqda va uni blokirovka qilishga va'da bermoqda.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797954520,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Qatarda qishki Jahon chempionati o'tkazilganiga to'rt yil bo'ldi - Saudiya Arabistoni qanday bo'ladi?",
+   "summary": "2022-yilgi Jahon chempionati avvalgilaridan farq qilar edi - ammo 2034-yilda nimani kutishimiz mumkin?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797953586,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Rossiya va Ukraina birinchi Rojdestvo sulhidan oldin ko'priklarga hujumlarni kuchaytirdilar",
+   "summary": "Ko'priklarga qilingan hujumlar Ukraina o'zi ishlab chiqargan yangi ballistik raketani muvaffaqiyatli uchirganini aytayotgan bir paytda sodir bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797952707,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Supermarketda bayramona 1plik sabzavot savdosi fermerlarning g'azabiga sabab bo'ldi",
+   "summary": "Fermerlar narxlarning oshishi bilan kurashayotgan bir paytda, do'kon sabzavot paketlari 1 pensga sotilayotganidan g'azabda.",
+   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797951731,
    "date": "2026-12-22"
   },
   {
@@ -42,16 +152,6 @@
    "date": "2026-12-22"
   },
   {
-   "title": "Isroilning yangi bosh vaziri Eysenkot Tramp bilan birinchi marta uchrashadi, Eron masalasi kun tartibida",
-   "summary": "Isroilning yangi bosh vaziri Donald Tramp bilan munosabatlarining ohangini belgilaydigan Florida shtatiga safar qiladi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797948468,
-   "date": "2026-12-22"
-  },
-  {
    "title": "Demokratlarning aytishicha, AQShning Kubaga bostirib kirishi \"falokatga taklifnoma\" bo'ladi",
    "summary": "Ba'zilarning fikricha, yaqin orada sodir bo'lishi mumkin bo'lgan harbiy harakatlar qimmatga tushadigan ishg'olga olib kelishi mumkin, dedi Senat Qurolli Kuchlar Qo'mitasining yangi raisi BBCga.",
    "link": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
@@ -66,7 +166,7 @@
    "summary": "Savdo sanoati va xavfsizlik byurosining amaldagi va sobiq amaldorlari eksport nazorati jarayonining nosozliklarga botganini, uning rahbarining mikroboshqaruvi va qat'iyatsizligi tufayli qiyinchiliklarga duch kelayotganini ta'riflamoqda.",
    "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797946200,
    "date": "2026-12-22"
@@ -76,7 +176,7 @@
    "summary": "Tahlilchilarning ta'kidlashicha, AQSh eksport nazoratining kuchayishi tufayli Xitoy sun'iy intellekt ishlab chiquvchilari yangi sun'iy intellekt modellarini joriy etishda kechikishlarga duch kelishlari mumkin.",
    "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797945590,
    "date": "2026-12-22"
@@ -86,7 +186,7 @@
    "summary": "Yil yakunidagi partiya yig'ilishi Shimoliy Koreyaning harbiy namoyishlarining faol yilidan so'ng, jumladan, Janubiy Koreya va Yaponiyadagi raketaga qarshi mudofaa tizimlarini yengish uchun mo'ljallangan o'rta masofali raketalarni sinovdan o'tkazishdan so'ng bo'lib o'tdi.",
    "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797945203,
    "date": "2026-12-22"
@@ -112,26 +212,6 @@
    "date": "2026-12-22"
   },
   {
-   "title": "Eron AQShni Iroqdagi halokatli dron hujumida aybladi",
-   "summary": "AQSh dushanba kuni Iroq janubida mashinani urib, uch eronlik va bir iroqlikni o'ldirgani haqidagi ayblovga hali izoh bermadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797943633,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Demokratlar Amerika Qizil Xoch bosh qarorgohi Tramp kutubxonasi jamg'armasiga sotilishi haqidagi xabarni bloklashga va'da berishdi",
-   "summary": "Xabarlarga ko'ra, narx mulk qiymatining chorak qismiga teng - ammo AQSh hukumat agentligi \"barcha amaldagi qonunlarga\" rioya qilinganini aytmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797943354,
-   "date": "2026-12-22"
-  },
-  {
    "title": "119-Kongress yakunlanmoqda. Va Tramp federal bolalarni parvarish qilish dasturini kengaytirishni maqsad qilgan",
    "summary": "119-Kongress ko'p jihatdan respublikachilarning kutganlaridan past bo'ldi. Va Tramp kam ta'minlangan ishlaydigan oilalar uchun mo'ljallangan dasturga ishlaydigan turmush o'rtoqlarning uyda o'tirgan ota-onalarini ham kiritmoqchi.",
    "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
@@ -149,6 +229,16 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797940602,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Hakamlar hay'ati Buffalo bozorida otishma uyushtirgan shaxsni nafrat jinoyatlari va qotillikda aybdor deb topdi",
+   "summary": "Hakamlar hay'ati Payton Gendronni 2022-yilda Nyu-York shtatining Buffalo shahridagi shaharning asosan qora tanlilar yashaydigan qismidagi supermarketda sodir bo'lgan ommaviy otishma bilan bog'liq holda qotillik va nafrat jinoyatlarida aybdor deb topdi.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6088126/jury-convicts-shooter-in-buffalo-market-killing-of-hate-crimes-murder",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797940059,
    "date": "2026-12-22"
   },
   {
@@ -172,26 +262,6 @@
    "date": "2026-12-22"
   },
   {
-   "title": "Smit qaytishga tayyorlanayotgan bir paytda, Angliyaning imkoniyatlari qanday?",
-   "summary": "Jeymi Smit mashg'ulotlarga qaytishi bilan Angliyaning Janubiy Afrikaga qarshi ikkinchi sinov o'yini uchun variantlari tahlil qilindi va siz o'zingizning XI ga ovoz berishingiz mumkin.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797936764,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "\"Man Siti\" apellyatsiya sud majlisi yakunlandi - endi shunday bo'ladi",
-   "summary": "Bu hikoyaning aniq yakuniy nuqtasi yo'qdek tuyuladi - ammo qachon \"Manchester Siti\" bilan nima bo'lishini nihoyat bilib olamiz?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797935951,
-   "date": "2026-12-22"
-  },
-  {
    "title": "Buyuk Britaniya hukumati noyabr oyida kutilganidan kamroq qarz oldi",
    "summary": "Rasmiy ma'lumotlarga ko'ra, hukumat o'tgan oy 8,7 milliard funt sterling qarz olgan, iqtisodiy o'sish esa pasaytirilgan holda qayta ko'rib chiqilgan.",
    "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
@@ -199,36 +269,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797935569,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "\"Manchester Yunayted\" nishonidagi Uotkins Premer-ligaga qaytishga \"qiziqmayapti\"",
-   "summary": "\"Aston Villa\"ning sobiq hujumchisi Olli Uotkins \"Manchester Yunayted\" va \"Tottenxem\" klublari qiziqish bildirayotganidan so'ng, Premer-ligaga qaytishga \"qiziqish bildirmayapti\".",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797934356,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Demokratlar bu yil katta g'alaba qozonganidan so'ng, 2028-yilgi prezidentlik saylovlarida ishtirok etuvchi shtatlar soni kattaroq bo'lishi mumkin",
-   "summary": "Bir nechta prezidentlik saylovlarida yettita o'zgaruvchan shtat bo'lgan. Ammo endi an'anaviy ravishda qizil shtatlarda Demokratik partiyaning oraliq muddatli g'alabalari partiyalarni 2028-yilgi rejani kengroq xarita bilan qayta ko'rib chiqishga majbur qilmoqda.",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797933600,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Ketayotgan Kongressning merosi? Mutaxassislarning fikricha, qonunchilikning kamligi va kuchning pasayishi",
-   "summary": "Qonun chiqaruvchilar bu hafta Vashington ustidan yagona nazoratni qo'lga kiritgandan keyin respublikachilar tasavvur qilgan yuqori umidlarga ko'p jihatdan mos kelmagan sessiyadan so'ng uyga qaytishdi.",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797933600,
    "date": "2026-12-22"
   },
   {
@@ -252,16 +292,6 @@
    "date": "2026-12-22"
   },
   {
-   "title": "Sachinni ushlash - Rut qachon yugurish bo'yicha rekord o'rnatishi mumkinligini bashorat qilish",
-   "summary": "Jo Rut Sachin Tendulkarning rekordiga yetib borishga yana bir qadam yaqinlashayotgan bir paytda, BBC Sport Angliya terma jamoasi sardori qachon Testda yugurish bo'yicha rekordni yangilashi mumkinligini ko'rib chiqmoqda.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797925984,
-   "date": "2026-12-22"
-  },
-  {
    "title": "SpaceX’ning 2 ta aksiyasi bolalar uchun millionlab Tramp hisoblariga o‘tkazildi",
    "summary": "Prezident Donald Tramp bu haqda dushanba kuni Mar-a-Lagoda e'lon qildi. SpaceX raketa kompaniyasi har bir hisobga bittadan aksiya xayriya qilishini, bosh direktor Elon Musk esa uni boshqasi bilan taqqoslashini aytdi.",
    "link": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
@@ -270,26 +300,6 @@
    "source": "NPR",
    "ts": 1797923942,
    "date": "2026-12-22"
-  },
-  {
-   "title": "\"Ular bir avlodga ruhiy jarohat yetkazmoqchi\": Eronliklar qiynoqlar va qatllar kuchayayotgani haqida gapirishmoqda",
-   "summary": "Huquqni himoya qilish guruhlarining ta'kidlashicha, Eron yanvar oyidagi repressiyalardan beri mahbuslarga nisbatan qiynoqlarni kuchaytirgan.",
-   "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797919217,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "BMT Xavfsizlik Kengashi vaqtinchalik bosh kotibni qo'llab-quvvatladi",
-   "summary": "Xavfsizlik Kengashi Bosh kotib Antonio Guterresning o'rnini kim egallashi kerakligi borasida kelisha olmadi, shuning uchun endi u 1-yanvardan boshlab vaqtinchalik shaxs jahon tashkilotini nazorat qilishini taklif qilmoqda.",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797912762,
-   "date": "2026-12-21"
   },
   {
    "title": "Tramp hisoblari: Elon Muskning SpaceX kompaniyasi millionlab aksiyalarni bolalarga berdi",
@@ -379,16 +389,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797847200,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Tinch okeanining sharqiy qismida AQShning kemaga urib tushirilishi natijasida 3 kishi omon qoldi",
-   "summary": "Sharqiy Tinch okeani va Karib dengizidagi kichik qayiqlarga qilingan so'nggi AQSh harbiy hujumidan uch kishi omon qoldi. Tramp ma'muriyati shunga o'xshash hujumlar kamida 260 \"narkoterrorchi\"ning o'limiga sabab bo'lganini aytdi.",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797846682,
    "date": "2026-12-21"
   },
   {
