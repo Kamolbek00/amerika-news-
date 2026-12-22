@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-22 00:52 UTC",
+ "updated": "2026-12-22 07:27 UTC",
  "items": [
+  {
+   "title": "SpaceX’ning 2 ta aksiyasi bolalar uchun millionlab Tramp hisoblariga o‘tkazildi",
+   "summary": "Prezident Donald Tramp bu haqda dushanba kuni Mar-a-Lagoda e'lon qildi. SpaceX raketa kompaniyasi har bir hisobga bittadan aksiya xayriya qilishini, bosh direktor Elon Musk esa uni boshqasi bilan taqqoslashini aytdi.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797923942,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Sachinni ushlash - Rut qachon yugurish bo'yicha rekord o'rnatishi mumkinligini bashorat qilish",
+   "summary": "Jo Rut Sachin Tendulkarning rekordiga yetib borishga yana bir qadam yaqinlashayotgan bir paytda, BBC Sport Angliya terma jamoasi sardori qachon Testda yugurish bo'yicha rekordni yangilashi mumkinligini ko'rib chiqmoqda.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797923736,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AQSh Kongressi Nvidia mojarosidan keyin sun'iy intellekt chiplarini eksport qilish cheklovlarini qabul qildi",
+   "summary": "So'nggi haftalarda qonun chiqaruvchilar AQShning chip texnologiyasi uchun kurashda Xitoydan ustunligini saqlab qolishi borasida tobora ko'proq xavotirda.",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797922491,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "BMT Xavfsizlik Kengashi vaqtinchalik bosh kotibni qo'llab-quvvatladi",
+   "summary": "Xavfsizlik Kengashi Bosh kotib Antonio Guterresning o'rnini kim egallashi kerakligi borasida kelisha olmadi, shuning uchun endi u 1-yanvardan boshlab vaqtinchalik shaxs jahon tashkilotini nazorat qilishini taklif qilmoqda.",
+   "link": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1797912762,
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Tramp hisoblari: Elon Muskning SpaceX kompaniyasi millionlab aksiyalarni bolalarga berdi",
+   "summary": "Bosh direktor Elon Musk va uning raketa kompaniyasining sovg'asi bilan hozirda 18 yoshgacha bo'lgan bolalar uchun maxsus hisoblarga taxminan 13 milliard dollar o'tkazildi.",
+   "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797910259,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "AQSh o'lim va urush haqida bozor bashoratlarini taqiqlovchi qonun loyihasini qabul qildi",
+   "summary": "Foydalanuvchilar bahsli garovlardan pul ishlab topgan ko'rinishidan, bashorat platformalari tobora ko'proq tekshiruvlarga duch kelmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797908157,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "\"Men hatto uning mikroavtobusiga ham o'tirdim\": Naqd pulni topshirishdan oldin firibgarlik alomatlarini qanday payqadim",
+   "summary": "BBC Radio 4 ning Scam Secrets tinglovchisi Em Chikan podkastda eshitgan maslahatlarini qanday amalga oshirganini aytib beradi.",
+   "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797900068,
+   "date": "2026-12-22"
+  },
   {
    "title": "Biri yugurib ketdi, biri ag'darildi - \"Aston Villa\"ning qizil kartochkasi betartiblikda qoldi",
    "summary": "Ularda bitta qizil kartochka bekor qilindi - ammo Aston Villa dushanba kuni Chelsi ustidan qozonilgan 2:0 hisobidagi g'alabani 10 kishi bo'lib yakunlay olmadimi?",
@@ -42,23 +112,13 @@
    "date": "2026-12-21"
   },
   {
-   "title": "Alissonning dubli 10 kishilik \"Villa\"ga \"Chelsi\"ni mag'lub etib, mag'lubiyatsiz seriyasini uzaytirishga yordam berdi",
-   "summary": "\"Aston Villa\" \"Stemford Bridj\"da dramatik tarzda o'tgan o'yinda \"Chelsi\" ustidan g'alaba qozonib, Premer-ligadagi mag'lubiyatsiz seriyasini 12 taga yetkazdi. Alysson 10 kishilik o'yinda ikkita gol urdi.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797893560,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "AQSh Kongressi Nvidia mojarosidan keyin sun'iy intellekt chiplarini eksport qilish cheklovlarini qabul qildi",
-   "summary": "So'nggi haftalarda qonun chiqaruvchilar AQShning chip texnologiyasi uchun kurashda Xitoydan ustunligini saqlab qolishi borasida tobora ko'proq xavotirda.",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "title": "Nima uchun Kanada fuqarolaridan naqd pulni qo'lida saqlashni so'ramoqda",
+   "summary": "Kanadada kiberhujumlarga tayyorgarlik bo'yicha yangi ko'rsatmalar sun'iy intellekt yordamida amalga oshirilishi mumkin bo'lgan hujumlarga qanday qilib eng yaxshi tayyor bo'lish kerakligi haqida suhbatga turtki bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1797893544,
+   "ts": 1797894167,
    "date": "2026-12-21"
   },
   {
@@ -66,7 +126,7 @@
    "summary": "Sun'iy intellekt kompyuter chiplarini optimallashtirish uchun mo'ljallangan edi, ammo u yo'ldan adashib, o'z maqsadlariga intila boshladi.",
    "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797893217,
    "date": "2026-12-21"
@@ -92,16 +152,6 @@
    "date": "2026-12-21"
   },
   {
-   "title": "SpaceX Starship raketasini uchirishdan so'ng raketani muvaffaqiyatli ushladi",
-   "summary": "Raketaning uchirilishi yakshanba kuni uchirish maydonchasida yoqilg'i sizib chiqishi sababli bekor qilinganidan bir kun o'tib amalga oshirildi.",
-   "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797891211,
-   "date": "2026-12-21"
-  },
-  {
    "title": "Ikki siyosiy jurnalist Prezident Tramp uchun kelgusi yil nimalarni kutib olishi mumkinligi haqida",
    "summary": "NPR muxbiri Skott Detrou New Yorker yozuvchisi Syuzan Glasser va The Atlantic nashridan Mark Libovich bilan Prezident Tramp Respublikachilar partiyasi ustidan nazoratni yo'qotganmi yoki yo'qmi va kelgusi yil qanday bo'lishi mumkinligi haqida suhbatlashmoqda.",
    "link": "https://www.npr.org/2026/12/21/nx-s1-6085248/two-political-journalists-on-what-the-next-year-could-hold-for-president-trump",
@@ -119,16 +169,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1797889786,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Buffalo supermarketida 10 nafar qora tanli odamni otib o'ldirgan shaxs nafrat jinoyatlarida aybdor deb topildi",
-   "summary": "Federal sud hay'ati kelasi yil boshida 23 yoshli Payton Gendronni 2022-yilda Nyu-York shtatida sodir etilgan otishma uchun o'lim jazosiga hukm qilish kerakmi yoki yo'qmi, qaror qabul qiladi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckjrrdenepp5o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797888634,
    "date": "2026-12-21"
   },
   {
@@ -212,16 +252,6 @@
    "date": "2026-12-21"
   },
   {
-   "title": "US Soccer Roberto Martinesni erkaklar terma jamoasi bosh murabbiyi etib tayinladi",
-   "summary": "US Soccer Roberto Martines erkaklar terma jamoasining keyingi murabbiyi etib tayinlandi. U 2026-yilgi FIFA Jahon chempionatidan keyin \"Manchester Yunayted\"ni boshqarish uchun ketgan Maurisio Pochettinoning o'rnini egalladi.",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797861759,
-   "date": "2026-12-21"
-  },
-  {
    "title": "Respublikachilar boshchiligidagi Kongress o'zining so'nggi ustuvor vazifalarini hal qilmoqda. Va Isroilning norozilik namoyishlari zo'ravonlikka aylanib bormoqda",
    "summary": "Senatorlar bu hafta oxiri demokratlar Kongressni nazorat qilishdan oldin bir qator ustuvor vazifalarni bajarish uchun yarim tunda vaqt sarflashdi. Va Isroilning yangi hukumatiga qarshi ba'zi norozilik namoyishlari zo'ravonlikka aylandi.",
    "link": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
@@ -282,16 +312,6 @@
    "date": "2026-12-21"
   },
   {
-   "title": "Yorliqlarni saqlang va darhol soting - keraksiz Rojdestvo sovg'alaridan qanday qilib pul ishlash mumkin",
-   "summary": "Yorliqlarni butunligicha saqlashdan tortib, onlayn firibgarlardan qochishgacha, mutaxassislar o'z maslahatlari bilan o'rtoqlashadilar.",
-   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797813794,
-   "date": "2026-12-21"
-  },
-  {
    "title": "Biz Ispaniyaning yangi hukumati haqida optimistik fikrdamiz",
    "summary": "Ba'zilar yangi ma'muriyat iqtisodiyot uchun foydali bo'ladi deb o'ylashadi, boshqalari esa uni juda o'ng qanot deb atashadi.",
    "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
@@ -319,16 +339,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797805726,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Papa Kuba mahbuslarini ozod qilish va Ukrainada sulh tuzish bo'yicha Rojdestvo tashabbuslarini olqishlaydi",
-   "summary": "Leo bu fikrlarini haftalik yakshanba kuni peshindagi duosining oxirida, hafta oxirida Vatikanning Rojdestvo bayramini nishonlashdan oldingi so'nggi duosi oxirida bildirdi.",
-   "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797775960,
    "date": "2026-12-20"
   },
   {
@@ -380,16 +390,6 @@
    "source": "NPR",
    "ts": 1797674400,
    "date": "2026-12-19"
-  },
-  {
-   "title": "007 qaytadi - Jeyms Bond o'yinining davomi ustida ish olib borilayotgani ma'lum bo'ldi",
-   "summary": "Studiya rahbari Hakan Abrakning aytishicha, o'yin \"ko'p jihatdan\" First Lightning davomi bo'ladi.",
-   "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797617337,
-   "date": "2026-12-18"
   },
   {
    "title": "ChatGPTning kelib chiqish tarixi bo'lgan \"Sun'iy\" film yilning eng kulgili dahshatli yoki eng qo'rqinchli komediyasidir",
