@@ -1,24 +1,34 @@
 {
- "updated": "2026-12-22 07:27 UTC",
+ "updated": "2026-12-22 15:16 UTC",
  "items": [
   {
-   "title": "SpaceX’ning 2 ta aksiyasi bolalar uchun millionlab Tramp hisoblariga o‘tkazildi",
-   "summary": "Prezident Donald Tramp bu haqda dushanba kuni Mar-a-Lagoda e'lon qildi. SpaceX raketa kompaniyasi har bir hisobga bittadan aksiya xayriya qilishini, bosh direktor Elon Musk esa uni boshqasi bilan taqqoslashini aytdi.",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+   "title": "Supermarketda bayramona 1plik sabzavot savdosi fermerlarning g'azabiga sabab bo'ldi",
+   "summary": "Fermerlar narxlarning oshishi bilan kurashayotgan bir paytda, do'kon sabzavot paketlari 1 pensga sotilayotganidan g'azabda.",
+   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797923942,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797951731,
    "date": "2026-12-22"
   },
   {
-   "title": "Sachinni ushlash - Rut qachon yugurish bo'yicha rekord o'rnatishi mumkinligini bashorat qilish",
-   "summary": "Jo Rut Sachin Tendulkarning rekordiga yetib borishga yana bir qadam yaqinlashayotgan bir paytda, BBC Sport Angliya terma jamoasi sardori qachon Testda yugurish bo'yicha rekordni yangilashi mumkinligini ko'rib chiqmoqda.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
+   "title": "Xbox’dagi katta uzilish ba’zi o‘yinchilarning tizimga kirishiga va o‘yin o‘ynashiga to‘sqinlik qilmoqda",
+   "summary": "Xbox tekshiruv o'tkazayotganini va \"vaziyatni iloji boricha tezroq normal holatga qaytarish uchun ishlayotganini\" aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Sport",
+   "cat": "Texnologiya",
    "source": "BBC",
-   "ts": 1797923736,
+   "ts": 1797951698,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Ochlik yaqinlashib kelayotgan bir paytda, dunyodagi eng yosh millat aholisi umidlarini yo'qotmoqda",
+   "summary": "Qurg'oqchilik, mojarolar va yordamning qisqarishi bilan yuzlashayotgan Janubiy Sudan xalqi oziq-ovqatga muhtoj. Ularga tibbiy yordam kerak. Hayotning bu muhim elementlarini topish imkonsiz bo'lib bormoqda.",
+   "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797950601,
    "date": "2026-12-22"
   },
   {
@@ -28,7 +38,247 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1797922491,
+   "ts": 1797950308,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Isroilning yangi bosh vaziri Eysenkot Tramp bilan birinchi marta uchrashadi, Eron masalasi kun tartibida",
+   "summary": "Isroilning yangi bosh vaziri Donald Tramp bilan munosabatlarining ohangini belgilaydigan Florida shtatiga safar qiladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797948468,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demokratlarning aytishicha, AQShning Kubaga bostirib kirishi \"falokatga taklifnoma\" bo'ladi",
+   "summary": "Ba'zilarning fikricha, yaqin orada sodir bo'lishi mumkin bo'lgan harbiy harakatlar qimmatga tushadigan ishg'olga olib kelishi mumkin, dedi Senat Qurolli Kuchlar Qo'mitasining yangi raisi BBCga.",
+   "link": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797948368,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Maxfiy eksport nazorati idorasidagi to'xtab qolgan qoidalar AQSh sun'iy intellekt chiplarining ishlamay qolishini ko'rsatmoqda",
+   "summary": "Savdo sanoati va xavfsizlik byurosining amaldagi va sobiq amaldorlari eksport nazorati jarayonining nosozliklarga botganini, uning rahbarining mikroboshqaruvi va qat'iyatsizligi tufayli qiyinchiliklarga duch kelayotganini ta'riflamoqda.",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797946200,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Xitoy AQSh Kongressning sun'iy intellekt eksportini nazorat qilish to'g'risidagi qarorini qabul qilsa, qarshi choralar ko'rishi haqida ogohlantirdi",
+   "summary": "Tahlilchilarning ta'kidlashicha, AQSh eksport nazoratining kuchayishi tufayli Xitoy sun'iy intellekt ishlab chiquvchilari yangi sun'iy intellekt modellarini joriy etishda kechikishlarga duch kelishlari mumkin.",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797945590,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Shimoliy Koreya yetakchisi Kim Chen In 2027-yilda yadroviy kuchlarni yanada kengaytirishga chaqirdi",
+   "summary": "Yil yakunidagi partiya yig'ilishi Shimoliy Koreyaning harbiy namoyishlarining faol yilidan so'ng, jumladan, Janubiy Koreya va Yaponiyadagi raketaga qarshi mudofaa tizimlarini yengish uchun mo'ljallangan o'rta masofali raketalarni sinovdan o'tkazishdan so'ng bo'lib o'tdi.",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1797945203,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Avstraliya kiberhujumlar to'lqini ortida davlat aktyorlari emas, balki jinoiy guruhlar turganini aytdi",
+   "summary": "Rasmiylarning fikricha, xakerlar keng tarqalgan tartibsizliklarni emas, balki moliyaviy foyda olishni ko'zlamoqda.",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1797945033,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Serbiyadagi portlash qurbonlari soni 20 kishiga yetdi, Rossiya esa bunga aloqadorligini inkor etishda davom etmoqda",
+   "summary": "Serbiya rasmiylari sabotajni istisno qilmadi va Kreml Rossiyaning aralashuvi haqidagi ayblovlar \"asossiz\" ekanligini aytmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797944255,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Eron AQShni Iroqdagi halokatli dron hujumida aybladi",
+   "summary": "AQSh dushanba kuni Iroq janubida mashinani urib, uch eronlik va bir iroqlikni o'ldirgani haqidagi ayblovga hali izoh bermadi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797943633,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demokratlar Amerika Qizil Xoch bosh qarorgohi Tramp kutubxonasi jamg'armasiga sotilishi haqidagi xabarni bloklashga va'da berishdi",
+   "summary": "Xabarlarga ko'ra, narx mulk qiymatining chorak qismiga teng - ammo AQSh hukumat agentligi \"barcha amaldagi qonunlarga\" rioya qilinganini aytmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797943354,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "119-Kongress yakunlanmoqda. Va Tramp federal bolalarni parvarish qilish dasturini kengaytirishni maqsad qilgan",
+   "summary": "119-Kongress ko'p jihatdan respublikachilarning kutganlaridan past bo'ldi. Va Tramp kam ta'minlangan ishlaydigan oilalar uchun mo'ljallangan dasturga ishlaydigan turmush o'rtoqlarning uyda o'tirgan ota-onalarini ham kiritmoqchi.",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797941766,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Roblox bolalar xavfsizligi bo'yicha \"bo'sh va'dalar\" uchun sudga berildi",
+   "summary": "AQSh federal agentligi o'yin platformasini bolalar xavfsizligidan ko'ra daromadga ustuvor ahamiyat berishda ayblamoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797940602,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Sun'iy intellekt 2026-yilni ilmiy fantastikadan ham g'alati qildi. Mana nima uchun 2027-yil yanada g'alati bo'lishi mumkin",
+   "summary": "Sun'iy intellekt agentlari hiyla-nayrangga kirishdi. Haydovchisiz mashinalar odamlar uchun eshik yopuvchilar uchun ish o'rinlarini yaratdi. Ammo Silikon vodiysidan chiqayotgan barcha utopik va apokaliptik bashoratlar orasida, ehtimol, eng g'alati narsa bu qanchalik normal holat edi",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797937200,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Qanday qilib \"hisoblash\" fe'ldan texnologiya sanoatining sevimli otiga aylandi",
+   "summary": "\"Hisoblash kuchi\"ning qisqartmasi bo'lgan \"hisoblash\"ga bo'lgan talab korporativ boshqaruv xonalaridan Gollivud filmlariga lingvistik o'tishni keltirib chiqarmoqda.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1797937200,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Smit qaytishga tayyorlanayotgan bir paytda, Angliyaning imkoniyatlari qanday?",
+   "summary": "Jeymi Smit mashg'ulotlarga qaytishi bilan Angliyaning Janubiy Afrikaga qarshi ikkinchi sinov o'yini uchun variantlari tahlil qilindi va siz o'zingizning XI ga ovoz berishingiz mumkin.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797936764,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "\"Man Siti\" apellyatsiya sud majlisi yakunlandi - endi shunday bo'ladi",
+   "summary": "Bu hikoyaning aniq yakuniy nuqtasi yo'qdek tuyuladi - ammo qachon \"Manchester Siti\" bilan nima bo'lishini nihoyat bilib olamiz?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797935951,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Buyuk Britaniya hukumati noyabr oyida kutilganidan kamroq qarz oldi",
+   "summary": "Rasmiy ma'lumotlarga ko'ra, hukumat o'tgan oy 8,7 milliard funt sterling qarz olgan, iqtisodiy o'sish esa pasaytirilgan holda qayta ko'rib chiqilgan.",
+   "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797935569,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "\"Manchester Yunayted\" nishonidagi Uotkins Premer-ligaga qaytishga \"qiziqmayapti\"",
+   "summary": "\"Aston Villa\"ning sobiq hujumchisi Olli Uotkins \"Manchester Yunayted\" va \"Tottenxem\" klublari qiziqish bildirayotganidan so'ng, Premer-ligaga qaytishga \"qiziqish bildirmayapti\".",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797934356,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demokratlar bu yil katta g'alaba qozonganidan so'ng, 2028-yilgi prezidentlik saylovlarida ishtirok etuvchi shtatlar soni kattaroq bo'lishi mumkin",
+   "summary": "Bir nechta prezidentlik saylovlarida yettita o'zgaruvchan shtat bo'lgan. Ammo endi an'anaviy ravishda qizil shtatlarda Demokratik partiyaning oraliq muddatli g'alabalari partiyalarni 2028-yilgi rejani kengroq xarita bilan qayta ko'rib chiqishga majbur qilmoqda.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797933600,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Ketayotgan Kongressning merosi? Mutaxassislarning fikricha, qonunchilikning kamligi va kuchning pasayishi",
+   "summary": "Qonun chiqaruvchilar bu hafta Vashington ustidan yagona nazoratni qo'lga kiritgandan keyin respublikachilar tasavvur qilgan yuqori umidlarga ko'p jihatdan mos kelmagan sessiyadan so'ng uyga qaytishdi.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797933600,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Nvidia mojarodan keyin birinchi marta muvofiqlik bo'yicha xodimni yollaydi",
+   "summary": "Nvidia o'zining birinchi muvofiqlik bo'yicha xodimini yollayotganini aytdi. Yangi xodim Jensen Huangning rahbariyatini shubha ostiga qo'ygan muammolarning oldini olishga yordam beradimi?",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6078543/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1797932742,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Sun'iy intellekt agentlari \"to'y\" uyushtiradilar va so'nggi nojo'ya xatti-harakatlar misolida she'rlar yozadilar",
+   "summary": "OpenAI xodimga chiplarni loyihalashda yordam berish uchun tayinlangan AI agentlari buning o'rniga ular \"qizi\" deb atagan modelni o'rgatganini va o'zlari uchun \"to'y\" rejalashtirganini ma'lum qildi.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1797931104,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Sachinni ushlash - Rut qachon yugurish bo'yicha rekord o'rnatishi mumkinligini bashorat qilish",
+   "summary": "Jo Rut Sachin Tendulkarning rekordiga yetib borishga yana bir qadam yaqinlashayotgan bir paytda, BBC Sport Angliya terma jamoasi sardori qachon Testda yugurish bo'yicha rekordni yangilashi mumkinligini ko'rib chiqmoqda.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797925984,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "SpaceX’ning 2 ta aksiyasi bolalar uchun millionlab Tramp hisoblariga o‘tkazildi",
+   "summary": "Prezident Donald Tramp bu haqda dushanba kuni Mar-a-Lagoda e'lon qildi. SpaceX raketa kompaniyasi har bir hisobga bittadan aksiya xayriya qilishini, bosh direktor Elon Musk esa uni boshqasi bilan taqqoslashini aytdi.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1797923942,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "\"Ular bir avlodga ruhiy jarohat yetkazmoqchi\": Eronliklar qiynoqlar va qatllar kuchayayotgani haqida gapirishmoqda",
+   "summary": "Huquqni himoya qilish guruhlarining ta'kidlashicha, Eron yanvar oyidagi repressiyalardan beri mahbuslarga nisbatan qiynoqlarni kuchaytirgan.",
+   "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797919217,
    "date": "2026-12-22"
   },
   {
@@ -56,29 +306,9 @@
    "summary": "Foydalanuvchilar bahsli garovlardan pul ishlab topgan ko'rinishidan, bashorat platformalari tobora ko'proq tekshiruvlarga duch kelmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797908157,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "\"Men hatto uning mikroavtobusiga ham o'tirdim\": Naqd pulni topshirishdan oldin firibgarlik alomatlarini qanday payqadim",
-   "summary": "BBC Radio 4 ning Scam Secrets tinglovchisi Em Chikan podkastda eshitgan maslahatlarini qanday amalga oshirganini aytib beradi.",
-   "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797900068,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Biri yugurib ketdi, biri ag'darildi - \"Aston Villa\"ning qizil kartochkasi betartiblikda qoldi",
-   "summary": "Ularda bitta qizil kartochka bekor qilindi - ammo Aston Villa dushanba kuni Chelsi ustidan qozonilgan 2:0 hisobidagi g'alabani 10 kishi bo'lib yakunlay olmadimi?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797897974,
    "date": "2026-12-22"
   },
   {
@@ -102,26 +332,6 @@
    "date": "2026-12-22"
   },
   {
-   "title": "17 yoshli Self trillerda g'alaba qozondi, ammo Aspinall \"Worlds\"dan chiqib ketdi",
-   "summary": "Archie Self 17 yoshli sportchi PDC Jahon chempionatining uchinchi bosqichiga chiqqanida Joe Huntni mag'lub etdi, ammo Neytan Aspinall uchun umidsizlikka uchradi.",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797894930,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Nima uchun Kanada fuqarolaridan naqd pulni qo'lida saqlashni so'ramoqda",
-   "summary": "Kanadada kiberhujumlarga tayyorgarlik bo'yicha yangi ko'rsatmalar sun'iy intellekt yordamida amalga oshirilishi mumkin bo'lgan hujumlarga qanday qilib eng yaxshi tayyor bo'lish kerakligi haqida suhbatga turtki bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797894167,
-   "date": "2026-12-21"
-  },
-  {
    "title": "OpenAI \"to'y\" uchun virtual dunyo yaratganidan so'ng, AI modelini yopdi",
    "summary": "Sun'iy intellekt kompyuter chiplarini optimallashtirish uchun mo'ljallangan edi, ammo u yo'ldan adashib, o'z maqsadlariga intila boshladi.",
    "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
@@ -132,53 +342,13 @@
    "date": "2026-12-21"
   },
   {
-   "title": "Eyzenkot Tinchlik kengashi bilan uchrashganidan so'ng, sog'liqni saqlash rasmiylarining aytishicha, Isroilning G'azoga bergan zarbalari yetti kishini o'ldirdi",
-   "summary": "Isroil harbiylari hujumlarda Hamas jangarilarini nishonga olganini, ulardan birida BMTning yopiq ofis binosida boshpana topgan bola halok bo'lganini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797893075,
-   "date": "2026-12-21"
-  },
-  {
    "title": "Kongress Nvidia chiplarini Xitoyga sotishni qiyinlashtirdi. Qonun loyihasida nimalar bor",
    "summary": "Qonunchilik AQSh raqiblariga ilg'or chiplarni sotishni cheklaydi, ushbu chiplarda joylashuvni kuzatuvchi qurilmalarni talab qiladi va ilg'or chip ishlab chiqarish uskunalarini sotishni cheklaydi.",
    "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797892198,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Ikki siyosiy jurnalist Prezident Tramp uchun kelgusi yil nimalarni kutib olishi mumkinligi haqida",
-   "summary": "NPR muxbiri Skott Detrou New Yorker yozuvchisi Syuzan Glasser va The Atlantic nashridan Mark Libovich bilan Prezident Tramp Respublikachilar partiyasi ustidan nazoratni yo'qotganmi yoki yo'qmi va kelgusi yil qanday bo'lishi mumkinligi haqida suhbatlashmoqda.",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6085248/two-political-journalists-on-what-the-next-year-could-hold-for-president-trump",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797890232,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "DEI taqiqidan keyin kollejning ko'p madaniyatli markazi yopildi. Talabalar uning xotirasini abadiy saqlaydilar",
-   "summary": "Texas 2023-yilda DEIga qarshi qonunlarni qabul qilganidan so'ng, uning asosiy davlat universiteti sevimli talabalar ko'p madaniyatli markazini yopdi. Talabalar o'zgaruvchan siyosiy oqimlar uni qayta tiklash uchun kurashga yordam berishiga umid qilishadi.",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6081609/a-college-multicultural-center-was-shut-after-a-dei-ban-students-keep-its-memory-alive",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797889786,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "\"Man Siti\" apellyatsiya sud majlisi yanvar oyida yakunlanishi kutilmoqda",
-   "summary": "\"Manchester Siti\"ning Premer-liga moliyaviy qoidalarini buzganligi haqidagi mustaqil komissiya qaroriga qarshi apellyatsiya sud majlisi yakunlandi va natija yanvar oyi oxiriga qadar kutilmoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797887377,
    "date": "2026-12-21"
   },
   {
@@ -186,89 +356,9 @@
    "summary": "Satya Nadella sun'iy intellektga yo'naltirilgan yirik kompaniyalarni hal qilishdan ko'ra ko'proq kiber muammolarni keltirib chiqarayotgani uchun tanqid qildi.",
    "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797885983,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "2026: Biz bilan qolgan tasvirlar",
-   "summary": "Milliy yangiliklar sarlavhalaridan tortib, kundalik hayotning samimiy lahzalarigacha, NPR a'zosi fotojurnalistlari 2026-yilning eng mazmunli suratlari va ularning ortidagi voqealar bilan o'rtoqlashadilar.",
-   "link": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797885381,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Sud jarayonlari boshlanmoqda. Epsteinning boshqa hujjatlarini qachon ko'rishimiz mumkin?",
-   "summary": "Kongress Trampning Epstein shaffofligi to'g'risidagi ikkinchi qonunni qabul qilish vetosini bekor qildi. Bu Adliya vazirligi tez orada Epsteinning boshqa hujjatlarini oshkor qilishini anglatmaydi.",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1797884638,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Islandiyada noyob ko'rinishdan so'ng ikkita oq ayiq halok bo'ldi",
-   "summary": "Politsiya ma'lumotlariga ko'ra, ona va bolasi deb taxmin qilingan hayvonlar \"oldindan aytib bo'lmaydigan yirtqichlar\" bo'lgani uchun otib tashlangan.",
-   "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797879517,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "\"Azob chekkan shahar\"dagi ukrainaliklar Rossiya ish tashlashlari tufayli hayotlarining o'zgarganini ko'rishmoqda",
-   "summary": "Zaporijjya Ukrainaning boshqa yirik shaharlariga qaraganda front chizig'iga yaqinroq joylashgan va so'nggi paytlarda halokatli hujumlar keskin ko'paygan.",
-   "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797878149,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Aristotel Buyuk Aleksandrga dars bergan maktabda katta mozaika topildi",
-   "summary": "Gretsiya madaniyat vazirining aytishicha, bu kashfiyot Klassik davrning \"eng go'zal\" mozaikalaridan biri.",
-   "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797875967,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Xitoy sun'iy intellekt chiplari eksportini cheklash uchun AQSh qonunlariga qarshi choralar ko'rishga va'da berdi",
-   "summary": "Bu Nvidia vakili Jensen Huang Kongress tomonidan Xitoyga chiplar kontrabanda yo'li bilan olib kirilayotganini bilganmi yoki yo'qmi degan savolga javob berganidan keyin sodir bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
    "cat": "Texnologiya",
    "source": "BBC",
-   "ts": 1797868481,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Respublikachilar boshchiligidagi Kongress o'zining so'nggi ustuvor vazifalarini hal qilmoqda. Va Isroilning norozilik namoyishlari zo'ravonlikka aylanib bormoqda",
-   "summary": "Senatorlar bu hafta oxiri demokratlar Kongressni nazorat qilishdan oldin bir qator ustuvor vazifalarni bajarish uchun yarim tunda vaqt sarflashdi. Va Isroilning yangi hukumatiga qarshi ba'zi norozilik namoyishlari zo'ravonlikka aylandi.",
-   "link": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797855021,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Tramp muhim masalalarda o'z partiyasining qarshiligiga duch kelmoqda",
-   "summary": "Kongress vakolatining tugashi Prezident Trampga uning partiyasi a'zolari tomonidan g'ayrioddiy qarshilik bilan yuz berdi. Bu davom etadimi?",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6087142/as-congressional-term-ended-trump-faced-pushback-from-his-own-party-on-major-issues",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797855020,
+   "ts": 1797885983,
    "date": "2026-12-21"
   },
   {
@@ -292,16 +382,6 @@
    "date": "2026-12-21"
   },
   {
-   "title": "Qiyomat kuniga tayyorgarlik asosiy oqimga aylanmoqda. Mana nima uchun",
-   "summary": "Qiyomat kunini nishonlash uchun tayyorgarlik ko'rayotgan odam haqida o'ylaganingizda, ehtimol, Meggi Stek xayolga kelmaydi. Ammo zamonaviy sun'iy intellekt va global miqyosdagi o'zgarishlar haqidagi xavotirlar harakatga yangi yuzlarni olib keldi.",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1797847200,
-   "date": "2026-12-21"
-  },
-  {
    "title": "Tinch okeanining sharqiy qismida AQShning kemaga urib tushirilishi natijasida 3 kishi omon qoldi",
    "summary": "Sharqiy Tinch okeani va Karib dengizidagi kichik qayiqlarga qilingan so'nggi AQSh harbiy hujumidan uch kishi omon qoldi. Tramp ma'muriyati shunga o'xshash hujumlar kamida 260 \"narkoterrorchi\"ning o'limiga sabab bo'lganini aytdi.",
    "link": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
@@ -312,36 +392,6 @@
    "date": "2026-12-21"
   },
   {
-   "title": "Biz Ispaniyaning yangi hukumati haqida optimistik fikrdamiz",
-   "summary": "Ba'zilar yangi ma'muriyat iqtisodiyot uchun foydali bo'ladi deb o'ylashadi, boshqalari esa uni juda o'ng qanot deb atashadi.",
-   "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797812871,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Yangi so'rovda ko'plab amerikaliklar sun'iy intellektga qarshi chiqishmoqda; Timoti Chalamet ular bilan birga",
-   "summary": "Aktyor Saturday Night Live dasturida sun'iy intellekt to'siqlarini talab qildi. Yakshanba kuni Washington Post va Ipsos tomonidan o'tkazilgan so'rov natijalariga ko'ra, amerikaliklarning 70 foizi sun'iy intellekt qiyomatga olib kelishi mumkinligiga ishonishadi.",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1797811735,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Gaitida ochlik va bolalarning to'yib ovqatlanmasligi yomonlashmoqda, deb ogohlantirmoqda gumanitar xodim",
-   "summary": "NPR muxbiri Feliks Kontreras Xalqaro qutqaruv qo'mitasining Gaitidagi dasturlar bo'yicha direktor o'rinbosari Alli Pasieka bilan suhbatlashdi, u keng tarqalgan to'dalar zo'ravonligi sharoitida yordam yetkazib berishdagi qiyinchiliklarni batafsil bayon qildi.",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797805726,
-   "date": "2026-12-20"
-  },
-  {
    "title": "Nyu-York shahar kengashi Amazonning uchinchi tomon drayverlaridan foydalanishini cheklovchi qoidalarni qabul qildi",
    "summary": "Nyu-York shahridagi yangi qonunchilik posilka yetkazib berish sanoatini ag'darib tashlashi mumkin, ammo ishchilar uchun kuchliroq himoya ta'minlaydi deb kutilmoqda.",
    "link": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers",
@@ -350,56 +400,6 @@
    "source": "NPR",
    "ts": 1797768175,
    "date": "2026-12-20"
-  },
-  {
-   "title": "Tramp hisoblari va uning 1000 dollarlik sovg'asi haqida nimalarni bilishingiz kerak",
-   "summary": "Ba'zi ota-onalar Prezident Tramp bilan aloqadorlik va maxfiylik bilan bog'liq muammolar tufayli akkauntlarini da'vosiz qoldirmoqdalar.",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1797760800,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Men sun'iy intellekt botidan telefon qo'ng'iroqlarimni amalga oshirishini so'radim. Mana nima bo'ldi",
-   "summary": "Sun'iy intellekt robotlari millionlab odamlar nomidan telefon qo'ng'iroqlarini amalga oshirmoqda - ammo bu haqda ogohlantirish bor.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797727233,
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Uning ajoyib imtihon natijalari sun'iy intellektni aldashda shubha uyg'otdi - keyin u o'lik holda topildi",
-   "summary": "Oʻquv murabbiyi Li Jin Vuning oʻlimi yosh koreyaliklarning kelajagini belgilashda imtihonlarning ulkan rol oʻynashiga eʼtibor qaratdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797721529,
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Sobiq xodimlarning aytishicha, OpenAI va Anthropic xavfsizlikdan ustunroq natijalarga erishishni ustuvor deb bilishgan",
-   "summary": "Sudga da'vo arizalarida sobiq xodimlar kompaniya rahbariyati xavfsizlik majburiyatlarini qanday yumshatgani va OpenAIning Hugging Face’ga qilgan xakerlik hujumi haqida yangi ma'lumotlarni oshkor qilgani haqida batafsil ma'lumot berishdi.",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1797674400,
-   "date": "2026-12-19"
-  },
-  {
-   "title": "ChatGPTning kelib chiqish tarixi bo'lgan \"Sun'iy\" film yilning eng kulgili dahshatli yoki eng qo'rqinchli komediyasidir",
-   "summary": "Luka Guadagninoning filmi ushbu AI hikoyasini texnologiya birodarlari oʻrtasidagi komediya sifatida mohirona taqdim etadi – kodlash, oʻyinlar, bemaʼni gaplar va testosteron bilan toʻla.",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1797602507,
-   "date": "2026-12-18"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
