@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 15:07 UTC",
+ "updated": "2026-12-23 20:41 UTC",
  "items": [
   {
    "title": "Rojdestvo sulhi arafasida Ukrainada Rossiya havo hujumlari natijasida kamida 10 kishi halok bo'ldi",
@@ -8,7 +8,117 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1798033046,
+   "ts": 1798051395,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Doumbe Polni tartibsiz vazn o'lchashda aybladi",
+   "summary": "Sedrik Dumbe Dubayda birinchi yarim og'ir vazn toifasidagi jang oldidan tortishish paytida Jeyk Polga qarshi jang o'tkazdi.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798048427,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "\"Oltin to'p\" uchun kurashda yarim yo'lda kim bor?",
+   "summary": "Mavsumning yarmini ham o'tkazdik, ammo ba'zilar 2027-yilgi \"Oltin to'p\" uchun kim da'vogar bo'lishi mumkinligi haqida o'ylashmoqda. BBC Sport da'vogarlarni ko'rib chiqmoqda.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798047927,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "O't o'chiruvchi va yo'lboshchi it boquvchi Soutar kurashmoqda",
+   "summary": "Shotlandiyalik Alan Soutar avstraliyalik Raymond Smitga qarshi besh setlik mashaqqatli jangda g'alaba qozonib, PDC Jahon chempionatining uchinchi bosqichiga yo'l oldi.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798046669,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Qor va kuchli yomg'ir Rojdestvo bayrami sayohatlarini chalkashtirib yubormoqda",
+   "summary": "Qattiq ob-havo ta'til sayohatlarini murakkablashtirmoqda, O'rta G'arbda qor bo'roni, Texasda halokatli tornado va Sharqiy Sohil bo'ylab kuchli yomg'ir yog'ishi kutilmoqda.",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798046389,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Hizbulloh tarafdorlari norozilik namoyishlari kuchaygan sari Bayrut aeroportiga kirishni to'xtatib qo'yishdi",
+   "summary": "Bayrutdagi namoyishchilar Hizbullohning qurolsizlanishiga qarshi namoyishlar kuchayib borayotgan bir paytda, yo'llarni to'sib, shahar aeroportiga kirishga xalaqit bermoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798044988,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Finlyandiya Rossiya bilan sharqiy chegarani kesib o'tgan uchuvchisiz uchish apparati urib tushirilganini ma'lum qildi",
+   "summary": "Rasmiylar obyekt uchuvchisiz samolyot yoki raketa bo'lishi mumkinligini aytishdi, ammo u Rossiyadan otilganmi yoki yo'qmi, bu haqda gapirishdan bosh tortdilar.",
+   "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798044876,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "\"U Gollivud edi\": Shou-biznes Klint Istvudning 96 yoshida vafot etganidan so'ng motam tutmoqda",
+   "summary": "Arnold Shvartsenegger taniqli aktyor va rejissyorga hurmat bajo keltirgan Gollivud yulduzlari qatorida.",
+   "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798041739,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Arteta: \"Arsenal\" Saka uchun \"xavfni minimallashtirishi\" kerak\"",
+   "summary": "Mikel Artetaning so'zlariga ko'ra, Bukayo Saka asosiy jamoaga qaytishga yaqinlashayotgan bir paytda, \"Arsenal\" \"barcha xavflarni minimallashtirishi\" kerak.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798041583,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Epstein voqeasini yoritib bergan muxbir Epstein fayllari shaffofligi to'g'risidagi qonun II ni muhokama qilmoqda",
+   "summary": "Julie K. Brownning Miami Herald gazetasidagi xabari Jeffrey Epsteinning 2019-yilda jinsiy ekspluatatsiya uchun hibsga olinishiga olib keldi. Uning so'zlariga ko'ra, Epsteinning qamoqxonada o'limi va Prezident Trampga qarshi yangi ayblovlar qo'shimcha tekshiruvga loyiq.",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798038940,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Islohotlar boshlanishi bilan uy hayvonlari egalariga veterinariya xarajatlari haqida ko'proq ma'lumot berildi",
+   "summary": "Buyuk Britaniyaning yirik veterinarlari endi keng tarqalgan davolash usullari va uy hayvonlarini parvarish qilish rejalarining aniqroq taqrizlari uchun narxlar ro'yxatini e'lon qilishlari kerak",
+   "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1798038840,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Albani shahrini o'zining ilhomiga aylantirgan roman yozuvchisi Uilyam Kennedi 98 yoshida vafot etdi",
+   "summary": "Yetti o'n yillik faoliyati davomida Uilyam Kennedi o'zining tug'ilgan shahri Albani, Nyu-Yorkni adabiy xaritaga kiritdi. \"Oyoqlar va temir o'tlar\" muallifi yozuvchilik mahoratining mustahkamligi uning shahriga asoslanganini aytdi.",
+   "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798038407,
    "date": "2026-12-23"
   },
   {
@@ -19,16 +129,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1798029377,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "\"U Gollivud edi\": Shou-biznes Klint Istvudning 96 yoshida vafot etganidan so'ng motam tutmoqda",
-   "summary": "Arnold Shvartsenegger taniqli aktyor va rejissyorga hurmat bajo keltirgan Gollivud yulduzlari qatorida.",
-   "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798029029,
    "date": "2026-12-23"
   },
   {
@@ -62,61 +162,11 @@
    "date": "2026-12-23"
   },
   {
-   "title": "Sobiq yarim himoyachi Barton garov puli rad etilgani sababli Rojdestvo uchun qamoqda",
-   "summary": "44 yoshli shaxs kelasi yili qasddan og'ir tan jarohati yetkazishda ayblanib sud qilinishi kerak.",
-   "link": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798025215,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Tramp Eyzenkot uchrashuvidan keyin Eronda keyingi harbiy harakatlar uchun darhol reja yo'qligini aytdi",
-   "summary": "AQSh prezidenti bilan ilk uchrashuvida yangi Isroil bosh vaziri Trampni \"Isroilning eng yaxshi do'sti\" deb ta'rifladi.",
-   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798023543,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Demokratlar Amerika Qizil Xoch bosh qarorgohi Tramp kutubxonasi jamg'armasiga sotilishi haqidagi xabarni bloklashga va'da berishdi",
-   "summary": "Xabarlarga ko'ra, narx mulk qiymatining chorak qismiga teng - ammo AQSh hukumat agentligi \"barcha amaldagi qonunlarga\" rioya qilinganini aytmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798023294,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Islohotlar boshlanishi bilan uy hayvonlari egalariga veterinariya xarajatlari haqida ko'proq ma'lumot berildi",
-   "summary": "Buyuk Britaniyaning yirik veterinarlari endi keng tarqalgan davolash usullari va uy hayvonlarini parvarish qilish rejalarining aniqroq taqrizlari uchun narxlar ro'yxatini e'lon qilishlari kerak",
-   "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1798022340,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Bu Rojdestvoda sun'iy intellekt bilan yaratilgan o'yinchoqlarmi? Tez emas, Santa Klaus. Mutaxassislarning aytishicha, bu yomon fikr",
-   "summary": "Yangi so'rov natijalariga ko'ra, aksariyat ota-onalar sun'iy intellekt o'yinchoqlari farzandlarining do'sti va sirdoshi ekanligini da'vo qilishdan noqulaylik sezmoqdalar. Shu bilan birga, Nyu-York va Kaliforniya shtatlari bunday o'yinchoqlar savdosini allaqachon to'xtatib qo'ygan.",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1798020000,
-   "date": "2026-12-23"
-  },
-  {
    "title": "Senatdagi demokratlar kuzatuvchi organdan Tramp davrida AQSh statistikasining yaxlitligini tekshirishni so'rashdi",
    "summary": "Tramp rasmiylari xodimlar soni va so'rovnomalarni qisqartirgandan so'ng, Senatdagi ba'zi demokratlar Hukumatning hisobdorlik idorasidan AQShdagi ish o'rinlari soni, aholini ro'yxatga olish ma'lumotlari va boshqa statistikalarning yaxlitligini ko'rib chiqishni so'rashmoqda.",
    "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1798020000,
    "date": "2026-12-23"
@@ -125,16 +175,6 @@
    "title": "Tramp Amerikada ta'limni tubdan o'zgartirdi. Yangi Kongress bu borada nima qila oladi?",
    "summary": "So'nggi ikki yil ichida federal ta'lim siyosatida nimalar sodir bo'ldi va Demokratik Kongress bu borada nima qila olishi va ba'zi hollarda qila olmasligi.",
    "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1798020000,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Tramp hukumatning nazorat idoralarini o'zgartirdi. Axloqiy guruhlar xavotir bildirmoqda",
-   "summary": "An'anaga ko'ra, partiyasiz ichki kuzatuv organlari sifatida tanilgan bosh inspektorlarning idoralari firibgarlikka qarshi himoya va federal hukumat ichidagi xabarchilar uchun boshpana bo'lib xizmat qilgan.",
-   "link": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
@@ -162,16 +202,6 @@
    "date": "2026-12-23"
   },
   {
-   "title": "Robinson deyarli nafaqaga chiqqanidan ikki yil o'tib, dunyoning eng yaxshi boulerchisi deb topildi",
-   "summary": "Seam bouler 2024-yilda Angliya terma jamoasidan chetlatildi, markaziy shartnomasini yo'qotdi va faoliyatida keskin o'zgarishni ko'rib chiqdi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798015550,
-   "date": "2026-12-23"
-  },
-  {
    "title": "Serbiya talabalar harakati Vuchichni lavozimidan chetlatganidan ikki oy o'tgach, nihoyat bosh vazir lavozimiga nomzod tanlashga kelishib oldi",
    "summary": "Serbiya Milliy bankining sobiq rahbari sifatida Deyan Šoškić talabalar ro'yxatidagi yirik davlat muassasasini boshqarish tajribasiga ega bo'lgan juda kam sonli talabalardan biridir.",
    "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
@@ -179,26 +209,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1798013026,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Singan jag' va gullab-yashnayotgan biznes - nega Pol hali ham kurashmoqda?",
-   "summary": "Rojdestvo arafasida jang qiladigan Jeyk Pol boksning eng katta qiziqishlariga sazovor bo'lgan jangchilaridan biriga aylandi, ammo Entoni Joshuadan mag'lubiyatga uchraganidan keyin uning jozibadorligi qancha qoldi?",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798010897,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "\"Biz bilan nima bo'lgan bo'lsa, bugun ham shunday bo'lishi mumkin\" - \"Manchester Yunayted\"ning quyi ligaga tushib ketish haqida ogohlantirishi",
-   "summary": "\"Manchester Yunayted\"ning 1973-74 yillardagi quyi ligaga tushib ketish kampaniyasining faxriysi Semmi Makilroy 53 yil avval qanday qilib pastga tushishni eslaydi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798009044,
    "date": "2026-12-23"
   },
   {
@@ -269,16 +279,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797981504,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Vakil Jeymi Raskin demokratlarning Qizil Xoch bosh qarorgohini sotishni to'xtatish rejasi haqida gapirdi",
-   "summary": "NPR muxbiri Juana Summers Merilend shtatidan demokrat vakil Jeymi Raskin bilan Tramp ma'muriyatining Qizil Xoch bosh qarorgohini prezident kutubxonasi jamg'armasiga sotishga roziligi haqida suhbatlashmoqda.",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797979787,
    "date": "2026-12-22"
   },
   {
