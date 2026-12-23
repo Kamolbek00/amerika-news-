@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-23 01:13 UTC",
+ "updated": "2026-12-23 07:23 UTC",
  "items": [
+  {
+   "title": "Rojdestvo sulhi arafasida Ukrainada Rossiya havo hujumlari natijasida kamida 10 kishi halok bo'ldi",
+   "summary": "Uchta 48 soatlik sulh bitimining birinchisi boshlanishidan bir necha soat oldin, ikki tomon ko'priklarga hujumlarni ham kuchaytirdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798010486,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "\"Biz bilan nima bo'lgan bo'lsa, bugun ham shunday bo'lishi mumkin\" - \"Manchester Yunayted\"ning quyi ligaga tushib ketish haqida ogohlantirishi",
+   "summary": "\"Manchester Yunayted\"ning 1973-74 yillardagi quyi ligaga tushib ketish kampaniyasining faxriysi Semmi Makilroy 53 yil avval qanday qilib pastga tushishni eslaydi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798009044,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Tramp Eyzenkot uchrashuvidan keyin Eronda keyingi harbiy harakatlar uchun darhol reja yo'qligini aytdi",
+   "summary": "AQSh prezidenti bilan ilk uchrashuvida yangi Isroil bosh vaziri Trampni \"Isroilning eng yaxshi do'sti\" deb ta'rifladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798006528,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Trampning aytishicha, u va Isroilning Eysenkoti Eronga qarshi yangi harbiy harakatlar uchun \"tezkor rejaga\" ega emaslar",
+   "summary": "Tramp bu fikrlarini Isroil Bosh vaziri Gadi Eysenkot bilan uchrashuvdan keyin bildirdi. Prezident Eron harbiy va iqtisodiy jihatdan orqada qolayotganini va yangi harakatlar kerak emasligini ta'kidladi.",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798006274,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "\"Iflos Garri\"dan million dollarlik chaqaloqqa: Klint Istvudning Gollivuddagi faoliyatidagi eng yorqin lahzalarni tomosha qiling",
+   "summary": "190 sm bo'yli Kaliforniyalik kovboy sifatida ish boshlagan Klint Istvud turli rollarni ijro etdi va ketma-ket Oskar mukofotiga sazovor bo'lgan mustaqil filmlar suratga oldi.",
+   "link": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798003275,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "\"Dunesday\" filmi pandemiyadan beri birinchi marta Gollivud kassasini 10 milliard dollardan oshirdi",
+   "summary": "Bu muhim bosqich Dune: Uchinchi qism va Qasoskorlar: Qiyomat kuni uchun rekord darajadagi dam olish kunlaridan so'ng sodir bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1797994982,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Suratlarda: Klint Istvudning ekranda va undan tashqaridagi hayoti",
+   "summary": "Uning eng mashhur filmlaridan olingan suratlarni va uni Oskardan Oq uygacha olib borgan hayotini ko'ring.",
+   "link": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797993321,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Klint Istvud: Amerika kinosining gigantiga aylangan Ismsiz odam",
+   "summary": "Istvud vestern janrining qayta tiklanishiga rahbarlik qildi va kamera ortida ham xuddi shunday muvaffaqiyatli ekanligini isbotladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797992859,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Hasina qaytishga tayyorlanayotgani sababli Hindiston-Bangladesh o'rtasidagi keskinlik kuchayib bormoqda",
+   "summary": "Hukumatga qarshi norozilik namoyishlari shafqatsizlarcha bostirilganidan so'ng surgunga ketgan sobiq bosh vazir bir necha kun ichida qaytishga va'da berdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797988737,
+   "date": "2026-12-23"
+  },
   {
    "title": "Demokratlar Amerika Qizil Xoch bosh qarorgohi Tramp kutubxonasi jamg'armasiga sotilishi haqidagi xabarni bloklashga va'da berishdi",
    "summary": "Xabarlarga ko'ra, narx mulk qiymatining chorak qismiga teng - ammo AQSh hukumat agentligi \"barcha amaldagi qonunlarga\" rioya qilinganini aytmoqda.",
@@ -12,13 +102,13 @@
    "date": "2026-12-23"
   },
   {
-   "title": "Noqulay ob-havo AQShdagi gavjum ta'til sayohatlariga tahdid solmoqda",
-   "summary": "Bu hafta AQShning katta qismiga kuchli qishki bo'ronlar yog'moqda, Rojdestvodan oldin kuchli yomg'ir va qor yog'dirmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+   "title": "Braziliyadagi Amazonkadan aloqasiz qabila paydo bo'ldi. Endi nima bo'lishi kerak?",
+   "summary": "Braziliyaning aloqasiz qabilalaridan birining paydo bo'lishi milliy siyosat borasida savollar tug'dirdi",
+   "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1797984428,
+   "ts": 1797986186,
    "date": "2026-12-23"
   },
   {
@@ -82,43 +172,13 @@
    "date": "2026-12-22"
   },
   {
-   "title": "Nima uchun hozirda AQSh va Kuba o'rtasida keskinlik yuqori?",
-   "summary": "Bir qator iqtisodiy sanksiyalar va Trampning harbiy harakatlar bilan bog'liq tahdidlarining kuchayishi Kuba bilan keskinlikni yangi cho'qqiga olib chiqdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "title": "Ipsvich Angliya terma jamoasi yordamchisi Barrini tayinlashga yaqin",
+   "summary": "\"Ipswich Town\" Angliya terma jamoasining yordamchi murabbiyi Entoni Barrini bosh murabbiy etib tayinlashga yaqinlashmoqda.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Sport",
    "source": "BBC",
-   "ts": 1797975893,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Rossiya va Ukraina birinchi Rojdestvo sulhidan oldin ko'priklarga hujumlarni kuchaytirdilar",
-   "summary": "Ko'priklarga qilingan hujumlar Ukraina o'zi ishlab chiqargan yangi ballistik raketani muvaffaqiyatli uchirganini aytayotgan bir paytda sodir bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797975123,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "SpaceX Starship raketasining tarixiy qo'shaloq ushlanishini amalga oshirdi",
-   "summary": "Starship Flight 16 ning yuqori pog'onasining ushlanishi orbital raketaning ikkala pog'onasi ham birinchi marta qo'lga olinganini anglatadi.",
-   "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797970414,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Ukrainaning yangi ballistik raketasi haqida nimalarni bilamiz",
-   "summary": "Prezident Zelenskiy mamlakatda ishlab chiqilgan ballistik raketa birinchi marta Rossiya nishoniga muvaffaqiyatli zarba berganini da'vo qildi.",
-   "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797969843,
+   "ts": 1797970791,
    "date": "2026-12-22"
   },
   {
@@ -132,16 +192,6 @@
    "date": "2026-12-22"
   },
   {
-   "title": "Maradonaning tibbiy guruhining olti a'zosi uning o'limiga aloqadorlikda aybdor deb topildi",
-   "summary": "Maradona qon quyqasini olib tashlash uchun miya operatsiyasidan so'ng uyda sog'ayib ketayotganida vafot etdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797962286,
-   "date": "2026-12-22"
-  },
-  {
    "title": "Kasalliklarni nazorat qilish va oldini olish markazi (CDC) qizamiqqa qarshi kurash rejasini e'lon qildi, ammo unda aniq ma'lumotlar kam.",
    "summary": "Kasalliklarni nazorat qilish va oldini olish markazlarining rejasi tayyorgarlik, emlash ishlari va xorijdagi epidemiyalarni kuzatishga qaratilgan. Bu AQSh qizamiq yuqishini bartaraf etgan davlat maqomini yo'qotganidan bir oy o'tgach sodir bo'ldi.",
    "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
@@ -149,16 +199,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797961878,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Yaponiya 2035-yilgi regbi bo'yicha Jahon chempionati \"Top Ligada bumga sabab bo'ladi\"",
-   "summary": "Regbi bo'yicha Jahon chempionatining 2019-yilgi musobaqadan 16 yil o'tib, Yaponiyaga qaytishi mamlakat ichki o'yinlarining o'sishiga katta turtki bo'lishini ta'kidlamoqda ariza beruvchilar rasmiylari.",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797961463,
    "date": "2026-12-22"
   },
   {
@@ -192,16 +232,6 @@
    "date": "2026-12-22"
   },
   {
-   "title": "Qatarda qishki Jahon chempionati o'tkazilganiga to'rt yil bo'ldi - Saudiya Arabistoni qanday bo'ladi?",
-   "summary": "2022-yilgi Jahon chempionati avvalgilaridan farq qilar edi - ammo 2034-yilda nimani kutishimiz mumkin?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797953586,
-   "date": "2026-12-22"
-  },
-  {
    "title": "Supermarketda bayramona 1plik sabzavot savdosi fermerlarning g'azabiga sabab bo'ldi",
    "summary": "Fermerlar narxlarning oshishi bilan kurashayotgan bir paytda, do'kon sabzavot paketlari 1 pensga sotilayotganidan g'azabda.",
    "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
@@ -216,7 +246,7 @@
    "summary": "Qurg'oqchilik, mojarolar va yordamning qisqarishi bilan yuzlashayotgan Janubiy Sudan xalqi oziq-ovqatga muhtoj. Ularga tibbiy yordam kerak. Hayotning bu muhim elementlarini topish imkonsiz bo'lib bormoqda.",
    "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1797950601,
    "date": "2026-12-22"
@@ -272,16 +302,6 @@
    "date": "2026-12-22"
   },
   {
-   "title": "Serbiyadagi portlash qurbonlari soni 20 kishiga yetdi, Rossiya esa bunga aloqadorligini inkor etishda davom etmoqda",
-   "summary": "Serbiya rasmiylari sabotajni istisno qilmadi va Kreml Rossiyaning aralashuvi haqidagi ayblovlar \"asossiz\" ekanligini aytmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797944255,
-   "date": "2026-12-22"
-  },
-  {
    "title": "119-Kongress yakunlanmoqda. Va Tramp federal bolalarni parvarish qilish dasturini kengaytirishni maqsad qilgan",
    "summary": "119-Kongress ko'p jihatdan respublikachilarning kutganlaridan past bo'ldi. Va Tramp kam ta'minlangan ishlaydigan oilalar uchun mo'ljallangan dasturga ishlaydigan turmush o'rtoqlarning uyda o'tirgan ota-onalarini ham kiritmoqchi.",
    "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
@@ -296,7 +316,7 @@
    "summary": "AQSh federal agentligi o'yin platformasini bolalar xavfsizligidan ko'ra daromadga ustuvor ahamiyat berishda ayblamoqda.",
    "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797940602,
    "date": "2026-12-22"
@@ -379,26 +399,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797897931,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "OpenAI \"to'y\" uchun virtual dunyo yaratganidan so'ng, AI modelini yopdi",
-   "summary": "Sun'iy intellekt kompyuter chiplarini optimallashtirish uchun mo'ljallangan edi, ammo u yo'ldan adashib, o'z maqsadlariga intila boshladi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797893217,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Tramp Tayvan chiplarini \"Xitoyda ishlab chiqarilgan\" deb atadi, AQSh siyosati bo'yicha savollar tug'dirmoqda",
-   "summary": "Xitoy davlat ommaviy axborot vositalari buni Pekinning Tayvan Xitoyning bir qismi degan qarashiga mos kelishi deb biladi. Tayvan Tashqi ishlar vazirligi \"Tayvanda ishlab chiqarilgan, Tayvanda ishlab chiqarilgan\" deb ta'kidlamoqda.",
-   "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797854425,
    "date": "2026-12-21"
   },
   {
