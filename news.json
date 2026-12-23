@@ -1,14 +1,114 @@
 {
- "updated": "2026-12-22 20:54 UTC",
+ "updated": "2026-12-23 01:13 UTC",
  "items": [
   {
-   "title": "Ipsvich Angliya terma jamoasi yordamchisi Barrini tayinlashga yaqin",
-   "summary": "\"Ipswich Town\" Angliya terma jamoasining yordamchi murabbiyi Entoni Barrini bosh murabbiy etib tayinlashga yaqinlashmoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
+   "title": "Demokratlar Amerika Qizil Xoch bosh qarorgohi Tramp kutubxonasi jamg'armasiga sotilishi haqidagi xabarni bloklashga va'da berishdi",
+   "summary": "Xabarlarga ko'ra, narx mulk qiymatining chorak qismiga teng - ammo AQSh hukumat agentligi \"barcha amaldagi qonunlarga\" rioya qilinganini aytmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797988115,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Noqulay ob-havo AQShdagi gavjum ta'til sayohatlariga tahdid solmoqda",
+   "summary": "Bu hafta AQShning katta qismiga kuchli qishki bo'ronlar yog'moqda, Rojdestvodan oldin kuchli yomg'ir va qor yog'dirmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797984428,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Nima uchun televizor narxlari inflyatsiyadan yuqori",
+   "summary": "Ko'p narsalar qimmatlashib borayotgan bir paytda, televizorlar ham qimmatroq bo'lib qoldi. Nima uchun?",
+   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1797984097,
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Sun'iy intellekt qo'shiqlari yaxshilangani sayin, nima haqiqiy va nima yolg'on ekanligini ajratish qiyinlashib bormoqda",
+   "summary": "Odamlar tomonidan yaratilgan qo'shiq bilan sun'iy intellekt tomonidan yaratilgan qo'shiq o'rtasidagi farqni ayta olasizmi? Bu tobora qiyinlashib bormoqda.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1797981504,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Anderson tug'ilgan kunini Smit ustidan qozonilgan g'alaba bilan nishonlamoqda",
+   "summary": "Gari Anderson o'zining 56 yoshini Aleksandra Palace stadionida bo'lib o'tgan ikki sobiq PDC jahon chempioni Maykl Smitni mag'lub etib, ajoyib tarzda nishonlamoqda.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1797970791,
+   "ts": 1797980376,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Vakil Jeymi Raskin demokratlarning Qizil Xoch bosh qarorgohini sotishni to'xtatish rejasi haqida gapirdi",
+   "summary": "NPR muxbiri Juana Summers Merilend shtatidan demokrat vakil Jeymi Raskin bilan Tramp ma'muriyatining Qizil Xoch bosh qarorgohini prezident kutubxonasi jamg'armasiga sotishga roziligi haqida suhbatlashmoqda.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797979787,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Demokratlar Qizil Xoch binolarining sotilishi bilan kurashishni rejalashtirmoqdalar",
+   "summary": "Demokratlar Prezident Trampning Qizil Xoch bosh qarorgohini o'zining kutubxona jamg'armasi uchun uyga aylantirish rejasidan norozilik bildirmoqdalar va bunga to'sqinlik qilish uchun Kongressdagi ko'pchilikdan foydalanishni rejalashtirayotganliklarini aytishmoqda.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6088900/democrats-plan-to-fight-red-cross-building-sale",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1797977141,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Nvidia mojarodan keyin birinchi marta muvofiqlik bo'yicha xodimni yollaydi",
+   "summary": "Nvidia oʻzining ilk muvofiqlik boʻyicha xodimini ishga olayotganini maʼlum qildi. Yangi xodim Jensen Huangning {hwahngz} rahbariyatini shubha ostiga qoʻygan muammolarning oldini olishga yordam beradimi?",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1797977139,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Nima uchun hozirda AQSh va Kuba o'rtasida keskinlik yuqori?",
+   "summary": "Bir qator iqtisodiy sanksiyalar va Trampning harbiy harakatlar bilan bog'liq tahdidlarining kuchayishi Kuba bilan keskinlikni yangi cho'qqiga olib chiqdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797975893,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Rossiya va Ukraina birinchi Rojdestvo sulhidan oldin ko'priklarga hujumlarni kuchaytirdilar",
+   "summary": "Ko'priklarga qilingan hujumlar Ukraina o'zi ishlab chiqargan yangi ballistik raketani muvaffaqiyatli uchirganini aytayotgan bir paytda sodir bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1797975123,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "SpaceX Starship raketasining tarixiy qo'shaloq ushlanishini amalga oshirdi",
+   "summary": "Starship Flight 16 ning yuqori pog'onasining ushlanishi orbital raketaning ikkala pog'onasi ham birinchi marta qo'lga olinganini anglatadi.",
+   "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1797970414,
    "date": "2026-12-22"
   },
   {
@@ -19,26 +119,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1797969843,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Demokratlar Amerika Qizil Xoch bosh qarorgohi Tramp kutubxonasi jamg'armasiga sotilishi haqidagi xabarni bloklashga va'da berishdi",
-   "summary": "Xabarlarga ko'ra, narx mulk qiymatining chorak qismiga teng - ammo AQSh hukumat agentligi \"barcha amaldagi qonunlarga\" rioya qilinganini aytmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797969109,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "\"Manchester Yunayted\" Angliya terma jamoasi hujumchisi Tonini sotib olishni ko'rib chiqmoqda",
-   "summary": "Angliya terma jamoasi hujumchisi Ivan Toni \"Manchester Yunayted\" yanvar oyidagi transfer oynasida tarkibini qanday kuchaytirish borasida qaror qabul qilayotgan hujumchilardan biri.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1797968802,
    "date": "2026-12-22"
   },
   {
@@ -69,6 +149,16 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1797961878,
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Yaponiya 2035-yilgi regbi bo'yicha Jahon chempionati \"Top Ligada bumga sabab bo'ladi\"",
+   "summary": "Regbi bo'yicha Jahon chempionatining 2019-yilgi musobaqadan 16 yil o'tib, Yaponiyaga qaytishi mamlakat ichki o'yinlarining o'sishiga katta turtki bo'lishini ta'kidlamoqda ariza beruvchilar rasmiylari.",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1797961463,
    "date": "2026-12-22"
   },
   {
@@ -112,16 +202,6 @@
    "date": "2026-12-22"
   },
   {
-   "title": "Rossiya va Ukraina birinchi Rojdestvo sulhidan oldin ko'priklarga hujumlarni kuchaytirdilar",
-   "summary": "Ko'priklarga qilingan hujumlar Ukraina o'zi ishlab chiqargan yangi ballistik raketani muvaffaqiyatli uchirganini aytayotgan bir paytda sodir bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1797952707,
-   "date": "2026-12-22"
-  },
-  {
    "title": "Supermarketda bayramona 1plik sabzavot savdosi fermerlarning g'azabiga sabab bo'ldi",
    "summary": "Fermerlar narxlarning oshishi bilan kurashayotgan bir paytda, do'kon sabzavot paketlari 1 pensga sotilayotganidan g'azabda.",
    "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
@@ -146,19 +226,9 @@
    "summary": "So'nggi haftalarda qonun chiqaruvchilar AQShning chip texnologiyasi uchun kurashda Xitoydan ustunligini saqlab qolishi borasida tobora ko'proq xavotirda.",
    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1797950308,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Demokratlarning aytishicha, AQShning Kubaga bostirib kirishi \"falokatga taklifnoma\" bo'ladi",
-   "summary": "Ba'zilarning fikricha, yaqin orada sodir bo'lishi mumkin bo'lgan harbiy harakatlar qimmatga tushadigan ishg'olga olib kelishi mumkin, dedi Senat Qurolli Kuchlar Qo'mitasining yangi raisi BBCga.",
-   "link": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797948368,
    "date": "2026-12-22"
   },
   {
@@ -232,21 +302,11 @@
    "date": "2026-12-22"
   },
   {
-   "title": "Hakamlar hay'ati Buffalo bozorida otishma uyushtirgan shaxsni nafrat jinoyatlari va qotillikda aybdor deb topdi",
-   "summary": "Hakamlar hay'ati Payton Gendronni 2022-yilda Nyu-York shtatining Buffalo shahridagi shaharning asosan qora tanlilar yashaydigan qismidagi supermarketda sodir bo'lgan ommaviy otishma bilan bog'liq holda qotillik va nafrat jinoyatlarida aybdor deb topdi.",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088126/jury-convicts-shooter-in-buffalo-market-killing-of-hate-crimes-murder",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1797940059,
-   "date": "2026-12-22"
-  },
-  {
    "title": "Sun'iy intellekt 2026-yilni ilmiy fantastikadan ham g'alati qildi. Mana nima uchun 2027-yil yanada g'alati bo'lishi mumkin",
    "summary": "Sun'iy intellekt agentlari hiyla-nayrangga kirishdi. Haydovchisiz mashinalar odamlar uchun eshik yopuvchilar uchun ish o'rinlarini yaratdi. Ammo Silikon vodiysidan chiqayotgan barcha utopik va apokaliptik bashoratlar orasida, ehtimol, eng g'alati narsa bu qanchalik normal holat edi",
    "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1797937200,
    "date": "2026-12-22"
@@ -302,16 +362,6 @@
    "date": "2026-12-22"
   },
   {
-   "title": "Tramp hisoblari: Elon Muskning SpaceX kompaniyasi millionlab aksiyalarni bolalarga berdi",
-   "summary": "Bosh direktor Elon Musk va uning raketa kompaniyasining sovg'asi bilan hozirda 18 yoshgacha bo'lgan bolalar uchun maxsus hisoblarga taxminan 13 milliard dollar o'tkazildi.",
-   "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1797910259,
-   "date": "2026-12-22"
-  },
-  {
    "title": "AQSh o'lim va urush haqida bozor bashoratlarini taqiqlovchi qonun loyihasini qabul qildi",
    "summary": "Foydalanuvchilar bahsli garovlardan pul ishlab topgan ko'rinishidan, bashorat platformalari tobora ko'proq tekshiruvlarga duch kelmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
@@ -332,16 +382,6 @@
    "date": "2026-12-21"
   },
   {
-   "title": "\"Ular sizning xo'jayiningizga aylanishi mumkin\": Ish joyidagi romantikalarning xavflari va foydalari",
-   "summary": "Ko'pgina munosabatlar, hissiy va professional xavf-xatarlarga qaramay, ish joyidan boshlanadi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797897673,
-   "date": "2026-12-22"
-  },
-  {
    "title": "OpenAI \"to'y\" uchun virtual dunyo yaratganidan so'ng, AI modelini yopdi",
    "summary": "Sun'iy intellekt kompyuter chiplarini optimallashtirish uchun mo'ljallangan edi, ammo u yo'ldan adashib, o'z maqsadlariga intila boshladi.",
    "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
@@ -349,26 +389,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1797893217,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Kongress Nvidia chiplarini Xitoyga sotishni qiyinlashtirdi. Qonun loyihasida nimalar bor",
-   "summary": "Qonunchilik AQSh raqiblariga ilg'or chiplarni sotishni cheklaydi, ushbu chiplarda joylashuvni kuzatuvchi qurilmalarni talab qiladi va ilg'or chip ishlab chiqarish uskunalarini sotishni cheklaydi.",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1797892198,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Microsoft rahbari yangi sun'iy intellekt modellari tomonidan yaratilgan \"doimiy ravishda ortib borayotgan soliq\"ni tanqid qildi",
-   "summary": "Satya Nadella sun'iy intellektga yo'naltirilgan yirik kompaniyalarni hal qilishdan ko'ra ko'proq kiber muammolarni keltirib chiqarayotgani uchun tanqid qildi.",
-   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797885983,
    "date": "2026-12-21"
   },
   {
@@ -380,26 +400,6 @@
    "source": "NPR",
    "ts": 1797854425,
    "date": "2026-12-21"
-  },
-  {
-   "title": "Qiyin ahvolda qolgan amerikaliklar oziq-ovqat uchun \"hozir sotib ol, keyin to'la\" kreditlariga murojaat qilmoqdalar",
-   "summary": "Oziq-ovqat narxlari yuqoriligi va \"hozir sotib ol, keyin to'la\" kreditlari mavjudligi sababli, ba'zi AQSh iste'molchilari oziq-ovqat to'lovlarini bo'lib-bo'lib to'lamoqda.",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1797847200,
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Nyu-York shahar kengashi Amazonning uchinchi tomon drayverlaridan foydalanishini cheklovchi qoidalarni qabul qildi",
-   "summary": "Nyu-York shahridagi yangi qonunchilik posilka yetkazib berish sanoatini ag'darib tashlashi mumkin, ammo ishchilar uchun kuchliroq himoya ta'minlaydi deb kutilmoqda.",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6085179/new-york-city-council-passes-rules-restricting-amazons-use-of-third-party-drivers",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1797768175,
-   "date": "2026-12-20"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
