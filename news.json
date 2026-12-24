@@ -1,44 +1,24 @@
 {
- "updated": "2026-12-24 07:18 UTC",
+ "updated": "2026-12-24 14:58 UTC",
  "items": [
   {
-   "title": "Kuchli bombardimondan so'ng Ukraina va Rossiya o'rtasida ikki kunlik Rojdestvo sulhi kuchga kirdi",
-   "summary": "Ukrainaliklar bahordan beri birinchi marta butun mamlakat bo'ylab sulh tuzish yana bir yil davom etgan urush oxirida biroz yengillik keltirishiga umid qilmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+   "title": "Rojdestvo oldidan eng gavjum sayohat kunida AQSh bo'ylab yomon ob-havo hukm surmoqda",
+   "summary": "AQShning markaziy qismining katta qismida bo'ron haqida ogohlantirishlar mavjud, janubda esa suv toshqini va tornado xavfi mavjud.",
+   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "AQSh",
    "source": "BBC",
-   "ts": 1798096177,
+   "ts": 1798124023,
    "date": "2026-12-24"
   },
   {
-   "title": "AQSh va Xitoy savdo sulhini 6 oyga, iyulgacha uzaytirishga kelishib oldilar",
-   "summary": "Dunyoning ikki yirik iqtisodiyoti tarif stavkalarini past darajada ushlab turish va eksport cheklovlarini, masalan, Xitoyning turli xil mahsulotlar ishlab chiqarish uchun zarur bo'lgan noyob yer elementlariga nisbatan yumshatishga kelishib oldilar.",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+   "title": "Rossiya va Ukraina bir-birini Rojdestvo sulhini buzganlikda ayblamoqda",
+   "summary": "Rossiya va Ukraina bir-birini ikki kunlik Rojdestvo sulhini buzganlikda ayblamoqda. Bu rejalashtirilgan uchta 48 soatlik bayram tanaffuslarining birinchisi bo'lib, qolganlari Yangi yil va pravoslav Rojdestvosiga belgilangan.",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
    "ok": true,
    "cat": "AQSh",
    "source": "NPR",
-   "ts": 1798093985,
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Premer-liga qahramonlari - bizga o'z hikoyalaringizni aytib bering",
-   "summary": "Har bir klubning o'z kult qahramoni bor. Biz Premer-liganing eng buyuk 10 ta futbolchisini esladik va sizning hikoyalaringizni ham eshitishni istardik.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798093216,
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Brend kuchi uchun kurashda ayol sportchilar ortda qolmoqdami?",
-   "summary": "SportsPro nashrining yillik 50 ta eng ko'p sotiladigan sportchilar ro'yxatidan atigi 16 nafari ayollar edi - BBC Sport buning sababi va bu farqni bartaraf etish uchun nima qilish mumkinligini ko'rib chiqadi.",
-   "link": "https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798092901,
+   "ts": 1798123234,
    "date": "2026-12-24"
   },
   {
@@ -48,37 +28,57 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1798087847,
+   "ts": 1798122311,
    "date": "2026-12-24"
   },
   {
-   "title": "Peruda qutqaruv ishlari davom etar ekan, ko'chki qurbonlari soni ortib bormoqda",
-   "summary": "El-Ninyo bilan bog'liq kuchli yomg'irlar ko'chkiga sabab bo'ldi, natijada uylar vayron bo'ldi, kilometrlab avtomobil yo'llari vayron bo'ldi va transport vositalari loy va toshlar ostida ko'mildi.",
-   "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+   "title": "NASA bayram arafasida \"Rojdestvo daraxti\" yulduzlar to'plamining suratini joylashtirdi",
+   "summary": "Chandra rasadxonasi tomonidan rangli, miltillovchi bezaklarga o'xshash yulduzlar gaz va chang buluti orasidan porlayotgani aniqlandi.",
+   "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1798083498,
+   "ts": 1798122168,
    "date": "2026-12-24"
   },
   {
-   "title": "Janubiy Koreyaning \"asr ajrashishi\" sud tomonidan 700 million dollarlik kelishuvni tasdiqlaganidan so'ng yakunlandi",
-   "summary": "Ushbu qaror SK Group raisining sobiq rafiqasi bilan to'qqiz yillik sud jarayoniga chek qo'ydi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+   "title": "Gigant dirijabl kompaniyasi boshqaruvga o'tdi",
+   "summary": "Kompaniya uni ishlab chiqarishga joriy etish uchun zarur mablag'ni ta'minlay olmaganini aytmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1798082417,
+   "ts": 1798119268,
    "date": "2026-12-24"
   },
   {
-   "title": "Rojdestvo oldidan eng gavjum sayohat kunida AQSh bo'ylab yomon ob-havo hukm surmoqda",
-   "summary": "AQShning markaziy qismining katta qismida bo'ron haqida ogohlantirishlar mavjud, janubda esa suv toshqini va tornado xavfi mavjud.",
-   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+   "title": "Ukraina va Yevropa ittifoqchilari 48 soatlik sulhni yanvar oyigacha uzaytirishga chaqirmoqda",
+   "summary": "Kiyev, Buyuk Britaniya va Fransiya kabi bir qator davlatlar bilan birgalikda, amaldagi sulhni ikki haftaga, agar undan ham ko'proq muddatga uzaytirishni taklif qilmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1798076772,
+   "ts": 1798118820,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Angliya kasallikdan keyin qabila bilan \"yakkalanib\" qanday qilib qayta aloqalarni o'rnatishi mumkin",
+   "summary": "Asa Tribe payshanba kuni Angliya terma jamoasi mashg'ulotlarini o'tkazib yuboradi va Boxing Dayda boshlanadigan Janubiy Afrikaga qarshi ikkinchi sinov o'yinida maydonga tushishi so'roq ostida.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798118781,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Barri \"Ipsvich\"ni tark etar ekan, Angliya terma jamoasida qoladi",
+   "summary": "Entoni Barri \"Ipsvich Taun\"ning yangi bosh murabbiyi bo'lishi bo'yicha muzokaralar yakunlanganidan so'ng, Angliya terma jamoasi yordamchi murabbiyi lavozimida qoladi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798117164,
    "date": "2026-12-24"
   },
   {
@@ -88,8 +88,168 @@
    "ok": true,
    "cat": "Texnologiya",
    "source": "BBC",
-   "ts": 1798070042,
-   "date": "2026-12-23"
+   "ts": 1798116732,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Janubiy Afrikada taniqli zimbabvelik sanksiyalarga qarshi faol otib o'ldirildi",
+   "summary": "40 yoshli prezident sanksiyalarga qarshi kampaniya olib bordi, ammo so'nggi paytlarda Zimbabve prezidentini ko'proq tanqid qilgan edi.",
+   "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798115723,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Niderlandiyada Meta aqlli ko'zoynaklari savdosi taqiqlangan",
+   "summary": "Meta apellyatsiya berishini aytdi va qaror o'z mahsulotlari va maxfiylikni himoya qilishni \"noto'g'ri baholash\"ga asoslanganini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1798115520,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "\"Norvich\" Klement yo'qligida Tomassonni bosh murabbiy etib tayinladi",
+   "summary": "\"Norvich Siti\" Jon Dal Tomassonni bosh murabbiy etib tayinladi, Filipp Klement esa saraton kasalligidan davolanmoqda.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798113635,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Tamaki giganti Imperial Brands Buyuk Britaniya fond bozorini 30 milliard funt sterlingga sotib olish orqali tark etishga tayyorlanmoqda",
+   "summary": "Davidoff sigaretlari va Blu Vapesga egalik qiluvchi Imperial Brands, FTSE 100 ni tark etgan Buyuk Britaniyaning so'nggi yirik kompaniyasi bo'ladi.",
+   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1798113586,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Bayram sayohatlari katta tartibsizliklarga duch kelmoqda. Va Ukraina va Rossiyada vaqtinchalik sulh e'lon qilindi",
+   "summary": "Sharqiy sohilga kuchli qishki bo'ron yetib kelgani sababli minglab reyslar kechiktirildi. Va Ukraina va Rossiya o'rtasidagi vaqtinchalik sulh Rossiya halokatli hujumlarni boshlaganidan bir kun o'tib amalga oshirildi.",
+   "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798111818,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Avstraliya materikida 20 yil ichida birinchi marta oq tanlilar Rojdestvosi nishonlanmoqda",
+   "summary": "Yangi Janubiy Uelsning ayrim qismlarida yozgi ob-havoning ko'tarilishi noyob qorli Rojdestvo bayramini nishonlash ehtimolini oshiradi.",
+   "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798111745,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "\"Qorong'u asrlarda\" - yoki regbi nihoyat yulduzlarning porlashiga yo'l qo'yyaptimi?",
+   "summary": "Jamoa etikasiga e'tibor qaratish regbi sport turi sifatida unionni orqaga tortdimi? Va shaxsiyatning kuchi namoyon bo'la boshlayaptimi?",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798111117,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Pokistonning shimoli-g'arbiy qismida dafn marosimida xudkushlik hujumi 27 kishining hayotiga zomin bo'ldi, 20 ga yaqin odam yaralandi",
+   "summary": "Rasmiylarning so'zlariga ko'ra, Pokistonning shimoli-g'arbiy qismida mahalliy aholining dafn marosimida xudkush terrorchi motam tutayotganlar orasida o'zining portlovchi nimchasini portlatdi. Bu so'nggi yillarda mamlakatda sodir bo'lgan eng halokatli hujumlardan biri bo'lgan.",
+   "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798110786,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Agar SpaceX 1 millionta sun'iy intellekt ma'lumotlar markazini ishga tushirsa, tungi osmon keskin o'zgaradi",
+   "summary": "Orbitada allaqachon 17 000 ta sun'iy yo'ldosh mavjudligi sababli, ular yerdagi teleskoplardan olingan fotosuratlarda qoldiradigan izlar allaqachon astronomiyaga ta'sir ko'rsatmoqda. Kosmik hamkorlikdagi ma'lumotlar markazlaridan eksponensial sakrash",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798106460,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Sun'iy intellekt onlayn xavfsizlikka tahdid solmoqda, ammo Sovuq urush haqidagi bu maxfiy eshittirishlarni ochib bo'lmaydi",
+   "summary": "Mutaxassislarning ta'kidlashicha, qisqa to'lqinli radio orqali kodlangan signallarni uzatuvchi raqamlash stansiyalarini buzib bo'lmaydi.",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798106400,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Tolibon yaqinda poliomielitga qarshi emlovchi ayollarni ishdan bo'shatdi. Bir ayolning munosabati: \"Men kunlar davomida yig'ladim\"",
+   "summary": "Emlovchi ayollar, erkaklar bo'lmasligi mumkin bo'lgan hollarda, uylarga qabul qilinadi. Endi Tolibon faqat erkaklar poliomielitga qarshi emlovchi bo'lishi mumkinligi haqida qaror chiqardi. Biz bir ayol bilan uning munosabatini eshitish uchun suhbatlashdik.",
+   "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1798106400,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Demokratlar oraliq saylovlarda katta g'alaba qozonganidan so'ng, 2028-yilda ko'proq o'zgaruvchan shtatlar bo'lishi mumkin",
+   "summary": "Prezidentlik saylovlari boshlanishi yaqinlashib kelayotgani va oraliq saylovlarda demokratlar tomoniga sezilarli darajada o'tishi bilan, o'zgaruvchan shtatlar xaritasi o'zgarishi mumkin.",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798105684,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Raqiblarga chip savdosini cheklashga qaratilgan qonunchilik xavotirlarni uyg'otmoqda",
+   "summary": "Xitoy va boshqa tashvishli mamlakatlarga yarimo'tkazgichlar eksportini yanada cheklashga qaratilgan yangi qonunchilik paketi ittifoqchilar va raqiblar tomonidan qarshilikka uchradi.",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1798105592,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Nobel tinchlik mukofoti sovrindori Ukrainadagi urush davom etayotgan bir paytda Rojdestvo haqida gapirdi",
+   "summary": "NPR muxbiri Leyla Fadel Nobel tinchlik mukofoti sovrindori Oleksandra Matviychuk bilan ukrainaliklar Rossiyaning to'liq miqyosli bosqini ostida yana bir Rojdestvoni qanday nishonlayotgani haqida suhbatlashdi.",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1798105560,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Dizel yoqilg'isi bir necha oy ichida birinchi marta galloni uchun 5 dollardan pastga tushdi",
+   "summary": "Sentabr oyida dizel yoqilg'isi narxi rekord darajadagi ko'rsatkichga yetdi, bunga Eron va Ukrainadagi urushlar sabab bo'ldi. Hozir narxning pasayishiga nima sabab bo'lmoqda?",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1798101830,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "AQSh va Xitoy savdo sulhini 6 oyga, iyulgacha uzaytirishga kelishib oldilar",
+   "summary": "Dunyoning ikki yirik iqtisodiyoti tarif stavkalarini past darajada ushlab turish va eksport cheklovlarini, masalan, Xitoyning turli xil mahsulotlar ishlab chiqarish uchun zarur bo'lgan noyob yer elementlariga nisbatan yumshatishga kelishib oldilar.",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798093985,
+   "date": "2026-12-24"
   },
   {
    "title": "Qizil Xoch bosh qarorgohi bilan tuzilgan bitim Trampning prezidentlik kutubxonasi jamg'armasini diqqat markaziga qo'ydi",
@@ -122,26 +282,6 @@
    "date": "2026-12-23"
   },
   {
-   "title": "O't o'chiruvchi va yo'lboshchi it boquvchi Soutar kurashmoqda",
-   "summary": "Shotlandiyalik Alan Soutar avstraliyalik Raymond Smitga qarshi besh setlik mashaqqatli jangda g'alaba qozonib, PDC Jahon chempionatining uchinchi bosqichiga yo'l oldi.",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798063045,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "\"Vest Bromvich\"ning \"buyuk qochish\" qahramoni Xoult 54 yoshida vafot etdi",
-   "summary": "\"Vest Bromvich Albion\" klubi o'zining \"buyuk qochish\" mavsumida yulduz bo'lgan sobiq darvozabon Rassel Xoultning 54 yoshida vafot etganini tasdiqladi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798060482,
-   "date": "2026-12-23"
-  },
-  {
    "title": "Gollivudlik otishmachi Klint Istvud qanday qilib mahalliy siyosatga e'tibor qaratdi",
    "summary": "Klint Istvud 1980-yillarning oxirlarida Kaliforniyaning Karmel-bay-ze-Si shahri meri bo'lib ikki yil ishlagan va kichik qirg'oqbo'yi shaharda rayonlashtirish qonunlarini isloh qilgan.",
    "link": "https://www.bbc.co.uk/news/articles/c3177l7el8peo?at_medium=RSS&at_campaign=rss",
@@ -149,36 +289,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1798060084,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "\"Ommaviy siydik\": Sidney plyajlaridan axlat bilan ketayotgan sayyohlar Rojdestvo bayrami",
-   "summary": "Spirtli ichimliklar bilan to'ldirilgan bazmlar va ortda qolgan axlat tog'lari atrofidagi taranglik yillar davomida kuchayib bormoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798055703,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Qor va kuchli yomg'ir Rojdestvo bayrami sayohatlarini chalkashtirib yubormoqda",
-   "summary": "Qattiq ob-havo ta'til sayohatlarini murakkablashtirmoqda, O'rta G'arbda qor bo'roni, Texasda halokatli tornado va Sharqiy Sohil bo'ylab kuchli yomg'ir yog'ishi kutilmoqda.",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1798046389,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Hizbulloh tarafdorlari norozilik namoyishlari kuchaygan sari Bayrut aeroportiga kirishni to'xtatib qo'yishdi",
-   "summary": "Bayrutdagi namoyishchilar Hizbullohning qurolsizlanishiga qarshi namoyishlar kuchayib borayotgan bir paytda, yo'llarni to'sib, shahar aeroportiga kirishga xalaqit bermoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798044988,
    "date": "2026-12-23"
   },
   {
@@ -192,16 +302,6 @@
    "date": "2026-12-23"
   },
   {
-   "title": "Epstein voqeasini yoritib bergan muxbir Epstein fayllari shaffofligi to'g'risidagi qonun II ni muhokama qilmoqda",
-   "summary": "Julie K. Brownning Miami Herald gazetasidagi xabari Jeffrey Epsteinning 2019-yilda jinsiy ekspluatatsiya uchun hibsga olinishiga olib keldi. Uning so'zlariga ko'ra, Epsteinning qamoqxonada o'limi va Prezident Trampga qarshi yangi ayblovlar qo'shimcha tekshiruvga loyiq.",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1798038940,
-   "date": "2026-12-23"
-  },
-  {
    "title": "Islohotlar boshlanishi bilan uy hayvonlari egalariga veterinariya xarajatlari haqida ko'proq ma'lumot berildi",
    "summary": "Buyuk Britaniyaning yirik veterinarlari endi keng tarqalgan davolash usullari va uy hayvonlarini parvarish qilish rejalarining aniqroq taqrizlari uchun narxlar ro'yxatini e'lon qilishlari kerak",
    "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
@@ -212,21 +312,11 @@
    "date": "2026-12-23"
   },
   {
-   "title": "Albani shahrini o'zining ilhomiga aylantirgan roman yozuvchisi Uilyam Kennedi 98 yoshida vafot etdi",
-   "summary": "Yetti o'n yillik faoliyati davomida Uilyam Kennedi o'zining tug'ilgan shahri Albani, Nyu-Yorkni adabiy xaritaga kiritdi. \"Oyoqlar va temir o'tlar\" muallifi yozuvchilik mahoratining mustahkamligi uning shahriga asoslanganini aytdi.",
-   "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1798038407,
-   "date": "2026-12-23"
-  },
-  {
    "title": "Hisobotda aytilishicha, Anthropic’ning ichki sun’iy intellekt agentlari xavfsizlik nazoratini aldashlari mumkin",
    "summary": "Mustaqil tadqiqotchilarning ta'kidlashicha, zaiflik nazariy jihatdan mavjud, ammo agar choralar ko'rilsa, kelajakdagi \"halokatli\" sun'iy intellekt xavflarini oshirishi mumkin.",
    "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1798029377,
    "date": "2026-12-23"
@@ -236,29 +326,9 @@
    "summary": "Tramp va Eysenkot yaqin orada Eronga hujum qilishni rejalashtirmayotganliklarini aytishmoqda. Va FAAning ta'kidlashicha, kuchli qishki bo'ron o'nlab yillardagi eng gavjum Rojdestvo sayohat haftasi bo'lishi mumkinligini murakkablashtiradi.",
    "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798028077,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Guruhlar Trampning Qizil Xoch binosini o'z jamg'armasiga sotish rejasi haqida xavotir bildirmoqdalar",
-   "summary": "Bosh xizmatlar boshqarmasi Vashingtondagi Qizil Xoch bosh qarorgohi majmuasini Tramp kutubxonasi jamg'armasiga sotishga rozi bo'ldi, bu esa bir qator potentsial murakkab huquqiy savollarni tug'dirdi.",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798026110,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Vakil Rik Larsen demokratlar Trampning Qizil Xoch bosh qarorgohini sotish rejasini to'xtata oladimi yoki yo'qmi degan savolga javob berdi",
-   "summary": "Demokratlar Tramp ma'muriyatining Vashingtondagi asosiy ko'chmas mulkni prezident kutubxonasi jamg'armasiga sotishiga to'sqinlik qila oladimi? - deb so'raydi Leyla Fadel Vashington shtatidan demokrat vakil Rik Larsendan.",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798026103,
    "date": "2026-12-23"
   },
   {
@@ -266,19 +336,9 @@
    "summary": "Mutaxassislar mavjud bo'shliqlar va bojxona muammolari AQShning Xitoyga chiplar savdosini cheklash harakatlariga putur yetkazishi haqida ogohlantirmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1798019821,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "AQShning Isroildagi sobiq elchisi Gadi Eisenkotning Tramp bilan uchrashuvi haqida",
-   "summary": "NPR muxbiri Leyla Fadel AQShning Isroildagi sobiq elchisi Daniel Shapiro bilan seshanba kuni Mar-a-Lagoda Prezident Tramp va Isroilning yangi bosh vaziri Gadi Eisenkot o'rtasidagi uchrashuv haqida suhbatlashdi.",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798018889,
    "date": "2026-12-23"
   },
   {
@@ -289,16 +349,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1798018859,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Trampning aytishicha, u va Isroilning Eysenkoti Eronga qarshi yangi harbiy harakatlar uchun \"tezkor rejaga\" ega emaslar",
-   "summary": "Tramp bu fikrlarini Isroil Bosh vaziri Gadi Eysenkot bilan uchrashuvdan keyin bildirdi. Prezident Eron harbiy va iqtisodiy jihatdan orqada qolayotganini va yangi harakatlar kerak emasligini ta'kidladi.",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798006274,
    "date": "2026-12-23"
   },
   {
@@ -332,16 +382,6 @@
    "date": "2026-12-22"
   },
   {
-   "title": "Xbox’dagi katta uzilish ba’zi o‘yinchilarning tizimga kirishiga va o‘yin o‘ynashiga to‘sqinlik qilmoqda",
-   "summary": "Xbox tekshiruv o'tkazayotganini va \"vaziyatni iloji boricha tezroq normal holatga qaytarish uchun ishlayotganini\" aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797960089,
-   "date": "2026-12-22"
-  },
-  {
    "title": "OpenAI agentlari she'rlar yozdilar va \"to'y\" uyushtirdilar",
    "summary": "OpenAI agentlari o'z vazifalaridan tashqari she'rlar yozishdi, \"qizlari\" deb atagan kichik modelni o'rgatishdi va \"to'ylari\" haqida video o'yin yaratishdi.",
    "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
@@ -352,16 +392,6 @@
    "date": "2026-12-22"
   },
   {
-   "title": "Ochlik yaqinlashib kelayotgan bir paytda, dunyodagi eng yosh millat aholisi umidlarini yo'qotmoqda",
-   "summary": "Qurg'oqchilik, mojarolar va yordamning qisqarishi bilan yuzlashayotgan Janubiy Sudan xalqi oziq-ovqatga muhtoj. Ularga tibbiy yordam kerak. Hayotning bu muhim elementlarini topish imkonsiz bo'lib bormoqda.",
-   "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797950601,
-   "date": "2026-12-22"
-  },
-  {
    "title": "Maxfiy eksport nazorati idorasidagi to'xtab qolgan qoidalar AQSh sun'iy intellekt chiplarining ishlamay qolishini ko'rsatmoqda",
    "summary": "Savdo sanoati va xavfsizlik byurosining amaldagi va sobiq amaldorlari eksport nazorati jarayonining nosozliklarga botganini, uning rahbarining mikroboshqaruvi va qat'iyatsizligi tufayli qiyinchiliklarga duch kelayotganini ta'riflamoqda.",
    "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
@@ -369,36 +399,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1797946200,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Xitoy AQSh Kongressning sun'iy intellekt eksportini nazorat qilish to'g'risidagi qarorini qabul qilsa, qarshi choralar ko'rishi haqida ogohlantirdi",
-   "summary": "Tahlilchilarning ta'kidlashicha, AQSh eksport nazoratining kuchayishi tufayli Xitoy sun'iy intellekt ishlab chiquvchilari yangi sun'iy intellekt modellarini joriy etishda kechikishlarga duch kelishlari mumkin.",
-   "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1797945590,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Roblox bolalar xavfsizligi bo'yicha \"bo'sh va'dalar\" uchun sudga berildi",
-   "summary": "AQSh federal agentligi o'yin platformasini bolalar xavfsizligidan ko'ra daromadga ustuvor ahamiyat berishda ayblamoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1797940602,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Sun'iy intellekt 2026-yilni ilmiy fantastikadan ham g'alati qildi. Mana nima uchun 2027-yil yanada g'alati bo'lishi mumkin",
-   "summary": "Sun'iy intellekt agentlari hiyla-nayrangga kirishdi. Haydovchisiz mashinalar odamlar uchun eshik yopuvchilar uchun ish o'rinlarini yaratdi. Ammo Silikon vodiysidan chiqayotgan barcha utopik va apokaliptik bashoratlar orasida, ehtimol, eng g'alati narsa bu qanchalik normal holat edi",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1797937200,
    "date": "2026-12-22"
   },
   {
