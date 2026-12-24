@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-24 00:57 UTC",
+ "updated": "2026-12-24 07:18 UTC",
  "items": [
+  {
+   "title": "Kuchli bombardimondan so'ng Ukraina va Rossiya o'rtasida ikki kunlik Rojdestvo sulhi kuchga kirdi",
+   "summary": "Ukrainaliklar bahordan beri birinchi marta butun mamlakat bo'ylab sulh tuzish yana bir yil davom etgan urush oxirida biroz yengillik keltirishiga umid qilmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798096177,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "AQSh va Xitoy savdo sulhini 6 oyga, iyulgacha uzaytirishga kelishib oldilar",
+   "summary": "Dunyoning ikki yirik iqtisodiyoti tarif stavkalarini past darajada ushlab turish va eksport cheklovlarini, masalan, Xitoyning turli xil mahsulotlar ishlab chiqarish uchun zarur bo'lgan noyob yer elementlariga nisbatan yumshatishga kelishib oldilar.",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798093985,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Premer-liga qahramonlari - bizga o'z hikoyalaringizni aytib bering",
+   "summary": "Har bir klubning o'z kult qahramoni bor. Biz Premer-liganing eng buyuk 10 ta futbolchisini esladik va sizning hikoyalaringizni ham eshitishni istardik.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798093216,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Brend kuchi uchun kurashda ayol sportchilar ortda qolmoqdami?",
+   "summary": "SportsPro nashrining yillik 50 ta eng ko'p sotiladigan sportchilar ro'yxatidan atigi 16 nafari ayollar edi - BBC Sport buning sababi va bu farqni bartaraf etish uchun nima qilish mumkinligini ko'rib chiqadi.",
+   "link": "https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798092901,
+   "date": "2026-12-24"
+  },
   {
    "title": "AQSh va Xitoy o'rtasidagi savdo sulhi olti oyga uzaytirildi",
    "summary": "Bu harakat Tramp Pekin tomonidan tanqid qilingan AQShning chiplarga nisbatan qattiqroq cheklovlarini ko'rib chiqayotgan bir paytda yuz berdi.",
@@ -8,7 +48,37 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1798072769,
+   "ts": 1798087847,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Peruda qutqaruv ishlari davom etar ekan, ko'chki qurbonlari soni ortib bormoqda",
+   "summary": "El-Ninyo bilan bog'liq kuchli yomg'irlar ko'chkiga sabab bo'ldi, natijada uylar vayron bo'ldi, kilometrlab avtomobil yo'llari vayron bo'ldi va transport vositalari loy va toshlar ostida ko'mildi.",
+   "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798083498,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Janubiy Koreyaning \"asr ajrashishi\" sud tomonidan 700 million dollarlik kelishuvni tasdiqlaganidan so'ng yakunlandi",
+   "summary": "Ushbu qaror SK Group raisining sobiq rafiqasi bilan to'qqiz yillik sud jarayoniga chek qo'ydi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1798082417,
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Rojdestvo oldidan eng gavjum sayohat kunida AQSh bo'ylab yomon ob-havo hukm surmoqda",
+   "summary": "AQShning markaziy qismining katta qismida bo'ron haqida ogohlantirishlar mavjud, janubda esa suv toshqini va tornado xavfi mavjud.",
+   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798076772,
    "date": "2026-12-24"
   },
   {
@@ -29,16 +99,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1798068962,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Rojdestvo oldidan eng gavjum sayohat kunida AQSh bo'ylab yomon ob-havo hukm surmoqda",
-   "summary": "AQShning markaziy qismining katta qismida bo'ron haqida ogohlantirishlar mavjud, janubda esa suv toshqini va tornado xavfi mavjud.",
-   "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798068936,
    "date": "2026-12-23"
   },
   {
@@ -72,16 +132,6 @@
    "date": "2026-12-23"
   },
   {
-   "title": "Vuds 2027-yilgi Turda o'ynash uchun karyera puli imtiyozidan foydalanadi",
-   "summary": "Tiger Woods chorshanba kuni tugashidan oldin 2027 PGA Tour musobaqasida ishtirok etish uchun o'zining eng yaxshi 25 ta pul ro'yxatidagi imtiyozini faollashtirishni tanladi.",
-   "link": "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798061113,
-   "date": "2026-12-23"
-  },
-  {
    "title": "\"Vest Bromvich\"ning \"buyuk qochish\" qahramoni Xoult 54 yoshida vafot etdi",
    "summary": "\"Vest Bromvich Albion\" klubi o'zining \"buyuk qochish\" mavsumida yulduz bo'lgan sobiq darvozabon Rassel Xoultning 54 yoshida vafot etganini tasdiqladi.",
    "link": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
@@ -102,23 +152,13 @@
    "date": "2026-12-23"
   },
   {
-   "title": "Rojdestvo sulhi arafasida Ukrainada Rossiya havo hujumlari natijasida kamida 10 kishi halok bo'ldi",
-   "summary": "Uchta 48 soatlik sulh bitimining birinchisi boshlanishidan bir necha soat oldin, ikki tomon ko'priklarga hujumlarni ham kuchaytirdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "title": "\"Ommaviy siydik\": Sidney plyajlaridan axlat bilan ketayotgan sayyohlar Rojdestvo bayrami",
+   "summary": "Spirtli ichimliklar bilan to'ldirilgan bazmlar va ortda qolgan axlat tog'lari atrofidagi taranglik yillar davomida kuchayib bormoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1798051395,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "\"Oltin to'p\" uchun kurashda yarim yo'lda kim bor?",
-   "summary": "Mavsumning yarmini ham o'tkazdik, ammo ba'zilar 2027-yilgi \"Oltin to'p\" uchun kim da'vogar bo'lishi mumkinligi haqida o'ylashmoqda. BBC Sport da'vogarlarni ko'rib chiqmoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798047927,
+   "ts": 1798055703,
    "date": "2026-12-23"
   },
   {
@@ -139,16 +179,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1798044988,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Finlyandiya Rossiya bilan sharqiy chegarani kesib o'tgan uchuvchisiz uchish apparati urib tushirilganini ma'lum qildi",
-   "summary": "Rasmiylar obyekt uchuvchisiz samolyot yoki raketa bo'lishi mumkinligini aytishdi, ammo u Rossiyadan otilganmi yoki yo'qmi, bu haqda gapirishdan bosh tortdilar.",
-   "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798044876,
    "date": "2026-12-23"
   },
   {
@@ -206,7 +236,7 @@
    "summary": "Tramp va Eysenkot yaqin orada Eronga hujum qilishni rejalashtirmayotganliklarini aytishmoqda. Va FAAning ta'kidlashicha, kuchli qishki bo'ron o'nlab yillardagi eng gavjum Rojdestvo sayohat haftasi bo'lishi mumkinligini murakkablashtiradi.",
    "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1798028077,
    "date": "2026-12-23"
@@ -229,16 +259,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1798026103,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Tramp Amerikada ta'limni tubdan o'zgartirdi. Yangi Kongress bu borada nima qila oladi?",
-   "summary": "So'nggi ikki yil ichida federal ta'lim siyosatida nimalar sodir bo'ldi va Demokratik Kongress bu borada nima qila olishi va ba'zi hollarda qila olmasligi.",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798020000,
    "date": "2026-12-23"
   },
   {
@@ -272,16 +292,6 @@
    "date": "2026-12-23"
   },
   {
-   "title": "Serbiya talabalar harakati Vuchichni lavozimidan chetlatganidan ikki oy o'tgach, nihoyat bosh vazir lavozimiga nomzod tanlashga kelishib oldi",
-   "summary": "Serbiya Milliy bankining sobiq rahbari sifatida Deyan Šoškić talabalar ro'yxatidagi yirik davlat muassasasini boshqarish tajribasiga ega bo'lgan juda kam sonli talabalardan biridir.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798013026,
-   "date": "2026-12-23"
-  },
-  {
    "title": "Trampning aytishicha, u va Isroilning Eysenkoti Eronga qarshi yangi harbiy harakatlar uchun \"tezkor rejaga\" ega emaslar",
    "summary": "Tramp bu fikrlarini Isroil Bosh vaziri Gadi Eysenkot bilan uchrashuvdan keyin bildirdi. Prezident Eron harbiy va iqtisodiy jihatdan orqada qolayotganini va yangi harakatlar kerak emasligini ta'kidladi.",
    "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
@@ -289,16 +299,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798006274,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "\"Dunesday\" filmi pandemiyadan beri birinchi marta Gollivud kassasini 10 milliard dollardan oshirdi",
-   "summary": "Bu muhim bosqich Dune: Uchinchi qism va Qasoskorlar: Qiyomat kuni uchun rekord darajadagi dam olish kunlaridan so'ng sodir bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1797994982,
    "date": "2026-12-23"
   },
   {
