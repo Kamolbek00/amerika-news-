@@ -1,15 +1,25 @@
 {
- "updated": "2026-12-25 00:46 UTC",
+ "updated": "2026-12-25 07:07 UTC",
  "items": [
   {
-   "title": "Pol farsikal KSI to'qnashuvidan oldin nokautga uchradi",
-   "summary": "Jeyk Pol Dubayda bo'lib o'tgan shov-shuvli kechada hamkasbi YouTuber KSI bilan to'qnash kelishdan oldin sobiq kikboksing bo'yicha jahon chempioni Sedrik Dumbe tomonidan nokautga uchratildi.",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
+   "title": "Papa Ukraina va Rossiya o'rtasida sulh amal qilayotgan bir paytda \"Rojdestvo tinchligi\" uchun ibodat qildi",
+   "summary": "Papaning bu so'zlari Rossiya va Ukraina o'rtasidagi 48 soatlik Rojdestvo sulhi asosan saqlanib qolayotgan bir paytda yangradi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Sport",
+   "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1798156351,
-   "date": "2026-12-24"
+   "ts": 1798178200,
+   "date": "2026-12-25"
+  },
+  {
+   "title": "Kaliforniya Kolorado daryosi shtatlarini uning yo'lidan borishga undaydi",
+   "summary": "Kaliforniya Kolorado daryosi ustida tortishayotgan yetti shtat uchun katta suv tanqisligini qoplay olishini aytmoqda - hech bo'lmaganda bir necha yil davomida. Uning uzoq muddatli strategiyasi yuqori oqimda ish bera oladimi?",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798174860,
+   "date": "2026-12-25"
   },
   {
    "title": "Rojdestvo arafasidagi bo'ron AQShda aviareyslarda tartibsizliklar va suv toshqini haqida ogohlantirishlarni keltirib chiqardi",
@@ -18,7 +28,17 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1798154069,
+   "ts": 1798161675,
+   "date": "2026-12-25"
+  },
+  {
+   "title": "Pol farsikal KSI to'qnashuvidan oldin nokautga uchradi",
+   "summary": "Jeyk Pol Dubayda bo'lib o'tgan shov-shuvli kechada hamkasbi YouTuber KSI bilan to'qnash kelishdan oldin sobiq kikboksing bo'yicha jahon chempioni Sedrik Dumbe tomonidan nokautga uchratildi.",
+   "link": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798156351,
    "date": "2026-12-24"
   },
   {
@@ -112,16 +132,6 @@
    "date": "2026-12-24"
   },
   {
-   "title": "Ukraina va Yevropa ittifoqchilari 48 soatlik sulhni yanvar oyigacha uzaytirishga chaqirmoqda",
-   "summary": "Kiyev, Buyuk Britaniya va Fransiya kabi bir qator davlatlar bilan birgalikda, amaldagi sulhni ikki haftaga, agar undan ham ko'proq muddatga uzaytirishni taklif qilmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798132475,
-   "date": "2026-12-24"
-  },
-  {
    "title": "Belgiya qiroli Rojdestvo tabrigida siyosiy inqirozga chek qo'yishga chaqirdi",
    "summary": "Qirol Filipp bosh vazir iste'fosidan keyingi nutqida \"partiyaviy manfaatlar\"ni \"umumiy manfaatlar\"dan ustun qo'yganlikda ayblamoqda.",
    "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
@@ -206,7 +216,7 @@
    "summary": "Sharqiy sohilga kuchli qishki bo'ron yetib kelgani sababli minglab reyslar kechiktirildi. Va Ukraina va Rossiya o'rtasidagi vaqtinchalik sulh Rossiya halokatli hujumlarni boshlaganidan bir kun o'tib amalga oshirildi.",
    "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798111818,
    "date": "2026-12-24"
@@ -269,16 +279,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798105592,
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Nobel tinchlik mukofoti sovrindori Ukrainadagi urush davom etayotgan bir paytda Rojdestvo haqida gapirdi",
-   "summary": "NPR muxbiri Leyla Fadel Nobel tinchlik mukofoti sovrindori Oleksandra Matviychuk bilan ukrainaliklar Rossiyaning to'liq miqyosli bosqini ostida yana bir Rojdestvoni qanday nishonlayotgani haqida suhbatlashdi.",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798105560,
    "date": "2026-12-24"
   },
   {
