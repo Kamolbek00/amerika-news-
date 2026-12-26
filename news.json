@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-26 06:21 UTC",
+ "updated": "2026-12-26 13:38 UTC",
  "items": [
-  {
-   "title": "Litsenziyasiz tikish homiylari Premer-ligadan chetlashtiriladi",
-   "summary": "Buyuk Britaniyada litsenziyalanmagan qimor firmalariga hukumatning qattiq choralari doirasida sport jamoalariga, jumladan, Premer-liga klublariga homiylik qilish taqiqlanadi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798265230,
-   "date": "2026-12-26"
-  },
   {
    "title": "Rojdestvo sulhi muddati tugaganidan keyin Rossiya Kiyevga raketa hujumini boshladi",
    "summary": "Kiyev meri Vitaliy Klichko shaharda portlashlar haqida xabar berib, aholini boshpana topishga chaqirdi.",
@@ -18,7 +8,147 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1798261152,
+   "ts": 1798290314,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Perspektiv: Yana bir yil, katta qizil kostyum kiygan odam bilan yana bir suhbat",
+   "summary": "Santa Klaus Skott Saymonning uyiga Frank Kostanza singari, \"Shikoyatlar efiri\" bilan Festivalga kechikib keladi. Skott bu yil nimada xato qildi va uning Rojdestvo istagi nima?",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798290000,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "O'rta muddatli saylovlardan so'ng, JD Vance 2028-yil oldidan Tramp bilan biroz yorqinroq vaqt o'tkazishini ko'rsatmoqda",
+   "summary": "",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798288701,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Siyosat haftasi: Kongress chiplar eksporti to'g'risidagi qonun loyihasini qabul qildi; Pelosi va Makkonnell nafaqaga chiqdi",
+   "summary": "119-Kongress chiplar eksporti to'g'risidagi qonun loyihasining bir ovozdan qabul qilinishi bilan yakunlanadi va vakil Nensi Pelosi (Kaliforniya shtatidan demokrat) va senator Mitch Makkonnellning (Kenza shtatidan respublikachi) taniqli qonunchilik faoliyatining yakunini belgilaydi.",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798288698,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "YuNESKO Quddusning mashhur kunjutli noni bo'lgan ka'ak al-Qudsni Jahon merosi ro'yxatiga kiritdi",
+   "summary": "YuNESKO Quddusning mashhur kunjutli noni Ka'ak al-Qudsni jahon merosi ro'yxatiga kiritdi.",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1798288691,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Boko Haram hujumi o'nlab Chad askarlarini o'ldirdi",
+   "summary": "Chad Nigeriyada joylashgan qurolli guruhlarning transchegaraviy hujumlar uyushtirishidan jiddiy tahdidga duch kelayotgan mamlakatlardan biridir.",
+   "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798284723,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "\"Ayrilar\" pley-off o'rnini egallab olishdi, Bills esa AFCning eng yaxshi sardori bo'lishga yaqinlashmoqda",
+   "summary": "Rojdestvo kunidagi g'alabadan so'ng, Buffalo Bills AFCning birinchi raqamli jamoasiga yaqinlashib kelayotgan bir paytda, Chikago Bears pley-off yo'llanmasini qo'lga kiritdi.",
+   "link": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798280029,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "2028-yil oldidan Vance VP tuzog'idan o'tib ketadi",
+   "summary": "Prezident Trampning ikkinchi raqamli vakili sifatida ishlash Vens uchun 2028-yilgi yo'lni hech qanday tarzda ochmaganligi ma'lum bo'ldi.",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798279200,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Qanday qilib bir oila avtosalon egasidan ekologik faolga aylandi",
+   "summary": "Virjiniya shtatining janubi-sharqidagi mahalliy avtomobil do'koni egalari yomg'ir suvini yig'ishning ashaddiy tarafdorlariga aylanishdi va hatto shtat qonunlarini o'zgartirishga ham hissa qo'shishdi.",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798279200,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Rojdestvo sulhi tugaganidan keyin Rossiya Kiyevga raketalar bilan hujum qildi",
+   "summary": "Rojdestvo sulhi tugaganidan ko'p o'tmay, Rossiya Kiyevga raketalar bilan zarba berdi va shaharning katta qismida suv ta'minoti uzildi.",
+   "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1798276197,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "\"Bu orqa hovlidagidek tuyuldi\" - LeBron va Bronni ota-o'g'il tarixiga kirishdi",
+   "summary": "LeBron va Bronni Jeyms NBA o'yinida bir-biriga qarshi o'ynagan birinchi ota-o'g'il dueti sifatida tarixga kirdilar.",
+   "link": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798275195,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Nigeriya chegarasi yaqinida Boko Haram 56 Chad askarini o'ldirdi, deb xabar berdi armiya",
+   "summary": "Chad ko'li mintaqasida sodir bo'lgan hujum G'arbiy Afrikaning bir qator davlatlariga ta'sir ko'rsatgan jihodchi zo'ravonlikning qayta avj olishi fonida sodir bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798274060,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Donnarumma nima uchun qiynalmoqda va \"Man Siti\" nima qilishi kerak",
+   "summary": "Toni Pulis bu mavsumda \"Manchester Siti\" futbolchisi Janluiji Donnarumma kabi ko'p xatolarga yo'l qo'yayotgan darvozabon bilan qanday munosabatda bo'lishini tushuntirdi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798273680,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "\"Liverpul\"ning g'alati yugurish statistikasi ortidagi sabablar",
+   "summary": "\"Liverpul\" Premer-ligadagi raqiblariga qaraganda kamroq yugurmoqda, lekin ko'proq yugurmoqda - ular aqlliroq ishlayaptimi yoki Andoni Iraola murosaga kelishi kerakmi?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798266323,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Yaponiya mudofaa vaziri askarning o'limi bilan bog'liq xatolarni tan oldi",
+   "summary": "Mashg'ulot paytida kaltaklanib o'ldirilgani aytilayotgan yosh askar ishi Yaponiyani larzaga soldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798261800,
    "date": "2026-12-26"
   },
   {
@@ -46,7 +176,7 @@
    "summary": "Turli dinlar va siyosiy doiradagi yetakchilar sun'iy intellektga qonuniy huquqlar berish jamiyatga zarar yetkazishi haqida ogohlantirmoqda. \"Inson kimligi va inson taqdiri xavf ostida\", deb yozadilar ular ochiq xatda.",
    "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1798237400,
    "date": "2026-12-25"
@@ -72,56 +202,6 @@
    "date": "2026-12-25"
   },
   {
-   "title": "Janubiy Afrikalik ta'sirchan 33 yoshli Sbahle Mpisane Yoxannesburgda o'lik holda topildi",
-   "summary": "Politsiya ma'lumotlariga ko'ra, fitnes bilan shug'ullanuvchi va realiti-shou yulduzi Mpisane pichoqlangan.",
-   "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798226798,
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Bayramlar qishning og'ir sinovidan xalos bo'lmagani uchun bo'ronlar sayohatlarga xalaqit berishda davom etmoqda",
-   "summary": "Yuzlab reyslarning kechikishi va bekor qilinishiga sabab bo'lgan hamda minglab sayohatchilarning ta'til rejalarini buzgan bo'ronlar uzoq dam olish kunlari ham davom etmoqda.",
-   "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1798224632,
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Garri Potter muxlislari va tanqidchilari yangi teleserial haqida o'z fikrlarini bildirishdi",
-   "summary": "Yillar davomida kutgandan so'ng, nihoyat yangi Garri Potter teleserialining dastlabki ikkita epizodi chiqdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798220562,
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Gravitatsiya yetarli emas. Dog'li chiroq pashshasining chiqindilarni yo'q qilish tizimiga katapulta kerak.",
-   "summary": "Yangi tadqiqotlar dog'li chiroq pashshalarining yopishqoq chiqindilarini chiqarib yuborishning innovatsion yechimini ochib berdi.",
-   "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1798220024,
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Papa Leo Rojdestvo duosida Ukraina, G'azo va Sudandagi bolalar uchun ibodat qildi",
-   "summary": "Papa davom etayotgan mojarolarning zulmati, shuningdek, yolg'izlar va uysizlar boshdan kechirayotgan zulmat haqida gapirdi.",
-   "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798214940,
-   "date": "2026-12-25"
-  },
-  {
    "title": "Xitoy AQShning chip qonuni tufayli global iqtisodiy betartiblik haqida ogohlantirmoqda",
    "summary": "Tramp qonunchilik \"keng ko'lamli savdo urushiga va undan ham yomonroqqa olib kelishi mumkin\"ligini tan oldi.",
    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -136,19 +216,9 @@
    "summary": "Papa Leo XIV o'zining an'anaviy Rojdestvo tabrigida dunyo vijdonini uyg'otishga chaqirdi va Ukraina, G'azo va Sudandagi bolalar duch kelayotgan \"qorong'ulik va sovuq\"dan afsusda.",
    "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798201297,
-   "date": "2026-12-25"
-  },
-  {
-   "title": "10 ta o'yinda 66 ta gol - Angliya futboli tarixidagi eng ajoyib kunmi?",
-   "summary": "Agar siz yilning shu davrida ijtimoiy tarmoqlarda bo'lsangiz, 1963-yilgi Boxing Day futbol o'yinlari natijalarining skrinshotini ko'rmaslik deyarli imkonsiz.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798200144,
    "date": "2026-12-25"
   },
   {
@@ -182,23 +252,13 @@
    "date": "2026-12-25"
   },
   {
-   "title": "Rojdestvo arafasida ko'z operatsiyasidan keyin qabila gastrol safaridan chetda qoldi",
-   "summary": "Rojdestvo arafasida ko'z operatsiyasidan so'ng Asa Tribe Boxing Day Test va Angliyaning Janubiy Afrika bo'ylab qolgan gastrol safarlaridan chetda qoldi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+   "title": "Bangladeshning ag'darilgan rahbari istalgan daqiqada qaytib kelishini aytayotgan bir paytda, odamlar zo'ravonlikdan qo'rqishmoqda",
+   "summary": "Shayx Hasina insoniyatga qarshi jinoyatlarda aybdor deb topilganidan keyin o'limga hukm qilinganiga qaramay, qaytishini ta'kidlamoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Sport",
+   "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1798191790,
-   "date": "2026-12-25"
-  },
-  {
-   "title": "2026-yilning eng yaxshi 26 ta sport fotosurati - va ularning ortidagi hikoyalar",
-   "summary": "Soatiga 200 milya tezlikda poyga qilayotgan mashinalarni qanday suratga olasiz? Nima uchun ba'zan ho'l bo'lish ishning bir qismi bo'ladi? Va bu tasvirlarning qaysi birini besh soatlik tahrirlash kerak bo'ldi?",
-   "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798187733,
+   "ts": 1798158148,
    "date": "2026-12-25"
   },
   {
@@ -209,16 +269,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1798152110,
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Nayrobidagi Machakos aeroportidan salomlar, ta'til sayohatlari markazi",
-   "summary": "Nayrobida ta'til sayohatlari Machakos Country avtobus bekatidagi tartibsiz tartibsizliklar atrofida aylanadi. Bu yerda samolyotlar yo'q, lekin bekat shunchalik gavjumki, uni Machakos \"aeroporti\" deb atashadi.",
-   "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798147644,
    "date": "2026-12-24"
   },
   {
@@ -252,16 +302,6 @@
    "date": "2026-12-24"
   },
   {
-   "title": "Rossiya va Ukraina bir-birini Rojdestvo sulhini buzganlikda ayblamoqda",
-   "summary": "Rossiya va Ukraina bir-birini ikki kunlik Rojdestvo sulhini buzganlikda ayblamoqda. Bu rejalashtirilgan uchta 48 soatlik bayram tanaffuslarining birinchisi bo'lib, qolganlari Yangi yil va pravoslav Rojdestvosiga belgilangan.",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798123234,
-   "date": "2026-12-24"
-  },
-  {
    "title": "AQSh va Xitoy o'rtasidagi savdo sulhi olti oyga uzaytirildi",
    "summary": "Bu harakat Tramp Pekin tomonidan tanqid qilingan AQShning chiplarga nisbatan qattiqroq cheklovlarini ko'rib chiqayotgan bir paytda yuz berdi.",
    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
@@ -282,16 +322,6 @@
    "date": "2026-12-24"
   },
   {
-   "title": "Bayram sayohatlari katta tartibsizliklarga duch kelmoqda. Va Ukraina va Rossiyada vaqtinchalik sulh e'lon qilindi",
-   "summary": "Sharqiy sohilga kuchli qishki bo'ron yetib kelgani sababli minglab reyslar kechiktirildi. Va Ukraina va Rossiya o'rtasidagi vaqtinchalik sulh Rossiya halokatli hujumlarni boshlaganidan bir kun o'tib amalga oshirildi.",
-   "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798111818,
-   "date": "2026-12-24"
-  },
-  {
    "title": "Sun'iy intellekt onlayn xavfsizlikka tahdid solmoqda, ammo Sovuq urush haqidagi bu maxfiy eshittirishlarni ochib bo'lmaydi",
    "summary": "Mutaxassislarning ta'kidlashicha, qisqa to'lqinli radio orqali kodlangan signallarni uzatuvchi raqamlash stansiyalarini buzib bo'lmaydi.",
    "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
@@ -299,16 +329,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1798106400,
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Demokratlar oraliq saylovlarda katta g'alaba qozonganidan so'ng, 2028-yilda ko'proq o'zgaruvchan shtatlar bo'lishi mumkin",
-   "summary": "Prezidentlik saylovlari boshlanishi yaqinlashib kelayotgani va oraliq saylovlarda demokratlar tomoniga sezilarli darajada o'tishi bilan, o'zgaruvchan shtatlar xaritasi o'zgarishi mumkin.",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798105684,
    "date": "2026-12-24"
   },
   {
@@ -336,7 +356,7 @@
    "summary": "Dunyoning ikki yirik iqtisodiyoti tarif stavkalarini past darajada ushlab turish va eksport cheklovlarini, masalan, Xitoyning turli xil mahsulotlar ishlab chiqarish uchun zarur bo'lgan noyob yer elementlariga nisbatan yumshatishga kelishib oldilar.",
    "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1798093985,
    "date": "2026-12-24"
@@ -349,16 +369,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1798067554,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Sovg'a qo'llanmasi daromadi va shop slop ortidagi sheriklik havolalari iqtisodiyoti haqida nimalarni bilish kerak",
-   "summary": "Agar sovg'a qo'llanmalari ko'payib, qimmatlashib borayotgan bo'lsa, biz sizni sovg'a qo'llanmalari daromadlarining o'sishi va do'konlardagi pasayish ortidagi sheriklik aloqalari iqtisodiyoti bilan tanishtirmoqchimiz.",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6085763/what-to-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1798063731,
    "date": "2026-12-23"
   },
   {
@@ -389,16 +399,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1798019821,
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Bayram parvozingiz kechikdimi yoki bekor qilindimi? Avval nima qilish kerak",
-   "summary": "Muqobil variantlarni izlash uchun parvozingiz bekor qilinishini kutmang. Iste'molchi sayohati bo'yicha jurnalist Skott Leyrd ta'til sayohatlaridagi uzilishlardan qochish bo'yicha maslahatlar bilan o'rtoqlashadi.",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1798018859,
    "date": "2026-12-23"
   },
   {
