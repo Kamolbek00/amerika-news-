@@ -1,74 +1,44 @@
 {
- "updated": "2026-12-25 20:17 UTC",
+ "updated": "2026-12-26 00:18 UTC",
  "items": [
   {
-   "title": "Follow live: Bears, Packers battling in NFC North showdown",
-   "summary": "null",
-   "link": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1798229391,
+   "title": "Sun'iy intellekt tomonidan yo'q bo'lib ketishdan qo'rqadigan nemis ovoz aktyorlari",
+   "summary": "Yuzlab dublyaj aktyorlari bir necha oylar davomida shartnomaga qarshi chiqishib kelishgan, ular oxir-oqibat ularning o'rnini sun'iy intellekt egallashi mumkinligidan xavotirda.",
+   "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1798244105,
+   "date": "2026-12-26"
+  },
+  {
+   "title": "Meta ma'lumotlar markazi qurilganidan beri Luiziana yo'llaridagi avariyalar soni 3000 foizga oshdi",
+   "summary": "Meta texnologiya kompaniyasi ikki yil oldin Luiziana shimolida 50 milliard dollarlik ma'lumotlar markazini qurishni boshlaganidan beri, atrofdagi yo'llarda avariyalar ko'payib bormoqda.",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1798243273,
    "date": "2026-12-25"
   },
   {
-   "title": "Cardinals RB Love to play, will be on snap count vs. Saints",
-   "summary": "Cardinals rookie running back Jeremiyah Love was activated to the 53-man roster Friday, and the plan is for him to play Sunday against the Saints, albeit under a watchful eye, coach Mike LaFleur said ",
-   "link": "https://www.espn.com/nfl/story/_/id/50879364/cardinals-rb-jeremiyah-love-play-play-count",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1798229041,
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Sirianni takes blame as Ertz goes untargeted with Eagles record within reach",
-   "summary": "Eagles coach Nick Sirianni took the heat after tight end Zach Ertz, who needed one catch to set the franchise career receptions record, was inexplicably blanked in Thursday's 17-13 loss to the Texans.",
-   "link": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1798229041,
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Jake Paul vows to return after knockout loss",
-   "summary": "Jake Paul has said he will come back stronger and insisted Thursday's knockout defeat to Cédric Doumbé will not define him.",
-   "link": "https://www.espn.com/boxing/story/_/id/50878595/jake-paul-cedric-doumbe-knockout",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1798229041,
-   "date": "2026-12-25"
-  },
-  {
-   "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-   "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-   "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "title": "Rojdestvo sulhi muddati tugaganidan keyin Rossiya Kiyevga raketa hujumini boshladi",
+   "summary": "Kiyev meri Vitaliy Klichko shaharda portlashlar haqida xabar berib, aholini boshpana topishga chaqirdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1798226798,
+   "ts": 1798240896,
    "date": "2026-12-25"
   },
   {
-   "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
-   "summary": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
-   "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
-   "ok": false,
+   "title": "Diniy yetakchilar sun'iy intellekt shaxsi jamiyatga zarar yetkazishi haqida ogohlantirmoqda",
+   "summary": "Turli dinlar va siyosiy doiradagi yetakchilar sun'iy intellektga qonuniy huquqlar berish jamiyatga zarar yetkazishi haqida ogohlantirmoqda. \"Inson kimligi va inson taqdiri xavf ostida\", deb yozadilar ular ochiq xatda.",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+   "ok": true,
    "cat": "AQSh",
    "source": "NPR",
-   "ts": 1798224632,
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
-   "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
-   "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
-   "ok": false,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1798220024,
+   "ts": 1798237400,
    "date": "2026-12-25"
   },
   {
@@ -78,14 +48,54 @@
    "ok": true,
    "cat": "AQSh",
    "source": "BBC",
-   "ts": 1798219813,
+   "ts": 1798233305,
    "date": "2026-12-25"
   },
   {
-   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-   "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+   "title": "Bryus Uillisning rafiqasi AQSh demensiya reyestrini tuzishni talab qilmoqda",
+   "summary": "Emma Xeming Uillisning aytishicha, bu uning erining mashhur filmdagi so'zlarini aytish qobiliyatini yo'qotgan holat bo'yicha tadqiqotlarni kuchaytiradi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798232464,
+   "date": "2026-12-25"
+  },
+  {
+   "title": "Janubiy Afrikalik ta'sirchan 33 yoshli Sbahle Mpisane Yoxannesburgda o'lik holda topildi",
+   "summary": "Politsiya ma'lumotlariga ko'ra, fitnes bilan shug'ullanuvchi va realiti-shou yulduzi Mpisane pichoqlangan.",
+   "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798226798,
+   "date": "2026-12-25"
+  },
+  {
+   "title": "Bayramlar qishning og'ir sinovidan xalos bo'lmagani uchun bo'ronlar sayohatlarga xalaqit berishda davom etmoqda",
+   "summary": "Yuzlab reyslarning kechikishi va bekor qilinishiga sabab bo'lgan hamda minglab sayohatchilarning ta'til rejalarini buzgan bo'ronlar uzoq dam olish kunlari ham davom etmoqda.",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798224632,
+   "date": "2026-12-25"
+  },
+  {
+   "title": "Gravitatsiya yetarli emas. Dog'li chiroq pashshasining chiqindilarni yo'q qilish tizimiga katapulta kerak.",
+   "summary": "Yangi tadqiqotlar dog'li chiroq pashshalarining yopishqoq chiqindilarini chiqarib yuborishning innovatsion yechimini ochib berdi.",
+   "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798220024,
+   "date": "2026-12-25"
+  },
+  {
+   "title": "Papa Leo Rojdestvo duosida Ukraina, G'azo va Sudandagi bolalar uchun ibodat qildi",
+   "summary": "Papa davom etayotgan mojarolarning zulmati, shuningdek, yolg'izlar va uysizlar boshdan kechirayotgan zulmat haqida gapirdi.",
    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1798214940,
@@ -96,19 +106,9 @@
    "summary": "Tramp qonunchilik \"keng ko'lamli savdo urushiga va undan ham yomonroqqa olib kelishi mumkin\"ligini tan oldi.",
    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Texnologiya",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1798207280,
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Papa Ukraina va Rossiya o'rtasida sulh amal qilayotgan bir paytda \"Rojdestvo tinchligi\" uchun ibodat qildi",
-   "summary": "Papaning bu so'zlari Rossiya va Ukraina o'rtasidagi 48 soatlik Rojdestvo sulhi asosan saqlanib qolayotgan bir paytda yangradi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798203828,
    "date": "2026-12-25"
   },
   {
@@ -136,7 +136,7 @@
    "summary": "Sun'iy intellekt sanoati AQSh soliqlaridan o'z ulushini to'lashdan qochish uchun noyob mavqega ega. Yangi maqolada kompaniyalar soliq tizimidan o'z manfaatlari yo'lida foydalanishlari mumkin bo'lgan to'qqizta usul bayon etilgan.",
    "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1798200000,
    "date": "2026-12-25"
@@ -182,14 +182,14 @@
    "date": "2026-12-25"
   },
   {
-   "title": "Santa qayerda? AQSh harbiylarining yillik kuzatuv dasturi bilan uning chanasini kuzatib boring",
-   "summary": "Bu an'ana 71 yil oldin, bola Santa Klaus uchun noto'g'ri bosilgan universal do'kon reklamasini ko'rib, tasodifan harbiy ishonch telefoniga qo'ng'iroq qilganida boshlangan.",
-   "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+   "title": "Bangladeshning ag'darilgan rahbari istalgan daqiqada qaytib kelishini aytayotgan bir paytda, odamlar zo'ravonlikdan qo'rqishmoqda",
+   "summary": "Shayx Hasina insoniyatga qarshi jinoyatlarda aybdor deb topilganidan keyin o'limga hukm qilinganiga qaramay, qaytishini ta'kidlamoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1798152949,
-   "date": "2026-12-24"
+   "ts": 1798158148,
+   "date": "2026-12-25"
   },
   {
    "title": "Tadqiqot shuni ko'rsatdiki, sun'iy intellekt chatbotlari xavfsiz tibbiy maslahatlarni talab qilganda tezda voz kechishadi",
@@ -209,16 +209,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798147644,
-   "date": "2026-12-24"
-  },
-  {
-   "title": "\"Biz doimiy jangovar tayyorgarlik holatidamiz\": Otashkesim boshlangan bir paytda Ukraina fronti yaqinida noqulay Rojdestvo",
-   "summary": "Sumi yaqinidagi qo'shinlar BBCga agar Rossiya kuchlari hujum qilishga tayyorlanayotganga o'xshasa, ikkilanmasdan harakat qilishlarini aytishdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798145762,
    "date": "2026-12-24"
   },
   {
@@ -269,16 +259,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1798122311,
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Gigant dirijabl kompaniyasi boshqaruvga o'tdi",
-   "summary": "Kompaniya uni ishlab chiqarishga joriy etish uchun zarur mablag'ni ta'minlay olmaganini aytmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1798119268,
    "date": "2026-12-24"
   },
   {
@@ -416,30 +396,10 @@
    "summary": "Muqobil variantlarni izlash uchun parvozingiz bekor qilinishini kutmang. Iste'molchi sayohati bo'yicha jurnalist Skott Leyrd ta'til sayohatlaridagi uzilishlardan qochish bo'yicha maslahatlar bilan o'rtoqlashadi.",
    "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1798018859,
    "date": "2026-12-23"
-  },
-  {
-   "title": "Sun'iy intellekt qo'shiqlari yaxshilangani sayin, nima haqiqiy va nima yolg'on ekanligini ajratish qiyinlashib bormoqda",
-   "summary": "Odamlar tomonidan yaratilgan qo'shiq bilan sun'iy intellekt tomonidan yaratilgan qo'shiq o'rtasidagi farqni ayta olasizmi? Bu tobora qiyinlashib bormoqda.",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1797981504,
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Nvidia mojarodan keyin birinchi marta muvofiqlik bo'yicha xodimni yollaydi",
-   "summary": "Nvidia oʻzining ilk muvofiqlik boʻyicha xodimini ishga olayotganini maʼlum qildi. Yangi xodim Jensen Huangning {hwahngz} rahbariyatini shubha ostiga qoʻygan muammolarning oldini olishga yordam beradimi?",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6078543-e1/nvidia-to-hire-first-ever-compliance-officer-after-scandal",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1797977139,
-   "date": "2026-12-22"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
