@@ -1,154 +1,214 @@
 {
- "updated": "2026-12-27 07:52 UTC",
+ "updated": "2026-12-27 15:15 UTC",
  "items": [
   {
-   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-   "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798357552,
+   "title": "Isroil Livandagi yirik hujumda Hizbulloh harbiy rahbarini o'ldirdi",
+   "summary": "Shanba kuni Isroil harbiylari Bayrut yaqinidagi Livan tog'i hududida Hizbulloh harbiy qanotining yuqori lavozimli a'zosini otib o'ldirdi, bu Isroilning Livan poytaxtiga bir necha oy ichida amalga oshirgan eng yaqin hujumi bo'ldi.",
+   "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798383407,
    "date": "2026-12-27"
   },
   {
-   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
-   "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 1",
-   "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-   "ok": false,
+   "title": "Buyuk Britaniyaning ayrim hududlaridagi temir yo'l yo'lovchilariga uzilishlar va \"juda gavjum\" xizmatlar tufayli sayohat qilmaslik tavsiya qilindi",
+   "summary": "Temir yo'l ma'muriyati Angliyaning shimoliy qismidagi va Shotlandiyaga olib boradigan mashhur yo'nalishlarda \"jiddiy uzilishlar\" bo'lishi mumkinligi haqida ogohlantirdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1798380047,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Boliviyada El-Ninyo bilan bog'liq issiq to'lqini 13 kishining hayotiga zomin bo'ldi, dedi prezident",
+   "summary": "Prezident Rodrigo Paz harorat 40 darajaga yetganidan so'ng, o'limdan \"chuqur qayg'uda\" ekanligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798378478,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Trampdan keyin biz bir avloddan ko'proq vaqt ichida eng keng ochiq prezidentlik poygasini ko'rishimiz mumkin",
+   "summary": "NPR muxbiri Tamara Kit va Time jurnalining Vashington byurosi rahbari Molli Boll 2028-yilgi prezidentlikka nomzodlar uchun keng imkoniyatlarni muhokama qilishdi.",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798376993,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Vakil Jim Xayns AQShning Kubaga bostirib kirish ehtimolini muhokama qilmoqda",
+   "summary": "NPR muxbiri Tamara Keyt Konnektikut shtatidan demokrat vakil Jim Xaymsdan Kuba yaqinidagi AQSh harbiy mashqlari va AQShning bosqini ehtimoli haqida so'ramoqda.",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-hines-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798376486,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Siyosat suhbati: Respublikachilar nazoratidagi Kongressning so'nggi haftasi; Tramp Kubaga yuz tutmoqda",
+   "summary": "Prezidentlar o'zlarining so'nggi yillarida tashqi siyosatga murojaat qilishadi. Hozirda Prezident Tramp Kubaga e'tibor qaratayotganga o'xshaydi.",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798376483,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Isroil hujumida halok bo'lgan Hizbulloh qo'mondoni uchun dafn marosimi bo'lib o'tdi",
+   "summary": "Bu Gadi Eisenkot shu oy boshida bosh vazir bo'lganidan beri Isroilning Hizbullohga qarshi eng muhim hujumi bo'ldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798376039,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Rasmiylarning aytishicha, Ar-Riyodda husiylarning raketa qoldiqlari oqibatida ikki ayol halok bo'lgan",
+   "summary": "Saudiya Arabistoni poytaxtida oktyabr oyidan beri Eron tomonidan qoʻllab-quvvatlanadigan isyonchi guruh bilan olib borilgan janglar natijasida birinchi oʻlim holatlari qayd etildi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798372872,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Demans belgilari ruhiy inqirozga olib kelishi mumkin. Sog'liqni saqlash tizimlari tayyor emas",
+   "summary": "Demans xotira muammolarini keltirib chiqaradi, ammo bemor yoki boshqalar uchun xavf tug'diradigan psixiatrik alomatlarni ham o'z ichiga olishi mumkin. Sog'liqni saqlash tizimlari bu murakkab, qarigan bemorlarni davolashga tayyor emas.",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+   "ok": true,
    "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798372800,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "2027-yil nihoyat Irlandiyaning eng katta sahnadagi xudojo'yligiga chek qo'yadimi?",
+   "summary": "Avstraliyadagi Jahon chempionatlari va \"Lions\" turlaridan tortib, Aviva stadionidagi ulkan Olti Millat o'yinlarigacha, 2027-yilda Irlandiya regbisi uchun ko'p narsalarni kutish mumkin.",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ck053335mdy9o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798368171,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "2027-yilda kuchliroq bo'ling. Kuchni oshirish bo'yicha 5 kunlik qo'llanmamizga yoziling",
+   "summary": "Bir hafta davomida biz sizga dunyodagi yetakchi mutaxassislar bilan so'nggi tadqiqotlar va suhbatlarga asoslangan holda mushaklar va kuchni oshirishning asosiy qoidalarini yuboramiz. Bu yerda ro'yxatdan o'ting.",
+   "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798365660,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Viktorina: Bu global sog'liqni saqlash tekshiruvidagi yaxshi yangiligimiz! Iltimos, telefoningizga qaramang!",
+   "summary": "Bu global sog'liqni saqlash uchun og'ir yil bo'ldi: Ebola epidemiyasi, qizamiqning qayta avj olishi, xorijiy yordamdagi inqirozning ta'siri. Ammo yaxshi yangiliklar ham bor edi. Umid qilamizki, bizning viktorinamiz ma'lum darajada nekbinlik baxsh etadi.",
+   "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798365600,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Prezident endi Mualliflik huquqi idorasi rahbarini tanlashga mas'ul",
+   "summary": "Ba'zi mualliflik huquqi insayderlari mualliflik huquqi va sun'iy intellekt bilan bog'liq bir qator huquqiy savollar va ishlar mavjud bo'lgan bir paytda, bu o'zgarish odatda teng huquqli lavozimni siyosiylashtirishi mumkinligidan xavotirda.",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798365600,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Netanyaxu tarafdorlari namoyishchilar bilan Isroil politsiyasi o'rtasidagi to'qnashuvda o'nlab odamlar jarohat oldi",
+   "summary": "Yuzlab namoyishchilar Tel-Avivning asosiy magistraliga to'siqlarni yorib o'tishlari uchun politsiya shovqinli granatalardan foydalanmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798362838,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "AQSh elchisi Kuba rejimining \"beqaror\" ekanligini, harbiy harakatlar e'tiborni tortayotganini aytdi",
+   "summary": "BMT elchisi Mayk Valtsning so'zlari AQSh Karib dengizidagi qo'shnisiga qarshi harbiy choralar ko'rishni ko'rib chiqayotgani haqidagi mish-mishlar kuchaygan bir paytda yangradi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798360391,
+   "date": "2026-12-27"
+  },
+  {
+   "title": "Serbiyada zavoddagi portlashlar ortidan prezidentlik saylovlarida ovoz berildi",
+   "summary": "Prezidentlik saylovlari Serbiya talabalar harakati uchun muhim deb qaralmoqda, chunki u 1-oktabrdan keyin kuchli prezident Aleksandr Vuchich hukumatini ag'dargandan so'ng mamlakat ma'muriyati ustidan nazoratni o'z qo'liga oldi.",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+   "ok": true,
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798356689,
    "date": "2026-12-27"
   },
   {
-   "title": "Cousins hears boos after late pick costs Vikings shot to clinch playoff berth",
-   "summary": "Vikings fans booed Kirk Cousins and the offense after his late interception cost Minnesota a second straight chance to clinch a playoff berth in the 17-10 loss.",
-   "link": "https://www.espn.com/nfl/story/_/id/50889752/kirk-cousins-late-int-costs-vikings-shot-clinch-playoff-berth",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1798354437,
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Hezbollah's top military commander killed in Israeli air strike",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798354097,
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss",
-   "summary": "A photo published by The Denver Post appears to show Broncos veteran Pat Bryant's left knee was down, as Buffalo Bills safety Cole Bishop grabbed the receiver's left arm, before a fumble in his team's",
-   "link": "https://www.espn.com/nfl/story/_/id/50887067/photo-shows-bryant-knee-fumble-broncos-loss",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1798353680,
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Family affair: Bielema gets mayo bath with wife, kids after Illinois wins Duke's Bowl",
-   "summary": "Illinois defeated North Carolina 35-14 in the Duke's Mayo Bowl, earning head coach Bret Bielema and his family the game's traditional postgame mayonnaise bath.",
-   "link": "https://www.espn.com/college-football/story/_/id/50887552/illinois-tops-unc-duke-bowl-bielema-family-get-mayo-bath",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1798353680,
-   "date": "2026-12-27"
-  },
-  {
-   "title": "'She's world class' - Greaves' stock continues to rise",
-   "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+   "title": "\"U jahon darajasidagi\" - Grivzning aksiyalari o'sishda davom etmoqda",
+   "summary": "Beau Greavesning PDC Jahon chempionatining uchinchi bosqichiga chiqqani uning vaqtinchalik dunyoning eng yaxshi 64 tennischisi qatoriga kirishini anglatadi - BBC Sport uning sayohatiga nazar tashlaydi.",
    "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1798352626,
    "date": "2026-12-27"
   },
   {
-   "title": "The basketball player who has a whole tribe watching him",
-   "summary": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
+   "title": "Uni butun bir qabila kuzatib turgan basketbolchi",
+   "summary": "RaeQuan Battle o'z qabilasining kollej basketbolini o'ynagan birinchi a'zosi edi va hozirda professional bo'lib, boshqa tubjoy amerikaliklarga elita sportiga noyob qadam qo'yishda yordam berishga harakat qilmoqda.",
    "link": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1798352211,
    "date": "2026-12-27"
   },
   {
-   "title": "Big questions, takeaways from Saturday's NFL games: Can Commanders make playoffs?",
-   "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday.",
-   "link": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
-   "ok": false,
-   "cat": "Sport",
-   "source": "ESPN",
-   "ts": 1798346359,
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-   "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a thr",
+   "title": "Eyzenkot qo'zg'olon haqida ogohlantirgan bir paytda, Isroilning yangi hukumatga qarshi noroziligi zo'ravonlikka aylandi",
+   "summary": "Bosh vazir Gadi Eisenkot hukumatiga qarshi namoyishlar arablarga qarshi kuchli kayfiyatlarni o'z ichiga oldi, chunki Netanyaxu va uning ittifoqchilari Isroilning Falastin fuqarolarini uchinchi darajali fuqaro sifatida ko'rsatishga harakat qilishdi.",
    "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-   "ok": false,
-   "cat": "AQSh",
+   "ok": true,
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798345520,
    "date": "2026-12-26"
   },
   {
-   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-   "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798337226,
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-   "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+   "title": "Yana bir \"katta xato\" - hatto Mareska ham Donnarumma dam olishga muhtoj bo'lishi mumkinligini aytdi",
+   "summary": "\"Manchester Siti\" bosh murabbiyi Enzo Mareska darvozabon Janluiji Donnarumma \"Nyukasl\"ga qarshi o'yinda yana bir xatoga yo'l qo'yganidan so'ng dam olishga muhtoj bo'lishi mumkinligini tan oldi.",
    "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1798328483,
    "date": "2026-12-26"
   },
   {
-   "title": "Nor'easter could disrupt travel as millions head home after Christmas",
-   "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
-   "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
-   "ok": false,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1798327851,
-   "date": "2026-12-26"
-  },
-  {
-   "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
-   "summary": "The UN names its first female Secretary-General — but only for two months.",
+   "title": "2027-yil boshida BMTga vaqtinchalik bosh kotib rahbarlik qiladi",
+   "summary": "BMT oʻzining birinchi ayol Bosh kotibini tayinlaydi — lekin atigi ikki oyga.",
    "link": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798323694,
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-   "summary": "How Newcastle and Man City players rated following their Premier League match.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798322402,
    "date": "2026-12-26"
   },
   {
@@ -166,19 +226,9 @@
    "summary": "Sog'liqni saqlash rasmiylarining ta'kidlashicha, Isroilning o't ochishi G'azoda kamida to'rt kishining hayotiga zomin bo'lgan. Shu bilan birga, Yamandagi hujumlar kamida olti kishining hayotiga zomin bo'ldi. Livandagi Hizbulloh esa Bayrutda norozilik namoyishlarini qayta boshladi.",
    "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798305196,
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Finlyandiya Rossiyani gumon qilingan raketani urib tushirganidan bir necha kun o'tib, yangi havo hududini buzganlikda aybladi",
-   "summary": "Finlyandiya mudofaa vaziri \"hududiy qonunbuzarlik gumoni\" jiddiy qabul qilinganini va tergov boshlanganini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798303688,
    "date": "2026-12-26"
   },
   {
@@ -192,66 +242,6 @@
    "date": "2026-12-26"
   },
   {
-   "title": "Rojdestvo sulhi muddati tugaganidan keyin Rossiya Kiyevga raketa hujumini boshladi",
-   "summary": "Kiyev meri Vitaliy Klichko shaharda portlashlar haqida xabar berib, aholini boshpana topishga chaqirdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798290314,
-   "date": "2026-12-26"
-  },
-  {
-   "title": "O'rta muddatli saylovlardan so'ng, JD Vance 2028-yil oldidan Tramp bilan biroz yorqinroq vaqt o'tkazishini ko'rsatmoqda",
-   "summary": "",
-   "link": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798288701,
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Siyosat haftasi: Kongress chiplar eksporti to'g'risidagi qonun loyihasini qabul qildi; Pelosi va Makkonnell nafaqaga chiqdi",
-   "summary": "119-Kongress chiplar eksporti to'g'risidagi qonun loyihasining bir ovozdan qabul qilinishi bilan yakunlanadi va vakil Nensi Pelosi (Kaliforniya shtatidan demokrat) va senator Mitch Makkonnellning (Kenza shtatidan respublikachi) taniqli qonunchilik faoliyatining yakunini belgilaydi.",
-   "link": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798288698,
-   "date": "2026-12-26"
-  },
-  {
-   "title": "YuNESKO Quddusning mashhur kunjutli noni bo'lgan ka'ak al-Qudsni Jahon merosi ro'yxatiga kiritdi",
-   "summary": "YuNESKO Quddusning mashhur kunjutli noni Ka'ak al-Qudsni jahon merosi ro'yxatiga kiritdi.",
-   "link": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798288691,
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Boko Haram hujumi o'nlab Chad askarlarini o'ldirdi",
-   "summary": "Chad Nigeriyada joylashgan qurolli guruhlarning transchegaraviy hujumlar uyushtirishidan jiddiy tahdidga duch kelayotgan mamlakatlardan biridir.",
-   "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798284723,
-   "date": "2026-12-26"
-  },
-  {
-   "title": "2028-yil oldidan Vance VP tuzog'idan o'tib ketadi",
-   "summary": "Prezident Trampning ikkinchi raqamli vakili sifatida ishlash Vens uchun 2028-yilgi yo'lni hech qanday tarzda ochmaganligi ma'lum bo'ldi.",
-   "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798279200,
-   "date": "2026-12-26"
-  },
-  {
    "title": "Yorliqlarni saqlang va darhol soting - keraksiz Rojdestvo sovg'alaridan qanday qilib pul ishlash mumkin",
    "summary": "Yorliqlarni butunligicha saqlashdan tortib, onlayn firibgarlardan qochishgacha, mutaxassislar o'z maslahatlari bilan o'rtoqlashadilar.",
    "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
@@ -259,16 +249,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1798278653,
-   "date": "2026-12-26"
-  },
-  {
-   "title": "Rojdestvo sulhi tugaganidan keyin Rossiya Kiyevga raketalar bilan hujum qildi",
-   "summary": "Rojdestvo sulhi tugaganidan ko'p o'tmay, Rossiya Kiyevga raketalar bilan zarba berdi va shaharning katta qismida suv ta'minoti uzildi.",
-   "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798276197,
    "date": "2026-12-26"
   },
   {
@@ -292,10 +272,10 @@
    "date": "2026-12-25"
   },
   {
-   "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
-   "summary": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
+   "title": "Kanadaning Niagara sharsharasini shimoliy Las-Vegasga aylantirish garovi uzoq kutilmagan holatlarga duch kelmoqda",
+   "summary": "Kanadaning Ontario provinsiyasi hashamatli kazinolar orqali Niagara sharsharasiga sayyohlar sonini ikki baravar oshirmoqchi, ammo bu joy qimorbozlarni jalb qila oladimi?",
    "link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1798243217,
@@ -342,16 +322,6 @@
    "date": "2026-12-25"
   },
   {
-   "title": "Tramp Xitoyning AQShning ilg'or hisoblash chiplariga kirishini cheklovchi qonun loyihasini imzolashini aytdi",
-   "summary": "Prezident Tramp Xitoyning hisoblash chiplariga kirishini cheklovchi qonun loyihasini imzolashini, ammo qaysi chiplarni sotishni hal qilishda qonun loyihasida ruxsat etilganidek, prezidentning vakolatlaridan foydalanishini aytdi.",
-   "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798196202,
-   "date": "2026-12-25"
-  },
-  {
    "title": "Tadqiqot shuni ko'rsatdiki, sun'iy intellekt chatbotlari xavfsiz tibbiy maslahatlarni talab qilganda tezda voz kechishadi",
    "summary": "Yuz millionlab odamlar tibbiy savollar bilan sun'iy intellektga murojaat qilishadi. Science jurnalida chop etilgan tadqiqot shuni ko'rsatadiki, chatbotlar dastlab ishonchli maslahatlar berishsa-da, foydalanuvchilar qarshilik ko'rsatganda ular tezda xavfsiz standartlardan voz kechishadi.",
    "link": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
@@ -369,16 +339,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1798130454,
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Tamaki giganti Imperial Brands Buyuk Britaniya fond bozorini 30 milliard funt sterlingga sotib olish orqali tark etishga tayyorlanmoqda",
-   "summary": "Davidoff sigaretlari va Blu Vapesga egalik qiluvchi Imperial Brands, FTSE 100 ni tark etgan Buyuk Britaniyaning so'nggi yirik kompaniyasi bo'ladi.",
-   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1798126086,
    "date": "2026-12-24"
   },
   {
