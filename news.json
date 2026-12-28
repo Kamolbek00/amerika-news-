@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-27 23:40 UTC",
+ "updated": "2026-12-28 03:23 UTC",
  "items": [
+  {
+   "title": "Serbiya talabalari boshchiligidagi harakat prezidentlik saylovlarida g'alaba qozonganini e'lon qildi",
+   "summary": "CRTA so'rovnomasining dastlabki ma'lumotlariga ko'ra, Talabalar ro'yxati nomzodi Radomir Saychich 83,7% ovoz to'plagan.",
+   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798427433,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Singapur Nvidia chip mojarosida Megaspeed’dan pul olgan birinchi mamlakat bo‘ldi",
+   "summary": "Firma chip kontrabandasi va sobiq rahbarning Jensen Huang bilan ishqiy munosabati bilan bog'liq ayblovlar bo'yicha tekshiruv ostida.",
+   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1798426051,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Kamerundagi Tiakola konsertida 21 kishi halok bo'lganidan keyin tashkilotchilar hibsga olindi",
+   "summary": "Hukumat vazirining so'zlariga ko'ra, Ngoa-Ekelle harbiy stadioniga sig'adiganidan ancha ko'p konsert tomoshabinlari kelgan.",
+   "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798420422,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Hindiston sudlarida 50 milliondan ortiq ko'rib chiqilayotgan ishlar mavjud - sun'iy intellekt yordam bera oladimi?",
+   "summary": "Adalat AI, Nyaay AI: Sun'iy intellekt Hindiston sudlarining tiqilib qolishini kamaytirishga va tezroq adolatni ta'minlashga yordam bera oladimi?",
+   "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1798417231,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Zelenskiy Rossiyaga faqat Ukraina ballistik va qanotli raketalari yordamida zarba berishni olqishladi",
+   "summary": "Ukraina rahbarining aytishicha, mamlakat yil oxirigacha o'z uyida ishlab chiqarilgan ballistik raketalarni tezkor foydalanishga topshirish maqsadiga erishgan.",
+   "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798412752,
+   "date": "2026-12-27"
+  },
   {
    "title": "\"Arsenal\"ning goli qo'l bilan urgan goli uchun bekor qilinishi kerakmidi?",
    "summary": "\"Kun o'yini\" mutaxassislari Dion Dublin va Martin Keoun Kayl Havertzning \"Kristal Pelas\"ga qarshi o'yinda \"Arsenal\" safida urgan goli ortidan yuzaga kelgan mojaroni tahlil qilishdi.",
@@ -19,16 +69,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1798412266,
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Himolay tog'larida rekord darajadagi qor va yomg'ir ko'chkilar va ko'chkilar xavfini oshirdi",
-   "summary": "So'nggi 48 soat ichida mintaqada kamida 12 kishi halok bo'ldi, mutaxassislar El-Ninyoni kuchli yog'ingarchilik bilan bog'lashmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798411074,
    "date": "2026-12-27"
   },
   {
@@ -112,16 +152,6 @@
    "date": "2026-12-27"
   },
   {
-   "title": "Serbiya talabalari boshchiligidagi harakat prezidentlik saylovlarida g'alaba qozonganini e'lon qildi",
-   "summary": "CRTA so'rovnomasining dastlabki ma'lumotlariga ko'ra, Talabalar ro'yxati nomzodi Radomir Saychich 83,7% ovoz to'plagan.",
-   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798405728,
-   "date": "2026-12-27"
-  },
-  {
    "title": "Buyuk Britaniyaning ayrim hududlaridagi temir yo'l yo'lovchilariga uzilishlar va \"juda gavjum\" xizmatlar tufayli sayohat qilmaslik tavsiya qilindi",
    "summary": "Temir yo'l ma'muriyati Angliyaning shimoliy qismidagi va Shotlandiyaga olib boradigan mashhur yo'nalishlarda \"jiddiy uzilishlar\" bo'lishi mumkinligi haqida ogohlantirdi.",
    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
@@ -152,16 +182,6 @@
    "date": "2026-12-27"
   },
   {
-   "title": "Parijdagi tarixiy BHV universal do'koni 170 yildan keyin yopildi",
-   "summary": "1856-yilda ochilgan mashhur do'konning yopilishi yillar davomida davom etgan qiyinchiliklar va yaqinda muvaffaqiyatsiz sotib olish takliflaridan so'ng sodir bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1798387779,
-   "date": "2026-12-27"
-  },
-  {
    "title": "Isroil Livandagi yirik hujumda Hizbulloh harbiy rahbarini o'ldirdi",
    "summary": "Shanba kuni Isroil harbiylari Bayrut yaqinidagi Livan tog'i hududida Hizbulloh harbiy qanotining yuqori lavozimli a'zosini otib o'ldirdi, bu Isroilning Livan poytaxtiga bir necha oy ichida amalga oshirgan eng yaqin hujumi bo'ldi.",
    "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
@@ -169,16 +189,6 @@
    "cat": "AQSh",
    "source": "NPR",
    "ts": 1798383407,
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Boliviyada El-Ninyo bilan bog'liq issiq to'lqini 13 kishining hayotiga zomin bo'ldi, dedi prezident",
-   "summary": "Prezident Rodrigo Paz harorat 40 darajaga yetganidan so'ng, o'limdan \"chuqur qayg'uda\" ekanligini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798378478,
    "date": "2026-12-27"
   },
   {
@@ -359,16 +369,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1798130454,
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Maskning SpaceX kompaniyasi dronlardan foydalanish tufayli Ukrainada Starlink’ni cheklaganini ma’lum qildi",
-   "summary": "Kompaniya oʻz bayonotida oʻz qarorini Ukraina “keng koʻlamli” ruxsatsiz dron faoliyati bilan shugʻullanganini daʼvo qilish bilan oqladi.",
-   "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1798116732,
    "date": "2026-12-24"
   },
   {
