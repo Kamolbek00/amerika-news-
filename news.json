@@ -1,34 +1,184 @@
 {
- "updated": "2026-12-28 12:16 UTC",
+ "updated": "2026-12-28 22:47 UTC",
  "items": [
   {
-   "title": "Maknaltining Premer-liga yarim yillik hisoboti: Jamoalar hozirgacha qanday natijalarga erishdilar?",
-   "summary": "BBC Sport bosh futbol yozuvchisi Fil Maknalti ushbu mavsumda Premer-liganing barcha jamoalari haqida o'z fikrini bildirdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
+   "title": "McCarthy says he's not giving up playcalling: In 'best interest' of Steelers",
+   "summary": "Mike McCarthy says he plans to continue calling the Steelers' offensive plays because he \"feel[s] it's in the best interest of the team.\"",
+   "link": "https://www.espn.com/nfl/story/_/id/50904028/mike-mccarthy-says-continue-steelers-playcaller",
+   "ok": false,
    "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798459340,
+   "source": "ESPN",
+   "ts": 1798497368,
    "date": "2026-12-28"
   },
   {
-   "title": "Tarixga 11 soniya kechikib kirgan sportchi",
-   "summary": "Sportchilar marafon uchun ikki soatlik to'siqni yillar davomida buzib o'tishga harakat qilib kelishgan. Yomif Kejelcha buni debyutidayoq uddaladi - ammo tarix kitoblariga kirgan odamdan 11 soniya kechroq.",
-   "link": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
+   "title": "Sirianni regrets not giving Ertz chance to set Eagles' record in home finale",
+   "summary": "Eagles coach Nick Sirianni expressed regret about not giving tight end Zach Ertz an opportunity to break the franchise mark for receptions in the home finale.",
+   "link": "https://www.espn.com/nfl/story/_/id/50903446/sirianni-regrets-not-giving-ertz-chance-set-receptions-mark",
+   "ok": false,
    "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798456468,
+   "source": "ESPN",
+   "ts": 1798497368,
    "date": "2026-12-28"
   },
   {
-   "title": "2026-yilda yo'qotgan aktyorlar, yozuvchilar va rassomlarni xotirlash",
-   "summary": "2026-yil yakunlanar ekan, biz bu yil yo'qotgan ba'zi madaniy timsollarni - bizni kuldirgan, yig'latgan va tafakkurimizni kengaytirgan aktyorlar, yozuvchilar va rassomlarni eslash uchun bir zum vaqt ajratmoqdamiz.",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
-   "ok": true,
+   "title": "Trump made his case for Cuba strikes in press conference",
+   "summary": "In a press conference on Monday, President Trump said that Cuba's weapons arsenal made it an imminent threat, despite lawmakers' arguments to the contrary.",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference",
+   "ok": false,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798496582,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Humphries shakes off slow start but Self, 17, bows out",
+   "summary": "Luke Humphries is safely through to the last 16 at the PDC World Championship after a commanding 4-0 win over former European champion Ritchie Edhouse.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798494219,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "How Minnesota pressure led to J.J. McCarthy's New York shine",
+   "summary": "All that happened in Minnesota left McCarthy calloused and hardened, and perhaps ready for the challenges ahead in New York.",
+   "link": "https://www.espn.com/nfl/story/_/id/50891970/giants-jj-mccarthy-takes-new-york-vikings-mnf",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1798492995,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Oral history (and highlights) of Jahmyr Gibbs' 8-TD, 420-yard high school game",
+   "summary": "Gibbs is on a historic TD run in the NFL. On Aug. 23, 2019, fans of Dalton High School in Georgia saw how it began.",
+   "link": "https://www.espn.com/nfl/story/_/id/50869080/jahmyr-gibbs-lions-touchdown-record-dalton-high-school",
+   "ok": false,
+   "cat": "Sport",
+   "source": "ESPN",
+   "ts": 1798492995,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+   "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+   "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798488768,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+   "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+   "ok": false,
    "cat": "AQSh",
    "source": "NPR",
-   "ts": 1798455600,
+   "ts": 1798486449,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+   "summary": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could change that.",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798486258,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+   "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798485937,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Stokesian Sonny shows he can handle the heat",
+   "summary": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798484797,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
+   "summary": "Schumer, who will soon be Senate Majority Leader, said that lawmakers were not given a briefing on the plans for - and reasons behind - the attack.",
+   "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798482692,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+   "summary": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
+   "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798476164,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Horner in the running to be Ferrari team boss",
+   "summary": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798475132,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+   "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798470024,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "'Freedom': People in Miami's Little Havana celebrate US strike on Cuba",
+   "summary": "Crowds gathered overnight in Miami's Little Havana neighbourhood.",
+   "link": "https://www.bbc.co.uk/news/videos/cjg44596rw00o?at_medium=RSS&at_campaign=rss",
+   "ok": false,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798469148,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+   "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+   "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+   "ok": false,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1798460674,
+   "date": "2026-12-28"
+  },
+  {
+   "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+   "summary": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+   "ok": false,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798458500,
    "date": "2026-12-28"
   },
   {
@@ -46,29 +196,29 @@
    "summary": "Yarim asrdan ko'proq vaqt ichida o'lim jazosini qo'llab-quvvatlashning keskin pasayishi oqibatida, 2026-yilda o'limga olib keladigan in'ektsiyalarning muvaffaqiyatsiz qo'llanilishi va harbiylarning yarim asrdan ko'proq vaqt ichida birinchi marta otib tashlashi haqidagi xabarlar sarlavhalarga aylandi.",
    "link": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1798452000,
    "date": "2026-12-28"
   },
   {
-   "title": "Shifokorlar ICE dan qo'rqadigan immigrant bemorlarni davolashga urinishdagi o'z qiyinchiliklarini tasvirlab berishadi",
-   "summary": "ICE immigrantlar jamoalariga reydlar sog'liqni saqlash tizimini izdan chiqardi. Yangi tadqiqot shuni ko'rsatadiki, bu ularning shifokorlariga ikkinchi darajali ta'sir ko'rsatadi, ular bemorlarning xavfsizligi va sog'lig'ini ta'minlay olmasliklarini o'ylaganlarida o'zlarini xafa his qilishadi.",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
-   "ok": true,
-   "cat": "AQSh",
+   "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+   "summary": "Amid the wars, data shows Americans' support for direct intervention in a potential Chinese invasion of Taiwan dropped this year. Though overall support stays high, experts cite conflict fatigue.",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped",
+   "ok": false,
+   "cat": "Dunyo",
    "source": "NPR",
-   "ts": 1798452000,
+   "ts": 1798451358,
    "date": "2026-12-28"
   },
   {
-   "title": "Mojongizni yo'qotdingizmi? 2026-yilda biz profil qilgan ushbu qat'iyatli insonlardan ilhom oling",
-   "summary": "Bu yil biz dunyoni yaxshiroq joyga aylantirishga hissa qo'shayotgan odamlarning profillarini tuzdik — hayz ko'rish bo'yicha o'qituvchi bo'lgan o'smir boladan tortib, maoshidan mahrum bo'lgan, ammo hali ham bemorlarni qabul qilishda davom etayotgan tibbiyot xodimigacha.",
-   "link": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
-   "ok": true,
-   "cat": "AQSh",
+   "title": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability",
+   "summary": "Sudan accuses neighboring Ethiopia of involvement in its devastating civil war, raising fears of a dangerous new regional conflict in the Horn of Africa.",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
+   "ok": false,
+   "cat": "Dunyo",
    "source": "NPR",
-   "ts": 1798452000,
+   "ts": 1798451178,
    "date": "2026-12-28"
   },
   {
@@ -89,16 +239,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1798449952,
-   "date": "2026-12-28"
-  },
-  {
-   "title": "Angliya uchinchi sinov uchun spinner Leachni chaqirdi",
-   "summary": "Angliya terma jamoasi Jek Lichni Janubiy Afrikaga qarshi uchinchi sinov o'yinida o'z tarkibiga qo'shib oldi, bu o'yin spinner Angliya Lions bilan uyga qaytganidan bir hafta o'tmay sodir bo'ldi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798448458,
    "date": "2026-12-28"
   },
   {
@@ -126,7 +266,7 @@
    "summary": "Nvidia ishtirokidagi AQSh tergovi markazida bo'lgan Megaspeed International kompaniyasi dushanba kuni Singapurda Nvidia c serverlarini firibgarlik yo'li bilan sotib olish va o'tkazishda ayblandi.",
    "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1798439516,
    "date": "2026-12-28"
@@ -172,16 +312,6 @@
    "date": "2026-12-28"
   },
   {
-   "title": "Greaves 1/8 finalga chiqish uchun g'alaba qozonib, tarixga kirdi",
-   "summary": "Beau Greaves Jack Drayton ustidan ta'sirchan 4:2 hisobida g'alaba qozonib, PDC Jahon chempionatining 1/8 finaliga chiqqan birinchi ayol tennischi sifatida tarixga kirdi.",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798415103,
-   "date": "2026-12-27"
-  },
-  {
    "title": "Zelenskiy Rossiyaga faqat Ukraina ballistik va qanotli raketalari yordamida zarba berishni olqishladi",
    "summary": "Ukraina rahbarining aytishicha, mamlakat yil oxirigacha o'z uyida ishlab chiqarilgan ballistik raketalarni tezkor foydalanishga topshirish maqsadiga erishgan.",
    "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
@@ -189,56 +319,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1798412752,
-   "date": "2026-12-27"
-  },
-  {
-   "title": "AQShning shimoli-sharqida yana bir kuchli qish bo'roni kutilmoqda",
-   "summary": "Nyu-York, Filadelfiya va Vashington kabi yirik shaharlar mintaqani qamrab oladigan kuchli shimoli-sharq shamoli prognozi oldidan suv toshqini xavfi ostida.",
-   "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798409080,
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Tramp ma'muriyatining Kuba bilan bog'liq maqsadlari nimada?",
-   "summary": "Oq uyning The Hill gazetasi sharhlovchisi Niall Stanage va Financial Times gazetasidan Jo Miller Vashingtonda AQShning Kubaga aralashuvi bo'yicha kuchayib borayotgan munozaralar haqida nimalarni bilish kerakligini ko'rib chiqadilar.",
-   "link": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798408882,
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Yepiskopni zo'rlashda ayblagan hind rohibasi kiyim-kechak brendini ishga tushirdi",
-   "summary": "Yepiskopni zo'rlashda ayblagan hindistonlik rohiba \"Stand By Me\" nomli kiyim-kechak brendini ishga tushirdi.",
-   "link": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798408876,
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Tramp AQShning Somaliga naqd pul o'tkazmalarini taqiqlashni rejalashtirayotganini aytdi",
-   "summary": "AQSh prezidenti o'z diasporasidan yiliga taxminan 2 milliard dollarlik xorijiy mablag'larni oladigan Somaliga AQShdan pul o'tkazmalarini taqiqlash to'g'risidagi farmonni imzolashini aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798407855,
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Qonun chiqaruvchilar Trampni AQSh kuchlarini namoyish etayotgan bir paytda Kubaga hujum qilmaslik haqida ogohlantirmoqda",
-   "summary": "AQSh harbiylari Kuba yaqinida mashqlar o'tkazmoqda va Kuba prezidenti Migel Dias-Kanel o'z mamlakati taslim bo'lmasligini ta'kidlamoqda. AQSh va Kuba o'rtasidagi munosabatlar AQShning kuchayishi tufayli yomonlashdi.",
-   "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798405930,
    "date": "2026-12-27"
   },
   {
@@ -252,26 +332,6 @@
    "date": "2026-12-27"
   },
   {
-   "title": "Kongo hukumati ma'lumotlariga ko'ra, Ebola virusi bilan kasallanganlar soni 14 mingdan oshdi",
-   "summary": "Yakshanba kuni Kongo Sogʻliqni saqlash vazirligi may oyida epidemiya eʼlon qilinganidan beri 14 001 ta holat qayd etilganini, jumladan, 7066 kishi oʻlganini maʼlum qildi.",
-   "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798398458,
-   "date": "2026-12-27"
-  },
-  {
-   "title": "Isroil Livandagi yirik hujumda Hizbulloh harbiy rahbarini o'ldirdi",
-   "summary": "Shanba kuni Isroil harbiylari Bayrut yaqinidagi Livan tog'i hududida Hizbulloh harbiy qanotining yuqori lavozimli a'zosini otib o'ldirdi, bu Isroilning Livan poytaxtiga bir necha oy ichida amalga oshirgan eng yaqin hujumi bo'ldi.",
-   "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798383407,
-   "date": "2026-12-27"
-  },
-  {
    "title": "Prezident endi Mualliflik huquqi idorasi rahbarini tanlashga mas'ul",
    "summary": "Ba'zi mualliflik huquqi insayderlari mualliflik huquqi va sun'iy intellekt bilan bog'liq bir qator huquqiy savollar va ishlar mavjud bo'lgan bir paytda, bu o'zgarish odatda teng huquqli lavozimni siyosiylashtirishi mumkinligidan xavotirda.",
    "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
@@ -279,16 +339,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1798365600,
-   "date": "2026-12-27"
-  },
-  {
-   "title": "AQSh elchisi Kuba rejimining \"beqaror\" ekanligini, harbiy harakatlar e'tiborni tortayotganini aytdi",
-   "summary": "BMT elchisi Mayk Valtsning so'zlari AQSh Karib dengizidagi qo'shnisiga qarshi harbiy choralar ko'rishni ko'rib chiqayotgani haqidagi mish-mishlar kuchaygan bir paytda yangradi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798360391,
    "date": "2026-12-27"
   },
   {
@@ -369,16 +419,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1798130454,
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Sun'iy intellekt onlayn xavfsizlikka tahdid solmoqda, ammo Sovuq urush haqidagi bu maxfiy eshittirishlarni ochib bo'lmaydi",
-   "summary": "Mutaxassislarning ta'kidlashicha, qisqa to'lqinli radio orqali kodlangan signallarni uzatuvchi raqamlash stansiyalarini buzib bo'lmaydi.",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1798106400,
    "date": "2026-12-24"
   },
   {
