@@ -1,14 +1,84 @@
 {
- "updated": "2026-12-29 12:59 UTC",
+ "updated": "2026-12-29 20:44 UTC",
  "items": [
   {
-   "title": "AQShning Kubaga qarshi hujumlari chet elga to'lqinlar yubordi. Va jinoyatchilikni kamaytirishning ilmi",
-   "summary": "Gavana qarshilik ko'rsatishga va'da bergan va kubalik amerikaliklar turlicha munosabat bildirgan bir paytda, Tramp Kubaga qilingan hujumlarni himoya qildi. Va AQShdagi jinoyatchilik ketma-ket to'rtinchi yil davomida kamaydi. Tadqiqotchilar nima ish berayotganini o'rganmoqdalar.",
-   "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+   "title": "AQSh BMTning favqulodda yig'ilishida Xitoy va Rossiyaning qattiq tanqididan so'ng Kubaga qilingan hujumni himoya qildi",
+   "summary": "BMT Bosh kotibi Antonio Guterres AQShni hujum bilan xalqaro huquqni buzganlikda aybladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798576858,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Turkiyadagi konchilik bumi tufayli 8000 yillik g'or san'ati xavf ostida",
+   "summary": "Turkiyaning g'arbiy qismida ochiq konlar kengayib bormoqda, bu esa tarixdan oldingi g'or rasmlari va qishloq aholisining sog'lig'ini xavf ostiga qo'ymoqda.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
    "ok": true,
    "cat": "AQSh",
    "source": "NPR",
-   "ts": 1798547338,
+   "ts": 1798574481,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Fleming sehrgar emas, murabbiy - unga Angliyaning eng yaxshi yettiligini tuzatish uchun vaqt kerak",
+   "summary": "Angliyaning sinov o'yinlarida Rut, Garri Bruk, yana beshta yigit va himoyachi borligi haqidagi tuyg'u muqarrar - va Stiven Fleming buni tuzatish uchun vaqt kerak bo'ladi.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798571609,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "\"Bezori bo'lishni bas qiling\": Amerikaliklar Kubadagi ish tashlashlarga qarshi tun bo'yi norozilik bildirishdi",
+   "summary": "Los-Anjelesdan Nyu-York va Vashingtongacha amerikaliklar Kubaga qilingan hujumlarga qarshi norozilik bildirishdi.",
+   "link": "https://www.bbc.co.uk/news/videos/c5y44vxzvd3eo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798571036,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "AQShning shimoli-sharqidagi bo'ronlar natijasida uch kishi halok bo'ldi, chunki G'arbiy Sohil yanada yomon ob-havoga tayyorlanmoqda",
+   "summary": "O'tgan hafta kuchli bo'ronlardan jabr ko'rgan AQShning sharqiy qismidagi ayrim hududlar so'nggi yomon ob-havo tufayli elektr uzilishlari va yo'llarni suv bosgan holda qiynalmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798569235,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "O'n bir yoshli bola Mo'g'ulistonning eng yuqori buddist yetakchisiga aylandi",
+   "summary": "Dalay Lama 2023-yilda bolani Bog'd avlodining eng so'nggi vakili sifatida tan oldi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798566840,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Mo'g'uliston 11 yoshli bolani yangi ma'naviy yetakchi sifatida taxtga o'tirg'izdi va bu Xitoyning tanqidiga sabab bo'ldi",
+   "summary": "Tibet buddizmida yetakchilarni tanlash juda bahsli siyosiy masala bo'lib, Xitoy bir tomonda, Dalay Lama esa boshqa tomonda.",
+   "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798565815,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Bunting Barneyga g'alaba keltirdi, Chisnall esa yana g'alaba qozondi",
+   "summary": "Seshanba kuni tushdan keyin dart bo'yicha jahon chempionatida Stiven Banting Raymond van Barneveldni mag'lub etdi, Deyv Chisnallning qayta tiklanishi davom etmoqda va yoshlar chempioni Kem Krabtri yana g'alaba qozondi.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798563834,
    "date": "2026-12-29"
   },
   {
@@ -18,7 +88,57 @@
    "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1798545559,
+   "ts": 1798561108,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "\"Barak Obamaning saylovlaridan ham kattaroq\": Olimlar Missisipi Senatidagi poyga haqida fikr yuritmoqdalar",
+   "summary": "Olimlar va Missisipi shtatidan bo'lgan Eddi Glaude Jr. va Kiese Laymon shtatning qariyb 150 yil ichidagi birinchi qora tanli AQSh senatori Skott Kolomning saylanishi haqida fikr bildirmoqdalar. Dastlab 2026-yil noyabr oyida efirga uzatilgan.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798559569,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Kaliforniyadagi sikxlar ibodatxonasidagi otishmada bir kishi halok bo'ldi va besh kishi yaralandi",
+   "summary": "Politsiyaning ta'kidlashicha, yakshanba kuni sodir bo'lgan voqea alohida sodir bo'lgan ko'rinadi va hozirda sikx jamoasi qasddan nishonga olinganini ko'rsatadigan hech narsa yo'q.",
+   "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798554461,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Taniqli ingliz kriket arbobi jinsiy zo'ravonlik ayblovlari bilan bog'liq",
+   "summary": "Ingliz kriketidagi taniqli shaxsni jinsiy zo'ravonlik va tajovuz ayblovlari bo'yicha tergov qilayotgan politsiya CPSga dalillarni taqdim etdi.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798552644,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "AQShning Gavanaga hujumi xaritalar va rasmlarda",
+   "summary": "Sun'iy yo'ldosh tasvirlari kamida bitta bino deyarli butunlay vayron bo'lganini ko'rsatdi.",
+   "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798551292,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "AQShning Kubaga qarshi hujumlari chet elga to'lqinlar yubordi. Va jinoyatchilikni kamaytirishning ilmi",
+   "summary": "Gavana qarshilik ko'rsatishga va'da bergan va kubalik amerikaliklar turlicha munosabat bildirgan bir paytda, Tramp Kubaga qilingan hujumlarni himoya qildi. Va AQShdagi jinoyatchilik ketma-ket to'rtinchi yil davomida kamaydi. Tadqiqotchilar nima ish berayotganini o'rganmoqdalar.",
+   "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798547338,
    "date": "2026-12-29"
   },
   {
@@ -46,55 +166,15 @@
    "summary": "AQShning Kubaga qarshi hujumlari keng qoralashga sabab bo'ldi va bu harakat Kapitoliy tepaligidagi fikrlarni ikkiga bo'lib yubordi.",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1798543254,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Papa Vatikanga Chow Chow kuchukchasi Maksni qabul qildi",
-   "summary": "Olti oylik kuchukcha Papa Leoga sovg'a sifatida berilganidan keyin u bilan birga sayohat qilayotgani ko'rinib qoldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798543192,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Konate \"Liverpul\"dan ketishi va dunyoning eng yaxshi futbolchisi bo'lishni istashi haqida gapirdi",
-   "summary": "Ibragima Konate \"Liverpul\"dan ketishi \"muxlislar o'ylaganidek emas\" ekanligini aytdi, chunki u \"Real\"da dunyoning eng yaxshi markaziy himoyachisi bo'lishni maqsad qilgan.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798539099,
    "date": "2026-12-29"
   },
   {
    "title": "Qizil Xoch kelishuvi Trampning prezidentlik kutubxonasi fondiga xayriyalari ustidan tekshiruvni yangiladi",
    "summary": "Trampning prezidentlik kutubxonasi jamg'armasi o'tgan yili lobbistlar, kompaniyalar va Tramp tomonidan tayinlangan shaxslardan kamida 132 million dollar oldi. Kuzatuvchilar va demokratlar buning evaziga biror narsa olganmi yoki yo'qligini bilishni istaydilar.",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1798538400,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "2026-yil xotirasiga: Biz yo'qotgan musiqachilar",
-   "summary": "Musiqa bizga uni yaratgan odamlar orqali ta'sir qiladi va ularning yo'q bo'lib ketganidan keyin ham ta'siri saqlanib qoladi. Biz 2026-yilda yo'qolgan musiqa olamining qo'shiqchilari, qo'shiq mualliflari, cholg'uchilar va boshqa odamlarini eslaymiz.",
-   "link": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1798538400,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "AQShning birinchi musulmon senatori bu amerikalik musulmonlar uchun nimani anglatadi?",
-   "summary": "Yangi Kongress 3-yanvar kuni yig'ilganda, Abdul El-Sayed Michigan shtatidan yangi AQSh senatori sifatida qasamyod qiladi. U Senatda xizmat qiladigan birinchi musulmon-amerikalik bo'ladi.",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
    "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
@@ -122,16 +202,6 @@
    "date": "2026-12-29"
   },
   {
-   "title": "Avstraliyalik qoidalar bo'yicha o'yinchi Impey qayiqda halokatga uchradi",
-   "summary": "Avstraliya futbol ligasi yulduzi Jarman Impey Viktoriya shimolida qayiqda halokatga uchraganidan so'ng 31 yoshida vafot etdi.",
-   "link": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798537717,
-   "date": "2026-12-29"
-  },
-  {
    "title": "Ertalabki yangiliklar qisqacha mazmuni",
    "summary": "Prezident Trampning Kubaga hujumi keyingi voqealar haqida savollar tug'dirmoqda, Kuba prezidenti AQShning Gavanaga hujumini qoralamoqda, Kubalik amerikaliklar AQShning o'z vatanlariga qilingan hujumlariga munosabat bildirmoqda.",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
@@ -152,46 +222,6 @@
    "date": "2026-12-29"
   },
   {
-   "title": "4 million amerikalik Kongressda ovoz berish huquqiga ega emas. Ularning delegatlari o'zgarishlarni xohlashadi",
-   "summary": "Kongressda ovoz berish huquqiga ega bo'lmagan to'rt million amerikalik bor. Ular Vashington, Kolumbiya okrugi va chet el hududlarida yashaydilar va ularning umumiy aholisi 20 shtatdan oshadi.",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6062165/4-million-americans-lack-a-vote-in-congress-their-delegates-want-change",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798537387,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Nigeriya aeroporti yaqinida samolyot halokatga uchradi, to'rt kishi, jumladan, ukrainalik uchuvchi halok bo'ldi",
-   "summary": "Rasmiylarning so'zlariga ko'ra, dushanba kuni samolyot qulaganidan keyin bir omon qolgan odam topilgan.",
-   "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798535584,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Klubning mavsumni saqlab qolishi mumkin bo'lgan potentsial hujumchilarning transferlari",
-   "summary": "BBC Sport yanvar oyida maydonga tushishi mumkin bo'lgan ba'zi hujumchilarni ko'rib chiqdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798532506,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Tomosha qiling: Mayamining Kichik Gavanasida odamlar xursand bo'lib raqsga tushmoqdalar",
-   "summary": "BBC muxbiri Samira Husayn Mayamining Kichik Gavana shahridan odamlar AQShning Kubaga hujumlarini nishonlayotgan paytda xabar berdi.",
-   "link": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798531599,
-   "date": "2026-12-29"
-  },
-  {
    "title": "Isroil-Hamas urushida halok bo'lgan falastinliklar soni 75 mingga yetdi",
    "summary": "G'azo Sog'liqni saqlash vazirligi dushanba kuni Isroil-Hamas urushida halok bo'lgan falastinliklar soni 75 mingga yetganini ma'lum qildi. Isroil tahdid solayotgan Hamas va boshqa jangarilarni nishonga olayotganini va ularga javob berayotganini aytdi.",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
@@ -199,16 +229,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798527448,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Tramp Kubaga cheklangan zarba berishni tanladi - ammo keyin nima bo'lishi noma'lum",
-   "summary": "AQSh prezidentining hujum uchun asoslari kelgusi haftalarda sinovdan o'tkaziladi, deb yozadi Vashingtondagi muxbir Daniel Bush.",
-   "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798512690,
    "date": "2026-12-29"
   },
   {
@@ -226,7 +246,7 @@
    "summary": "Demokratlarning yuqori lavozimli vakillari Tramp ma'muriyatining zarbalarni oqlashidan norozi ekanliklarini va harbiy moliyalashtirishni cheklash bilan tahdid qilishlarini aytishdi.",
    "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "BBC",
    "ts": 1798508470,
    "date": "2026-12-29"
@@ -240,26 +260,6 @@
    "source": "BBC",
    "ts": 1798502920,
    "date": "2026-12-29"
-  },
-  {
-   "title": "Hasinaning uyga qaytishdagi muvaffaqiyatsiz o'yini Hindistonning Bangladeshga qarshi o'yinini sinovdan o'tkazmoqda",
-   "summary": "Hasinaning muvaffaqiyatsiz uyga qaytishi Hindistonning Avami Ligasiga xavfli garov qo'yganini fosh qildi va Dakka bilan aloqalarni yomonlashtirdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798502550,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Putin Rossiyaning kruiz raketasi Finlyandiya havo hududiga kirganini tan oldi",
-   "summary": "Rossiya prezidenti Finlyandiya prezidenti Aleksandr Stubb bilan telefon orqali suhbatlashgandan so'ng, bosqinchilikka texnik xato sabab bo'lganini da'vo qildi.",
-   "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798488197,
-   "date": "2026-12-28"
   },
   {
    "title": "\"Men 10-o'lchamli emasman!\" - Rojdestvo sovg'alarini qaytarish huquqlaringiz",
