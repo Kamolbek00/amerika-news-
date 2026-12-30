@@ -1,24 +1,144 @@
 {
- "updated": "2026-12-30 16:39 UTC",
+ "updated": "2026-12-30 22:31 UTC",
  "items": [
   {
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1798648051,
+   "title": "Kratom bo'yicha federal yoki shtat qoidalari kam bo'lganligi sababli, okruglar o'z qoidalarini yaratadilar",
+   "summary": "Nyu-Yorkdagi bir nechta okruglar juda giyohvandlikka olib keladigan giyohvand modda kratomini sotishni taqiqlashni qabul qilishdi yoki ko'rib chiqmoqdalar. Hozircha federal tartibga solish yo'q va shtatda faqat qisman taqiq mavjud.",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798669009,
    "date": "2026-12-30"
   },
   {
-   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "title": "Ajoyib Hamfris chorak finalga chiqdi",
+   "summary": "Lyuk Xamfris Jermayn Vattimena ustidan qozonilgan yirik g'alaba bilan ikkinchi PDC Jahon dart chempionligi uchun kurashini davom ettirmoqda.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798668020,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Sudya Lindsi Klensining qayta sud majlisida tashqi ta'sirga oid xavotirlarni rad etdi",
+   "summary": "Sudya Uilyam Sallivan prokurorlarning sud hay'atini sekvestrlash va odamlarning sudda nima kiyishlari mumkinligini cheklash haqidagi iltimosini rad etdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798664688,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Ukraina va Rossiya o'rtasida ikkinchi 48 soatlik sulh kuchga kirdi",
+   "summary": "1-yanvar oqshomigacha amal qilishi kerak bo'lgan Yangi yil sulhi ikki tomonning halokatli hujumlaridan so'ng kuchga kirdi.",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1798647919,
+   "ts": 1798664607,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Kuzating: AQSh hujumlaridan keyin Kubada",
+   "summary": "BBC muxbiri Uill Grant AQSh Gavana portidagi omborga hujum qilib, uni \"hujumchi dron\" obyekti deb da'vo qilganidan bir necha kun o'tgach, orolga qo'ndi.",
+   "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798660743,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Kaliforniya Yangi yilni kuchli yomg'ir va qor bilan kutib oladi",
+   "summary": "Kaliforniyada kuchli shamollar va kuchli qirg'oqbo'yi to'lqinlari bilan kuchli qishki bo'ron hukm surmoqda. Kelgusi kunlarda yana ko'proq bo'lishi prognoz qilinmoqda.",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798660651,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Loughnane bir yil ichida eng ko'p g'olib bo'lish bo'yicha Makkoyning rekordini yangiladi",
+   "summary": "Jokey Billi Loughnane Buyuk Britaniyada bir kalendar yilida g'oliblar soni bo'yicha yangi rekord o'rnatdi va AP McCoyning 306 talik rekordini yangiladi.",
+   "link": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798659019,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Bite Clubda bog'lanish: Siz hech qachon qo'shilishni istamagan akula hujumidan omon qolganlar guruhi",
+   "summary": "Deyv Pirson o'z tajribasiga dosh berishga qiynalganidan so'ng, 15 yil oldin g'ayrioddiy klubga asos solgan.",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798658266,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Tahlil: Vance va Rubio Kubadagi hujumdan keyin 2028-yilgi saylovlarda keskin o'zgarishlar qilishmoqda",
+   "summary": "Prezidentlikka nomzod bo'lish uchun ikki nomzod Trampning merosni belgilovchi ambitsiyalari va umidsizlikka uchragan respublikachilar bazasi o'rtasida muvozanatni saqlashlari kerak.",
+   "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798656564,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Kaliforniya Yangi yil paradi noaniqlikka duch kelayotgan bir paytda yana bir qishki bo'rondan yiqildi",
+   "summary": "Kaliforniyaning janubiy qismi suv toshqini xavfi ostida, chunki bo'ronlar kuchli yomg'ir yog'dirishi va kuchli shamollar olib kelishi kutilmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798654162,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Snapchat egasi AQShda bolalar xavfsizligi bo'yicha 500 million dollargacha to'lashga rozi bo'ldi",
+   "summary": "Firma AQShning ayrim shtatlaridagi o'smirlar uchun kunlik ekran vaqtini cheklash kabi funksiyalarni joriy etishini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "BBC",
+   "ts": 1798653726,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Iroqning markaziy botqoqliklaridan salomlar, u yerda qurg'oqchilikdan keyin suv qaytmoqda",
+   "summary": "Besh yillik qurg'oqchilikdan so'ng, suv qaytmoqda va oilalar va ularning suv buqalari ham qaytib kela boshladi. Ko'chib yuruvchi qushlar va mahalliy baliqlar ko'proq vaqt talab etadi.",
+   "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798651900,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Xaker Google’ning kuchli AI kodini o‘g‘irladi, federal hukumat hujumchini qidirmoqda",
+   "summary": "Google xodimlarining ma'lumotlari kiberhujumga uchraganidan so'ng, Gemini AI’ni quvvatlaydigan dasturiy ta'minot o'g'irlandi",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798651014,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Gucci egasi katta pul sarflaydiganlarni sigirlar kabi sog'ib olishlarini aytganidan keyin uzr so'radi",
+   "summary": "Kering ommaviy axborot vositalariga bu izohlar \"munozaraning mazmuni yoki ruhini aks ettirmaydi\" deb aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1798648051,
    "date": "2026-12-30"
   },
   {
@@ -32,20 +152,20 @@
    "date": "2026-12-30"
   },
   {
-   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-   "summary": "The latest attacks have drawn condemnation from countries around the world.",
+   "title": "Yepiskopning aytishicha, Mozambikda 30 dan ortiq nasroniyning boshi kesilgan",
+   "summary": "So'nggi hujumlar dunyoning turli mamlakatlarining qattiq tanqidiga uchradi.",
    "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1798644916,
    "date": "2026-12-30"
   },
   {
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "title": "Meta AI rahbari sızdırılan audioda haqoratli so'zlar ishlatgani va odamlarni \"ahmoq\" deb atagani uchun uzr so'radi",
+   "summary": "Aleksandr Vang o'z so'zlari uchun uzr so'radi va uning sharhlari \"kontekstdan tashqariga chiqarilganini\" aytdi.",
    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1798644739,
@@ -62,10 +182,10 @@
    "date": "2026-12-30"
   },
   {
-   "title": "'We'll see if I come back' - Smith's uncertain future",
-   "summary": "Former Australia captain Steve Smith says \"we'll see if I come back\" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.",
+   "title": "\"Qaytib kelsam, ko'ramiz\" - Smitning kelajagi noaniq",
+   "summary": "Avstraliya terma jamoasining sobiq sardori Stiv Smit yomg'ir Yangi Zelandiyaga seriyada g'alaba qozonish imkoniyatini bermaganidan so'ng, Melburn kriket maydoniga (MCG) \"qaytib kelsam, ko'ramiz\" dedi.",
    "link": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1798643788,
@@ -76,7 +196,7 @@
    "summary": "Qonun chiqaruvchilar Kuba AQSh uchun bevosita tahdid soladimi yoki yo'qmi degan savolga javob berishmoqda. Va sud jarayoni Trampning Vashingtondagi qurilish loyihalarini federal hukumat tomonidan ma'qullanishiga to'sqinlik qilishi mumkin.",
    "link": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798634779,
    "date": "2026-12-30"
@@ -86,16 +206,16 @@
    "summary": "Prezident Tramp seshanba kuni kechqurun, AQSh Kubaga hujumlar boshlaganidan bir kun o'tib, Lotin Amerikasi ittifoqchilari uchrashuvida \"kommunizmni yarim sharimizdan haydab chiqarishga\" va'da berdi.",
    "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1798633172,
    "date": "2026-12-30"
   },
   {
-   "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-   "summary": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
+   "title": "Mutaxassislar AQSh hujumidan keyin Trampning Kubaning dron dasturi haqidagi da'volariga qarshi chiqmoqdalar",
+   "summary": "Prezident Tramp Kubaning rivojlanayotgan dron imkoniyatlarini hujumlar uchun asos sifatida ko'rsatdi, ammo mutaxassislar shubha bildirishdi.",
    "link": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798632178,
@@ -112,11 +232,21 @@
    "date": "2026-12-30"
   },
   {
+   "title": "Angliya Rut va Brukni ko'chirish tartibini muhokama qiladi",
+   "summary": "Angliya terma jamoasi bosh murabbiyi Stiven Flemingning so'zlariga ko'ra, Jo Rut va Garri Brukni to'p uzatish tartibida yuqoriroqqa ko'tarish borasida muzokaralar olib boradi.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798632007,
+   "date": "2026-12-30"
+  },
+  {
    "title": "2026-yilda kino ijodkorligi hikoya qilish mahoratiga aylandi",
    "summary": "Haqiqat va fantastika sun'iy intellektning tarqalishi bilan aralashib borar ekan, hikoyachilar metaga aylandi: realiti-shou yulduzlari to'rtinchi devorni buzib tashladilar. Neytan Fielder sahna ortiga o'tdi. Digger barchamizni aldadi.",
    "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1798632000,
    "date": "2026-12-30"
@@ -126,119 +256,39 @@
    "summary": "Ushbu buzilish ilg'or yangi sun'iy intellekt tizimlarining paydo bo'lishi bilan bog'liq bo'lgan kiberhujumlar to'lqinini kuchaytiradi.",
    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1798627655,
    "date": "2026-12-30"
   },
   {
-   "title": "Five moments that defined the U.S.-Cuba relationship",
-   "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+   "title": "AQSh-Kuba munosabatlarini belgilab bergan beshta lahza",
+   "summary": "Tarixchining so'zlariga ko'ra, Trampning Gavanaga qilgan ish tashlashlari AQSh va Kuba munosabatlarini \"60-yillarning boshlaridagi\" harbiy mojarolar davriga qaytaradi.",
    "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-   "ok": false,
+   "ok": true,
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1798627500,
    "date": "2026-12-30"
   },
   {
-   "title": "McIlroy eyes Masters history in 2027 before home Ryder Cup",
-   "summary": "BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.",
-   "link": "https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798626725,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "How the social safety net has shrunk under Trump",
-   "summary": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
-   "ok": false,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798624800,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
-   "summary": "The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
-   "ok": false,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798624800,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
-   "summary": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.",
+   "title": "2026-yil yoqilg'i narxlari uchun o'ta og'ir yil bo'ldi. 2027-yilda nima bo'ladi?",
+   "summary": "2026-yil haydovchilar uchun qiyin yil bo'ldi, chunki ular yoqilg'i narxlarining yuqori va tez o'zgarib turishiga qaramay, noroziliklarini oraliq saylovlarda bildirishdi.",
    "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
-   "ok": false,
+   "ok": true,
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1798624800,
    "date": "2026-12-30"
   },
   {
-   "title": "Historian shares what Cubans want for the island's future",
-   "summary": "NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer what Cubans and Cuban Americans want for the island's future.",
+   "title": "Tarixchi kubaliklar orolning kelajagi uchun nimani xohlashlari bilan o'rtoqlashdi",
+   "summary": "NPR muxbiri Leyla Fadel Pulitser mukofoti sovrindori tarixchi Ada Ferrerdan kubaliklar va kubalik amerikaliklar orolning kelajagi uchun nimani xohlashlarini so'raydi.",
    "link": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798623749,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-   "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-   "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798619119,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Santos goalkeeper and baby son die in speedboat accident",
-   "summary": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798618989,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
-   "summary": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798616610,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "AQSh BMTning favqulodda yig'ilishida Xitoy va Rossiyaning qattiq tanqididan so'ng Kubaga qilingan hujumni himoya qildi",
-   "summary": "BMT Bosh kotibi Antonio Guterres AQShni hujum bilan xalqaro huquqni buzganlikda aybladi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798616068,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Kubada \"har qanday holatda ham demokratiya\" bo'lishi kerak, deydi Fidel Kastroning surgundagi qizi BBCga",
-   "summary": "AQShda yashovchi Alina Fernandes Kubaga qarshi harbiy harakatlar uning vatanida siyosiy o'zgarishlarni amalga oshirishga yordam berishiga umid qilayotganini aytdi.",
-   "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798611002,
    "date": "2026-12-30"
   },
   {
@@ -269,36 +319,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1798580699,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Ertasi kuni Gavanada hayot davom etmoqda",
-   "summary": "Kubadagi dengiz kemasozlik zavodi joylashgan Kasablanka mahallasi ishchilar sinfi baliq ovlash jamoasi bo'lib, u yerda odamlar allaqachon oziq-ovqat, elektr energiyasi, suv va boshqa asosiy ehtiyojlar taqchilligidan aziyat chekmoqda.",
-   "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798580484,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Kubaliklar AQSh ish tashlashlaridan keyin nima bo'lishi mumkinligi haqida xavotir va qo'rquv haqida gapirishmoqda",
-   "summary": "AQShning Gavana kemasozlik zavodiga bergan zarbasi kubaliklarni bundan keyin nima bo'lishidan noaniq his qilishga majbur qildi.",
-   "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798580072,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Poundstretcher chegirmali chakana sotuvchisi ma'muriyat arafasida",
-   "summary": "Yangi egasini topishga urinishlar davom etar ekan, firma endi kreditorlaridan 10 ish kuni davomida nafas olish uchun vaqtga ega.",
-   "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1798561108,
    "date": "2026-12-29"
   },
   {
@@ -372,16 +392,6 @@
    "date": "2026-12-27"
   },
   {
-   "title": "Sun'iy intellekt tomonidan yo'q bo'lib ketishdan qo'rqadigan nemis ovoz aktyorlari",
-   "summary": "Yuzlab dublyaj aktyorlari bir necha oylar davomida shartnomaga qarshi chiqishib kelishgan, ular oxir-oqibat ularning o'rnini sun'iy intellekt egallashi mumkinligidan xavotirda.",
-   "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1798244105,
-   "date": "2026-12-26"
-  },
-  {
    "title": "Diniy yetakchilar sun'iy intellekt shaxsi jamiyatga zarar yetkazishi haqida ogohlantirmoqda",
    "summary": "Turli dinlar va siyosiy doiradagi yetakchilar sun'iy intellektga qonuniy huquqlar berish jamiyatga zarar yetkazishi haqida ogohlantirmoqda. \"Inson kimligi va inson taqdiri xavf ostida\", deb yozadilar ular ochiq xatda.",
    "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
@@ -390,16 +400,6 @@
    "source": "NPR",
    "ts": 1798237400,
    "date": "2026-12-25"
-  },
-  {
-   "title": "Tadqiqot shuni ko'rsatdiki, sun'iy intellekt chatbotlari xavfsiz tibbiy maslahatlarni talab qilganda tezda voz kechishadi",
-   "summary": "Yuz millionlab odamlar tibbiy savollar bilan sun'iy intellektga murojaat qilishadi. Science jurnalida chop etilgan tadqiqot shuni ko'rsatadiki, chatbotlar dastlab ishonchli maslahatlar berishsa-da, foydalanuvchilar qarshilik ko'rsatganda ular tezda xavfsiz standartlardan voz kechishadi.",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1798152110,
-   "date": "2026-12-24"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
