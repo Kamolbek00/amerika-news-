@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 20:44 UTC",
+ "updated": "2026-12-30 01:42 UTC",
  "items": [
   {
    "title": "AQSh BMTning favqulodda yig'ilishida Xitoy va Rossiyaning qattiq tanqididan so'ng Kubaga qilingan hujumni himoya qildi",
@@ -8,7 +8,147 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1798576858,
+   "ts": 1798593688,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Google Rojdestvo xakerligi natijasida zamonaviy AI kodi o'g'irlanganini aytdi",
+   "summary": "Ushbu buzilish ilg'or yangi sun'iy intellekt tizimlarining paydo bo'lishi bilan bog'liq bo'lgan kiberhujumlar to'lqinini kuchaytiradi.",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1798593661,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Farzandlikka olish huquqlari himoyachisi Filomena Li 93 yoshida vafot etdi",
+   "summary": "Uning asrab olish uchun voz kechishga majbur bo'lgan o'g'lini izlashi Oskar mukofotiga nomzod bo'lgan \"Filomena\" filmini suratga olishga ilhom berdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798591622,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "AQShning shimoli-sharqidagi bo'ronlar natijasida uch kishi halok bo'ldi, chunki G'arbiy Sohil yanada yomon ob-havoga tayyorlanmoqda",
+   "summary": "O'tgan hafta kuchli bo'ronlardan jabr ko'rgan AQShning sharqiy qismidagi ayrim hududlar so'nggi yomon ob-havo tufayli elektr uzilishlari va yo'llarni suv bosgan holda qiynalmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798587989,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Bunting Barneyga g'alaba keltirdi, Chisnall esa yana g'alaba qozondi",
+   "summary": "Seshanba kuni tushdan keyin dart bo'yicha jahon chempionatida Stiven Banting Raymond van Barneveldni mag'lub etdi, Deyv Chisnallning qayta tiklanishi davom etmoqda va yoshlar chempioni Kem Krabtri yana g'alaba qozondi.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798587950,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "\"Tottenxem\" yuqoriga ko'tarildi, ammo De Zerbi hujumchining aniq kamchiligini tuzatishi kerak",
+   "summary": "\"Tottenxem\"ning Roberto de Zerbi qo'l ostidagi aniq o'sishi yanvar oyida qobiliyatli hujumchi bilan shartnoma imzolamasa, to'xtab qolishi mumkin, deydi bosh futbol yozuvchisi Fil Maknalti.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798586598,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "\"Farke uchun pasportlar yo'q\" - nima uchun \"Lids\" muxlislari Yevropani orzu qilishmoqda",
+   "summary": "\"Lids Yunayted\" Premer-ligada to'rtinchi o'ringa ko'tarilib oldi, bu ularning 2002-yildan beri mavsumning ushbu bosqichidagi eng yaxshi holati.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798585946,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "BMT AQSh ish tashlashlarini qoraladi, Mayami esa olqishladi",
+   "summary": "AQShning Kubaga qarshi hujumlariga xalqaro miqyosda tanqidlar kuchayib bormoqda, Gavana va Mayamidan kelgan reaksiyalar esa Vashingtonning harakatlariga keskin farqli qarashlarni aks ettirmoqda.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798582260,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Olimlarning ta'kidlashicha, Tramp AQShning global kuch manbalarini yo'q qilishda noyobdir",
+   "summary": "Olimlarning ta'kidlashicha, Prezident Tramp o'z mamlakatining global kuch manbalarini yo'q qilishda super kuchlar yetakchilari orasida noyobdir.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798582255,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Hisobotda aytilishicha, Nyu-Jersi organ transplantatsiyasi tashkilotining amaliyoti bemorlarni xavf ostiga qo'yadi",
+   "summary": "Kongressning yangi hisobotiga ko'ra, Nyu-Jersi shtatidagi organlarni sotib olish tashkiloti va Nyu-Yorkdagi kasalxona axloqsiz xatti-harakatlarga qo'l urgan.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798582129,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Texaslik yer egalari Tramp ma'muriyatining chegara devori rejalariga qarshi chiqishmoqda",
+   "summary": "Tramp ma'muriyati Texasning janubidagi ushbu yer egalarining mulki orqali chegara devorini qurmoqchi.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798580798,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Kasalxona iti Linkning so'nggi ish kuni",
+   "summary": "Ishdan ketish qiyin bo'lishi mumkin va nafaqaga chiqish ish muhitiga katta ta'sir ko'rsatishi mumkin. Bu, ayniqsa, Missuri shtatidagi bolalar kasalxonasida ishlaydigan bir ishchi uchun to'g'ri edi.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798580795,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Nima uchun Yamanda shuncha ko'p qahvaxonalar paydo bo'lmoqda?",
+   "summary": "Yaman qahvaxonalari butun mamlakat bo'ylab tez tarqalmoqda. Ushbu tendentsiya ortida biznes sohasidagi bilimlarning avlodlar va diaspora aloqalari orqali qanday o'tishi haqidagi hikoya yotadi.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6078533/why-are-there-so-many-yemeni-coffeeshops-popping-up",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1798580699,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Ertasi kuni Gavanada hayot davom etmoqda",
+   "summary": "Kubadagi dengiz kemasozlik zavodi joylashgan Kasablanka mahallasi ishchilar sinfi baliq ovlash jamoasi bo'lib, u yerda odamlar allaqachon oziq-ovqat, elektr energiyasi, suv va boshqa asosiy ehtiyojlar taqchilligidan aziyat chekmoqda.",
+   "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1798580484,
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Kubaliklar AQSh ish tashlashlaridan keyin nima bo'lishi mumkinligi haqida xavotir va qo'rquv haqida gapirishmoqda",
+   "summary": "AQShning Gavana kemasozlik zavodiga bergan zarbasi kubaliklarni bundan keyin nima bo'lishidan noaniq his qilishga majbur qildi.",
+   "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798580072,
    "date": "2026-12-29"
   },
   {
@@ -16,19 +156,19 @@
    "summary": "Turkiyaning g'arbiy qismida ochiq konlar kengayib bormoqda, bu esa tarixdan oldingi g'or rasmlari va qishloq aholisining sog'lig'ini xavf ostiga qo'ymoqda.",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798574481,
    "date": "2026-12-29"
   },
   {
-   "title": "Fleming sehrgar emas, murabbiy - unga Angliyaning eng yaxshi yettiligini tuzatish uchun vaqt kerak",
-   "summary": "Angliyaning sinov o'yinlarida Rut, Garri Bruk, yana beshta yigit va himoyachi borligi haqidagi tuyg'u muqarrar - va Stiven Fleming buni tuzatish uchun vaqt kerak bo'ladi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
+   "title": "Rulli Donnarummaning chaqirig'ini oqladi, ammo \"Man Siti\" \"Arsenal\"ga bosim o'tkaza olmadi",
+   "summary": "Geronimo Rulli \"Manchester Siti\" bosh murabbiyi Enzo Mareskaning birinchi raqamli futbolchi Janluiji Donnarummani maydondan chetlatish qarorini seshanba kuni \"Everton\"ga qarshi o'yinda darvozasi daxlsizligini saqlab qolish bilan oqladi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1798571609,
+   "ts": 1798574414,
    "date": "2026-12-29"
   },
   {
@@ -42,43 +182,13 @@
    "date": "2026-12-29"
   },
   {
-   "title": "AQShning shimoli-sharqidagi bo'ronlar natijasida uch kishi halok bo'ldi, chunki G'arbiy Sohil yanada yomon ob-havoga tayyorlanmoqda",
-   "summary": "O'tgan hafta kuchli bo'ronlardan jabr ko'rgan AQShning sharqiy qismidagi ayrim hududlar so'nggi yomon ob-havo tufayli elektr uzilishlari va yo'llarni suv bosgan holda qiynalmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798569235,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "O'n bir yoshli bola Mo'g'ulistonning eng yuqori buddist yetakchisiga aylandi",
-   "summary": "Dalay Lama 2023-yilda bolani Bog'd avlodining eng so'nggi vakili sifatida tan oldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798566840,
-   "date": "2026-12-29"
-  },
-  {
    "title": "Mo'g'uliston 11 yoshli bolani yangi ma'naviy yetakchi sifatida taxtga o'tirg'izdi va bu Xitoyning tanqidiga sabab bo'ldi",
    "summary": "Tibet buddizmida yetakchilarni tanlash juda bahsli siyosiy masala bo'lib, Xitoy bir tomonda, Dalay Lama esa boshqa tomonda.",
    "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798565815,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Bunting Barneyga g'alaba keltirdi, Chisnall esa yana g'alaba qozondi",
-   "summary": "Seshanba kuni tushdan keyin dart bo'yicha jahon chempionatida Stiven Banting Raymond van Barneveldni mag'lub etdi, Deyv Chisnallning qayta tiklanishi davom etmoqda va yoshlar chempioni Kem Krabtri yana g'alaba qozondi.",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798563834,
    "date": "2026-12-29"
   },
   {
@@ -96,7 +206,7 @@
    "summary": "Olimlar va Missisipi shtatidan bo'lgan Eddi Glaude Jr. va Kiese Laymon shtatning qariyb 150 yil ichidagi birinchi qora tanli AQSh senatori Skott Kolomning saylanishi haqida fikr bildirmoqdalar. Dastlab 2026-yil noyabr oyida efirga uzatilgan.",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1798559569,
    "date": "2026-12-29"
@@ -112,31 +222,11 @@
    "date": "2026-12-29"
   },
   {
-   "title": "Taniqli ingliz kriket arbobi jinsiy zo'ravonlik ayblovlari bilan bog'liq",
-   "summary": "Ingliz kriketidagi taniqli shaxsni jinsiy zo'ravonlik va tajovuz ayblovlari bo'yicha tergov qilayotgan politsiya CPSga dalillarni taqdim etdi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798552644,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "AQShning Gavanaga hujumi xaritalar va rasmlarda",
-   "summary": "Sun'iy yo'ldosh tasvirlari kamida bitta bino deyarli butunlay vayron bo'lganini ko'rsatdi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798551292,
-   "date": "2026-12-29"
-  },
-  {
    "title": "AQShning Kubaga qarshi hujumlari chet elga to'lqinlar yubordi. Va jinoyatchilikni kamaytirishning ilmi",
    "summary": "Gavana qarshilik ko'rsatishga va'da bergan va kubalik amerikaliklar turlicha munosabat bildirgan bir paytda, Tramp Kubaga qilingan hujumlarni himoya qildi. Va AQShdagi jinoyatchilik ketma-ket to'rtinchi yil davomida kamaydi. Tadqiqotchilar nima ish berayotganini o'rganmoqdalar.",
    "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798547338,
    "date": "2026-12-29"
@@ -149,16 +239,6 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1798544878,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Pogba afsonalarni OAVda \"Manchester Yunayted\"ni \"o'ldirishni\" bas qilishga chaqirdi",
-   "summary": "\"Manchester Yunayted\"ning sobiq yarim himoyachisi Pol Pogba sobiq futbolchilarni klubning bu mavsumdagi qiyinchiliklari fonida OAVda hozirgi tarkibni \"o'ldirishni\" bas qilishga chaqirdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798544398,
    "date": "2026-12-29"
   },
   {
@@ -176,7 +256,7 @@
    "summary": "Trampning prezidentlik kutubxonasi jamg'armasi o'tgan yili lobbistlar, kompaniyalar va Tramp tomonidan tayinlangan shaxslardan kamida 132 million dollar oldi. Kuzatuvchilar va demokratlar buning evaziga biror narsa olganmi yoki yo'qligini bilishni istaydilar.",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1798538400,
    "date": "2026-12-29"
@@ -186,49 +266,9 @@
    "summary": "Tahlilchining so'zlariga ko'ra, yangi Polymarket hisoblari AQShning Kubaga raketalar urilishidan bir necha soat oldin hujumiga pul tikishmoqda va keyin foydani \"shamolga\" olib ketishmoqda",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1798538400,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "AQSh eksportni nazorat qilish qonun loyihalari bo'yicha ritorikaga qaramay, Xitoy munosabatlarga ustuvor ahamiyat berishi mumkin",
-   "summary": "Xitoyning AQShdagi uzoq yillik sobiq elchisi NPRga Pekin munosabatlardagi barqarorlikni saqlab qolish bilan birga AQShning texnologiya eksporti nazoratiga qarshi chiqishi mumkinligini aytdi.",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798538400,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Ertalabki yangiliklar qisqacha mazmuni",
-   "summary": "Prezident Trampning Kubaga hujumi keyingi voqealar haqida savollar tug'dirmoqda, Kuba prezidenti AQShning Gavanaga hujumini qoralamoqda, Kubalik amerikaliklar AQShning o'z vatanlariga qilingan hujumlariga munosabat bildirmoqda.",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798537494,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "AQShning Kubaga qarshi hujumi global tanqidga uchradi",
-   "summary": "AQShning Kubaga hujumi keng xalqaro tanqidlarga sabab bo'lmoqda va o'zini tutishga chaqirmoqda.",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798537485,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Isroil-Hamas urushida halok bo'lgan falastinliklar soni 75 mingga yetdi",
-   "summary": "G'azo Sog'liqni saqlash vazirligi dushanba kuni Isroil-Hamas urushida halok bo'lgan falastinliklar soni 75 mingga yetganini ma'lum qildi. Isroil tahdid solayotgan Hamas va boshqa jangarilarni nishonga olayotganini va ularga javob berayotganini aytdi.",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798527448,
    "date": "2026-12-29"
   },
   {
@@ -296,7 +336,7 @@
    "summary": "Firma chip kontrabandasi va sobiq rahbarning Jensen Huang bilan ishqiy munosabati bilan bog'liq ayblovlar bo'yicha tekshiruv ostida.",
    "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1798429078,
    "date": "2026-12-28"
@@ -352,26 +392,6 @@
    "date": "2026-12-25"
   },
   {
-   "title": "Xitoy AQShning chip qonuni tufayli global iqtisodiy betartiblik haqida ogohlantirmoqda",
-   "summary": "Tramp qonunchilik \"keng ko'lamli savdo urushiga va undan ham yomonroqqa olib kelishi mumkin\"ligini tan oldi.",
-   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1798207280,
-   "date": "2026-12-25"
-  },
-  {
-   "title": "Qanday qilib AI kompaniyalari o'zlarining adolatli ulushlarini to'lashdan qochishlari mumkin",
-   "summary": "Sun'iy intellekt sanoati AQSh soliqlaridan o'z ulushini to'lashdan qochish uchun noyob mavqega ega. Yangi maqolada kompaniyalar soliq tizimidan o'z manfaatlari yo'lida foydalanishlari mumkin bo'lgan to'qqizta usul bayon etilgan.",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1798200000,
-   "date": "2026-12-25"
-  },
-  {
    "title": "Tadqiqot shuni ko'rsatdiki, sun'iy intellekt chatbotlari xavfsiz tibbiy maslahatlarni talab qilganda tezda voz kechishadi",
    "summary": "Yuz millionlab odamlar tibbiy savollar bilan sun'iy intellektga murojaat qilishadi. Science jurnalida chop etilgan tadqiqot shuni ko'rsatadiki, chatbotlar dastlab ishonchli maslahatlar berishsa-da, foydalanuvchilar qarshilik ko'rsatganda ular tezda xavfsiz standartlardan voz kechishadi.",
    "link": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
@@ -379,26 +399,6 @@
    "cat": "Texnologiya",
    "source": "NPR",
    "ts": 1798152110,
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Dizel yoqilg'isi bir necha oy ichida birinchi marta galloni uchun 5 dollardan pastga tushdi",
-   "summary": "Sentabr oyida dizel yoqilg'isi narxi rekord darajadagi ko'rsatkichga yetdi, bunga Eron va Ukrainadagi urushlar sabab bo'ldi. Hozir narxning pasayishiga nima sabab bo'lmoqda?",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1798101830,
-   "date": "2026-12-24"
-  },
-  {
-   "title": "AQSh va Xitoy savdo sulhini 6 oyga, iyulgacha uzaytirishga kelishib oldilar",
-   "summary": "Dunyoning ikki yirik iqtisodiyoti tarif stavkalarini past darajada ushlab turish va eksport cheklovlarini, masalan, Xitoyning turli xil mahsulotlar ishlab chiqarish uchun zarur bo'lgan noyob yer elementlariga nisbatan yumshatishga kelishib oldilar.",
-   "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1798093985,
    "date": "2026-12-24"
   },
   {
