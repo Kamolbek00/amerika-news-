@@ -1,24 +1,94 @@
 {
- "updated": "2026-12-30 22:31 UTC",
+ "updated": "2026-12-31 03:05 UTC",
  "items": [
   {
-   "title": "Kratom bo'yicha federal yoki shtat qoidalari kam bo'lganligi sababli, okruglar o'z qoidalarini yaratadilar",
-   "summary": "Nyu-Yorkdagi bir nechta okruglar juda giyohvandlikka olib keladigan giyohvand modda kratomini sotishni taqiqlashni qabul qilishdi yoki ko'rib chiqmoqdalar. Hozircha federal tartibga solish yo'q va shtatda faqat qisman taqiq mavjud.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
+   "title": "Kaliforniya Yangi yil paradi noaniqlikka duch kelayotgan bir paytda yana bir qishki bo'rondan yiqildi",
+   "summary": "Kaliforniyaning janubiy qismi suv toshqini xavfi ostida, chunki bo'ronlar kuchli yomg'ir yog'dirishi va kuchli shamollar olib kelishi kutilmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798669009,
-   "date": "2026-12-30"
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798683596,
+   "date": "2026-12-31"
   },
   {
-   "title": "Ajoyib Hamfris chorak finalga chiqdi",
-   "summary": "Lyuk Xamfris Jermayn Vattimena ustidan qozonilgan yirik g'alaba bilan ikkinchi PDC Jahon dart chempionligi uchun kurashini davom ettirmoqda.",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
+   "title": "Avstraliyaning supermarket giganti Woolworths kiberhujum unga 647 million dollarga tushganini aytdi",
+   "summary": "Xakerlar uning tizimlariga kirish huquqini qo'lga kiritgandan so'ng, chakana sotuvchi shu oy boshida o'z veb-saytini yopdi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1798681959,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Yepiskopning aytishicha, Mozambikda 30 dan ortiq nasroniyning boshi kesilgan",
+   "summary": "So'nggi hujumlar dunyoning turli mamlakatlarining qattiq tanqidiga uchradi.",
+   "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798679769,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Sirpanmaydigan eshiklar lahzasi - endi haqiqiy Liverpul o'rnidan turadimi?",
+   "summary": "Tayron Mingsning qizil kartochkasi \"Liverpul\"ga \"Aston Villa\" ustidan 5:2 hisobida g'alaba qozonishga yordam berdi - ammo ularning doimiy kamchiliklari borasida xavotirlar saqlanib qolmoqda.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1798668020,
+   "ts": 1798678689,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Nima uchun \"Manchester Yunayted\"ning yanvar oyidagi rejalari Rashfordning kelajagiga bog'liq?",
+   "summary": "Markus Reshfordning so'nggi formasi uning atrofidagi kayfiyatni o'zgartirdi - va uning \"Manchester Yunayted\"da qolishi yoki qolmasligi ularning yanvar oyidagi strategiyasini belgilaydi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798675729,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Narxlarning oshishi va elektr uzilishlaridan qo'rqish: Britaniyaning chiroqlarini yoqib turish uchun kurashning ichki qismi",
+   "summary": "Buyuk Britaniyaning energiya xavfsizligi va tizimning ortib borayotgan narxi haqida savollar tug'ilmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1798675625,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Darvozabon yoki hakamning baqirgani noaniq - Dandining g'alati Ibrox qizil kartochkasini hisobga olmadi",
+   "summary": "Chorshanba kuni \"Dandi\" darvozaboni Ouen Gudman \"Ibrox\"ga qarshi o'yinda g'alati vaziyatlarda maydondan chetlatildi, ammo u tushunmovchilik qurboni bo'lganmidi?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798675584,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Yangi hisobotda ko'rsatilishicha, Nyu-Meksiko ranchosida Epsteinni suiiste'mol qilish uchun institutsional muvaffaqiyatsizlikka yo'l qo'yilgan",
+   "summary": "Davlat komissiyasining ma'lum qilishicha, jinsiy jinoyatchi sifatida sudlangan Jeffri Epshteynning Nyu-Meksikodagi uyi dastlab uning Nyu-York yoki Palm-Bichdagi uylari kabi bir xil huquqiy tekshiruvga duch kelmagan. Uning so'nggi hisoboti ish beradi.",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798670649,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Yangi yil sharafiga Weston, Stoecker va Norris uchun MBElar",
+   "summary": "Qishki Olimpiya o'yinlari oltin medallari sovrindorlari Mett Ueston va Tabbi Stokker, shuningdek, Formula-1 poygachisi Lando Norrisga Yangi yil mukofotlari ro'yxatida MBE darajasi berildi.",
+   "link": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798669888,
    "date": "2026-12-30"
   },
   {
@@ -62,16 +132,6 @@
    "date": "2026-12-30"
   },
   {
-   "title": "Loughnane bir yil ichida eng ko'p g'olib bo'lish bo'yicha Makkoyning rekordini yangiladi",
-   "summary": "Jokey Billi Loughnane Buyuk Britaniyada bir kalendar yilida g'oliblar soni bo'yicha yangi rekord o'rnatdi va AP McCoyning 306 talik rekordini yangiladi.",
-   "link": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798659019,
-   "date": "2026-12-30"
-  },
-  {
    "title": "Bite Clubda bog'lanish: Siz hech qachon qo'shilishni istamagan akula hujumidan omon qolganlar guruhi",
    "summary": "Deyv Pirson o'z tajribasiga dosh berishga qiynalganidan so'ng, 15 yil oldin g'ayrioddiy klubga asos solgan.",
    "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
@@ -89,16 +149,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1798656564,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Kaliforniya Yangi yil paradi noaniqlikka duch kelayotgan bir paytda yana bir qishki bo'rondan yiqildi",
-   "summary": "Kaliforniyaning janubiy qismi suv toshqini xavfi ostida, chunki bo'ronlar kuchli yomg'ir yog'dirishi va kuchli shamollar olib kelishi kutilmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798654162,
    "date": "2026-12-30"
   },
   {
@@ -152,16 +202,6 @@
    "date": "2026-12-30"
   },
   {
-   "title": "Yepiskopning aytishicha, Mozambikda 30 dan ortiq nasroniyning boshi kesilgan",
-   "summary": "So'nggi hujumlar dunyoning turli mamlakatlarining qattiq tanqidiga uchradi.",
-   "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798644916,
-   "date": "2026-12-30"
-  },
-  {
    "title": "Meta AI rahbari sızdırılan audioda haqoratli so'zlar ishlatgani va odamlarni \"ahmoq\" deb atagani uchun uzr so'radi",
    "summary": "Aleksandr Vang o'z so'zlari uchun uzr so'radi va uning sharhlari \"kontekstdan tashqariga chiqarilganini\" aytdi.",
    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
@@ -169,26 +209,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1798644739,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "2027-yilda hayotingizni o'zgartirishning 27 yo'li",
-   "summary": "Bu yil qanday qilib cho'zilish va o'sish bo'yicha g'oyalar to'plami. Balki siz chaqqonligingizni oshirishni, optimistikroq bo'lishni yoki yaxshiroq qo'shni bo'lishni xohlaysiz. Bizda bunga qanday erishish bo'yicha aniq va amaliy maslahatlar mavjud.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1798643927,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "\"Qaytib kelsam, ko'ramiz\" - Smitning kelajagi noaniq",
-   "summary": "Avstraliya terma jamoasining sobiq sardori Stiv Smit yomg'ir Yangi Zelandiyaga seriyada g'alaba qozonish imkoniyatini bermaganidan so'ng, Melburn kriket maydoniga (MCG) \"qaytib kelsam, ko'ramiz\" dedi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798643788,
    "date": "2026-12-30"
   },
   {
@@ -232,16 +252,6 @@
    "date": "2026-12-30"
   },
   {
-   "title": "Angliya Rut va Brukni ko'chirish tartibini muhokama qiladi",
-   "summary": "Angliya terma jamoasi bosh murabbiyi Stiven Flemingning so'zlariga ko'ra, Jo Rut va Garri Brukni to'p uzatish tartibida yuqoriroqqa ko'tarish borasida muzokaralar olib boradi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798632007,
-   "date": "2026-12-30"
-  },
-  {
    "title": "2026-yilda kino ijodkorligi hikoya qilish mahoratiga aylandi",
    "summary": "Haqiqat va fantastika sun'iy intellektning tarqalishi bilan aralashib borar ekan, hikoyachilar metaga aylandi: realiti-shou yulduzlari to'rtinchi devorni buzib tashladilar. Neytan Fielder sahna ortiga o'tdi. Digger barchamizni aldadi.",
    "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
@@ -256,7 +266,7 @@
    "summary": "Ushbu buzilish ilg'or yangi sun'iy intellekt tizimlarining paydo bo'lishi bilan bog'liq bo'lgan kiberhujumlar to'lqinini kuchaytiradi.",
    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Iqtisod",
+   "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1798627655,
    "date": "2026-12-30"
@@ -269,6 +279,16 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1798627500,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Tramp davrida ijtimoiy xavfsizlik tarmog'i qanday qisqardi",
+   "summary": "O'tgan yilga nisbatan millionlab odamlar federal oziq-ovqat nafaqalari yoki Medicaid oladi. Ammo demokratlar buni o'zgartirish uchun respublikachilar va Trampning yordamiga muhtoj bo'lishadi.",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798624800,
    "date": "2026-12-30"
   },
   {
@@ -289,16 +309,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798623749,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Dunyoning oxiri? Nima uchun ba'zi mutaxassislar xavotirda - boshqalari esa xavotirda emas",
-   "summary": "2026-yilda dunyoning oxiri haqida apokaliptik bashoratlar bo'ldi. Haqiqiy tahdidlar nimada?",
-   "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1798592629,
    "date": "2026-12-30"
   },
   {
@@ -369,16 +379,6 @@
    "cat": "Texnologiya",
    "source": "BBC",
    "ts": 1798429078,
-   "date": "2026-12-28"
-  },
-  {
-   "title": "Hindiston sudlarida 50 milliondan ortiq ko'rib chiqilayotgan ishlar mavjud - sun'iy intellekt yordam bera oladimi?",
-   "summary": "Adalat AI, Nyaay AI: Sun'iy intellekt Hindiston sudlarining tiqilib qolishini kamaytirishga va tezroq adolatni ta'minlashga yordam bera oladimi?",
-   "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "BBC",
-   "ts": 1798417231,
    "date": "2026-12-28"
   },
   {
