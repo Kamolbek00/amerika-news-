@@ -1,44 +1,144 @@
 {
- "updated": "2026-12-31 10:46 UTC",
+ "updated": "2026-12-31 18:18 UTC",
  "items": [
   {
-   "title": "Dozens feared dead after avalanche buries Kashmir village",
-   "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.",
+   "title": "Kashmir qishlog'ida qor ko'chkisi natijasida kamida 31 kishi halok bo'ldi va o'nlab odamlar bedarak yo'qoldi",
+   "summary": "Kashmir vodiysining chekka qismida katta qor ko'chkisi sodir bo'lganidan keyin qidiruv-qutqaruv ishlari davom etmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1798713222,
+   "ts": 1798739620,
    "date": "2026-12-31"
   },
   {
-   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-   "summary": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
-   "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798711904,
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Jazz tarixchisi Kevin Uaytxed 2026-yilda vafot etgan bir nechta musiqachilarni xotirlaydi",
-   "summary": "Biz allaqachon Sonny Rollins, Abdullah Ibrohim va Cassandra Wilsonning vafoti haqida xabar bergan edik. Endi Whitehead yana to'qqiz kishini, jumladan, uchta gitarachi va The Pink Panther guruhining saksafon ovozini eslaydi.",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+   "title": "2026-yil sun'iy intellektni e'tiborsiz qoldirib bo'lmaydigan yil bo'ldi",
+   "summary": "Sun'iy intellekt agentlarining \"yolg'onchi\" bo'lishidan tortib, fond bozorida sun'iy intellekt kompaniyalarining rekord darajadagi mega-listinglarigacha, sun'iy intellekt bizning e'tiborimizni talab qildi va xavotirga sabab bo'ldi.",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
    "ok": true,
    "cat": "AQSh",
    "source": "NPR",
-   "ts": 1798711200,
+   "ts": 1798738263,
    "date": "2026-12-31"
   },
   {
-   "title": "Eski sevimli mashg'ulotingizga qaytishga yordam beradigan 4 ta kichik o'zgartirish",
-   "summary": "Bu yil eski sevimli mashg'ulotingizni qayta boshlash g'oyasi bilan noz-karashma qilyapsizmi? Ushbu kichik, ammo kuchli, ilmiy asoslangan maslahatlarni sinab ko'ring. Ular sizga nihoyat intilgan maqsadingizga erishishingizga yordam beradi.",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
+   "title": "Gretsiyada an'anaviy yog'ochdan qayiq yasash hunarmandchiligini qayta tiklashga urinishlar kuchaymoqda",
+   "summary": "Qayiq yasash an'anasi Gretsiyada ming yillarga borib taqaladi, ammo so'nggi yillarda keskin pasayib ketdi. Yangi avlod qo'riqchilari paydo bo'lib, bu hunarmandchilikni qayta tiklashga harakat qilmoqda.",
+   "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
    "ok": true,
    "cat": "AQSh",
    "source": "NPR",
-   "ts": 1798711200,
+   "ts": 1798737891,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Trampning Vashingtonni qayta shakllantirish bo'yicha so'nggi rejalari Yangi yil arafasida keskin ovoz berish bilan yuzlashmoqda",
+   "summary": "Vashingtonliklar golf maydonini qayta ta'mirlashga qarshi chiqishdi va uchrashuvni to'xtatish uchun sudga murojaat qilishdi",
+   "link": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798736995,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "\"Everton\" 2027-yil yoziga qadar yangi egalariga ega bo'lishni rejalashtirmoqda",
+   "summary": "\"Everton\" savdo jarayoni bo'yicha muzokaralar olib borar ekan, 2027-yil yoziga qadar yangi egalariga ega bo'lishiga umid qilmoqda.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798736519,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "\"Real Madrid\" 16 yoshli Gabriel bilan uch yillik shartnoma imzoladi",
+   "summary": "\"Real Madrid\" \"Manchester Yunayted\"ning yuqori baholangan hujumchisi JJ Gabriel bilan uch yillik shartnoma imzolashga rozi bo'ldi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798734482,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Nima uchun AQSh Xitoy avtomobillarini taqiqladi?",
+   "summary": "Xitoy avtomobillari AQShda ishlab chiqarilganlarga qaraganda ilg'orroqmi yoki davlat subsidiyalari ularni arzonlashtiradimi?",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1798730196,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Ukraina va Rossiya o'rtasida ikkinchi 48 soatlik sulh kuchga kirdi",
+   "summary": "1-yanvar oqshomigacha amal qilishi kerak bo'lgan Yangi yil sulhi ikki tomonning halokatli hujumlaridan so'ng kuchga kirdi.",
+   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798728956,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Farke \"Lids\" bilan 2029-yilgacha yangi shartnoma imzoladi",
+   "summary": "\"Lids Yunayted\" bosh murabbiyi Daniel Farke klub bilan 2029-yilgacha shartnoma imzoladi.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798725590,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Tramp AQShning yirik zarbalarini baholayotgani haqida xabarlar tarqalgan bir paytda, Eron \"qulflangan va yuklangan\" deb ogohlantirmoqda",
+   "summary": "AQSh prezidenti chorshanba kuni bo'lib o'tgan yig'ilishda yirik harbiy operatsiyalarni qayta boshlashni muhokama qilgani haqidagi xabarlar tufayli neft narxlari 6% dan oshdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798720397,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Kaliforniyadagi bo'ron Yangi yil rejalarini buzdi. Va Epsteinni tekshirish imkoniyatini boy berdi",
+   "summary": "Kuchli bo'ron Kaliforniya bo'ylab Yangi yil rejalarini barbod qilmoqda. Nyu-Meksikodan kelgan yangi hisobotda Jeffri Epshteynning zo'ravonligi yillar davomida qanday qilib nazorat qilinmaganligi ochib berilgan.",
+   "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798719801,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Gucci'dan Lululemongacha: Xo'jayinning xatosi biznesga qanday zarar yetkazishi mumkin",
+   "summary": "Kompaniya rahbarlarining noto'g'ri baholangan so'zlari norozilik bildirishga sabab bo'lishi mumkin, ammo uni bartaraf etish uchun vaqt kerak bo'ladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1798718815,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Hindiston vazirining aytishicha, Himolay Kashmirida ko'chki oqibatida kamida 65 kishi halok bo'lgan.",
+   "summary": "Hindiston nazoratidagi Kashmirdagi chekka bir qishloqni ko'chki bosib ketishi oqibatida kamida 65 kishi halok bo'ldi, deb xabar berdi payshanba kuni Hindiston vaziri.",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798715615,
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Turkiyada sayyohlik avtobusi halokatga uchradi, 23 kishi halok bo'ldi va 25 kishi jarohat oldi",
+   "summary": "Avtomobil Yangi yil bayrami uchun Gruziyaga ketayotgan bo'lgan va keyin qiyalikdan 50 metr pastga qulagan.",
+   "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798715315,
    "date": "2026-12-31"
   },
   {
@@ -46,19 +146,9 @@
    "summary": "O'tgan hafta Rojdestvo atrofida 48 soatlik sulh e'lon qilinganidan so'ng, Moskva vaqti bilan yarim tunda yana ikki kunlik sulh boshlandi. Uchinchi bayramona sulh 6-yanvardan 8-yanvargacha pravoslav Rojdestvosi munosabati bilan davom etishi rejalashtirilgan.",
    "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798711012,
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Ertalabki yangiliklar qisqacha mazmuni",
-   "summary": "AQSh hujumlaridan keyin Kuba bir nechta dissidentlarni hibsga oldi, Rossiya va Ukraina vaqtinchalik sulh tuzishni boshladi, Kaliforniya yangi yilni kuchli bo'ron bilan kutib oldi.",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1798710514,
    "date": "2026-12-31"
   },
   {
@@ -72,30 +162,20 @@
    "date": "2026-12-31"
   },
   {
-   "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
-   "summary": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
-   "link": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798707618,
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "title": "Kubaliklar Gavanada BBCga hayotni yaxshilashni xohlashlarini, ammo AQSh zarbalari yordam beradimi yoki yo'qmi, deb shubha qilishlarini aytishdi",
+   "summary": "AQShning Kubaga havo hujumlaridan so'ng, orol aholisi nima bo'lishi mumkinligi haqida xavotirda.",
    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Dunyo",
+   "ok": true,
+   "cat": "AQSh",
    "source": "BBC",
    "ts": 1798706133,
    "date": "2026-12-31"
   },
   {
-   "title": "Bet365 boss gets £276m payout but profits fall",
-   "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+   "title": "Bet365 xo'jayini 276 million funt sterling miqdorida tovon puli oladi, ammo foyda pasayadi",
+   "summary": "Firmani 2000-yilda asos solgan Denise Coates uchun to'lov foyda taxminan 50% ga kamaygan bir paytda amalga oshirildi.",
    "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1798704664,
@@ -103,29 +183,19 @@
   },
   {
    "title": "Tramp Xitoy avtomobillarini AQSh bozoridan chiqarishni taqiqlovchi qonun loyihasini imzoladi",
-   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "summary": "Vashingtonning o'nlab yillardagi eng yirik avtomobilsozlik harakatlaridan biri bo'lgan ushbu chora milliy xavfsizlik va ish o'rinlari bilan bog'liq xavotirlardan so'ng qabul qilindi.",
    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-   "ok": false,
-   "cat": "Iqtisod",
+   "ok": true,
+   "cat": "AQSh",
    "source": "BBC",
    "ts": 1798701623,
    "date": "2026-12-31"
   },
   {
-   "title": "Ukraina va Rossiya o'rtasida ikkinchi 48 soatlik sulh kuchga kirdi",
-   "summary": "1-yanvar oqshomigacha amal qilishi kerak bo'lgan Yangi yil sulhi ikki tomonning halokatli hujumlaridan so'ng kuchga kirdi.",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798699782,
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Tribe could have lost some sight in right eye without Christmas operation",
-   "summary": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+   "title": "Qabila Rojdestvo operatsiyasisiz o'ng ko'zining bir qismini yo'qotishi mumkin edi",
+   "summary": "Angliya terma jamoasi hujumchisi Asa Tribe, agar Rojdestvo arafasida shoshilinch operatsiya qilinmaganida, o'ng ko'zining bir qismini ko'rish qobiliyatini yo'qotishi mumkinligini aytdi.",
    "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
-   "ok": false,
+   "ok": true,
    "cat": "Sport",
    "source": "BBC",
    "ts": 1798698215,
@@ -142,26 +212,6 @@
    "date": "2026-12-31"
   },
   {
-   "title": "Sirpanmaydigan eshiklar lahzasi - endi haqiqiy Liverpul o'rnidan turadimi?",
-   "summary": "Tayron Mingsning qizil kartochkasi \"Liverpul\"ga \"Aston Villa\" ustidan 5:2 hisobida g'alaba qozonishga yordam berdi - ammo ularning doimiy kamchiliklari borasida xavotirlar saqlanib qolmoqda.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798678689,
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Nima uchun \"Manchester Yunayted\"ning yanvar oyidagi rejalari Rashfordning kelajagiga bog'liq?",
-   "summary": "Markus Reshfordning so'nggi formasi uning atrofidagi kayfiyatni o'zgartirdi - va uning \"Manchester Yunayted\"da qolishi yoki qolmasligi ularning yanvar oyidagi strategiyasini belgilaydi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798675729,
-   "date": "2026-12-31"
-  },
-  {
    "title": "Yangi hisobotda ko'rsatilishicha, Nyu-Meksiko ranchosida Epsteinni suiiste'mol qilish uchun institutsional muvaffaqiyatsizlikka yo'l qo'yilgan",
    "summary": "Davlat komissiyasining ma'lum qilishicha, jinsiy jinoyatchi sifatida sudlangan Jeffri Epshteynning Nyu-Meksikodagi uyi dastlab uning Nyu-York yoki Palm-Bichdagi uylari kabi bir xil huquqiy tekshiruvga duch kelmagan. Uning so'nggi hisoboti ish beradi.",
    "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
@@ -172,23 +222,13 @@
    "date": "2026-12-30"
   },
   {
-   "title": "Sudya Lindsi Klensining qayta sud majlisida tashqi ta'sirga oid xavotirlarni rad etdi",
-   "summary": "Sudya Uilyam Sallivan prokurorlarning sud hay'atini sekvestrlash va odamlarning sudda nima kiyishlari mumkinligini cheklash haqidagi iltimosini rad etdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
+   "title": "Kratom bo'yicha federal yoki shtat qoidalari kam bo'lganligi sababli, okruglar o'z qoidalarini yaratadilar",
+   "summary": "Nyu-Yorkdagi bir nechta okruglar juda giyohvand moddalarga qaram qiluvchi kratom sotishni taqiqlashni qabul qilishdi yoki ko'rib chiqmoqdalar. Federal hukumat va shtat ikkalasi ham ba'zilariga, lekin barchasiga emas, cheklovlar qo'ygan.",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
    "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798664688,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Kuzating: AQSh hujumlaridan keyin Kubada",
-   "summary": "BBC muxbiri Uill Grant AQSh Gavana portidagi omborga hujum qilib, uni \"hujumchi dron\" obyekti deb da'vo qilganidan bir necha kun o'tgach, orolga qo'ndi.",
-   "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798660743,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798669009,
    "date": "2026-12-30"
   },
   {
@@ -219,26 +259,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798651900,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Gucci egasi katta pul sarflaydiganlarni sigirlar kabi sog'ib olishlarini aytganidan keyin uzr so'radi",
-   "summary": "Kering ommaviy axborot vositalariga bu izohlar \"munozaraning mazmuni yoki ruhini aks ettirmaydi\" deb aytdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1798648051,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Kuba prezidenti Dias-Kanel: \"Imperiya oldida tiz cho'kmaydi\"",
-   "summary": "Kuba prezidenti AQSh harbiylari Gavanadagi kemasozlik zavodiga hujum boshlaganidan ikki kun o'tgach, qarshilik ko'rsatdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798647132,
    "date": "2026-12-30"
   },
   {
@@ -312,16 +332,6 @@
    "date": "2026-12-30"
   },
   {
-   "title": "AQSh-Kuba munosabatlarini belgilab bergan beshta lahza",
-   "summary": "Tarixchining so'zlariga ko'ra, Trampning Gavanaga qilgan ish tashlashlari AQSh va Kuba munosabatlarini \"60-yillarning boshlaridagi\" harbiy mojarolar davriga qaytaradi.",
-   "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798627500,
-   "date": "2026-12-30"
-  },
-  {
    "title": "2026-yil yoqilg'i narxlari uchun o'ta og'ir yil bo'ldi. 2027-yilda nima bo'ladi?",
    "summary": "2026-yil haydovchilar uchun qiyin yil bo'ldi, chunki ular yoqilg'i narxlarining yuqori va tez o'zgarib turishiga qaramay, noroziliklarini oraliq saylovlarda bildirishdi.",
    "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
@@ -329,16 +339,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1798624800,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Tarixchi kubaliklar orolning kelajagi uchun nimani xohlashlari bilan o'rtoqlashdi",
-   "summary": "NPR muxbiri Leyla Fadel Pulitser mukofoti sovrindori tarixchi Ada Ferrerdan kubaliklar va kubalik amerikaliklar orolning kelajagi uchun nimani xohlashlarini so'raydi.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798623749,
    "date": "2026-12-30"
   },
   {
