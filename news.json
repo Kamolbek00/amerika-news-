@@ -1,14 +1,184 @@
 {
- "updated": "2027-01-01 04:08 UTC",
+ "updated": "2027-01-01 12:50 UTC",
  "items": [
   {
-   "title": "Kaliforniyadagi Yangi yil bayramini buzib ko'rsatgan kuchli bo'ron Los-Anjelesga tornado keltirdi",
-   "summary": "Janubiy Kaliforniya doimiy ravishda yog'ingarchilik, kuchli shamol va suv toshqinlariga tayyorlanmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "title": "Patterson-White hal qiluvchi rolni o'ynay oladi - Atkinson",
+   "summary": "Gus Atkinsonning so'zlariga ko'ra, Liam Patterson-White Angliyaning Janubiy Afrikaga qarshi seriyadagi hal qiluvchi o'yinida Test o'yinida debyut qilish imkoniyatiga ega.",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798806979,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Tramp Eronga qarshi yangi hujumlarni baholamoqda. Va dunyo kelgusi yilda nimani kutishi mumkin",
+   "summary": "Diplomatik muzokaralar Eron va AQSh o'rtasidagi yana bir keskinlashuvning oldini olishga yordam berishiga oid noaniqliklar kuchayib bormoqda. NPR xalqaro muxbirlari bu yil nimalarga e'tibor qaratish kerakligi haqida fikr bildirmoqdalar.",
+   "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798806199,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Kashmir qishlog'ini ko'chki bosib qolishi oqibatida kamida 60 kishi halok bo'ldi",
+   "summary": "Vazirning so'zlariga ko'ra, ekstremal ob-havo sharoiti tufayli jasadlarni olib chiqish \"qiyinlashib bormoqda\".",
+   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1798771931,
+   "ts": 1798804422,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Papa \"hokimiyatga sig'inish\" hukmronlik qiladigan dunyo uchun tinchlik va najotga chaqirdi",
+   "summary": "Papa Leo XIV juma kuni yangi yilni \"hokimiyatga sig'inish\" va texnologik taraqqiyotga chanqoqlik hukmronlik qilayotgan dunyo uchun tinchlik va najotga chaqirish bilan ochdi.",
+   "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798804249,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Suratlarda: Dunyo Yangi yilni ajoyib bayramlar bilan qarshi olmoqda",
+   "summary": "Dunyo bo'ylab odamlar 2027-yilni ranglar to'lqini bilan kutib olishdi - eng yaxshi suratlardan ba'zilarini ko'ring.",
+   "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798804027,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Isroilning G'azodagi hujumlari oqibatida 13 nafar falastinlik halok bo'ldi, qutqaruvchilar ma'lum qilishdi",
+   "summary": "Isroil Bosh vaziri Gadi Eisenkot Hamas boshqaruviga chek qo'yishni va'da qilib, lavozimga kirishganidan beri deyarli har kuni hujumlar bo'lib kelmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798801409,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Cheltenxemning Yangi yil kunidagi uchrashuvi yomg'ir va qordan keyin tashlab ketildi",
+   "summary": "Cheltenxemning Yangi yil kuni bo'lib o'tishi kerak bo'lgan 46 000 kishilik chiptalar sotilib ketgan uchrashuvi suv bosishi sababli bekor qilindi.",
+   "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798801271,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Narxlar chegarasi 26 foizga oshishi bilan energiya uchun to'lovlar millionlab dollarga oshdi",
+   "summary": "Ob-havo sovuqlashishi bilan gaz va elektr energiyasi narxlari oshadi, ammo 20 million uy 100 funt sterling miqdorida to'lov oladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1798800230,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Tramp AQSh Kubadagi qolib ketgan amerikaliklarni chiqarib yuborish ustida ishlayotganini aytdi",
+   "summary": "AQSh prezidenti Kuba uning Floridadagi mulkini nishonga olishi mumkinligi haqidagi Isroil razvedka ma'lumotlari unga ma'lum bo'lganini aytdi, ammo Isroilning sobiq bosh vaziri bu haqda bilishini rad etdi.",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798800097,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Rejalashtirish komissiyasi Yangi yil arafasidagi marafon uchrashuvida Tramp loyihalarini ilgari surmoqda",
+   "summary": "Milliy kapitalni rejalashtirish komissiyasi, jamoatchilikning soatlab qarshiliklariga qaramay, demokratlar panelda o'rin va Kongressda ko'pchilikni qo'lga kiritishidan bir necha kun oldin, Trampning qurilish dasturini ilgari surdi.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798795060,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Yangi yil, yangi bob",
+   "summary": "Ushbu Yangi yil kunida StoryCorps boshlanishlar haqida ikkita hikoyani taqdim etadi.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798795025,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "EPA rahbari AQShning BMTdagi elchisi vazifasini bajaruvchi bo'ladi",
+   "summary": "Prezident Donald Trampning aytishicha, EPA administratori Li Zeldin shuningdek, AQShning Birlashgan Millatlar Tashkilotidagi elchisi vazifasini ham bajaradi, bu Tramp kabineti a'zosining bir nechta shlyapa kiyganining so'nggi misolidir.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798794966,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Sun'iy intellektni joriy etish ish o'rinlariga qanday ta'sir qilmoqda?",
+   "summary": "Sun'iy intellektning joriy etilishi hali ko'p ish o'rinlarining yo'qolishiga olib kelmadi, faqat yosh ishchilarni yollashda sekinlashuv kuzatildi. Shunga qaramay, kelajak haqidagi noaniqlik ko'plab xavotirlarni keltirib chiqarmoqda.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6060149/how-is-ai-adoption-impacting-jobs",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "NPR",
+   "ts": 1798794764,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "2027-yilda nihoyat regbi bo'yicha Jahon chempionatida yangi nom paydo bo'ladimi?",
+   "summary": "Regbi bo'yicha Jahon kubogining 10 ta turnirida atigi to'rtta g'olib va shimoliy yarim shardan faqat bitta g'olib aniqlandi. 2027-yilgi nashrda yangi chempionlar aniqlanadimi?",
+   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798793681,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Tramp Eronga qarshi hech qanday reja yo'qligini, zarbalar haqida o'ylab ko'rayotgani haqidagi xabarlardan keyin aytdi",
+   "summary": "Prezident Tramp Eronni \"noto'g'ri yo'l tutishda\" aybladi, chunki Tehron har qanday yangi tajovuzga qarshi turish uchun \"qulflangan va o'qlangan\" ekanligini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798784023,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Kaliforniya Oliy sudi gubernatorning yuzlab o'lim jazosiga hukm qilinganlarga nisbatan jazoni yengillashtirish haqidagi iltimosini rad etdi",
+   "summary": "Bu qaror Kaliforniyada o'lim jazosiga hukm qilinganlarning barchasiga sakkiz yildan so'ng yanvar oyida lavozimidan ketishidan oldin avf etishni istagan demokrat Newsomga zarba bo'ldi.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798780930,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Kelgusi yil: 2027-yilda dunyoni nimalar kutmoqda",
+   "summary": "2026-yil Venesuelada AQShning dramatik harbiy operatsiyasi bilan boshlandi va Nikolas Maduroning prezidentlik davriga chek qo'ydi. U Lotin Amerikasiga yana bir AQSh harbiy aralashuvi bilan yakunlandi, bu safar Kubaga qaratilgan.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1798779600,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Tramp savdo urushi avj olgan bir paytda Kanadaga AQSh avtomobillariga tariflarni oshirdi",
+   "summary": "Mutaxassislarning ta'kidlashicha, soliqlar Shimoliy Amerikaning avtomobilsozlik sektorini - dunyoda Xitoydan keyin ikkinchi o'rinda turadigan sektorni - barbod qilishi mumkin.",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Iqtisod",
+   "source": "BBC",
+   "ts": 1798776627,
    "date": "2027-01-01"
   },
   {
@@ -22,41 +192,11 @@
    "date": "2027-01-01"
   },
   {
-   "title": "Kashmir qishlog'ini ko'chki bosib qolishi oqibatida kamida 60 kishi halok bo'ldi",
-   "summary": "Vazirning so'zlariga ko'ra, ekstremal ob-havo sharoiti tufayli jasadlarni olib chiqish \"qiyinlashib bormoqda\".",
-   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798767798,
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Aktyor Kifer Sazerlend Uber haydovchisiga hujum qilganlikda ayblanmoqda",
-   "summary": "Sazerlend ilgari bu ayblovlarni rad etib, Gollivuddagi voqeada o'zini himoya qilish uchun harakat qilganini ta'kidlagan edi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798765735,
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Tramp savdo urushi avj olgan bir paytda Kanadaga AQSh avtomobillariga tariflarni oshirdi",
-   "summary": "Mutaxassislarning ta'kidlashicha, soliqlar Shimoliy Amerikaning avtomobilsozlik sektorini - dunyoda Xitoydan keyin ikkinchi o'rinda turadigan sektorni - barbod qilishi mumkin.",
-   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1798760955,
-   "date": "2026-12-31"
-  },
-  {
    "title": "Federal rejalashtirish komissiyasi Trampning Vashingtondagi golf maydonchasi rejalarini ma'qulladi, ammo qonuniy to'siqlar saqlanib qolmoqda",
    "summary": "Trampni qo'llab-quvvatlovchi rejalashtirish komissiyasi uning Vashingtondagi golf maydonchasi rejalarini Yangi yil arafasida 7 dan 4 gacha ovoz berish orqali ma'qulladi. Ammo bahsli loyiha hali ham federal sudya tomonidan bloklangan.",
    "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1798758996,
    "date": "2026-12-31"
@@ -66,7 +206,7 @@
    "summary": "Milliy kapital rejalashtirish komissiyasi yilning so'nggi kunida Prezident Trampning Vashingtondagi ba'zi qurilish loyihalari bo'yicha ovoz berish uchun noodatiy yig'ilish o'tkazmoqda.",
    "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Siyosat",
    "source": "NPR",
    "ts": 1798757575,
    "date": "2026-12-31"
@@ -76,19 +216,9 @@
    "summary": "Kanada importiga qo'yilgan so'nggi tariflar Amerika avtomobil sanoati uchun nimani anglatadi.",
    "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1798757449,
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Tramp AQSh Kubadagi qolib ketgan amerikaliklarni chiqarib yuborish ustida ishlayotganini aytdi",
-   "summary": "AQSh prezidenti Kuba uning Floridadagi mulkini nishonga olishi mumkinligi haqidagi Isroil razvedka ma'lumotlari unga ma'lum bo'lganini aytdi, ammo Isroilning sobiq bosh vaziri bu haqda bilishini rad etdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798753587,
    "date": "2026-12-31"
   },
   {
@@ -112,26 +242,6 @@
    "date": "2026-12-31"
   },
   {
-   "title": "\"Kubaliklar uchun eng og'ir yil\" - BBC Gavanadan xabar beradi",
-   "summary": "BBC muxbiri Uill Grant AQSh zarbalaridan keyin keskinlik yuqoriligicha qolgan Kubaning Gavana ko'chalaridan reportaj tayyorlamoqda.",
-   "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798751342,
-   "date": "2026-12-31"
-  },
-  {
-   "title": "\"Everton\" \"Espanyol\" hujumchisi Fernandes bilan muzokaralarni boshladi",
-   "summary": "\"Espanyol\" \"Everton\"ga yanvar oyida hujumchi Roberto Fernandes bilan transfer borasida muzokara olib borishga ruxsat berdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798747429,
-   "date": "2026-12-31"
-  },
-  {
    "title": "Yanvar oyida harakatlanishi mumkin bo'lgan erkaklar futbolchilari",
    "summary": "BBC Sport qishki transfer oynasida transfer qilinishi mumkin bo'lgan yulduz futbolchilarning ayrimlarini ko'rib chiqdi.",
    "link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
@@ -146,7 +256,7 @@
    "summary": "Sun'iy intellekt agentlarining \"yolg'onchi\" bo'lishidan tortib, fond bozorida sun'iy intellekt kompaniyalarining rekord darajadagi mega-listinglarigacha, sun'iy intellekt bizning e'tiborimizni talab qildi va xavotirga sabab bo'ldi.",
    "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1798738263,
    "date": "2026-12-31"
@@ -159,16 +269,6 @@
    "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798737891,
-   "date": "2026-12-31"
-  },
-  {
-   "title": "\"Real Madrid\" 16 yoshli Gabriel bilan uch yillik shartnoma imzoladi",
-   "summary": "\"Real Madrid\" \"Manchester Yunayted\"ning yuqori baholangan hujumchisi JJ Gabriel bilan uch yillik shartnoma imzolashga rozi bo'ldi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798734482,
    "date": "2026-12-31"
   },
   {
@@ -212,26 +312,6 @@
    "date": "2026-12-31"
   },
   {
-   "title": "Rossiya va Ukraina ikki kunlik Yangi yil sulhiga kirishdi, ko'proq mahbuslar almashinuvi rejalashtirilmoqda",
-   "summary": "O'tgan hafta Rojdestvo atrofida 48 soatlik sulh e'lon qilinganidan so'ng, Moskva vaqti bilan yarim tunda yana ikki kunlik sulh boshlandi. Uchinchi bayramona sulh 6-yanvardan 8-yanvargacha pravoslav Rojdestvosi munosabati bilan davom etishi rejalashtirilgan.",
-   "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798711012,
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Uy xo'jaliklarining energiya to'lovlari bahorda pasayishi prognoz qilinmoqda - ammo atigi 1% ga",
-   "summary": "Cornwall Insight energetika konsalting kompaniyasining bashorat qilishicha, yanvar oyidagi keskin o'sishdan keyin xarajatlar yuqori bo'lib qoladi.",
-   "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1798708919,
-   "date": "2026-12-31"
-  },
-  {
    "title": "Tramp Xitoy avtomobillarini AQSh bozoridan chiqarishni taqiqlovchi qonun loyihasini imzoladi",
    "summary": "Vashingtonning o'nlab yillardagi eng yirik avtomobilsozlik harakatlaridan biri bo'lgan ushbu chora milliy xavfsizlik va ish o'rinlari bilan bog'liq xavotirlardan so'ng qabul qilindi.",
    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
@@ -239,16 +319,6 @@
    "cat": "AQSh",
    "source": "BBC",
    "ts": 1798701623,
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Qabila Rojdestvo operatsiyasisiz o'ng ko'zining bir qismini yo'qotishi mumkin edi",
-   "summary": "Angliya terma jamoasi hujumchisi Asa Tribe, agar Rojdestvo arafasida shoshilinch operatsiya qilinmaganida, o'ng ko'zining bir qismini ko'rish qobiliyatini yo'qotishi mumkinligini aytdi.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798698215,
    "date": "2026-12-31"
   },
   {
@@ -260,26 +330,6 @@
    "source": "BBC",
    "ts": 1798681959,
    "date": "2026-12-31"
-  },
-  {
-   "title": "Yangi hisobotda ko'rsatilishicha, Nyu-Meksiko ranchosida Epsteinni suiiste'mol qilish uchun institutsional muvaffaqiyatsizlikka yo'l qo'yilgan",
-   "summary": "Davlat komissiyasining ma'lum qilishicha, jinsiy jinoyatchi sifatida sudlangan Jeffri Epshteynning Nyu-Meksikodagi uyi dastlab uning Nyu-York yoki Palm-Bichdagi uylari kabi bir xil huquqiy tekshiruvga duch kelmagan. Uning so'nggi hisoboti ish beradi.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798670649,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Kratom bo'yicha federal yoki shtat qoidalari kam bo'lganligi sababli, okruglar o'z qoidalarini yaratadilar",
-   "summary": "Nyu-Yorkdagi bir nechta okruglar juda giyohvand moddalarga qaram qiluvchi kratom sotishni taqiqlashni qabul qilishdi yoki ko'rib chiqmoqdalar. Federal hukumat va shtat ikkalasi ham ba'zilariga, lekin barchasiga emas, cheklovlar qo'ygan.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798669009,
-   "date": "2026-12-30"
   },
   {
    "title": "Snapchat egasi AQShda bolalar xavfsizligi bo'yicha 500 million dollargacha to'lashga rozi bo'ldi",
@@ -302,26 +352,6 @@
    "date": "2026-12-30"
   },
   {
-   "title": "Tramp Lotin Amerikasi ittifoqchilari uchrashuvida \"ozod Kuba\"ni va'da qildi",
-   "summary": "Prezident Tramp seshanba kuni kechqurun, AQSh Kubaga hujumlar boshlaganidan bir kun o'tib, Lotin Amerikasi ittifoqchilari uchrashuvida \"kommunizmni yarim sharimizdan haydab chiqarishga\" va'da berdi.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798633172,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Senator Mark Uorner, Demokrat, Virjiniya shtati, AQShning Kubaga hujumini muhokama qilmoqda",
-   "summary": "NPR muxbiri Leyla Fadel Senat Razvedka qo'mitasining yangi raisi, Virjiniya shtatidan demokrat senator Mark Uornerdan Tramp ma'muriyatining Kubaga hujum qilishini oqlashi haqida so'radi.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798632174,
-   "date": "2026-12-30"
-  },
-  {
    "title": "2026-yilda kino ijodkorligi hikoya qilish mahoratiga aylandi",
    "summary": "Haqiqat va fantastika sun'iy intellektning tarqalishi bilan aralashib borar ekan, hikoyachilar metaga aylandi: realiti-shou yulduzlari to'rtinchi devorni buzib tashladilar. Neytan Fielder sahna ortiga o'tdi. Digger barchamizni aldadi.",
    "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
@@ -340,36 +370,6 @@
    "source": "BBC",
    "ts": 1798627655,
    "date": "2026-12-30"
-  },
-  {
-   "title": "2026-yil yoqilg'i narxlari uchun o'ta og'ir yil bo'ldi. 2027-yilda nima bo'ladi?",
-   "summary": "2026-yil haydovchilar uchun qiyin yil bo'ldi, chunki ular yoqilg'i narxlarining yuqori va tez o'zgarib turishiga qaramay, noroziliklarini oraliq saylovlarda bildirishdi.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1798624800,
-   "date": "2026-12-30"
-  },
-  {
-   "title": "Nima uchun Yamanda shuncha ko'p qahvaxonalar paydo bo'lmoqda?",
-   "summary": "Yaman qahvaxonalari butun mamlakat bo'ylab tez tarqalmoqda. Ushbu tendentsiya ortida biznes sohasidagi bilimlarning avlodlar va diaspora aloqalari orqali qanday o'tishi haqidagi hikoya yotadi.",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6078533/why-are-there-so-many-yemeni-coffeeshops-popping-up",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1798580699,
-   "date": "2026-12-29"
-  },
-  {
-   "title": "Qizil Xoch kelishuvi Trampning prezidentlik kutubxonasi fondiga xayriyalari ustidan tekshiruvni yangiladi",
-   "summary": "Trampning prezidentlik kutubxonasi jamg'armasi o'tgan yili lobbistlar, kompaniyalar va Tramp tomonidan tayinlangan shaxslardan kamida 132 million dollar oldi. Kuzatuvchilar va demokratlar buning evaziga biror narsa olganmi yoki yo'qligini bilishni istaydilar.",
-   "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "NPR",
-   "ts": 1798538400,
-   "date": "2026-12-29"
   },
   {
    "title": "Nima uchun Kuba ish tashlashlari bo'yicha o'z vaqtida Polymarket savdolari insayder savdosiga shubha tug'diradi",
