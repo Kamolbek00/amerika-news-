@@ -1,14 +1,54 @@
 {
- "updated": "2026-12-31 23:46 UTC",
+ "updated": "2027-01-01 04:08 UTC",
  "items": [
+  {
+   "title": "Kaliforniyadagi Yangi yil bayramini buzib ko'rsatgan kuchli bo'ron Los-Anjelesga tornado keltirdi",
+   "summary": "Janubiy Kaliforniya doimiy ravishda yog'ingarchilik, kuchli shamol va suv toshqinlariga tayyorlanmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798771931,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Trampning Vashingtonni qayta shakllantirish bo'yicha so'nggi rejalari Yangi yil arafasida keskin ovoz berish bilan yuzlashmoqda",
+   "summary": "Vashingtonliklar golf maydonini qayta ta'mirlashga qarshi chiqishdi va uchrashuvni to'xtatish uchun sudga murojaat qilishdi",
+   "link": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798767976,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Kashmir qishlog'ini ko'chki bosib qolishi oqibatida kamida 60 kishi halok bo'ldi",
+   "summary": "Vazirning so'zlariga ko'ra, ekstremal ob-havo sharoiti tufayli jasadlarni olib chiqish \"qiyinlashib bormoqda\".",
+   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798767798,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Aktyor Kifer Sazerlend Uber haydovchisiga hujum qilganlikda ayblanmoqda",
+   "summary": "Sazerlend ilgari bu ayblovlarni rad etib, Gollivuddagi voqeada o'zini himoya qilish uchun harakat qilganini ta'kidlagan edi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798765735,
+   "date": "2027-01-01"
+  },
   {
    "title": "Tramp savdo urushi avj olgan bir paytda Kanadaga AQSh avtomobillariga tariflarni oshirdi",
    "summary": "Mutaxassislarning ta'kidlashicha, soliqlar Shimoliy Amerikaning avtomobilsozlik sektorini - dunyoda Xitoydan keyin ikkinchi o'rinda turadigan sektorni - barbod qilishi mumkin.",
    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Dunyo",
+   "cat": "Iqtisod",
    "source": "BBC",
-   "ts": 1798760747,
+   "ts": 1798760955,
    "date": "2026-12-31"
   },
   {
@@ -22,11 +62,11 @@
    "date": "2026-12-31"
   },
   {
-   "title": "Trampning Vashingtondagi loyihalari bo'yicha federal rejalashtirish komissiyasining ovoz berishidan oldin, bilishingiz kerak bo'lgan narsalar:",
-   "summary": "Milliy kapital rejalashtirish komissiyasi yilning so'nggi kunida Prezident Trampning Vashingtondagi ba'zi qurilish loyihalari bo'yicha uning tarkibi o'zgartirilishidan oldin ovoz berish uchun noodatiy yig'ilish o'tkazmoqda.",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/ahead-of-a-federal-planning-panels-vote-on-trumps-d-c-projects-heres-what-to-know",
+   "title": "Federal rejalashtirish komissiyasi Trampning Vashingtondagi loyihalari bo'yicha Yangi yil arafasida ovoz berish o'tkazmoqda",
+   "summary": "Milliy kapital rejalashtirish komissiyasi yilning so'nggi kunida Prezident Trampning Vashingtondagi ba'zi qurilish loyihalari bo'yicha ovoz berish uchun noodatiy yig'ilish o'tkazmoqda.",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
    "ok": true,
-   "cat": "Siyosat",
+   "cat": "AQSh",
    "source": "NPR",
    "ts": 1798757575,
    "date": "2026-12-31"
@@ -59,16 +99,6 @@
    "cat": "Iqtisod",
    "source": "NPR",
    "ts": 1798752176,
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Trampning Vashingtonni qayta shakllantirish bo'yicha so'nggi rejalari Yangi yil arafasida keskin ovoz berish bilan yuzlashmoqda",
-   "summary": "Vashingtonliklar golf maydonini qayta ta'mirlashga qarshi chiqishdi va uchrashuvni to'xtatish uchun sudga murojaat qilishdi",
-   "link": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798751639,
    "date": "2026-12-31"
   },
   {
@@ -112,16 +142,6 @@
    "date": "2026-12-31"
   },
   {
-   "title": "Kashmir qishlog'ida qor ko'chkisi natijasida kamida 31 kishi halok bo'ldi va o'nlab odamlar bedarak yo'qoldi",
-   "summary": "Kashmir vodiysining chekka qismida katta qor ko'chkisi sodir bo'lganidan keyin qidiruv-qutqaruv ishlari davom etmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798739620,
-   "date": "2026-12-31"
-  },
-  {
    "title": "2026-yil sun'iy intellektni e'tiborsiz qoldirib bo'lmaydigan yil bo'ldi",
    "summary": "Sun'iy intellekt agentlarining \"yolg'onchi\" bo'lishidan tortib, fond bozorida sun'iy intellekt kompaniyalarining rekord darajadagi mega-listinglarigacha, sun'iy intellekt bizning e'tiborimizni talab qildi va xavotirga sabab bo'ldi.",
    "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
@@ -136,7 +156,7 @@
    "summary": "Qayiq yasash an'anasi Gretsiyada ming yillarga borib taqaladi, ammo so'nggi yillarda keskin pasayib ketdi. Yangi avlod qo'riqchilari paydo bo'lib, bu hunarmandchilikni qayta tiklashga harakat qilmoqda.",
    "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798737891,
    "date": "2026-12-31"
@@ -159,16 +179,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1798730196,
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Tramp AQShning yirik zarbalarini baholayotgani haqida xabarlar tarqalgan bir paytda, Eron \"qulflangan va yuklangan\" deb ogohlantirmoqda",
-   "summary": "AQSh prezidenti chorshanba kuni bo'lib o'tgan yig'ilishda yirik harbiy operatsiyalarni qayta boshlashni muhokama qilgani haqidagi xabarlar tufayli neft narxlari 6% dan oshdi.",
-   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798720397,
    "date": "2026-12-31"
   },
   {
@@ -219,16 +229,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1798708919,
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Bet365 xo'jayini 276 million funt sterling miqdorida tovon puli oladi, ammo foyda pasayadi",
-   "summary": "Firmani 2000-yilda asos solgan Denise Coates uchun to'lov foyda taxminan 50% ga kamaygan bir paytda amalga oshirildi.",
-   "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Iqtisod",
-   "source": "BBC",
-   "ts": 1798704664,
    "date": "2026-12-31"
   },
   {
@@ -292,16 +292,6 @@
    "date": "2026-12-30"
   },
   {
-   "title": "Iroqning markaziy botqoqliklaridan salomlar, u yerda qurg'oqchilikdan keyin suv qaytmoqda",
-   "summary": "Besh yillik qurg'oqchilikdan so'ng, suv qaytmoqda va oilalar va ularning suv buqalari ham qaytib kela boshladi. Ko'chib yuruvchi qushlar va mahalliy baliqlar ko'proq vaqt talab etadi.",
-   "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798651900,
-   "date": "2026-12-30"
-  },
-  {
    "title": "Meta AI rahbari sızdırılan audioda haqoratli so'zlar ishlatgani va odamlarni \"ahmoq\" deb atagani uchun uzr so'radi",
    "summary": "Aleksandr Vang o'z so'zlari uchun uzr so'radi va uning sharhlari \"kontekstdan tashqariga chiqarilganini\" aytdi.",
    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
@@ -319,6 +309,16 @@
    "cat": "Siyosat",
    "source": "NPR",
    "ts": 1798633172,
+   "date": "2026-12-30"
+  },
+  {
+   "title": "Senator Mark Uorner, Demokrat, Virjiniya shtati, AQShning Kubaga hujumini muhokama qilmoqda",
+   "summary": "NPR muxbiri Leyla Fadel Senat Razvedka qo'mitasining yangi raisi, Virjiniya shtatidan demokrat senator Mark Uornerdan Tramp ma'muriyatining Kubaga hujum qilishini oqlashi haqida so'radi.",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798632174,
    "date": "2026-12-30"
   },
   {
