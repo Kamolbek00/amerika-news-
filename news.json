@@ -1,24 +1,94 @@
 {
- "updated": "2027-01-01 20:46 UTC",
+ "updated": "2027-01-02 01:44 UTC",
  "items": [
   {
-   "title": "Nyu-York shahrida yuk mashinasi portlashi oqibatida sakkiz kishi jarohat oldi",
-   "summary": "Rasmiylarga ko'ra, tasodifiy bo'lib tuyulgan portlash East Village mahallasida peshin vaqtida sodir bo'lgan.",
-   "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "title": "Janubiy Kaliforniyadagi ob-havo yomonlashgani sababli Rose Bowl o'yini qoldirildi",
+   "summary": "Hududga ko'proq bo'ronlar kelayotgani sababli, tashkilotchilar o'yin boshlanishidan bir necha soat oldin shanba kuniga ko'chirishga qaror qilishdi.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
    "ok": true,
    "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798835919,
+   "source": "NPR",
+   "ts": 1798852426,
    "date": "2027-01-01"
   },
   {
-   "title": "\"Manchester Yunayted\"ning Kvansaga bo'lgan qiziqishi rad etildi - shanba kungi mish-mishlar",
-   "summary": "Angliya terma jamoasi himoyachisi Jarell Quansah \"Manchester Yunayted\"ning radarida, Rayan Ait-Nouri \"Manchester Siti\"ni tark etishi va Xarvi Elliott \"Xall\"ga o'tishi mumkin.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+   "title": "Littler yarim finalda Hamfrisga qarshi o'ynaydi",
+   "summary": "Luke Littler Jahon dart chempionatida Luke Humphries bilan yarim finalda Rob Crossni mag'lub etdi, Ross Smith esa boshqa o'yinda Ryan Joycega qarshi o'ynaydi.",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Sport",
    "source": "BBC",
-   "ts": 1798834678,
+   "ts": 1798848222,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Moyes \"Everton DNKsini biladi\" - lekin u ularning pasayishini to'xtata oladimi?",
+   "summary": "Juma kuni \"Lids Yunayted\"ga qarshi o'yindagi mag'lubiyat \"Everton\"ni to'qqizta o'yinda g'alaba qozona olmadi va muxlislar g'azabini to'kib yuborishdi - murabbiy Devid Moyes vaziyatni o'zgartira oladimi?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798847499,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "AQSh va Isroil Eronga qarshi yangi hujumlarni boshladi",
+   "summary": "Qo'shma Shtatlar va Isroil juma kuni Eronga qarshi yangi harbiy hujumlar uyushtirdilar, bu esa Eronning bunga javoban hujumlar to'lqinini keltirib chiqardi.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798847326,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Hindiston Himolaylarida ko'chkilar o'nlab odamlarning hayotiga zomin bo'ldi",
+   "summary": "Bu hafta Gurez vodiysidagi chekka bir qishloqni ko'chkilar bosib ketishi oqibatida o'nlab odamlar halok bo'ldi yoki bedarak yo'qoldi.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1798845228,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Mening oilamga o'lim tahdidi tushdi - Kalvert-Levin",
+   "summary": "\"Lids Yunayted\" hujumchisi Dominik Kalvert-Lyuinning aytishicha, u 2025-yilda \"Everton\"ni tark etganida oilasiga o'lim tahdidi tushgan.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798844455,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Kubaga zarba berishni buyurishdan oldin, Tramp orolga bosimni kuchaytirib kelayotgan edi.",
+   "summary": "NPR muxbiri Ailsa Chang Amerika universiteti professori Uilyam LeoGrande bilan Tramp ma'muriyatining Kuba iqtisodiyoti va hukumatiga yillar davomida bosim o'tkazgani haqida suhbatlashdi.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798843376,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Bu haykaltarosh o'nlab yillar davomida mashhur gruzinlarning yuzlarini ulkan toshlarga o'yib chizib kelgan.",
+   "summary": "Gruziya Respublikasining Rossiya bilan chegarasi yaqinida haykaltarosh 40 yil davomida o'zining taniqli vatandoshlarining monumental haykallarini toshga o'yib yasagan.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "NPR",
+   "ts": 1798843369,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "\"Lids\" qiyin ahvolda qolgan \"Everton\"ni mag'lub etib, kuchli to'rtlikka kirdi",
+   "summary": "Dominik Kalvert-Lyuin sobiq jamoasiga qarshi gol urdi, \"Lids Yunayted\" qiyinchiliklarga duch kelayotgan \"Everton\"ni mag'lub etib, Premer-ligada to'rtinchi o'ringa ko'tarildi va Devid Moyesga ko'proq bosim o'tkazdi.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798843152,
    "date": "2027-01-01"
   },
   {
@@ -28,17 +98,47 @@
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1798834167,
+   "ts": 1798842053,
    "date": "2027-01-01"
   },
   {
-   "title": "Braziliyalik 24 yoshli hujumchi Sales mashg'ulot paytida boshidan olgan jarohati tufayli vafot etdi",
-   "summary": "Braziliyalik hujumchi Artur Sales o'tgan oy mashg'ulotlar paytida boshidan olgan jiddiy jarohati tufayli 24 yoshida vafot etdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+   "title": "Kuchli bo'ron Los-Anjeles yaqinida ikkinchi tornado xavfini tug'dirmoqda",
+   "summary": "Janubiy Kaliforniya haddan tashqari yog'ingarchilik, kuchli shamol va suv toshqini bilan kurashmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
    "ok": true,
-   "cat": "Sport",
+   "cat": "AQSh",
    "source": "BBC",
-   "ts": 1798830506,
+   "ts": 1798840127,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Trampning Kubaga qilgan hujumlari global miqyosdagi shiddatli yilning oxirida bo'lib o'tdi.",
+   "summary": "Prezident Tramp xorijiy sarguzashtlarni to'xtatish va Amerikani birinchi o'ringa qo'yishni va'da qilib, lavozimga qaytdi, ammo uning ikkinchi muddati tobora ko'proq AQSh harbiy qudratining chet elda aks etishi bilan belgilanadi.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6096525/trumps-cuba-strikes-come-at-the-end-of-a-whirlwind-year-on-the-global-stage",
+   "ok": true,
+   "cat": "Siyosat",
+   "source": "NPR",
+   "ts": 1798839234,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Mashina xudolari: 2026-yilning eng katta texnologik hikoyasi",
+   "summary": "\"Machine Gods\" boshlovchilari Kevin Roose va Casey Newton 2026-yilning eng mashhur texnologik lahzasi – Nvidia bosh direktori Jensen Huang haqidagi doston va uning sun'iy intellekt poygasiga uzoq muddatli ta'siri uchun o'z tanlovlarini taqdim etadilar.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6087784/machine-gods-the-biggest-tech-story-of-2026",
+   "ok": true,
+   "cat": "Texnologiya",
+   "source": "NPR",
+   "ts": 1798839227,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Nyu-York shahrida yuk mashinasi portlashi oqibatida sakkiz kishi jarohat oldi",
+   "summary": "Rasmiylarga ko'ra, tasodifiy bo'lib tuyulgan portlash East Village mahallasida peshin vaqtida sodir bo'lgan.",
+   "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798835919,
    "date": "2027-01-01"
   },
   {
@@ -82,26 +182,6 @@
    "date": "2027-01-01"
   },
   {
-   "title": "Kuchli bo'ron Los-Anjeles yaqinida ikkinchi tornado xavfini tug'dirmoqda",
-   "summary": "Janubiy Kaliforniya haddan tashqari yog'ingarchilik, kuchli shamol va suv toshqini bilan kurashmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798821450,
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Pochettino: Hozir Shou va Maguayr shartnomalari bo'yicha muzokaralar vaqti emas",
-   "summary": "\"Manchester Yunayted\" bosh murabbiyi Maurisio Pochettino Garri Maguayr va Lyuk Shouni maqtadi, ammo shartnoma bo'yicha muzokaralar hozircha ustuvor vazifa emasligini aytdi.",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798818279,
-   "date": "2027-01-01"
-  },
-  {
    "title": "Muxbirning daftari: Kennedi markazini ag'dargan yilga nazar",
    "summary": "Bir yil oldin Kennedi markazida hali ham ba'zi spektakllar namoyish etilayotgan edi. Yil yakunlanar ekan, asosiy bino qorong'i bo'lib, ta'mirlash sanasi noma'lum.",
    "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
@@ -112,21 +192,11 @@
    "date": "2027-01-01"
   },
   {
-   "title": "Patterson-White hal qiluvchi rolni o'ynay oladi - Atkinson",
-   "summary": "Gus Atkinsonning so'zlariga ko'ra, Liam Patterson-White Angliyaning Janubiy Afrikaga qarshi seriyadagi hal qiluvchi o'yinida Test o'yinida debyut qilish imkoniyatiga ega.",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798806979,
-   "date": "2027-01-01"
-  },
-  {
    "title": "Tramp Eronga qarshi yangi hujumlarni baholamoqda. Va dunyo kelgusi yilda nimani kutishi mumkin",
    "summary": "Diplomatik muzokaralar Eron va AQSh o'rtasidagi yana bir keskinlashuvning oldini olishga yordam berishiga oid noaniqliklar kuchayib bormoqda. NPR xalqaro muxbirlari bu yil nimalarga e'tibor qaratish kerakligi haqida fikr bildirmoqdalar.",
    "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798806199,
    "date": "2027-01-01"
@@ -136,7 +206,7 @@
    "summary": "Papa Leo XIV juma kuni yangi yilni \"hokimiyatga sig'inish\" va texnologik taraqqiyotga chanqoqlik hukmronlik qilayotgan dunyo uchun tinchlik va najotga chaqirish bilan ochdi.",
    "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
    "ok": true,
-   "cat": "AQSh",
+   "cat": "Dunyo",
    "source": "NPR",
    "ts": 1798804249,
    "date": "2027-01-01"
@@ -192,16 +262,6 @@
    "date": "2027-01-01"
   },
   {
-   "title": "Kelgusi yil: 2027-yilda dunyoni nimalar kutmoqda",
-   "summary": "2026-yil Venesuelada AQShning dramatik harbiy operatsiyasi bilan boshlandi va Nikolas Maduroning prezidentlik davriga chek qo'ydi. U Lotin Amerikasiga yana bir AQSh harbiy aralashuvi bilan yakunlandi, bu safar Kubaga qaratilgan.",
-   "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798779600,
-   "date": "2027-01-01"
-  },
-  {
    "title": "Tramp savdo urushi avj olgan bir paytda Kanadaga AQSh avtomobillariga tariflarni oshirdi",
    "summary": "Mutaxassislarning ta'kidlashicha, soliqlar Shimoliy Amerikaning avtomobilsozlik sektorini - dunyoda Xitoydan keyin ikkinchi o'rinda turadigan sektorni - barbod qilishi mumkin.",
    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
@@ -210,26 +270,6 @@
    "source": "BBC",
    "ts": 1798776627,
    "date": "2027-01-01"
-  },
-  {
-   "title": "Federal rejalashtirish komissiyasi Trampning Vashingtondagi golf maydonchasi rejalarini ma'qulladi, ammo qonuniy to'siqlar saqlanib qolmoqda",
-   "summary": "Trampni qo'llab-quvvatlovchi rejalashtirish komissiyasi uning Vashingtondagi golf maydonchasi rejalarini Yangi yil arafasida 7 dan 4 gacha ovoz berish orqali ma'qulladi. Ammo bahsli loyiha hali ham federal sudya tomonidan bloklangan.",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798758996,
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Federal rejalashtirish komissiyasi Trampning Vashingtondagi loyihalari bo'yicha Yangi yil arafasida ovoz berish o'tkazmoqda",
-   "summary": "Milliy kapital rejalashtirish komissiyasi yilning so'nggi kunida Prezident Trampning Vashingtondagi ba'zi qurilish loyihalari bo'yicha ovoz berish uchun noodatiy yig'ilish o'tkazmoqda.",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
-   "ok": true,
-   "cat": "Siyosat",
-   "source": "NPR",
-   "ts": 1798757575,
-   "date": "2026-12-31"
   },
   {
    "title": "AQSh Kanadadan avtomobillar va avtomobil ehtiyot qismlariga bojlarni 35% gacha oshirdi",
@@ -272,16 +312,6 @@
    "date": "2026-12-31"
   },
   {
-   "title": "Gretsiyada an'anaviy yog'ochdan qayiq yasash hunarmandchiligini qayta tiklashga urinishlar kuchaymoqda",
-   "summary": "Qayiq yasash an'anasi Gretsiyada ming yillarga borib taqaladi, ammo so'nggi yillarda keskin pasayib ketdi. Yangi avlod qo'riqchilari paydo bo'lib, bu hunarmandchilikni qayta tiklashga harakat qilmoqda.",
-   "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798737891,
-   "date": "2026-12-31"
-  },
-  {
    "title": "Nima uchun AQSh Xitoy avtomobillarini taqiqladi?",
    "summary": "Xitoy avtomobillari AQShda ishlab chiqarilganlarga qaraganda ilg'orroqmi yoki davlat subsidiyalari ularni arzonlashtiradimi?",
    "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
@@ -292,16 +322,6 @@
    "date": "2026-12-31"
   },
   {
-   "title": "Kaliforniyadagi bo'ron Yangi yil rejalarini buzdi. Va Epsteinni tekshirish imkoniyatini boy berdi",
-   "summary": "Kuchli bo'ron Kaliforniya bo'ylab Yangi yil rejalarini barbod qilmoqda. Nyu-Meksikodan kelgan yangi hisobotda Jeffri Epshteynning zo'ravonligi yillar davomida qanday qilib nazorat qilinmaganligi ochib berilgan.",
-   "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798719801,
-   "date": "2026-12-31"
-  },
-  {
    "title": "Gucci'dan Lululemongacha: Xo'jayinning xatosi biznesga qanday zarar yetkazishi mumkin",
    "summary": "Kompaniya rahbarlarining noto'g'ri baholangan so'zlari norozilik bildirishga sabab bo'lishi mumkin, ammo uni bartaraf etish uchun vaqt kerak bo'ladi.",
    "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
@@ -309,16 +329,6 @@
    "cat": "Iqtisod",
    "source": "BBC",
    "ts": 1798718815,
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Hindiston vazirining aytishicha, Himolay Kashmirida ko'chki oqibatida kamida 65 kishi halok bo'lgan.",
-   "summary": "Hindiston nazoratidagi Kashmirdagi chekka bir qishloqni ko'chki bosib ketishi oqibatida kamida 65 kishi halok bo'ldi, deb xabar berdi payshanba kuni Hindiston vaziri.",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "NPR",
-   "ts": 1798715615,
    "date": "2026-12-31"
   },
   {
@@ -390,16 +400,6 @@
    "source": "NPR",
    "ts": 1798439516,
    "date": "2026-12-28"
-  },
-  {
-   "title": "Prezident endi Mualliflik huquqi idorasi rahbarini tanlashga mas'ul",
-   "summary": "Ba'zi mualliflik huquqi insayderlari mualliflik huquqi va sun'iy intellekt bilan bog'liq bir qator huquqiy savollar va ishlar mavjud bo'lgan bir paytda, bu o'zgarish odatda teng huquqli lavozimni siyosiylashtirishi mumkinligidan xavotirda.",
-   "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-   "ok": true,
-   "cat": "Texnologiya",
-   "source": "NPR",
-   "ts": 1798365600,
-   "date": "2026-12-27"
   },
   {
    "title": "Jorjiya shtatining Fulton okrugidagi qamoqxona rahbariyati mahbusning o'limi va antisanitariya sharoitlari ayblovlaridan so'ng iste'foga chiqdi",
