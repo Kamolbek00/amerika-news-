@@ -1,6 +1,56 @@
 {
- "updated": "2027-01-02 01:44 UTC",
+ "updated": "2027-01-02 08:35 UTC",
  "items": [
+  {
+   "title": "AQSh va Isroilning Eronga so'nggi hujumlari haqida nimalarni bilamiz",
+   "summary": "AQSh Eronga eng kuchli yadroviy bo'lmagan o'q-dori deb xabar berilgan \"Barcha bombalarning onasi\" ni tashlaganini aytdi.",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798878197,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Tomosha qiling: Eronga lahzali zarbalar yog'ildi, osmonga tutun bulutlari yog'ildi",
+   "summary": "AQSh va Isroil juma kuni kechqurun Eronga raketa va dron hujumlarini boshladi.",
+   "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Dunyo",
+   "source": "BBC",
+   "ts": 1798872792,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "\"Men orzu qiluvchi odamman\" - Fabregas \"Arsenal\"ning o'smirlik davridan ajoyib murabbiyga aylandi",
+   "summary": "Sesk Fabregas yorqin futbolchilik faoliyatining boshida \"Arsenal\"ga qo'shilganida 16 yoshda edi. Hozir u Yevropaning eng yaxshi yosh murabbiylaridan biri.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "Sport",
+   "source": "BBC",
+   "ts": 1798871611,
+   "date": "2027-01-02"
+  },
+  {
+   "title": "AQSh razvedkasi ehtiyotkorlik bilan baho berayotgan bir paytda, Kuba zarbadan yetkazilgan zararni ko'rsatdi",
+   "summary": "Gavana jurnalistlarga AQSh hujumlaridan yetkazilgan zararni ko'rsatayotgan bir paytda, AQSh razvedkasi Kuba tahdid ostida bo'lgan taqdirda o'zining dron imkoniyatlarini tezda kengaytirishi mumkinligini aytmoqda, shu bilan birga dastur haqida cheklangan ma'lumotga ega ekanligini tan oldi.",
+   "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "NPR",
+   "ts": 1798861104,
+   "date": "2027-01-01"
+  },
+  {
+   "title": "Tahlil: Tramp Eron urushini qayta qo'zg'atdi va Kongress bilan jangga tayyorlanmoqda",
+   "summary": "Entoni Zurcherning yozishicha, prezident demokratlar Kongressni nazoratga olishidan bir necha kun oldin Kuba va Eronda yirik harbiy harakatlar boshladi.",
+   "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+   "ok": true,
+   "cat": "AQSh",
+   "source": "BBC",
+   "ts": 1798860533,
+   "date": "2027-01-02"
+  },
   {
    "title": "Janubiy Kaliforniyadagi ob-havo yomonlashgani sababli Rose Bowl o'yini qoldirildi",
    "summary": "Hududga ko'proq bo'ronlar kelayotgani sababli, tashkilotchilar o'yin boshlanishidan bir necha soat oldin shanba kuniga ko'chirishga qaror qilishdi.",
@@ -82,16 +132,6 @@
    "date": "2027-01-01"
   },
   {
-   "title": "\"Lids\" qiyin ahvolda qolgan \"Everton\"ni mag'lub etib, kuchli to'rtlikka kirdi",
-   "summary": "Dominik Kalvert-Lyuin sobiq jamoasiga qarshi gol urdi, \"Lids Yunayted\" qiyinchiliklarga duch kelayotgan \"Everton\"ni mag'lub etib, Premer-ligada to'rtinchi o'ringa ko'tarildi va Devid Moyesga ko'proq bosim o'tkazdi.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Sport",
-   "source": "BBC",
-   "ts": 1798843152,
-   "date": "2027-01-01"
-  },
-  {
    "title": "Isroilning G'azodagi hujumlari oqibatida 13 nafar falastinlik halok bo'ldi, qutqaruvchilar ma'lum qilishdi",
    "summary": "Isroil Bosh vaziri Gadi Eisenkot Hamas boshqaruviga chek qo'yishni va'da qilib, lavozimga kirishganidan beri deyarli har kuni hujumlar bo'lib kelmoqda.",
    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
@@ -99,16 +139,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1798842053,
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Kuchli bo'ron Los-Anjeles yaqinida ikkinchi tornado xavfini tug'dirmoqda",
-   "summary": "Janubiy Kaliforniya haddan tashqari yog'ingarchilik, kuchli shamol va suv toshqini bilan kurashmoqda.",
-   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798840127,
    "date": "2027-01-01"
   },
   {
@@ -132,16 +162,6 @@
    "date": "2027-01-01"
   },
   {
-   "title": "Nyu-York shahrida yuk mashinasi portlashi oqibatida sakkiz kishi jarohat oldi",
-   "summary": "Rasmiylarga ko'ra, tasodifiy bo'lib tuyulgan portlash East Village mahallasida peshin vaqtida sodir bo'lgan.",
-   "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "BBC",
-   "ts": 1798835919,
-   "date": "2027-01-01"
-  },
-  {
    "title": "Kuba AQSh hujumlarida nishonga olingan dronlar \"mudofaa\" maqsadida ishlatilganini aytdi",
    "summary": "Harbiy majmua rahbarining so'zlariga ko'ra, unda 30 tagacha havo va 50 ta dengiz dronlari joylashgan bo'lib, ularning hech biri hujum qilish uchun mo'ljallanmagan.",
    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
@@ -149,16 +169,6 @@
    "cat": "Dunyo",
    "source": "BBC",
    "ts": 1798827482,
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Kashmir qishloq aholisi BBCga ko'chkidan omon qolganlar uchun bir necha kun qazishganini aytishdi",
-   "summary": "Mobil aloqa uzilib, yo'llar berkitilgani sababli mahalliy aholi omon qolganlarni mustaqil ravishda qidirishga majbur bo'ldi.",
-   "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-   "ok": true,
-   "cat": "Dunyo",
-   "source": "BBC",
-   "ts": 1798825070,
    "date": "2027-01-01"
   },
   {
@@ -172,23 +182,13 @@
    "date": "2027-01-01"
   },
   {
-   "title": "AQSh hujumlari nishoniga olingan Gavana kemasozlik zavodi ichida",
-   "summary": "BBC muxbiri Uill Grant AQSh hujumidan bir necha kun o'tgach, vayron bo'lgan Kuba harbiy inshootlari va dengiz kemasozlik zavodining ichkarisini ko'rmoqda.",
-   "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+   "title": "\"Bizning har bir qadamimiz g'alabadir\": Shveytsariyadagi halokatli chang'i kurortidagi yong'indan bir yil o'tdi",
+   "summary": "Krans-Montana halok bo'lgan 41 kishini eslayotgan bir paytda, hayotni o'zgartiruvchi jarohatlar bilan qolganlar hali ham hayotlarini qayta qurishmoqda.",
+   "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
    "ok": true,
    "cat": "Dunyo",
    "source": "BBC",
-   "ts": 1798823558,
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Muxbirning daftari: Kennedi markazini ag'dargan yilga nazar",
-   "summary": "Bir yil oldin Kennedi markazida hali ham ba'zi spektakllar namoyish etilayotgan edi. Yil yakunlanar ekan, asosiy bino qorong'i bo'lib, ta'mirlash sanasi noma'lum.",
-   "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
-   "ok": true,
-   "cat": "AQSh",
-   "source": "NPR",
-   "ts": 1798814680,
+   "ts": 1798816906,
    "date": "2027-01-01"
   },
   {
